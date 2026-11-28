@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "2c528227291748fc65ba",
+ "repo_id": 316836816,
+ "full_name": "saadeghi/daisyui",
+ "created_at": "2026-11-29T07:47:09+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "f0b36b2197a97402d087a310a316a4e0f9d53118a2793b84827cc7d1d7661460",
+ "has_readme": true,
+ "readme_chars": 546,
+ "content": {
+  "one_liner": "給 Tailwind CSS 用的免費開源網頁介面元件庫",
+  "features": [
+   "提供現成的網頁介面元件，例如按鈕、卡片",
+   "以 Tailwind CSS 外掛形式使用",
+   "MIT 授權，免費開源"
+  ],
+  "audience": "用 Tailwind CSS 製作網頁的前端開發者與網頁設計師",
+  "use_cases": [
+   "製作網站時直接套用現成元件，加快介面開發",
+   "可能用於在 Svelte 等前端專案中統一介面風格"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會寫網頁程式碼，並在專案中安裝設定 Tailwind CSS",
+  "limitations": "README 未說明",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

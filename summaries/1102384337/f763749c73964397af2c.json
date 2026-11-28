@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "f763749c73964397af2c",
+ "repo_id": 1102384337,
+ "full_name": "SaladDay/cc-switch-cli",
+ "created_at": "2026-11-29T07:45:38+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "9fafb7305fd9fd50fd917b69d416b7a4a8270f34baddce02a91cfdb82b514019",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "在終端機裡統一管理 Claude Code、Codex、Gemini 等 AI 程式助手設定的工具",
+  "features": [
+   "一鍵切換各 AI 助手的 API 服務商與金鑰",
+   "統一管理 MCP 伺服器、系統提示詞與 Skills",
+   "查看對話紀錄、token 用量與費用統計"
+  ],
+  "audience": "同時使用 Claude Code、Codex、Gemini CLI 等多種 AI 程式助手的開發者",
+  "use_cases": [
+   "在不同 API 服務商之間快速切換 Claude Code 的設定",
+   "在多個終端機視窗分別使用不同服務商啟動 Claude 或 Codex",
+   "透過本機 proxy 讓 Codex 使用 DeepSeek、Kimi 等相容模型"
+  ],
+  "barrier": "code",
+  "barrier_note": "需用命令列安裝與操作，支援 macOS、Linux、Windows，也要先有 AI 助手的帳號或 API 金鑰",
+  "limitations": "共享模式不支援 --config、--profile、--oss 參數；用 Homebrew 安裝的話要用 Homebrew 升級；舊版存的帳號要重新登入",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

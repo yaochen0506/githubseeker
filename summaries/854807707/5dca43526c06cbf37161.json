@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "5dca43526c06cbf37161",
+ "repo_id": 854807707,
+ "full_name": "NirDiamant/GenAI_Agents",
+ "created_at": "2026-11-29T07:47:39+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "2b81156ad860af0eda609b091a2175012cac3e3691eb2a208d0968537b6b7c91",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "收錄 60 多個生成式 AI 代理人教學與範例的 Jupyter Notebook 合集",
+  "features": [
+   "從入門聊天機器人到多代理人系統的分級教學",
+   "涵蓋教育、商業、創作、新聞、購物等應用範例",
+   "以 LangChain、LangGraph、MCP 等工具實作"
+  ],
+  "audience": "想學習打造 AI 代理人的開發者、AI 學習者與研究人員",
+  "use_cases": [
+   "跟著教學從零寫出第一個 AI 代理人",
+   "參考客服、旅遊規劃、合約分析等代理人範例",
+   "學習 RAG、反思、先規劃再執行等設計模式"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會 Python、操作 Jupyter Notebook，並自備各 AI 服務的 API 金鑰",
+  "limitations": "每個 Notebook 需各自的 API 金鑰；作者表示並非每個 Notebook 都已在實際服務上完整跑過",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

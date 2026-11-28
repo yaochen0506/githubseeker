@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "1095d9385749be414ecc",
+ "repo_id": 1474578991,
+ "full_name": "quartzdev666/windows-pdf-editor",
+ "created_at": "2026-11-29T07:45:25+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "ef03daecad1320d94af7bca92cda9d8b58cb2e14123c725e4c8efc9ce6b9528f",
+ "has_readme": true,
+ "readme_chars": 6805,
+ "content": {
+  "one_liner": "免費開源的 Windows PDF 編輯軟體，可合併、分割、旋轉、裁切和重新排列頁面",
+  "features": [
+   "合併多個 PDF，或把 PDF 分割成較小的檔案",
+   "用拖放方式調整頁面順序，並可預覽縮圖",
+   "旋轉方向錯誤的頁面，或裁掉多餘的邊界"
+  ],
+  "audience": "需要整理 PDF 的學生、上班族、專業人士，以及要整理掃描文件的一般家庭使用者",
+  "use_cases": [
+   "把好幾份發票 PDF 合併成一個檔案",
+   "把順序錯亂的掃描頁面重新排好，並轉正方向",
+   "把很長的 PDF 依章節拆成幾個小檔案"
+  ],
+  "barrier": "install",
+  "barrier_note": "要從 Releases 下載 zip 檔並解壓縮，exe 和 libvlc.dll 要放在同一個資料夾，才能執行",
+  "limitations": "README 未說明功能限制。作者表示軟體沒有使用追蹤、在本機處理文件，但未經證實",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

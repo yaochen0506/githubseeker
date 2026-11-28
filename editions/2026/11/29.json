@@ -1,0 +1,2678 @@
+{
+ "schema_version": "1",
+ "score_version": "d2",
+ "edition_id": "2026-11-29",
+ "business_date": "2026-11-29",
+ "generated_at": "2026-11-29T07:44:24+08:00",
+ "run_id": "20261129T074148-46202816975.1",
+ "status": "normal",
+ "coverage": {
+  "sources_ok": [
+   "all-daily",
+   "all-weekly",
+   "python-daily",
+   "python-weekly",
+   "typescript-daily",
+   "typescript-weekly",
+   "zh-daily",
+   "zh-weekly",
+   "javascript-daily",
+   "javascript-weekly",
+   "go-daily",
+   "go-weekly",
+   "rust-daily",
+   "rust-weekly",
+   "jupyter-daily",
+   "jupyter-weekly",
+   "cpp-daily",
+   "cpp-weekly",
+   "java-daily",
+   "java-weekly",
+   "new-30d",
+   "new-7d"
+  ],
+  "sources_failed": []
+ },
+ "picks": [
+  {
+   "slot": "main",
+   "position": 1,
+   "category": "everyday-tools",
+   "repo_id": 1192193764,
+   "full_name": "NYLLON-SOFTWARE/SignuDoc",
+   "html_url": "https://github.com/NYLLON-SOFTWARE/SignuDoc",
+   "description": "Open-source document signature platform. Not affiliated with DocuSign. ",
+   "language": "TypeScript",
+   "topics": [],
+   "license_spdx": "MIT",
+   "created_at": "2026-03-26T01:25:59Z",
+   "pushed_at": "2026-11-28T17:20:16Z",
+   "stars": 3701,
+   "forks": 790,
+   "metric_method": "trending_daily",
+   "growth_per_day": 197.0,
+   "score": 71.5,
+   "score_breakdown": {
+    "s_abs": 0.7654,
+    "s_rel": 0.5622
+   },
+   "trending_hits": [
+    {
+     "source_id": "typescript-daily",
+     "rank": 15,
+     "period": "daily",
+     "period_stars": 197
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +197 星（TypeScript 日榜第 15 名）"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "可以自己架設的開源電子簽名平台，上傳 PDF 就能寄出簽署連結",
+     "features": [
+      "上傳 PDF 並設定欄位，最多 25 位簽署人",
+      "簽署人不必註冊，手機或電腦都能簽",
+      "簽好的文件附稽核證明，可在驗證頁檢查"
+     ],
+     "audience": "想自己掌控合約資料、又不想按人頭付訂閱費的公司或團隊",
+     "use_cases": [
+      "團隊每週寄出固定格式的合約，可以存成範本重複使用",
+      "用 CSV 名單一次寄出大量同一份文件給不同人簽",
+      "自家系統透過 API 自動建立並寄出簽署文件"
+     ],
+     "barrier": "install",
+     "barrier_note": "要有 Vercel、Neon、Resend 帳號，按 Deploy 按鈕部署，不用寫程式",
+     "limitations": "只支援 PDF，每次只能寄一份；簽署頁面只有英文；沒有內建整合；作者表示免費方案每月約可處理 250 份文件",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "67554f1c4d41c565cf68",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 2,
+   "category": "dev-tools",
+   "repo_id": 1215569807,
+   "full_name": "malisper/pgrust",
+   "html_url": "https://github.com/malisper/pgrust",
+   "description": "Postgres rewritten in Rust, now faster than Postgres and Clickhouse",
+   "language": "Rust",
+   "topics": [
+    "ai-assisted-development",
+    "database",
+    "postgres",
+    "postgresql",
+    "rust"
+   ],
+   "license_spdx": "AGPL-3.0",
+   "created_at": "2026-04-20T03:35:59Z",
+   "pushed_at": "2026-11-18T06:05:18Z",
+   "stars": 6244,
+   "forks": 252,
+   "metric_method": "observed",
+   "growth_per_day": 145.78,
+   "score": 60.1,
+   "score_breakdown": {
+    "s_abs": 0.7221,
+    "s_rel": 0.2391
+   },
+   "trending_hits": [
+    {
+     "source_id": "rust-daily",
+     "rank": 2,
+     "period": "daily",
+     "period_stars": 98
+    }
+   ],
+   "observed": {
+    "delta": 135,
+    "hours": 22.2,
+    "base_at": "2026-11-28T09:30:05+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +135 星",
+    "也在 Rust 日榜第 2 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "用 Rust 重寫、相容 Postgres 的資料庫，主打快速資料分析",
+     "features": [
+      "相容 Postgres 18，現有工具與驅動程式可直接使用",
+      "新的 JIT 查詢引擎 Gravity 與欄式儲存表格",
+      "內建 pgvector、pg_cron 等常用擴充套件"
+     ],
+     "audience": "使用 Postgres 的工程師、資料庫管理員與資料分析團隊",
+     "use_cases": [
+      "不另建資料倉儲，直接在 Postgres 資料上做分析",
+      "加速儀表板、報表等大量掃描與彙總的慢查詢",
+      "用同一個資料庫同時處理交易與分析"
+     ],
+     "barrier": "code",
+     "barrier_note": "需會用命令列與 SQL 架設資料庫；也可在瀏覽器試用",
+     "limitations": "目前為 beta，預計 2027 Q1 才達正式環境可用；不支援 C 擴充套件與 PL/Python 等",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "2f8620a72a5b7fa1b5fc",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 3,
+   "category": "everyday-tools",
+   "repo_id": 41889031,
+   "full_name": "TeamNewPipe/NewPipe",
+   "html_url": "https://github.com/TeamNewPipe/NewPipe",
+   "description": "A libre lightweight streaming front-end for Android.",
+   "language": "Java",
+   "topics": [
+    "4k",
+    "android",
+    "bandcamp",
+    "download-videos",
+    "newpipe",
+    "peertube",
+    "soundcloud",
+    "translation",
+    "video",
+    "watch",
+    "youtube-video"
+   ],
+   "license_spdx": "GPL-3.0",
+   "created_at": "2015-09-03T23:39:26Z",
+   "pushed_at": "2026-11-27T19:37:11Z",
+   "stars": 41009,
+   "forks": 4041,
+   "metric_method": "observed",
+   "growth_per_day": 24.84,
+   "score": 35.5,
+   "score_breakdown": {
+    "s_abs": 0.4707,
+    "s_rel": 0.0061
+   },
+   "trending_hits": [
+    {
+     "source_id": "java-weekly",
+     "rank": 8,
+     "period": "weekly",
+     "period_stars": 158
+    }
+   ],
+   "observed": {
+    "delta": 23,
+    "hours": 22.2,
+    "base_at": "2026-11-28T09:30:35+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +23 星",
+    "也在 Java 週榜第 8 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "免登入就能看 YouTube、SoundCloud 等影音的 Android 開源 App",
+     "features": [
+      "背景播放、子母畫面，最高 4K 畫質",
+      "不用帳號也能訂閱頻道並收到新片通知",
+      "下載影片、音訊與字幕"
+     ],
+     "audience": "想要不登入、少追蹤地看影音的 Android 使用者，或手機上沒有 Google 服務的人",
+     "use_cases": [
+      "關掉螢幕在背景只聽 YouTube 音訊，節省流量",
+      "不登入帳號訂閱喜歡的頻道並建立本機播放清單",
+      "把影片或字幕下載到手機離線觀看"
+     ],
+     "barrier": "install",
+     "barrier_note": "沒有上架 Google Play，需透過 F-Droid 或下載 APK 手動安裝",
+     "limitations": "仍是 Beta 版可能有錯誤；YouTube 支援最完整，其他服務較弱；不同來源 APK 簽章不同無法互相更新",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "0b0375e00e758a25f049",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 4,
+   "category": "everyday-tools",
+   "repo_id": 806618581,
+   "full_name": "wealthfolio/wealthfolio",
+   "html_url": "https://github.com/wealthfolio/wealthfolio",
+   "description": "A beautiful, private, local-first personal finance tracker. Investments, net worth, spending, and simulations.",
+   "language": "Rust",
+   "topics": [
+    "macos-app",
+    "portfolio-tracker",
+    "self-hosted",
+    "tauri-app"
+   ],
+   "license_spdx": "AGPL-3.0",
+   "created_at": "2024-05-27T14:44:18Z",
+   "pushed_at": "2026-11-28T17:53:13Z",
+   "stars": 9823,
+   "forks": 857,
+   "metric_method": "observed",
+   "growth_per_day": 19.44,
+   "score": 33.3,
+   "score_breakdown": {
+    "s_abs": 0.4367,
+    "s_rel": 0.0198
+   },
+   "trending_hits": [
+    {
+     "source_id": "rust-daily",
+     "rank": 13,
+     "period": "daily",
+     "period_stars": 21
+    }
+   ],
+   "observed": {
+    "delta": 18,
+    "hours": 22.2,
+    "base_at": "2026-11-28T09:30:08+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +18 星",
+    "也在 Rust 日榜第 13 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "開源個人理財 App，資料只存在自己裝置，可追蹤投資、淨資產與花費",
+     "features": [
+      "追蹤多帳戶投資，並提供報酬率分析與基準比較",
+      "記錄淨資產、貸款、房地產，以及花費分類與預算",
+      "理財目標、退休或 FIRE 規劃模擬與資產再平衡"
+     ],
+     "audience": "想自己管理投資與家庭財務，又重視隱私、不想把資料放上雲端的一般人",
+     "use_cases": [
+      "手動輸入或用 CSV 匯入券商交易紀錄，統一查看投資組合表現",
+      "設定每月預算並依規則分類消費，了解錢花到哪裡",
+      "模擬存錢目標或退休計畫，檢查目前進度"
+     ],
+     "barrier": "online",
+     "barrier_note": "提供 macOS、Windows、Linux、iOS、Android 現成 App，下載即可用，不需帳號",
+     "limitations": "需 macOS 12、iOS 16、Android 7.0 以上；自動同步券商與多裝置加密同步需付費訂閱 Wealthfolio Connect",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "bcbe3fd7acb834ccf71d",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 5,
+   "category": "everyday-tools",
+   "repo_id": 685877018,
+   "full_name": "putyy/res-downloader",
+   "html_url": "https://github.com/putyy/res-downloader",
+   "description": "视频号、小程序、抖音、快手、小红书、直播流、m3u8、酷狗、QQ音乐等常见网络资源下载!",
+   "language": "Go",
+   "topics": [
+    "douyin",
+    "kuaishou",
+    "res-downloader",
+    "wechat",
+    "wechat-video",
+    "xiaohongshu"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2023-09-01T08:03:47Z",
+   "pushed_at": "2026-11-23T13:46:19Z",
+   "stars": 21617,
+   "forks": 2650,
+   "metric_method": "observed",
+   "growth_per_day": 17.28,
+   "score": 31.7,
+   "score_breakdown": {
+    "s_abs": 0.4206,
+    "s_rel": 0.008
+   },
+   "trending_hits": [
+    {
+     "source_id": "go-daily",
+     "rank": 13,
+     "period": "daily",
+     "period_stars": 14
+    }
+   ],
+   "observed": {
+    "delta": 16,
+    "hours": 22.2,
+    "base_at": "2026-11-28T09:30:01+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +16 星",
+    "也在 Go 日榜第 13 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "用代理抓包的方式，下載視訊號、抖音、小紅書等平台影音資源的桌面軟體",
+     "features": [
+      "支援影片、音訊、圖片、m3u8 與直播串流",
+      "支援視訊號、抖音、快手、小紅書、QQ音樂等",
+      "支援 Windows、macOS、Linux 跨平台"
+     ],
+     "audience": "想保存中國常見影音平台內容、不熟悉抓包工具的一般使用者",
+     "use_cases": [
+      "下載微信視訊號或小程序裡的影片",
+      "保存抖音、快手、小紅書上的影片或圖片",
+      "抓取 QQ音樂、酷狗音樂的音訊資源"
+     ],
+     "barrier": "install",
+     "barrier_note": "需下載安裝軟體，並允許安裝憑證與設定系統代理",
+     "limitations": "作者維護時間有限；關閉軟體後可能需手動關閉系統代理才能上網；僅供學習研究，禁止商業或違法用途",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "59eba24870d308e88582",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 6,
+   "category": "dev-tools",
+   "repo_id": 872857768,
+   "full_name": "datazip-inc/olake-go",
+   "html_url": "https://github.com/datazip-inc/olake-go",
+   "description": "OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg and Parquet. Sources: Postgres, MySQL, MongoDB, Oracle, MSSQL, DB2, Kafka, S3. Formerly datazip-inc/olake. Table maintenance lives in datazip-inc/olake-fusion.",
+   "language": "Go",
+   "topics": [
+    "apache-iceberg",
+    "cdc",
+    "change-data-capture",
+    "data-ingestion",
+    "data-pipeline",
+    "database",
+    "elt",
+    "etl",
+    "golang",
+    "hacktoberfest",
+    "iceberg",
+    "kafka",
+    "lakehouse",
+    "olake",
+    "olake-go",
+    "parquet",
+    "replication",
+    "s3"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2024-10-15T07:39:34Z",
+   "pushed_at": "2026-11-28T18:09:14Z",
+   "stars": 2390,
+   "forks": 358,
+   "metric_method": "observed",
+   "growth_per_day": 11.88,
+   "score": 29.0,
+   "score_breakdown": {
+    "s_abs": 0.3699,
+    "s_rel": 0.0499
+   },
+   "trending_hits": [
+    {
+     "source_id": "go-daily",
+     "rank": 1,
+     "period": "daily",
+     "period_stars": 17
+    }
+   ],
+   "observed": {
+    "delta": 11,
+    "hours": 22.2,
+    "base_at": "2026-11-28T09:29:58+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +11 星",
+    "也在 Go 日榜第 1 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "把資料庫、Kafka 和 S3 的資料同步到 Apache Iceberg 或 Parquet 的開源工具",
+     "features": [
+      "支援 Postgres、MySQL、MongoDB 等多種來源",
+      "支援完整同步、CDC 與增量同步",
+      "提供網頁介面與 CLI 管理同步工作"
+     ],
+     "audience": "需要建置資料湖倉或資料管線的資料工程師與技術團隊",
+     "use_cases": [
+      "將營運資料庫的資料搬到 Iceberg，不需要用 Spark 或 Flink",
+      "讓 Athena、Trino 等工具查詢即時更新的 CDC 資料",
+      "在雲端物件儲存上建置接近即時的資料湖倉"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要用 Docker Compose 部署，還要設定資料庫連線與 Iceberg catalog",
+     "limitations": "Oracle 的 CDC 還在開發中，DB2 與 S3 不支援 CDC，Kafka 只支援 bounded incremental 同步",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "92cd49c0314578855166",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 7,
+   "category": "ai-agents",
+   "repo_id": 898345892,
+   "full_name": "wonderwhy-er/DesktopCommanderMCP",
+   "html_url": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
+   "description": "This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities",
+   "language": "JavaScript",
+   "topics": [
+    "agent",
+    "ai",
+    "code-analysis",
+    "code-generation",
+    "gemini-cli-extension",
+    "mcp",
+    "terminal-ai",
+    "terminal-automation",
+    "vibe-coding"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2024-12-04T08:26:08Z",
+   "pushed_at": "2026-11-26T23:29:00Z",
+   "stars": 10456,
+   "forks": 1316,
+   "metric_method": "observed",
+   "growth_per_day": 12.96,
+   "score": 28.9,
+   "score_breakdown": {
+    "s_abs": 0.3816,
+    "s_rel": 0.0124
+   },
+   "trending_hits": [
+    {
+     "source_id": "javascript-daily",
+     "rank": 3,
+     "period": "daily",
+     "period_stars": 10
+    }
+   ],
+   "observed": {
+    "delta": 12,
+    "hours": 22.2,
+    "base_at": "2026-11-28T09:29:54+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +12 星",
+    "也在 JavaScript 日榜第 3 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "讓 Claude 等 AI 助理能操作你電腦的終端機、搜尋和編輯檔案的 MCP 伺服器",
+     "features": [
+      "執行終端機指令，管理長時間執行的程序",
+      "讀寫 Excel、PDF、Word 檔並分析 CSV 資料",
+      "搜尋檔案內容，局部取代來修改程式碼"
+     ],
+     "audience": "已經在用 Claude Desktop、Cursor 等 AI 工具，想讓 AI 直接處理電腦檔案和指令的開發者",
+     "use_cases": [
+      "請 AI 分析電腦裡的 CSV、JSON 或 Excel 資料",
+      "讓 AI 搜尋並修改專案資料夾裡的程式碼",
+      "透過 ChatGPT 或 Claude 網頁版遠端操作自己的電腦"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要 Node.js 或 Docker，並在終端機輸入指令或編輯 JSON 設定檔",
+     "limitations": "README 說明安全防護不是沙盒；指令以使用者權限在本機執行。手動下載安裝的方式需要自己更新",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "5821200ce94115c4fd6b",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "discovery",
+   "position": 1,
+   "category": "everyday-tools",
+   "repo_id": 1474596017,
+   "full_name": "Leaf82770/windows-mica-backdrop-customizer",
+   "html_url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+   "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+   "language": "C#",
+   "topics": [
+    "acrylic",
+    "backdrop",
+    "customization",
+    "desktop",
+    "desktop-app",
+    "dotnet",
+    "fluent-design",
+    "mica",
+    "transparency",
+    "win32",
+    "windows",
+    "windows-11",
+    "windows-customization",
+    "winui",
+    "xaml-islands"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2026-11-27T15:24:42Z",
+   "pushed_at": "2026-11-27T15:26:21Z",
+   "stars": 1800,
+   "forks": 0,
+   "metric_method": "lifetime_avg",
+   "growth_per_day": 900.0,
+   "score": null,
+   "score_breakdown": null,
+   "trending_hits": [],
+   "observed": null,
+   "reasons": [
+    "建立 2 天，已有 1,800 星，建立以來平均每天 +900 星"
+   ],
+   "notes": [
+    "建立僅 2 天的新專案，功能與安全性還沒經過時間考驗"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "免費的 Windows 11 工具，讓傳統程式視窗也能套用 Mica、Acrylic 半透明效果",
+     "features": [
+      "替 Win32 程式視窗套用 Mica 或 Acrylic 背景效果",
+      "可針對個別應用程式設定不同的外觀規則",
+      "用圖形介面設定，不必下指令或改程式碼"
+     ],
+     "audience": "想讓 Windows 11 桌面外觀更一致、喜歡自訂視窗外觀的一般使用者",
+     "use_cases": [
+      "讓舊式桌面程式的視窗也有 Windows 11 的 Mica 質感",
+      "針對特定程式套用較透明的 Acrylic 效果",
+      "為不同程式分別設定外觀，打造統一的桌面風格"
+     ],
+     "barrier": "online",
+     "barrier_note": "需要 Windows 11，下載壓縮檔解壓後直接執行 exe 即可，不用安裝開發工具",
+     "limitations": "不是每個程式都能顯示所有效果，實際呈現取決於 Windows 版本與程式本身；改設定後可能要重開程式",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "0b7bd981529e9ad6afa7",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "discovery",
+   "position": 2,
+   "category": "everyday-tools",
+   "repo_id": 1474578991,
+   "full_name": "quartzdev666/windows-pdf-editor",
+   "html_url": "https://github.com/quartzdev666/windows-pdf-editor",
+   "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
+   "language": "Python",
+   "topics": [
+    "desktop-application",
+    "document-editor",
+    "document-management",
+    "gtk",
+    "gtk3",
+    "linux",
+    "open-source",
+    "pdf",
+    "pdf-editor",
+    "pdf-manipulation",
+    "pdf-merger",
+    "pdf-organizer",
+    "pdf-splitter",
+    "pdf-tools",
+    "python3",
+    "windows"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2026-11-27T15:09:07Z",
+   "pushed_at": "2026-11-27T15:09:33Z",
+   "stars": 1772,
+   "forks": 0,
+   "metric_method": "lifetime_avg",
+   "growth_per_day": 886.0,
+   "score": null,
+   "score_breakdown": null,
+   "trending_hits": [],
+   "observed": null,
+   "reasons": [
+    "建立 2 天，已有 1,772 星，建立以來平均每天 +886 星"
+   ],
+   "notes": [
+    "建立僅 2 天的新專案，功能與安全性還沒經過時間考驗"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "免費開源的 Windows PDF 編輯軟體，可合併、分割、旋轉、裁切和重新排列頁面",
+     "features": [
+      "合併多個 PDF，或把 PDF 分割成較小的檔案",
+      "用拖放方式調整頁面順序，並可預覽縮圖",
+      "旋轉方向錯誤的頁面，或裁掉多餘的邊界"
+     ],
+     "audience": "需要整理 PDF 的學生、上班族、專業人士，以及要整理掃描文件的一般家庭使用者",
+     "use_cases": [
+      "把好幾份發票 PDF 合併成一個檔案",
+      "把順序錯亂的掃描頁面重新排好，並轉正方向",
+      "把很長的 PDF 依章節拆成幾個小檔案"
+     ],
+     "barrier": "install",
+     "barrier_note": "要從 Releases 下載 zip 檔並解壓縮，exe 和 libvlc.dll 要放在同一個資料夾，才能執行",
+     "limitations": "README 未說明功能限制。作者表示軟體沒有使用追蹤、在本機處理文件，但未經證實",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "1095d9385749be414ecc",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "discovery",
+   "position": 3,
+   "category": "everyday-tools",
+   "repo_id": 1474601482,
+   "full_name": "Codelab781/windows-clipboard-sync-manager",
+   "html_url": "https://github.com/Codelab781/windows-clipboard-sync-manager",
+   "description": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
+   "language": "C#",
+   "topics": [
+    "avalonia",
+    "clipboard",
+    "clipboard-history",
+    "clipboard-manager",
+    "clipboard-sharing",
+    "clipboard-sync",
+    "cross-platform",
+    "csharp",
+    "desktop",
+    "desktop-app",
+    "dotnet",
+    "file-sharing",
+    "image-processing",
+    "open-source",
+    "productivity",
+    "synchronization",
+    "windows",
+    "windows-app"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2026-11-27T15:29:52Z",
+   "pushed_at": "2026-11-27T15:31:55Z",
+   "stars": 1725,
+   "forks": 0,
+   "metric_method": "lifetime_avg",
+   "growth_per_day": 862.5,
+   "score": null,
+   "score_breakdown": null,
+   "trending_hits": [],
+   "observed": null,
+   "reasons": [
+    "建立 2 天，已有 1,725 星，建立以來平均每天 +862 星"
+   ],
+   "notes": [
+    "建立僅 2 天的新專案，功能與安全性還沒經過時間考驗"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "免費開源的 Windows 剪貼簿管理工具，可保存複製紀錄並在多台裝置間同步",
+     "features": [
+      "在不同裝置間即時同步文字、圖片與檔案",
+      "保存剪貼簿歷史，隨時找回先前複製的內容",
+      "自動轉換圖片格式並提供桌面通知"
+     ],
+     "audience": "常在多台電腦或手機之間切換工作的 Windows 使用者，例如學生、研究人員與開發者",
+     "use_cases": [
+      "在一台電腦複製網址或段落，到另一台電腦直接貼上",
+      "把研究時蒐集的文字與圖片存在剪貼簿歷史中，之後再取用",
+      "在電腦之間分享複製的檔案，不用另外手動傳送"
+     ],
+     "barrier": "install",
+     "barrier_note": "下載壓縮檔解壓就能執行，但同步功能需要自己設定連線與伺服器",
+     "limitations": "各平台功能與設定需求可能不同；作者建議不要同步密碼等敏感資料，只連接信任的裝置",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "ba2bc91107fa4cc21fcb",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 1,
+   "category": "ai-agents",
+   "repo_id": 1102384337,
+   "full_name": "SaladDay/cc-switch-cli",
+   "html_url": "https://github.com/SaladDay/cc-switch-cli",
+   "description": "⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI.",
+   "language": "Rust",
+   "topics": [],
+   "license_spdx": "MIT",
+   "created_at": "2025-11-23T11:15:12Z",
+   "pushed_at": "2026-11-25T07:08:40Z",
+   "stars": 5603,
+   "forks": 419,
+   "metric_method": "observed",
+   "growth_per_day": 6.48,
+   "score": 22.1,
+   "score_breakdown": {
+    "s_abs": 0.2912,
+    "s_rel": 0.0116
+   },
+   "trending_hits": [
+    {
+     "source_id": "rust-daily",
+     "rank": 7,
+     "period": "daily",
+     "period_stars": 8
+    }
+   ],
+   "observed": {
+    "delta": 6,
+    "hours": 22.2,
+    "base_at": "2026-11-28T09:30:07+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +6 星",
+    "也在 Rust 日榜第 7 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "在終端機裡統一管理 Claude Code、Codex、Gemini 等 AI 程式助手設定的工具",
+     "features": [
+      "一鍵切換各 AI 助手的 API 服務商與金鑰",
+      "統一管理 MCP 伺服器、系統提示詞與 Skills",
+      "查看對話紀錄、token 用量與費用統計"
+     ],
+     "audience": "同時使用 Claude Code、Codex、Gemini CLI 等多種 AI 程式助手的開發者",
+     "use_cases": [
+      "在不同 API 服務商之間快速切換 Claude Code 的設定",
+      "在多個終端機視窗分別使用不同服務商啟動 Claude 或 Codex",
+      "透過本機 proxy 讓 Codex 使用 DeepSeek、Kimi 等相容模型"
+     ],
+     "barrier": "code",
+     "barrier_note": "需用命令列安裝與操作，支援 macOS、Linux、Windows，也要先有 AI 助手的帳號或 API 金鑰",
+     "limitations": "共享模式不支援 --config、--profile、--oss 參數；用 Homebrew 安裝的話要用 Homebrew 升級；舊版存的帳號要重新登入",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "f763749c73964397af2c",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 2,
+   "category": "ai-agents",
+   "repo_id": 1206553433,
+   "full_name": "TencentCloud/CubeSandbox",
+   "html_url": "https://github.com/TencentCloud/CubeSandbox",
+   "description": "Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.",
+   "language": "Go",
+   "topics": [
+    "agents",
+    "container",
+    "sandbox"
+   ],
+   "license_spdx": "NOASSERTION",
+   "created_at": "2026-04-10T03:00:31Z",
+   "pushed_at": "2026-11-28T10:54:57Z",
+   "stars": 13482,
+   "forks": 1251,
+   "metric_method": "observed",
+   "growth_per_day": 3.24,
+   "score": 15.7,
+   "score_breakdown": {
+    "s_abs": 0.2091,
+    "s_rel": 0.0024
+   },
+   "trending_hits": [
+    {
+     "source_id": "go-daily",
+     "rank": 10,
+     "period": "daily",
+     "period_stars": 2
+    }
+   ],
+   "observed": {
+    "delta": 3,
+    "hours": 22.2,
+    "base_at": "2026-11-28T09:30:01+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +3 星",
+    "也在 Go 日榜第 10 名"
+   ],
+   "notes": [
+    "授權類型無法自動判別，使用前請到專案頁確認"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "讓 AI Agent 在彼此隔離的輕量虛擬機裡安全執行程式碼的沙盒服務",
+     "features": [
+      "作者表示沙盒平均 60ms 內啟動、記憶體額外負擔低於 5MB",
+      "每個沙盒有獨立核心，以 eBPF 做網路隔離與對外流量過濾",
+      "相容 E2B SDK，支援快照、複製與回溯狀態"
+     ],
+     "audience": "需要讓 AI Agent 安全執行程式碼的開發者、平台團隊與維運人員",
+     "use_cases": [
+      "讓 AI Agent 在隔離環境中執行程式碼或自動操作瀏覽器",
+      "進行強化學習訓練，例如 SWE-Bench 測試",
+      "從 E2B Cloud 改用自架沙盒服務"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要支援 KVM 的 x86_64 Linux 伺服器，並會用命令列部署",
+     "limitations": "需要 x86_64 Linux 與 KVM；開發環境模式效能差，不建議使用；跨節點暫停與恢復、K8s 部署仍是預覽功能",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "8d08cc321cafd5286fb5",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 3,
+   "category": "ai-agents",
+   "repo_id": 1133883850,
+   "full_name": "microsoft/copilot-sdk",
+   "html_url": "https://github.com/microsoft/copilot-sdk",
+   "description": "Multi-platform SDK for integrating GitHub Copilot Agent into apps and services",
+   "language": "Rust",
+   "topics": [],
+   "license_spdx": "MIT",
+   "created_at": "2026-01-14T00:23:22Z",
+   "pushed_at": "2026-11-28T01:13:50Z",
+   "stars": 10720,
+   "forks": 1543,
+   "metric_method": "observed",
+   "growth_per_day": 0.0,
+   "score": 0.0,
+   "score_breakdown": {
+    "s_abs": 0.0,
+    "s_rel": 0.0
+   },
+   "trending_hits": [
+    {
+     "source_id": "java-daily",
+     "rank": 5,
+     "period": "daily",
+     "period_stars": 2
+    }
+   ],
+   "observed": {
+    "delta": -1,
+    "hours": 22.2,
+    "base_at": "2026-11-28T09:30:30+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時減少 1 星",
+    "也在 Java 日榜第 5 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "讓開發者把 Copilot 的 AI 代理功能嵌入自己的應用程式與服務",
+     "features": [
+      "支援 Python、TypeScript、Go、.NET、Java、Rust",
+      "內建規劃、工具呼叫、檔案編輯等代理流程",
+      "可自訂代理、技能與工具，支援 BYOK"
+     ],
+     "audience": "想在自家軟體或服務中加入 AI 代理功能的程式開發者",
+     "use_cases": [
+      "在自己的應用程式中嵌入 Copilot 代理，自動規劃並執行任務",
+      "用自己的 OpenAI、Anthropic 等 API 金鑰驅動代理",
+      "架設多使用者共用的 runtime 伺服器服務多個用戶端"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要會寫程式，並有 GitHub Copilot 訂閱或自備 LLM API 金鑰",
+     "limitations": "非 BYOK 需 Copilot 訂閱且依提示計費；同程序執行無當機隔離與沙箱；BYOK 僅支援金鑰驗證",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "b481e4dab7e986e5a538",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 1,
+   "category": "ai-models",
+   "repo_id": 108102826,
+   "full_name": "carla-simulator/carla",
+   "html_url": "https://github.com/carla-simulator/carla",
+   "description": "Open-source simulator for autonomous driving research.",
+   "language": "C++",
+   "topics": [
+    "ai",
+    "artificial-intelligence",
+    "autonomous-driving",
+    "autonomous-vehicles",
+    "carla",
+    "carla-simulator",
+    "computer-vision",
+    "cross-platform",
+    "deep-learning",
+    "deep-reinforcement-learning",
+    "imitation-learning",
+    "research",
+    "ros",
+    "self-driving-car",
+    "simulator",
+    "ue4",
+    "unreal-engine-4"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2017-10-24T09:06:23Z",
+   "pushed_at": "2026-11-28T20:03:35Z",
+   "stars": 14724,
+   "forks": 4760,
+   "metric_method": "observed",
+   "growth_per_day": 5.4,
+   "score": 20.2,
+   "score_breakdown": {
+    "s_abs": 0.2687,
+    "s_rel": 0.0037
+   },
+   "trending_hits": [
+    {
+     "source_id": "cpp-daily",
+     "rank": 4,
+     "period": "daily",
+     "period_stars": 2
+    },
+    {
+     "source_id": "cpp-weekly",
+     "rank": 16,
+     "period": "weekly",
+     "period_stars": 60
+    }
+   ],
+   "observed": {
+    "delta": 5,
+    "hours": 22.2,
+    "base_at": "2026-11-28T09:30:22+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +5 星",
+    "也在 C++ 日榜第 4 名、C++ 週榜第 16 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "開源的自駕車模擬器，讓研究者在虛擬城市裡開發、訓練和測試自駕系統",
+     "features": [
+      "提供可免費使用的城市街道、建築與車輛數位素材",
+      "可自由設定感測器組合與天氣等環境條件",
+      "提供 Python API，並可透過 ROS-bridge 連接 ROS"
+     ],
+     "audience": "自駕車、電腦視覺、強化學習領域的研究人員與工程師",
+     "use_cases": [
+      "在虛擬環境中訓練與驗證自駕車的 AI 模型",
+      "搭配 Scenario_Runner 執行各種交通情境測試",
+      "用模仿學習或強化學習模型做自駕研究實驗"
+     ],
+     "barrier": "code",
+     "barrier_note": "要用命令列自行建置，GitHub 帳號必須先連結 Epic Games，電腦規格要求也很高",
+     "limitations": "建議 32 GB RAM、16 GB VRAM 的 RTX 顯示卡；僅支援 Ubuntu 22.04/24.04 或 Windows 11；建置很佔硬碟",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "41f3bb33b5bb71bd4395",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 1,
+   "category": "everyday-tools",
+   "repo_id": 1474611005,
+   "full_name": "nocta1554/windows-video-downloader-gui",
+   "html_url": "https://github.com/nocta1554/windows-video-downloader-gui",
+   "description": "Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp.",
+   "language": "C++",
+   "topics": [
+    "audio",
+    "c-plus-plus",
+    "desktop-application",
+    "downloader",
+    "graphical-interface",
+    "gui",
+    "media-downloader",
+    "nana",
+    "open-source",
+    "video",
+    "video-downloader",
+    "windows",
+    "windows-application",
+    "youtube",
+    "youtube-dl",
+    "youtube-downloader",
+    "yt-dlp"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2026-11-27T15:39:05Z",
+   "pushed_at": "2026-11-27T15:41:56Z",
+   "stars": 1321,
+   "forks": 1,
+   "metric_method": "observed",
+   "growth_per_day": 830.45,
+   "score": null,
+   "score_breakdown": null,
+   "trending_hits": [],
+   "observed": {
+    "delta": 769,
+    "hours": 22.2,
+    "base_at": "2026-11-28T09:30:43+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +769 星",
+    "建立 2 天，還沒上 GitHub Trending"
+   ],
+   "notes": [
+    "建立僅 2 天的新專案，功能與安全性還沒經過時間考驗"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "在 Windows 上用圖形介面下載 YouTube 等網站影片與音訊的免費軟體",
+     "features": [
+      "支援 YouTube 及 yt-dlp 支援的上千個網站",
+      "可選擇影片畫質格式或只擷取音訊",
+      "下載佇列管理、自訂儲存位置與深色模式"
+     ],
+     "audience": "想下載網路影片或音樂、但不想用命令列的 Windows 使用者",
+     "use_cases": [
+      "貼上 YouTube 連結，選擇畫質後把影片存到電腦",
+      "從影片中只擷取音訊存成音樂檔",
+      "一次排入多個影片連結，在同一介面追蹤下載進度"
+     ],
+     "barrier": "install",
+     "barrier_note": "需從 Releases 下載壓縮檔並解壓縮，雙擊 exe 即可執行，僅限 Windows",
+     "limitations": "支援網站取決於 yt-dlp 版本，網站更新可能影響下載；exe 需與 libvlc.dll 放在同一資料夾；請遵守著作權",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "a36884ac1f62fc8225f7",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 2,
+   "category": "everyday-tools",
+   "repo_id": 1474608806,
+   "full_name": "Quill400/windows-image-viewer",
+   "html_url": "https://github.com/Quill400/windows-image-viewer",
+   "description": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
+   "language": "C++",
+   "topics": [
+    "c-plus-plus",
+    "cross-platform",
+    "desktop-application",
+    "image-browser",
+    "image-editor",
+    "image-processing",
+    "image-viewer",
+    "libmpv",
+    "linux",
+    "photo-viewer",
+    "qt",
+    "qt5",
+    "qt6",
+    "slideshow",
+    "video",
+    "webm",
+    "webm-support",
+    "windows"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2026-11-27T15:36:56Z",
+   "pushed_at": "2026-11-27T15:37:50Z",
+   "stars": 1620,
+   "forks": 0,
+   "metric_method": "lifetime_avg",
+   "growth_per_day": 810.0,
+   "score": null,
+   "score_breakdown": null,
+   "trending_hits": [],
+   "observed": null,
+   "reasons": [
+    "建立 2 天，已有 1,620 星，建立以來平均每天 +810 星"
+   ],
+   "notes": [
+    "建立僅 2 天的新專案，功能與安全性還沒經過時間考驗"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "免費開源的 Windows 看圖軟體，可瀏覽、簡單編輯和整理照片",
+     "features": [
+      "縮圖與資料夾瀏覽，支援全螢幕和幻燈片播放",
+      "內建裁切、旋轉、調整尺寸等基本編輯",
+      "用快捷鍵把照片快速複製或移到常用資料夾"
+     ],
+     "audience": "想找輕量看圖軟體、需要整理大量照片或截圖的 Windows 使用者",
+     "use_cases": [
+      "整理螢幕截圖、下載的圖片，按數字鍵分類到不同資料夾",
+      "用幻燈片或隨機播放模式瀏覽整個相簿",
+      "查看照片的 EXIF 資訊並做簡單裁切旋轉"
+     ],
+     "barrier": "install",
+     "barrier_note": "從 Releases 下載 zip 解壓縮後執行 exe，不用帳號也不用命令列",
+     "limitations": "影片播放是選配功能，支援的格式要看版本設定；作者建議編輯或刪除前先備份重要照片",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "4ca27761e91c8d6fd3ff",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 3,
+   "category": "everyday-tools",
+   "repo_id": 1474591563,
+   "full_name": "Riven-639/windows-dwm-blur-glass-customizer",
+   "html_url": "https://github.com/Riven-639/windows-dwm-blur-glass-customizer",
+   "description": "Free Windows 10 & 11 DWM customization tool for Aero, Acrylic, Mica, blur and transparent title bar effects.",
+   "language": "C++",
+   "topics": [
+    "acrylic",
+    "aero",
+    "aeroglass",
+    "blur",
+    "c",
+    "desktop",
+    "desktop-customization",
+    "dwm",
+    "glass",
+    "mica",
+    "personalization",
+    "transparency",
+    "visual-effects",
+    "win10",
+    "win11",
+    "windows",
+    "windows-10",
+    "windows-11",
+    "windows-customization"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2026-11-27T15:20:45Z",
+   "pushed_at": "2026-11-27T15:21:21Z",
+   "stars": 1240,
+   "forks": 0,
+   "metric_method": "observed",
+   "growth_per_day": 749.45,
+   "score": null,
+   "score_breakdown": null,
+   "trending_hits": [],
+   "observed": {
+    "delta": 694,
+    "hours": 22.2,
+    "base_at": "2026-11-28T09:30:43+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +694 星",
+    "建立 2 天，還沒上 GitHub Trending"
+   ],
+   "notes": [
+    "建立僅 2 天的新專案，功能與安全性還沒經過時間考驗"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "免費的 Windows 美化工具，讓視窗標題列有 Aero、Acrylic、Mica 等毛玻璃與透明效果",
+     "features": [
+      "為系統標題列套用 Aero、Blur、Acrylic、Mica 效果",
+      "自訂標題列背景色、文字色與模糊強度",
+      "可依 Windows 淺色、深色模式調整外觀"
+     ],
+     "audience": "想美化 Windows 10 或 11 桌面、喜歡透明毛玻璃風格的一般使用者",
+     "use_cases": [
+      "讓 Windows 11 的視窗標題列重現 Windows 7 風格的 Aero 玻璃外觀",
+      "在 Windows 11 相容版本上開啟 Mica 或 Mica Alt 標題列效果",
+      "搭配第三方佈景主題，打造風格一致的桌面"
+     ],
+     "barrier": "install",
+     "barrier_note": "從 Releases 頁面下載壓縮檔、解壓縮後執行 exe，有圖形介面，不用命令列",
+     "limitations": "效果依 Windows 版本與設定而定，Insider 版本不保證相容；勿同時使用其他 DWM 工具，建議先建立還原點",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "ac70ff6a1c7f67504e05",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 1,
+   "category": "fun-creative",
+   "repo_id": 956105401,
+   "full_name": "sonicnext-dev/MarathonRecomp",
+   "html_url": "https://github.com/sonicnext-dev/MarathonRecomp",
+   "description": "An unofficial PC port of the Xbox 360 version of Sonic the Hedgehog (2006) created through the process of static recompilation",
+   "language": "C++",
+   "topics": [
+    "06",
+    "pc",
+    "recomp",
+    "recompilation",
+    "sonic",
+    "sonic-06",
+    "sonic-2006",
+    "sonic-next-gen",
+    "sonic-the-hedgehog",
+    "sonic06",
+    "sonic2006",
+    "xbox360"
+   ],
+   "license_spdx": "GPL-3.0",
+   "created_at": "2025-03-27T17:51:45Z",
+   "pushed_at": "2026-11-28T02:53:54Z",
+   "stars": 1009,
+   "forks": 237,
+   "metric_method": "observed",
+   "growth_per_day": 5.4,
+   "score": 21.5,
+   "score_breakdown": {
+    "s_abs": 0.2687,
+    "s_rel": 0.0538
+   },
+   "trending_hits": [
+    {
+     "source_id": "cpp-weekly",
+     "rank": 19,
+     "period": "weekly",
+     "period_stars": 36
+    }
+   ],
+   "observed": {
+    "delta": 5,
+    "hours": 22.2,
+    "base_at": "2026-11-28T09:30:28+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +5 星",
+    "也在 C++ 週榜第 19 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "把 Xbox 360 版《Sonic the Hedgehog (2006)》移植到電腦上玩的非官方版本",
+     "features": [
+      "支援 Windows、Linux、macOS 執行",
+      "內建安裝程式，會自動辨識遊戲檔案",
+      "可選擇開啟原版遊戲 bug 的修正"
+     ],
+     "audience": "持有正版 Xbox 360 版 Sonic 2006、想在電腦上玩的玩家",
+     "use_cases": [
+      "在電腦上用手把或鍵盤滑鼠遊玩 Sonic 2006",
+      "在 Steam Deck 上安裝遊玩",
+      "用設定檔開啟 PS3 版差異內容或 bug 修正選項"
+     ],
+     "barrier": "install",
+     "barrier_note": "需自行從 Xbox 360 或光碟備份正版遊戲檔，再下載執行檔安裝",
+     "limitations": "不含遊戲素材，須提供未修改的正版檔案；不能用 PS3 版；原版 bug 刻意保留；只從官方 Releases 頁面下載",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "928fb0e7514e0bb9c47c",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 2,
+   "category": "fun-creative",
+   "repo_id": 6010939,
+   "full_name": "openrocket/openrocket",
+   "html_url": "https://github.com/openrocket/openrocket",
+   "description": "Model-rocketry aerodynamics and trajectory simulation software",
+   "language": "Java",
+   "topics": [
+    "aerospace",
+    "flight-simulator",
+    "java",
+    "modeling",
+    "optimization",
+    "rocket",
+    "rocketry",
+    "simulation",
+    "trajectory"
+   ],
+   "license_spdx": "NOASSERTION",
+   "created_at": "2012-09-29T16:50:37Z",
+   "pushed_at": "2026-11-28T10:10:20Z",
+   "stars": 3290,
+   "forks": 726,
+   "metric_method": "observed",
+   "growth_per_day": 4.32,
+   "score": 18.5,
+   "score_breakdown": {
+    "s_abs": 0.2419,
+    "s_rel": 0.0131
+   },
+   "trending_hits": [
+    {
+     "source_id": "java-weekly",
+     "rank": 18,
+     "period": "weekly",
+     "period_stars": 23
+    }
+   ],
+   "observed": {
+    "delta": 4,
+    "hours": 22.2,
+    "base_at": "2026-11-28T09:30:37+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +4 星",
+    "也在 Java 週榜第 18 名"
+   ],
+   "notes": [
+    "授權類型無法自動判別，使用前請到專案頁確認"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "免費的模型火箭設計與飛行模擬軟體，可以先在電腦上設計、試飛再動手做",
+     "features": [
+      "六自由度飛行模擬，即時顯示高度、速度與加速度",
+      "內建多種零件設計火箭，並以 3D 預覽外觀",
+      "自動最佳化設計，可匯出 OBJ、SVG 或其他模擬軟體格式"
+     ],
+     "audience": "模型火箭愛好者、學生火箭社團、航太教育者，以及想先模擬再製作火箭的人",
+     "use_cases": [
+      "製作模型火箭前，先模擬飛行高度與軌跡並調整設計",
+      "把零件匯出成 OBJ 檔拿去 3D 列印，或匯出 SVG 拿去雷射切割",
+      "可能用於學校課程，讓學生從範例設計學習火箭空氣動力學"
+     ],
+     "barrier": "install",
+     "barrier_note": "需要下載官方安裝程式裝在電腦上，跨平台（Java），不用寫程式",
+     "limitations": "作者表示不收集遙測資料，但檢查更新等功能會連網，可在偏好設定中關閉網路存取",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "593c6493bb43170cf1c5",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 3,
+   "category": "fun-creative",
+   "repo_id": 958098700,
+   "full_name": "LiteLDev/LeviLauncher-Android",
+   "html_url": "https://github.com/LiteLDev/LeviLauncher-Android",
+   "description": "LeviLauncher for Android",
+   "language": "Java",
+   "topics": [
+    "mcpe",
+    "minecraft",
+    "minecraft-bedrock-edition",
+    "minecraft-launcher"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2025-03-31T16:34:30Z",
+   "pushed_at": "2026-11-25T17:20:40Z",
+   "stars": 751,
+   "forks": 225,
+   "metric_method": "observed",
+   "growth_per_day": 2.16,
+   "score": 13.2,
+   "score_breakdown": {
+    "s_abs": 0.1665,
+    "s_rel": 0.0288
+   },
+   "trending_hits": [
+    {
+     "source_id": "java-weekly",
+     "rank": 15,
+     "period": "weekly",
+     "period_stars": 24
+    }
+   ],
+   "observed": {
+    "delta": 2,
+    "hours": 22.2,
+    "base_at": "2026-11-28T09:30:36+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +2 星",
+    "也在 Java 週榜第 15 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "Android 版 Minecraft 基岩版啟動器，可管理多個遊戲版本並載入模組",
+     "features": [
+      "匯入官方 APK，在啟動器內執行多個版本且彼此隔離",
+      "載入原生模組（.so 檔）擴充遊戲功能",
+      "管理多個 Xbox 帳號，以及資源包與世界備份"
+     ],
+     "audience": "擁有正版 Minecraft 基岩版、想在 Android 手機上切換版本或使用模組的玩家",
+     "use_cases": [
+      "在同一支手機上保留並切換不同 Minecraft 版本",
+      "載入原生模組，測試或強化遊戲功能",
+      "匯入、匯出及備份資源包與遊戲世界"
+     ],
+     "barrier": "install",
+     "barrier_note": "要自行下載 APK 並允許安裝未知來源 App，也要先裝好 Google Play 正版 Minecraft",
+     "limitations": "需要 Android 9 以上、ARM64 裝置，以及 1.21.80 以上的正版 Minecraft；沒有 iOS 版；如果帳號被封鎖，作者不負責",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "1cd61de77740f3824361",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 1,
+   "category": "dev-tools",
+   "repo_id": 53370988,
+   "full_name": "GoogleChrome/lighthouse",
+   "html_url": "https://github.com/GoogleChrome/lighthouse",
+   "description": "Automated auditing, performance metrics, and best practices for the web.",
+   "language": "JavaScript",
+   "topics": [
+    "audit",
+    "best-practices",
+    "chrome-devtools",
+    "developer-tools",
+    "performance-analysis",
+    "performance-metrics",
+    "pwa",
+    "web"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2016-03-08T01:03:11Z",
+   "pushed_at": "2026-11-25T13:52:47Z",
+   "stars": 31228,
+   "forks": 9805,
+   "metric_method": "observed",
+   "growth_per_day": 12.96,
+   "score": 28.7,
+   "score_breakdown": {
+    "s_abs": 0.3816,
+    "s_rel": 0.0042
+   },
+   "trending_hits": [
+    {
+     "source_id": "javascript-weekly",
+     "rank": 11,
+     "period": "weekly",
+     "period_stars": 56
+    }
+   ],
+   "observed": {
+    "delta": 12,
+    "hours": 22.2,
+    "base_at": "2026-11-28T09:29:58+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +12 星",
+    "也在 JavaScript 週榜第 11 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "Google 推出的網頁檢測工具，幫網站測速度、找出需要改善的地方",
+     "features": [
+      "分析網頁效能並收集各項速度指標",
+      "依開發最佳實務檢查網頁，給出改善建議",
+      "產生 HTML 或 JSON 格式的報告"
+     ],
+     "audience": "網站經營者、網頁開發者，以及想了解自家網站載入速度的人",
+     "use_cases": [
+      "在 Chrome 開發者工具裡一鍵產生網頁檢測報告",
+      "用命令列自動化、定期檢測網站效能",
+      "把 JSON 報告拖進線上 Viewer 檢視，或分享給團隊"
+     ],
+     "barrier": "online",
+     "barrier_note": "只要安裝 Chrome，就能在開發者工具的 Lighthouse 面板使用；進階用法需要 Node 22 以上",
+     "limitations": "CLI 需要 Node 22 以上；第一次執行會詢問是否匿名回報錯誤；在 Viewer 分享的報告會存成 GitHub 秘密 Gist",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "e8aa49824703c4ce5504",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 2,
+   "category": "dev-tools",
+   "repo_id": 316836816,
+   "full_name": "saadeghi/daisyui",
+   "html_url": "https://github.com/saadeghi/daisyui",
+   "description": "🌼 🌼 🌼 🌼 🌼  The most popular, free and open-source Tailwind CSS component library",
+   "language": "JavaScript",
+   "topics": [
+    "component",
+    "component-library",
+    "components",
+    "css",
+    "css-components",
+    "css-framework",
+    "daisyui",
+    "design-system",
+    "design-systems",
+    "front-end",
+    "postcss",
+    "svelte",
+    "tailwind",
+    "tailwind-css",
+    "tailwindcss",
+    "ui-design",
+    "ui-framework",
+    "ui-kit",
+    "ui-library",
+    "ui-pattern"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2020-11-28T22:57:27Z",
+   "pushed_at": "2026-11-26T11:27:33Z",
+   "stars": 43041,
+   "forks": 1730,
+   "metric_method": "observed",
+   "growth_per_day": 10.8,
+   "score": 26.9,
+   "score_breakdown": {
+    "s_abs": 0.3572,
+    "s_rel": 0.0025
+   },
+   "trending_hits": [
+    {
+     "source_id": "javascript-weekly",
+     "rank": 10,
+     "period": "weekly",
+     "period_stars": 130
+    }
+   ],
+   "observed": {
+    "delta": 10,
+    "hours": 22.2,
+    "base_at": "2026-11-28T09:29:58+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +10 星",
+    "也在 JavaScript 週榜第 10 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "給 Tailwind CSS 用的免費開源網頁介面元件庫",
+     "features": [
+      "提供現成的網頁介面元件，例如按鈕、卡片",
+      "以 Tailwind CSS 外掛形式使用",
+      "MIT 授權，免費開源"
+     ],
+     "audience": "用 Tailwind CSS 製作網頁的前端開發者與網頁設計師",
+     "use_cases": [
+      "製作網站時直接套用現成元件，加快介面開發",
+      "可能用於在 Svelte 等前端專案中統一介面風格"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要會寫網頁程式碼，並在專案中安裝設定 Tailwind CSS",
+     "limitations": "README 未說明",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "2c528227291748fc65ba",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 3,
+   "category": "dev-tools",
+   "repo_id": 26038648,
+   "full_name": "gabime/spdlog",
+   "html_url": "https://github.com/gabime/spdlog",
+   "description": "Fast C++ logging library.",
+   "language": "C++",
+   "topics": [
+    "cpp",
+    "cpp11",
+    "header-only",
+    "logging",
+    "spdlog"
+   ],
+   "license_spdx": "NOASSERTION",
+   "created_at": "2014-11-01T01:28:53Z",
+   "pushed_at": "2026-11-28T16:34:28Z",
+   "stars": 29845,
+   "forks": 5333,
+   "metric_method": "observed",
+   "growth_per_day": 8.64,
+   "score": 24.7,
+   "score_breakdown": {
+    "s_abs": 0.328,
+    "s_rel": 0.0029
+   },
+   "trending_hits": [
+    {
+     "source_id": "cpp-daily",
+     "rank": 7,
+     "period": "daily",
+     "period_stars": 9
+    }
+   ],
+   "observed": {
+    "delta": 8,
+    "hours": 22.2,
+    "base_at": "2026-11-28T09:30:22+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +8 星",
+    "也在 C++ 日榜第 7 名"
+   ],
+   "notes": [
+    "授權類型無法自動判別，使用前請到專案頁確認"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "給 C++ 程式用的日誌（log）函式庫，用來記錄程式執行的訊息",
+     "features": [
+      "可寫入檔案、主控台、syslog 等多種輸出目標",
+      "支援依大小輪替或每日產生新的日誌檔",
+      "支援非同步模式與自訂格式，作者表示速度很快"
+     ],
+     "audience": "開發 C++ 軟體、需要記錄程式執行狀況的工程師",
+     "use_cases": [
+      "在 C++ 程式中把錯誤與除錯訊息寫進每日日誌檔",
+      "在 Android 或 Qt 介面程式中顯示日誌訊息",
+      "執行時調整日誌等級，只顯示重要訊息"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要會寫 C++，並使用 C++11 編譯器或 CMake 等建置工具",
+     "limitations": "README 未說明明確限制；作者建議使用編譯版本，編譯時間比 header-only 版本短很多",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "5db6911fc2957ff496e4",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 1,
+   "category": "learning",
+   "repo_id": 777814395,
+   "full_name": "DataTalksClub/llm-zoomcamp",
+   "html_url": "https://github.com/DataTalksClub/llm-zoomcamp",
+   "description": "LLM Zoomcamp - a free online course about real-life applications of LLMs. In 10 weeks you will learn how to build an AI system that answers questions about your knowledge base. Register here 👇🏼",
+   "language": "Jupyter Notebook",
+   "topics": [],
+   "license_spdx": null,
+   "created_at": "2024-03-26T14:53:20Z",
+   "pushed_at": "2026-11-26T16:55:59Z",
+   "stars": 7784,
+   "forks": 1440,
+   "metric_method": "observed",
+   "growth_per_day": 9.72,
+   "score": 26.1,
+   "score_breakdown": {
+    "s_abs": 0.3433,
+    "s_rel": 0.0125
+   },
+   "trending_hits": [
+    {
+     "source_id": "jupyter-daily",
+     "rank": 15,
+     "period": "daily",
+     "period_stars": 9
+    },
+    {
+     "source_id": "jupyter-weekly",
+     "rank": 15,
+     "period": "weekly",
+     "period_stars": 64
+    }
+   ],
+   "observed": {
+    "delta": 9,
+    "hours": 22.2,
+    "base_at": "2026-11-28T09:30:15+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +9 星",
+    "也在 Jupyter Notebook 日榜第 15 名、Jupyter Notebook 週榜第 15 名"
+   ],
+   "notes": [
+    "未標示授權：使用、修改或轉載前，請先確認作者是否允許"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "免費線上課程，用 10 週教你打造能回答知識庫問題的 AI 系統",
+     "features": [
+      "涵蓋 RAG、向量搜尋、AI agents 與評估監控",
+      "提供預錄影片、作業與期末實作專案",
+      "可跟梯次學習取得證書，或隨時自學"
+     ],
+     "audience": "會寫 Python 的軟體工程師、資料工程師與機器學習從業人員",
+     "use_cases": [
+      "學習用 RAG 打造能回答文件問題的 AI 助理",
+      "完成期末專案，例如健身助理或課堂筆記學習夥伴",
+      "參加梯次課程，完成同儕互評後取得證書"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要能熟練寫 Python、會用命令列並對 Docker 有基本認識，不需要 GPU",
+     "limitations": "自己執行程式碼約需 1～5 美元 API 費用；自學者無法取得證書，作業也不會評分",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "fd561e2337762eae76b0",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 2,
+   "category": "learning",
+   "repo_id": 952632217,
+   "full_name": "ed-donner/agents",
+   "html_url": "https://github.com/ed-donner/agents",
+   "description": "Repo for the Complete Agentic AI Engineering Course",
+   "language": "Jupyter Notebook",
+   "topics": [],
+   "license_spdx": "MIT",
+   "created_at": "2025-03-21T15:53:02Z",
+   "pushed_at": "2026-11-26T16:07:41Z",
+   "stars": 6698,
+   "forks": 5804,
+   "metric_method": "observed",
+   "growth_per_day": 9.72,
+   "score": 26.1,
+   "score_breakdown": {
+    "s_abs": 0.3433,
+    "s_rel": 0.0145
+   },
+   "trending_hits": [
+    {
+     "source_id": "jupyter-weekly",
+     "rank": 11,
+     "period": "weekly",
+     "period_stars": 44
+    }
+   ],
+   "observed": {
+    "delta": 9,
+    "hours": 22.2,
+    "base_at": "2026-11-28T09:30:19+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +9 星",
+    "也在 Jupyter Notebook 週榜第 11 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "六週 AI Agent 工程課程的配套程式碼，教你從零打造並部署 AI Agent",
+     "features": [
+      "教 OpenAI Agents SDK、CrewAI、LangGraph",
+      "也教 Google ADK、Pydantic AI 與 MCP",
+      "提供 Windows、Mac、Linux 環境設定說明"
+     ],
+     "audience": "想學習開發 AI Agent、正在上這門線上課程的學員或開發者",
+     "use_cases": [
+      "跟著六週課程進度，實作並部署自主運作的 AI Agent",
+      "比較不同 Agent 框架的寫法與差異",
+      "改用 Ollama 等免費模型練習，不必花 API 費用"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要設定開發環境（如 Cursor）、撰寫程式，並申請 OpenAI 等模型的 API key",
+     "limitations": "呼叫 OpenAI 等模型需要 API key，會產生少量費用，作者建議留意花費；也可改用 DeepSeek 或 Ollama",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "0099863d6f26462b6a35",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 3,
+   "category": "learning",
+   "repo_id": 854807707,
+   "full_name": "NirDiamant/GenAI_Agents",
+   "html_url": "https://github.com/NirDiamant/GenAI_Agents",
+   "description": "50+ tutorials and implementations for Generative AI Agent techniques, from basic conversational bots to complex multi-agent systems.",
+   "language": "Jupyter Notebook",
+   "topics": [
+    "agentic-ai",
+    "agents",
+    "ai",
+    "ai-agents",
+    "autonomous-agents",
+    "genai",
+    "generative-ai",
+    "langchain",
+    "langgraph",
+    "llm",
+    "llms",
+    "machine-learning",
+    "mcp",
+    "multi-agent",
+    "multi-agent-systems",
+    "openai",
+    "python",
+    "rag",
+    "tutorials"
+   ],
+   "license_spdx": "NOASSERTION",
+   "created_at": "2024-09-09T20:10:19Z",
+   "pushed_at": "2026-11-24T09:20:28Z",
+   "stars": 25155,
+   "forks": 4202,
+   "metric_method": "observed",
+   "growth_per_day": 7.56,
+   "score": 23.4,
+   "score_breakdown": {
+    "s_abs": 0.3108,
+    "s_rel": 0.003
+   },
+   "trending_hits": [
+    {
+     "source_id": "jupyter-daily",
+     "rank": 4,
+     "period": "daily",
+     "period_stars": 11
+    }
+   ],
+   "observed": {
+    "delta": 7,
+    "hours": 22.2,
+    "base_at": "2026-11-28T09:30:12+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +7 星",
+    "也在 Jupyter Notebook 日榜第 4 名"
+   ],
+   "notes": [
+    "授權類型無法自動判別，使用前請到專案頁確認"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "收錄 60 多個生成式 AI 代理人教學與範例的 Jupyter Notebook 合集",
+     "features": [
+      "從入門聊天機器人到多代理人系統的分級教學",
+      "涵蓋教育、商業、創作、新聞、購物等應用範例",
+      "以 LangChain、LangGraph、MCP 等工具實作"
+     ],
+     "audience": "想學習打造 AI 代理人的開發者、AI 學習者與研究人員",
+     "use_cases": [
+      "跟著教學從零寫出第一個 AI 代理人",
+      "參考客服、旅遊規劃、合約分析等代理人範例",
+      "學習 RAG、反思、先規劃再執行等設計模式"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要會 Python、操作 Jupyter Notebook，並自備各 AI 服務的 API 金鑰",
+     "limitations": "每個 Notebook 需各自的 API 金鑰；作者表示並非每個 Notebook 都已在實際服務上完整跑過",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "5dca43526c06cbf37161",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 1,
+   "category": "security-network",
+   "repo_id": 395283401,
+   "full_name": "kubescape/kubescape",
+   "html_url": "https://github.com/kubescape/kubescape",
+   "description": "Kubescape is an open-source Kubernetes security platform for your IDE, CI/CD pipelines, and clusters. It includes risk analysis, security, compliance, and misconfiguration scanning, saving Kubernetes users and administrators precious time, effort, and resources.",
+   "language": "Go",
+   "topics": [
+    "best-practice",
+    "devops",
+    "kubernetes",
+    "mitre-attack",
+    "nsa",
+    "security",
+    "vulnerability-detection"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2021-08-12T10:39:29Z",
+   "pushed_at": "2026-11-28T14:05:04Z",
+   "stars": 12003,
+   "forks": 1136,
+   "metric_method": "observed",
+   "growth_per_day": 4.32,
+   "score": 18.2,
+   "score_breakdown": {
+    "s_abs": 0.2419,
+    "s_rel": 0.0036
+   },
+   "trending_hits": [
+    {
+     "source_id": "go-weekly",
+     "rank": 12,
+     "period": "weekly",
+     "period_stars": 35
+    }
+   ],
+   "observed": {
+    "delta": 4,
+    "hours": 22.2,
+    "base_at": "2026-11-28T09:30:04+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +4 星",
+    "也在 Go 週榜第 12 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "開源的 Kubernetes 安全工具，可以掃描叢集、設定檔和容器映像的安全風險",
+     "features": [
+      "依 NSA-CISA、MITRE、CIS 標準檢查設定錯誤",
+      "掃描容器映像漏洞，並能自動修補",
+      "自動修正設定檔，並提供 MCP server 串接 AI"
+     ],
+     "audience": "管理 Kubernetes 環境的 DevOps 工程師、系統管理員和資安人員",
+     "use_cases": [
+      "部署前掃描 YAML 檔或 Helm chart，找出不安全的設定",
+      "在 GitHub Actions 等 CI/CD 流程中自動做安全檢查",
+      "在叢集內安裝 operator，持續監控執行期威脅"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要用命令列操作，也要有 Kubernetes 叢集或相關設定檔",
+     "limitations": "掃描 Helm chart 時只會使用 charts/ 裡已有的相依套件，缺少相依套件可能讓整個 chart 無法產生",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "f2ecf85db4cc620f2a43",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 2,
+   "category": "security-network",
+   "repo_id": 45721011,
+   "full_name": "apache/skywalking",
+   "html_url": "https://github.com/apache/skywalking",
+   "description": "APM, Application Performance Monitoring System",
+   "language": "Java",
+   "topics": [
+    "apm",
+    "dapper",
+    "distributed-tracing",
+    "ebpf",
+    "logging",
+    "metrics",
+    "observability",
+    "open-telemetry",
+    "prometheus",
+    "service-mesh",
+    "skywalking",
+    "telegraf",
+    "web-performance",
+    "zabbix"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2015-11-07T03:30:36Z",
+   "pushed_at": "2026-11-27T14:02:16Z",
+   "stars": 25033,
+   "forks": 6630,
+   "metric_method": "observed",
+   "growth_per_day": 1.08,
+   "score": 8.0,
+   "score_breakdown": {
+    "s_abs": 0.106,
+    "s_rel": 0.0004
+   },
+   "trending_hits": [
+    {
+     "source_id": "java-daily",
+     "rank": 10,
+     "period": "daily",
+     "period_stars": 3
+    }
+   ],
+   "observed": {
+    "delta": 1,
+    "hours": 22.2,
+    "base_at": "2026-11-28T09:30:31+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +1 星",
+    "也在 Java 日榜第 10 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "開源的應用程式效能監控系統，追蹤與診斷微服務和雲端原生系統",
+     "features": [
+      "端到端分散式追蹤與服務拓撲分析",
+      "支援 Java、Python、Go 等多種語言的 agent",
+      "告警規則設定，並可整合 Prometheus 等生態系"
+     ],
+     "audience": "負責維運微服務、Kubernetes 或雲端原生系統的工程師與維運團隊",
+     "use_cases": [
+      "追蹤一個請求經過哪些服務、哪裡變慢",
+      "用 eBPF 監控 Kubernetes 部署的 CPU 與網路效能",
+      "設定服務或 API 的告警，並轉送給第三方系統"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要自行部署伺服器並在應用程式中安裝 agent，要具備維運與命令列能力",
+     "limitations": "README 未說明",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "e82c8a111570f9ab1744",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  }
+ ],
+ "cooldown_excluded": [
+  167174,
+  3351871,
+  6443435,
+  11125589,
+  11457947,
+  15045751,
+  16752620,
+  19745004,
+  25021196,
+  25135037,
+  33884891,
+  37912398,
+  44804216,
+  48030204,
+  48576134,
+  58028038,
+  60246359,
+  73561650,
+  74293321,
+  81227005,
+  104337773,
+  109291007,
+  126178683,
+  130578889,
+  130884470,
+  151619717,
+  152870372,
+  153097643,
+  159152904,
+  180190854,
+  180687624,
+  181436799,
+  183483988,
+  212613049,
+  216773481,
+  235901813,
+  263556058,
+  263727855,
+  275386910,
+  291485614,
+  299354207,
+  310659501,
+  320785435,
+  324829379,
+  330355479,
+  334110599,
+  343965132,
+  344190478,
+  356633717,
+  375741607,
+  382496361,
+  400501136,
+  414027423,
+  419661684,
+  466390618,
+  468576060,
+  504530845,
+  519859998,
+  522158088,
+  527600676,
+  529623205,
+  531380835,
+  535010087,
+  538180525,
+  541269386,
+  542386106,
+  543101941,
+  543516398,
+  549007739,
+  558188628,
+  559577341,
+  561730219,
+  566931318,
+  572984571,
+  575321313,
+  612354784,
+  638513786,
+  643445235,
+  652712035,
+  655806940,
+  669879380,
+  678973052,
+  679086250,
+  679506386,
+  684776900,
+  722597620,
+  730753909,
+  730932260,
+  742244656,
+  763852517,
+  767183985,
+  787076358,
+  795166961,
+  810861466,
+  819733173,
+  834369920,
+  839037098,
+  850490697,
+  876064934,
+  888092115,
+  903349957,
+  907125224,
+  913030762,
+  920159501,
+  924058625,
+  968905557,
+  975734319,
+  979392131,
+  1008713177,
+  1010318950,
+  1013480284,
+  1015815983,
+  1024661423,
+  1025856648,
+  1028035407,
+  1028432181,
+  1032419366,
+  1032459340,
+  1035029907,
+  1042367133,
+  1054793726,
+  1061953414,
+  1063641074,
+  1069235905,
+  1073224795,
+  1074561042,
+  1078079172,
+  1079356098,
+  1104535633,
+  1104583075,
+  1112365301,
+  1112540808,
+  1118085970,
+  1123956658,
+  1126947080,
+  1131202426,
+  1131513930,
+  1132001614,
+  1133141258,
+  1133707766,
+  1134144797,
+  1135212071,
+  1135847870,
+  1136590548,
+  1137078255,
+  1139971460,
+  1140229822,
+  1140843380,
+  1143633223,
+  1158722119,
+  1167300963,
+  1174789082,
+  1176011916,
+  1185964118,
+  1197477912,
+  1201173969,
+  1207219415,
+  1207222725,
+  1212769188,
+  1224172037,
+  1226691771,
+  1229774092,
+  1238047523,
+  1241960226,
+  1249703818,
+  1250276806,
+  1252175595,
+  1261204838,
+  1266797999,
+  1274703665,
+  1281033762,
+  1299769220,
+  1300991151,
+  1301657572,
+  1306128367,
+  1310427454,
+  1314510108,
+  1315384578,
+  1322250666,
+  1327214801,
+  1331261687,
+  1336502227,
+  1338532566,
+  1350713137,
+  1356077516,
+  1360910719,
+  1362562155,
+  1363199101,
+  1368913638,
+  1376380844,
+  1383717729,
+  1387586059,
+  1389416650,
+  1440705679,
+  1465281397,
+  1465852099,
+  1466635339,
+  1471422729,
+  1471624301,
+  1472124387,
+  1472451283,
+  1474584825,
+  1474586742,
+  1474588528,
+  1474593596,
+  1474599413,
+  1474605762
+ ],
+ "suspicious_excluded": [
+  1437814166,
+  1438623288,
+  1440956372,
+  1459971684,
+  1467035512
+ ],
+ "suspicious_details": [
+  {
+   "repo_id": 1467035512,
+   "full_name": "4lwayz/portwatch-vi",
+   "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+   "stars": 7300,
+   "created_at": "2026-11-21T23:16:41Z",
+   "growth_per_day": 579.9,
+   "trending_floor": 111,
+   "times_seen": 8
+  },
+  {
+   "repo_id": 1440956372,
+   "full_name": "storytold/craft-anything",
+   "description": "Craft Anything: understand how any software works, and craft your own.",
+   "stars": 45212,
+   "created_at": "2026-10-31T14:50:00Z",
+   "growth_per_day": 546.4,
+   "trending_floor": 111,
+   "times_seen": 9
+  },
+  {
+   "repo_id": 1438623288,
+   "full_name": "heydamir/unslop",
+   "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+   "stars": 23119,
+   "created_at": "2026-10-29T15:41:21Z",
+   "growth_per_day": 498.9,
+   "trending_floor": 111,
+   "times_seen": 9
+  },
+  {
+   "repo_id": 1459971684,
+   "full_name": "erkamyaman/rust-anything",
+   "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
+   "stars": 11142,
+   "created_at": "2026-11-16T12:10:36Z",
+   "growth_per_day": 372.6,
+   "trending_floor": 111,
+   "times_seen": 9
+  },
+  {
+   "repo_id": 1437814166,
+   "full_name": "anefzaoui/misterdownloadmanager",
+   "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+   "stars": 19255,
+   "created_at": "2026-10-29T01:25:19Z",
+   "growth_per_day": 345.6,
+   "trending_floor": 111,
+   "times_seen": 9
+  }
+ ],
+ "content_excluded": [
+  571581970,
+  1469344551,
+  1469441675,
+  1470579726
+ ],
+ "candidate_counts": {
+  "main": 52,
+  "discovery": 8
+ },
+ "classification_stats": {
+  "enabled": true,
+  "reason": null,
+  "known": 776,
+  "classified": 7,
+  "calls": 1,
+  "failed_calls": 0
+ },
+ "summary_stats": {
+  "enabled": true,
+  "reason": null,
+  "model": "claude-opus-5-5",
+  "attempted": 28,
+  "done": 28,
+  "failed": 0,
+  "skipped": 0,
+  "cached": 0,
+  "calls": 28,
+  "input_tokens": 167478,
+  "output_tokens": 17678,
+  "cost_usd": 1.230734
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "0b0375e00e758a25f049",
+ "repo_id": 41889031,
+ "full_name": "TeamNewPipe/NewPipe",
+ "created_at": "2026-11-29T07:44:43+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "7694d26689c6e2080acfa2cf6c4a3b4e95eea2b08c08ef7928d431f8e19e180c",
+ "has_readme": true,
+ "readme_chars": 7627,
+ "content": {
+  "one_liner": "免登入就能看 YouTube、SoundCloud 等影音的 Android 開源 App",
+  "features": [
+   "背景播放、子母畫面，最高 4K 畫質",
+   "不用帳號也能訂閱頻道並收到新片通知",
+   "下載影片、音訊與字幕"
+  ],
+  "audience": "想要不登入、少追蹤地看影音的 Android 使用者，或手機上沒有 Google 服務的人",
+  "use_cases": [
+   "關掉螢幕在背景只聽 YouTube 音訊，節省流量",
+   "不登入帳號訂閱喜歡的頻道並建立本機播放清單",
+   "把影片或字幕下載到手機離線觀看"
+  ],
+  "barrier": "install",
+  "barrier_note": "沒有上架 Google Play，需透過 F-Droid 或下載 APK 手動安裝",
+  "limitations": "仍是 Beta 版可能有錯誤；YouTube 支援最完整，其他服務較弱；不同來源 APK 簽章不同無法互相更新",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

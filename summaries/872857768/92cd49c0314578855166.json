@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "92cd49c0314578855166",
+ "repo_id": 872857768,
+ "full_name": "datazip-inc/olake-go",
+ "created_at": "2026-11-29T07:45:02+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "fabf08655aa012812e821c9667f3d506b2aa75ae4fb55e526c531e3b9464a0e3",
+ "has_readme": true,
+ "readme_chars": 8984,
+ "content": {
+  "one_liner": "把資料庫、Kafka 和 S3 的資料同步到 Apache Iceberg 或 Parquet 的開源工具",
+  "features": [
+   "支援 Postgres、MySQL、MongoDB 等多種來源",
+   "支援完整同步、CDC 與增量同步",
+   "提供網頁介面與 CLI 管理同步工作"
+  ],
+  "audience": "需要建置資料湖倉或資料管線的資料工程師與技術團隊",
+  "use_cases": [
+   "將營運資料庫的資料搬到 Iceberg，不需要用 Spark 或 Flink",
+   "讓 Athena、Trino 等工具查詢即時更新的 CDC 資料",
+   "在雲端物件儲存上建置接近即時的資料湖倉"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要用 Docker Compose 部署，還要設定資料庫連線與 Iceberg catalog",
+  "limitations": "Oracle 的 CDC 還在開發中，DB2 與 S3 不支援 CDC，Kafka 只支援 bounded incremental 同步",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

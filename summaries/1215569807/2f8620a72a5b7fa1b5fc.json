@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "2f8620a72a5b7fa1b5fc",
+ "repo_id": 1215569807,
+ "full_name": "malisper/pgrust",
+ "created_at": "2026-11-29T07:44:37+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "56b02f63ec73cbf7137a566d27737035ca393a6c42b9ff6f054bed87321276fa",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "用 Rust 重寫、相容 Postgres 的資料庫，主打快速資料分析",
+  "features": [
+   "相容 Postgres 18，現有工具與驅動程式可直接使用",
+   "新的 JIT 查詢引擎 Gravity 與欄式儲存表格",
+   "內建 pgvector、pg_cron 等常用擴充套件"
+  ],
+  "audience": "使用 Postgres 的工程師、資料庫管理員與資料分析團隊",
+  "use_cases": [
+   "不另建資料倉儲，直接在 Postgres 資料上做分析",
+   "加速儀表板、報表等大量掃描與彙總的慢查詢",
+   "用同一個資料庫同時處理交易與分析"
+  ],
+  "barrier": "code",
+  "barrier_note": "需會用命令列與 SQL 架設資料庫；也可在瀏覽器試用",
+  "limitations": "目前為 beta，預計 2027 Q1 才達正式環境可用；不支援 C 擴充套件與 PL/Python 等",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

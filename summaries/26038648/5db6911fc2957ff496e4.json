@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "5db6911fc2957ff496e4",
+ "repo_id": 26038648,
+ "full_name": "gabime/spdlog",
+ "created_at": "2026-11-29T07:47:15+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "a7d73dd79f4561f9079e63f7676aee34a1c4bdff8c27774addfda1c43af8ec8d",
+ "has_readme": true,
+ "readme_chars": 3029,
+ "content": {
+  "one_liner": "給 C++ 程式用的日誌（log）函式庫，用來記錄程式執行的訊息",
+  "features": [
+   "可寫入檔案、主控台、syslog 等多種輸出目標",
+   "支援依大小輪替或每日產生新的日誌檔",
+   "支援非同步模式與自訂格式，作者表示速度很快"
+  ],
+  "audience": "開發 C++ 軟體、需要記錄程式執行狀況的工程師",
+  "use_cases": [
+   "在 C++ 程式中把錯誤與除錯訊息寫進每日日誌檔",
+   "在 Android 或 Qt 介面程式中顯示日誌訊息",
+   "執行時調整日誌等級，只顯示重要訊息"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會寫 C++，並使用 C++11 編譯器或 CMake 等建置工具",
+  "limitations": "README 未說明明確限制；作者建議使用編譯版本，編譯時間比 header-only 版本短很多",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

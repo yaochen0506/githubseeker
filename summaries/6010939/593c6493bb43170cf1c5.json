@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "593c6493bb43170cf1c5",
+ "repo_id": 6010939,
+ "full_name": "openrocket/openrocket",
+ "created_at": "2026-11-29T07:46:43+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "4161db980c3a58f9c7bfed5588dc2c350277e55259d077e2edd844bee104a221",
+ "has_readme": true,
+ "readme_chars": 6787,
+ "content": {
+  "one_liner": "免費的模型火箭設計與飛行模擬軟體，可以先在電腦上設計、試飛再動手做",
+  "features": [
+   "六自由度飛行模擬，即時顯示高度、速度與加速度",
+   "內建多種零件設計火箭，並以 3D 預覽外觀",
+   "自動最佳化設計，可匯出 OBJ、SVG 或其他模擬軟體格式"
+  ],
+  "audience": "模型火箭愛好者、學生火箭社團、航太教育者，以及想先模擬再製作火箭的人",
+  "use_cases": [
+   "製作模型火箭前，先模擬飛行高度與軌跡並調整設計",
+   "把零件匯出成 OBJ 檔拿去 3D 列印，或匯出 SVG 拿去雷射切割",
+   "可能用於學校課程，讓學生從範例設計學習火箭空氣動力學"
+  ],
+  "barrier": "install",
+  "barrier_note": "需要下載官方安裝程式裝在電腦上，跨平台（Java），不用寫程式",
+  "limitations": "作者表示不收集遙測資料，但檢查更新等功能會連網，可在偏好設定中關閉網路存取",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "0099863d6f26462b6a35",
+ "repo_id": 952632217,
+ "full_name": "ed-donner/agents",
+ "created_at": "2026-11-29T07:47:33+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "c9eb4978f4219e548ee682249b351d7cd919e3f32a8445d7a173fc1a58c41a12",
+ "has_readme": true,
+ "readme_chars": 2645,
+ "content": {
+  "one_liner": "六週 AI Agent 工程課程的配套程式碼，教你從零打造並部署 AI Agent",
+  "features": [
+   "教 OpenAI Agents SDK、CrewAI、LangGraph",
+   "也教 Google ADK、Pydantic AI 與 MCP",
+   "提供 Windows、Mac、Linux 環境設定說明"
+  ],
+  "audience": "想學習開發 AI Agent、正在上這門線上課程的學員或開發者",
+  "use_cases": [
+   "跟著六週課程進度，實作並部署自主運作的 AI Agent",
+   "比較不同 Agent 框架的寫法與差異",
+   "改用 Ollama 等免費模型練習，不必花 API 費用"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要設定開發環境（如 Cursor）、撰寫程式，並申請 OpenAI 等模型的 API key",
+  "limitations": "呼叫 OpenAI 等模型需要 API key，會產生少量費用，作者建議留意花費；也可改用 DeepSeek 或 Ollama",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

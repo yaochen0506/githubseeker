@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "a36884ac1f62fc8225f7",
+ "repo_id": 1474611005,
+ "full_name": "nocta1554/windows-video-downloader-gui",
+ "created_at": "2026-11-29T07:46:14+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "77e9963391291be31026d693c54c4ee7813d19a00f7078a66d5b18d10affa47a",
+ "has_readme": true,
+ "readme_chars": 6941,
+ "content": {
+  "one_liner": "在 Windows 上用圖形介面下載 YouTube 等網站影片與音訊的免費軟體",
+  "features": [
+   "支援 YouTube 及 yt-dlp 支援的上千個網站",
+   "可選擇影片畫質格式或只擷取音訊",
+   "下載佇列管理、自訂儲存位置與深色模式"
+  ],
+  "audience": "想下載網路影片或音樂、但不想用命令列的 Windows 使用者",
+  "use_cases": [
+   "貼上 YouTube 連結，選擇畫質後把影片存到電腦",
+   "從影片中只擷取音訊存成音樂檔",
+   "一次排入多個影片連結，在同一介面追蹤下載進度"
+  ],
+  "barrier": "install",
+  "barrier_note": "需從 Releases 下載壓縮檔並解壓縮，雙擊 exe 即可執行，僅限 Windows",
+  "limitations": "支援網站取決於 yt-dlp 版本，網站更新可能影響下載；exe 需與 libvlc.dll 放在同一資料夾；請遵守著作權",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

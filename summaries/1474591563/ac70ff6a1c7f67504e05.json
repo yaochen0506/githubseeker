@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "ac70ff6a1c7f67504e05",
+ "repo_id": 1474591563,
+ "full_name": "Riven-639/windows-dwm-blur-glass-customizer",
+ "created_at": "2026-11-29T07:46:30+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "82c6562a3437c937cee151631c802894265979c8a526eb6e224e140dd84221f6",
+ "has_readme": true,
+ "readme_chars": 8074,
+ "content": {
+  "one_liner": "免費的 Windows 美化工具，讓視窗標題列有 Aero、Acrylic、Mica 等毛玻璃與透明效果",
+  "features": [
+   "為系統標題列套用 Aero、Blur、Acrylic、Mica 效果",
+   "自訂標題列背景色、文字色與模糊強度",
+   "可依 Windows 淺色、深色模式調整外觀"
+  ],
+  "audience": "想美化 Windows 10 或 11 桌面、喜歡透明毛玻璃風格的一般使用者",
+  "use_cases": [
+   "讓 Windows 11 的視窗標題列重現 Windows 7 風格的 Aero 玻璃外觀",
+   "在 Windows 11 相容版本上開啟 Mica 或 Mica Alt 標題列效果",
+   "搭配第三方佈景主題，打造風格一致的桌面"
+  ],
+  "barrier": "install",
+  "barrier_note": "從 Releases 頁面下載壓縮檔、解壓縮後執行 exe，有圖形介面，不用命令列",
+  "limitations": "效果依 Windows 版本與設定而定，Insider 版本不保證相容；勿同時使用其他 DWM 工具，建議先建立還原點",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

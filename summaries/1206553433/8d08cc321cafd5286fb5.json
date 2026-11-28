@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "8d08cc321cafd5286fb5",
+ "repo_id": 1206553433,
+ "full_name": "TencentCloud/CubeSandbox",
+ "created_at": "2026-11-29T07:45:45+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "e1f5c97fabce0f9478c749df0ddbb33085ac366093e9d2744f8cf4bb0201ac0b",
+ "has_readme": true,
+ "readme_chars": 11304,
+ "content": {
+  "one_liner": "讓 AI Agent 在彼此隔離的輕量虛擬機裡安全執行程式碼的沙盒服務",
+  "features": [
+   "作者表示沙盒平均 60ms 內啟動、記憶體額外負擔低於 5MB",
+   "每個沙盒有獨立核心，以 eBPF 做網路隔離與對外流量過濾",
+   "相容 E2B SDK，支援快照、複製與回溯狀態"
+  ],
+  "audience": "需要讓 AI Agent 安全執行程式碼的開發者、平台團隊與維運人員",
+  "use_cases": [
+   "讓 AI Agent 在隔離環境中執行程式碼或自動操作瀏覽器",
+   "進行強化學習訓練，例如 SWE-Bench 測試",
+   "從 E2B Cloud 改用自架沙盒服務"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要支援 KVM 的 x86_64 Linux 伺服器，並會用命令列部署",
+  "limitations": "需要 x86_64 Linux 與 KVM；開發環境模式效能差，不建議使用；跨節點暫停與恢復、K8s 部署仍是預覽功能",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "5821200ce94115c4fd6b",
+ "repo_id": 898345892,
+ "full_name": "wonderwhy-er/DesktopCommanderMCP",
+ "created_at": "2026-11-29T07:45:09+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "bf6ae761f7c9ec90cce750cfdd0cc3ebc75f2da9903ae15ef3705f25ce391a15",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "讓 Claude 等 AI 助理能操作你電腦的終端機、搜尋和編輯檔案的 MCP 伺服器",
+  "features": [
+   "執行終端機指令，管理長時間執行的程序",
+   "讀寫 Excel、PDF、Word 檔並分析 CSV 資料",
+   "搜尋檔案內容，局部取代來修改程式碼"
+  ],
+  "audience": "已經在用 Claude Desktop、Cursor 等 AI 工具，想讓 AI 直接處理電腦檔案和指令的開發者",
+  "use_cases": [
+   "請 AI 分析電腦裡的 CSV、JSON 或 Excel 資料",
+   "讓 AI 搜尋並修改專案資料夾裡的程式碼",
+   "透過 ChatGPT 或 Claude 網頁版遠端操作自己的電腦"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Node.js 或 Docker，並在終端機輸入指令或編輯 JSON 設定檔",
+  "limitations": "README 說明安全防護不是沙盒；指令以使用者權限在本機執行。手動下載安裝的方式需要自己更新",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

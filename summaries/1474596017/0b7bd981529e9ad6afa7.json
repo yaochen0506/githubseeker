@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "0b7bd981529e9ad6afa7",
+ "repo_id": 1474596017,
+ "full_name": "Leaf82770/windows-mica-backdrop-customizer",
+ "created_at": "2026-11-29T07:45:16+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "5dd553b4cd694a7c08e1a37893f69e69be1639035aa81ab33b544fc9391dc289",
+ "has_readme": true,
+ "readme_chars": 8854,
+ "content": {
+  "one_liner": "免費的 Windows 11 工具，讓傳統程式視窗也能套用 Mica、Acrylic 半透明效果",
+  "features": [
+   "替 Win32 程式視窗套用 Mica 或 Acrylic 背景效果",
+   "可針對個別應用程式設定不同的外觀規則",
+   "用圖形介面設定，不必下指令或改程式碼"
+  ],
+  "audience": "想讓 Windows 11 桌面外觀更一致、喜歡自訂視窗外觀的一般使用者",
+  "use_cases": [
+   "讓舊式桌面程式的視窗也有 Windows 11 的 Mica 質感",
+   "針對特定程式套用較透明的 Acrylic 效果",
+   "為不同程式分別設定外觀，打造統一的桌面風格"
+  ],
+  "barrier": "online",
+  "barrier_note": "需要 Windows 11，下載壓縮檔解壓後直接執行 exe 即可，不用安裝開發工具",
+  "limitations": "不是每個程式都能顯示所有效果，實際呈現取決於 Windows 版本與程式本身；改設定後可能要重開程式",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

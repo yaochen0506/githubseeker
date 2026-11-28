@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "f2ecf85db4cc620f2a43",
+ "repo_id": 395283401,
+ "full_name": "kubescape/kubescape",
+ "created_at": "2026-11-29T07:47:46+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "187413ff71bf9340e8d1a4e790706fa1b161926b9d49724548b46eacfb827b04",
+ "has_readme": true,
+ "readme_chars": 8242,
+ "content": {
+  "one_liner": "開源的 Kubernetes 安全工具，可以掃描叢集、設定檔和容器映像的安全風險",
+  "features": [
+   "依 NSA-CISA、MITRE、CIS 標準檢查設定錯誤",
+   "掃描容器映像漏洞，並能自動修補",
+   "自動修正設定檔，並提供 MCP server 串接 AI"
+  ],
+  "audience": "管理 Kubernetes 環境的 DevOps 工程師、系統管理員和資安人員",
+  "use_cases": [
+   "部署前掃描 YAML 檔或 Helm chart，找出不安全的設定",
+   "在 GitHub Actions 等 CI/CD 流程中自動做安全檢查",
+   "在叢集內安裝 operator，持續監控執行期威脅"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要用命令列操作，也要有 Kubernetes 叢集或相關設定檔",
+  "limitations": "掃描 Helm chart 時只會使用 charts/ 裡已有的相依套件，缺少相依套件可能讓整個 chart 無法產生",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,7 +1,7 @@
 {
  "schema_version": "1",
  "prompt_version": "e1",
- "updated_at": "2026-11-28T09:30:56+08:00",
+ "updated_at": "2026-11-29T07:44:24+08:00",
  "repos": {
   "8514": {
    "category": "dev-tools",
@@ -2961,6 +2961,12 @@
    "full_name": "PurpleDoubleD/locally-uncensored",
    "classified_at": "2026-11-13T07:41:34+08:00"
   },
+  "1192193764": {
+   "category": "everyday-tools",
+   "exclude_reason": null,
+   "full_name": "NYLLON-SOFTWARE/SignuDoc",
+   "classified_at": "2026-11-29T07:44:24+08:00"
+  },
   "1193909050": {
    "category": "ai-agents",
    "exclude_reason": null,
@@ -4611,6 +4617,24 @@
    "full_name": "Pixel679-cmyk/windows-titlebar-blur-customizer",
    "classified_at": "2026-11-28T09:30:56+08:00"
   },
+  "1474578991": {
+   "category": "everyday-tools",
+   "exclude_reason": null,
+   "full_name": "quartzdev666/windows-pdf-editor",
+   "classified_at": "2026-11-29T07:44:24+08:00"
+  },
+  "1474580438": {
+   "category": "everyday-tools",
+   "exclude_reason": null,
+   "full_name": "Ash793318/windows-hardware-monitor",
+   "classified_at": "2026-11-29T07:44:24+08:00"
+  },
+  "1474581999": {
+   "category": "everyday-tools",
+   "exclude_reason": null,
+   "full_name": "Loris-593/notebook-fan-control-windows",
+   "classified_at": "2026-11-29T07:44:24+08:00"
+  },
   "1474584825": {
    "category": "dev-tools",
    "exclude_reason": null,
@@ -4641,17 +4665,35 @@
    "full_name": "riveran0226/windows-explorer-blur-mica",
    "classified_at": "2026-11-28T09:30:56+08:00"
   },
+  "1474596017": {
+   "category": "everyday-tools",
+   "exclude_reason": null,
+   "full_name": "Leaf82770/windows-mica-backdrop-customizer",
+   "classified_at": "2026-11-29T07:44:24+08:00"
+  },
   "1474599413": {
    "category": "everyday-tools",
    "exclude_reason": null,
    "full_name": "mist-8659/windows-mouse-keyboard-sharing-kvm",
    "classified_at": "2026-11-28T09:30:56+08:00"
   },
+  "1474601482": {
+   "category": "everyday-tools",
+   "exclude_reason": null,
+   "full_name": "Codelab781/windows-clipboard-sync-manager",
+   "classified_at": "2026-11-29T07:44:24+08:00"
+  },
   "1474605762": {
    "category": "fun-creative",
    "exclude_reason": null,
    "full_name": "leaf7684/windows-modern-media-player",
    "classified_at": "2026-11-28T09:30:56+08:00"
+  },
+  "1474608806": {
+   "category": "everyday-tools",
+   "exclude_reason": null,
+   "full_name": "Quill400/windows-image-viewer",
+   "classified_at": "2026-11-29T07:44:24+08:00"
   },
   "1474611005": {
    "category": "everyday-tools",

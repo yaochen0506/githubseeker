@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "ba2bc91107fa4cc21fcb",
+ "repo_id": 1474601482,
+ "full_name": "Codelab781/windows-clipboard-sync-manager",
+ "created_at": "2026-11-29T07:45:32+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "21087151f805c1df581de6b042f97a46b15a1aebf58803e1c1adc10efc03da88",
+ "has_readme": true,
+ "readme_chars": 7293,
+ "content": {
+  "one_liner": "免費開源的 Windows 剪貼簿管理工具，可保存複製紀錄並在多台裝置間同步",
+  "features": [
+   "在不同裝置間即時同步文字、圖片與檔案",
+   "保存剪貼簿歷史，隨時找回先前複製的內容",
+   "自動轉換圖片格式並提供桌面通知"
+  ],
+  "audience": "常在多台電腦或手機之間切換工作的 Windows 使用者，例如學生、研究人員與開發者",
+  "use_cases": [
+   "在一台電腦複製網址或段落，到另一台電腦直接貼上",
+   "把研究時蒐集的文字與圖片存在剪貼簿歷史中，之後再取用",
+   "在電腦之間分享複製的檔案，不用另外手動傳送"
+  ],
+  "barrier": "install",
+  "barrier_note": "下載壓縮檔解壓就能執行，但同步功能需要自己設定連線與伺服器",
+  "limitations": "各平台功能與設定需求可能不同；作者建議不要同步密碼等敏感資料，只連接信任的裝置",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

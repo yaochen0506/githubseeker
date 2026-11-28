@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "fd561e2337762eae76b0",
+ "repo_id": 777814395,
+ "full_name": "DataTalksClub/llm-zoomcamp",
+ "created_at": "2026-11-29T07:47:21+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "4339cd4e88ec85fd1dbc2a176f6d26633b53305f93dbb854fdc9e66392b89c2a",
+ "has_readme": true,
+ "readme_chars": 9505,
+ "content": {
+  "one_liner": "免費線上課程，用 10 週教你打造能回答知識庫問題的 AI 系統",
+  "features": [
+   "涵蓋 RAG、向量搜尋、AI agents 與評估監控",
+   "提供預錄影片、作業與期末實作專案",
+   "可跟梯次學習取得證書，或隨時自學"
+  ],
+  "audience": "會寫 Python 的軟體工程師、資料工程師與機器學習從業人員",
+  "use_cases": [
+   "學習用 RAG 打造能回答文件問題的 AI 助理",
+   "完成期末專案，例如健身助理或課堂筆記學習夥伴",
+   "參加梯次課程，完成同儕互評後取得證書"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要能熟練寫 Python、會用命令列並對 Docker 有基本認識，不需要 GPU",
+  "limitations": "自己執行程式碼約需 1～5 美元 API 費用；自學者無法取得證書，作業也不會評分",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}
