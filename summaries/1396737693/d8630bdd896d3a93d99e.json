@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "d8630bdd896d3a93d99e",
+ "repo_id": 1396737693,
+ "full_name": "Jetsku/KytyPS5",
+ "created_at": "2026-11-30T08:23:21+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "f5d752579861f2282007588e2e58d15118d0e01d373f9cf59082159cf790a5d8",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "讓 PS5 遊戲在電腦上執行的實驗版轉譯層（KytyPS5 分支）",
+  "features": [
+   "整合 U59 渲染器與 Demon's Souls 著色器修正",
+   "啟動器會自動掃描資料夾，找出可執行的遊戲",
+   "支援 Windows、Linux，macOS 為實驗性支援"
+  ],
+  "audience": "想在電腦上試玩自己合法取得的 PS5 遊戲、能接受不穩定的玩家與測試者",
+  "use_cases": [
+   "在 Windows 電腦上執行合法取得的 PS5 遊戲備份",
+   "測試遊戲相容性，並回報當機或畫面錯誤",
+   "開發者研究 PS5 GPU 著色器的轉譯與 Vulkan 渲染"
+  ],
+  "barrier": "install",
+  "barrier_note": "可下載現成的 Windows 版本，但電腦需支援 Vulkan 1.3，還要自備合法的遊戲檔案",
+  "limitations": "實驗性質，可能會當機或出現畫面錯誤；作者表示沒有宣稱可達 60 FPS；與 Sony 無關，不提供遊戲",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

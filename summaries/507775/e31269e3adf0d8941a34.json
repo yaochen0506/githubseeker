@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "e31269e3adf0d8941a34",
+ "repo_id": 507775,
+ "full_name": "elastic/elasticsearch",
+ "created_at": "2026-11-30T08:21:58+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "8edd09495e685d6630f9e5f7ec0641468d44beddb9bcecd97ef2fd5f26509f34",
+ "has_readme": true,
+ "readme_chars": 8481,
+ "content": {
+  "one_liner": "分散式的搜尋與分析引擎，能快速搜尋大量資料，也能當向量資料庫用",
+  "features": [
+   "對大量資料做近乎即時的全文搜尋",
+   "支援向量搜尋，可整合生成式 AI 應用",
+   "透過 REST API 存取，可搭配 Kibana 視覺化"
+  ],
+  "audience": "需要建置搜尋功能或分析日誌的開發者、系統管理員與資料工程師",
+  "use_cases": [
+   "替網站或應用程式加入全文搜尋功能",
+   "收集與分析系統日誌、指標及資安日誌",
+   "建置 RAG 等結合生成式 AI 的檢索應用"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Docker 與命令列操作，並透過 API 或程式送資料；也可使用 Elastic Cloud 代管服務",
+  "limitations": "本機快速安裝方式只適合開發測試，不可用於正式環境；試用授權一個月後會降為 Basic 版",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "a5a46caabfd94ff725a7",
+ "repo_id": 39840932,
+ "full_name": "google/googletest",
+ "created_at": "2026-11-30T08:22:47+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "1dcc499f9a281054398875afb6d0aaf47a82c4d90e64d2a4953c6e7b794acf24",
+ "has_readme": true,
+ "readme_chars": 4028,
+ "content": {
+  "one_liner": "Google 出的 C++ 測試工具，幫工程師自動檢查程式碼有沒有寫錯",
+  "features": [
+   "自動找出並執行測試，不用一個個手動登記",
+   "內建多種檢查方式，也能自訂檢查條件",
+   "可用不同輸入值或資料型別重複測試，也能平行執行"
+  ],
+  "audience": "開發 C++ 軟體、需要替程式碼寫單元測試的工程師與開發團隊",
+  "use_cases": [
+   "替 C++ 程式寫單元測試，確認功能結果正確",
+   "測試錯誤處理程式，確認程式在特定狀況下會照預期結束",
+   "大型專案如 Chromium、LLVM、OpenCV 用它來測試程式碼"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會寫 C++ 並自行編譯建置，1.18.x 版至少需要 C++17",
+  "limitations": "1.18.x 版需要 C++17 以上；支援的編譯器與平台依 Google 的 C++ 支援政策；未來計畫依賴 Abseil",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

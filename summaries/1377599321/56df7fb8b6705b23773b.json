@@ -1,0 +1,32 @@
+{
+ "schema_version": "1",
+ "cache_key": "56df7fb8b6705b23773b",
+ "repo_id": 1377599321,
+ "full_name": "ed-donner/undercover",
+ "created_at": "2026-11-30T08:24:16+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "3652c235411ab069148428181703b15b81f4a65d44258220511fab872e54ad36",
+ "has_readme": true,
+ "readme_chars": 9212,
+ "content": {
+  "one_liner": "三週 AI 工程課程的配套程式碼，帶學員打造虛構旅平險公司的 AI 理賠代理",
+  "features": [
+   "每天的 Jupyter Notebook 實作課與免費模型版本",
+   "逐步打造理賠平台、AI 代理與多代理並行處理",
+   "第三週部署到 AWS，或改用免費的 Render"
+  ],
+  "audience": "修習作者 Udemy 課程、想學 AI 代理架構與正式部署的工程師或開發學習者",
+  "use_cases": [
+   "跟著課程每天的實作，學習打造與部署 AI 代理",
+   "切換到作者各階段的 git 分支，對照自己的成果",
+   "參考理賠代理的安全防護、MCP 與記憶功能設計"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會用命令列、git、Python，並安裝 coding agent；部分實作需要 AWS 或 Render 帳號",
+  "limitations": "作者表示課程 API 費用通常約 10 美元，也有免費替代方案；UnderCover 是虛構公司，屬教學用途",
+  "based_on": [
+   "readme"
+  ]
+ }
+}

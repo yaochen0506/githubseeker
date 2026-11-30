@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "3804cb1c9c8d0ca6a012",
+ "repo_id": 44662669,
+ "full_name": "dbeaver/dbeaver",
+ "created_at": "2026-11-30T08:23:44+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "626fd262ae0593bca8bdd6e6b35ce4b916ae83b38c3508847ae093027dc20f7e",
+ "has_readme": true,
+ "readme_chars": 6656,
+ "content": {
+  "one_liner": "免費的跨平台資料庫管理工具，可以連線各種資料庫並執行 SQL",
+  "features": [
+   "內建 350 種以上資料庫驅動程式，支援 MySQL、Oracle 等",
+   "提供 SQL 編輯器、資料編輯、ER 圖與資料匯入匯出",
+   "內建 AI 對話，可協助產生與最佳化 SQL 查詢"
+  ],
+  "audience": "開發者、SQL 程式設計師、資料庫管理員與資料分析師",
+  "use_cases": [
+   "連線公司的 PostgreSQL 或 SQL Server，瀏覽和編輯資料表內容",
+   "把資料庫資料匯出，或在不同資料庫之間搬移資料",
+   "不太熟 SQL 時，透過 AI 對話產生查詢語法"
+  ],
+  "barrier": "install",
+  "barrier_note": "下載安裝檔安裝後點圖示就能用，已內建 Java；但連線和查詢資料庫要懂一些資料庫知識",
+  "limitations": "NoSQL 資料庫（如 MongoDB、Redis）需付費 PRO 版；Community 版的 AI 只支援 OpenAI 與 Copilot",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

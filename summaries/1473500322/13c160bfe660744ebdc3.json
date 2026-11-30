@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "13c160bfe660744ebdc3",
+ "repo_id": 1473500322,
+ "full_name": "gary23w/f-ck_data_brokers",
+ "created_at": "2026-11-30T08:22:56+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "d617d0701767f9921d6d231e175125a183e656b4cb9f5bc096007703521669d0",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "一個 Python 腳本，幫你寫信要求資料仲介商刪除你的個人資料",
+  "features": [
+   "取得 600 多家登記資料仲介商名單並產生法律刪除信",
+   "透過自己的信箱寄信，或產生寄信網頁手動寄出",
+   "分析仲介商回覆、追蹤未回應者並提供申訴管道"
+  ],
+  "audience": "在意隱私、想讓資料仲介商刪除個資的人，特別是住在美國、歐盟、英國等地區的使用者",
+  "use_cases": [
+   "一次寄出大量刪除與退出請求給美國登記的資料仲介商",
+   "貼上仲介商回覆，讓工具判斷對方說法並寫好回信",
+   "透過支援 MCP 的 AI 助理代為處理寫信與回覆流程"
+  ],
+  "barrier": "code",
+  "barrier_note": "需安裝 Python 3.8 以上並使用命令列操作，另需一個電子郵件信箱",
+  "limitations": "名單來自美國登記資料；無法代過 CAPTCHA 或讀取收件匣；寄信會讓原本沒你資料的仲介商得知姓名、信箱與城市",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

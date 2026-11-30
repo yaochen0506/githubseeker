@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "57f575202a55bc1b79ac",
+ "repo_id": 397334149,
+ "full_name": "TGX-Android/Telegram-X",
+ "created_at": "2026-11-30T08:22:14+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "6e77be57e5009780be1be919770253c999ff706e15a397a8ec65261c785660dd",
+ "has_readme": true,
+ "readme_chars": 7166,
+ "content": {
+  "one_liner": "Telegram 官方推出的另一款 Android 版用戶端 Telegram X 的完整原始碼",
+  "features": [
+   "以 TDLib 為基礎的實驗性 Telegram 用戶端",
+   "提供完整原始碼與自行建置說明",
+   "可比對檢查碼，驗證 APK 是否為原版"
+  ],
+  "audience": "想換一款 Telegram App 的 Android 使用者，以及想研究或參與開發的 Android 開發者",
+  "use_cases": [
+   "在 Android 手機上安裝 Telegram X，用來收發 Telegram 訊息",
+   "從其他來源下載 APK 後，比對檢查碼確認沒有被植入惡意程式碼",
+   "開發者自行建置 App 或提交程式碼貢獻"
+  ],
+  "barrier": "online",
+  "barrier_note": "一般人可直接從 Google Play 或 Huawei AppGallery 安裝；自行建置則需要開發環境與命令列",
+  "limitations": "自行建置至少需要 8GB 記憶體和大量硬碟空間；作者請一般使用者不要在這個儲存庫發問",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

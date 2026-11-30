@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "b6c51a8f8b18def52b97",
+ "repo_id": 552877440,
+ "full_name": "juspay/hyperswitch",
+ "created_at": "2026-11-30T08:24:01+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "b7944b3378836a6b9c6d96c8fc3b29763b502a4cd5c79ffb675a51cdde4ea8f6",
+ "has_readme": true,
+ "readme_chars": 10590,
+ "content": {
+  "one_liner": "開源的金流整合平台，讓商家一次串接多家支付服務並自動挑選最佳通道",
+  "features": [
+   "串接 Stripe、Adyen 等 100 多家支付服務商",
+   "智慧路由與失敗重試，作者表示可提高授權成功率",
+   "PCI 合規卡片保管庫、對帳與金流成本監控"
+  ],
+  "audience": "需要處理線上金流的企業、電商平台工程團隊與金融科技開發者",
+  "use_cases": [
+   "從單一 Stripe 串接改為同時使用多家支付服務商",
+   "自動化 2 方與 3 方對帳，減少人工作業",
+   "在網站或 App 加入 Apple Pay、Google Pay 等付款按鈕"
+  ],
+  "barrier": "code",
+  "barrier_note": "可試用免安裝的線上 Sandbox，但實際導入需要 Docker 或雲端部署及串接 API",
+  "limitations": "舊版 React Native SDK 已棄用，需改用 react-native-hyperswitch；Dashboard 須搭配後端運作",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

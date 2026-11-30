@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "782561135226085b0fb4",
+ "repo_id": 1474581999,
+ "full_name": "Loris-593/notebook-fan-control-windows",
+ "created_at": "2026-11-30T08:23:13+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "99c42eb63c4ac6a115335becb46ed5876a6fca177fa4c4bb003cb3cf5aa44dfe",
+ "has_readme": true,
+ "readme_chars": 7023,
+ "content": {
+  "one_liner": "免費開源的 Windows 筆電風扇控制軟體，可自訂散熱設定並監看溫度",
+  "features": [
+   "依筆電型號套用專屬設定檔，調整風扇轉速",
+   "監看可讀取的溫度感測器數值",
+   "依溫度變化自動調節風扇"
+  ],
+  "audience": "想自己管理筆電散熱、調整風扇轉速的 Windows 筆電使用者",
+  "use_cases": [
+   "跑高負載工作時監看 CPU、GPU 溫度並調整風扇",
+   "替自己的筆電型號選用合適的散熱設定檔",
+   "可能用來在溫度變化時讓風扇自動調整轉速"
+  ],
+  "barrier": "install",
+  "barrier_note": "下載壓縮檔解壓縮後執行 exe，有圖形介面，不需要命令列",
+  "limitations": "不是每台筆電都支援，要看韌體與嵌入式控制器；設定錯誤可能影響散熱與硬體穩定",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

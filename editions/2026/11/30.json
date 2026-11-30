@@ -1,0 +1,1911 @@
+{
+ "schema_version": "1",
+ "score_version": "d2",
+ "edition_id": "2026-11-30",
+ "business_date": "2026-11-30",
+ "generated_at": "2026-11-30T08:21:51+08:00",
+ "run_id": "20261130T081928-46328189236.1",
+ "status": "normal",
+ "coverage": {
+  "sources_ok": [
+   "all-daily",
+   "all-weekly",
+   "python-daily",
+   "python-weekly",
+   "typescript-daily",
+   "typescript-weekly",
+   "zh-daily",
+   "zh-weekly",
+   "javascript-daily",
+   "javascript-weekly",
+   "go-daily",
+   "go-weekly",
+   "rust-daily",
+   "rust-weekly",
+   "jupyter-daily",
+   "jupyter-weekly",
+   "cpp-daily",
+   "cpp-weekly",
+   "java-daily",
+   "java-weekly",
+   "new-30d",
+   "new-7d"
+  ],
+  "sources_failed": []
+ },
+ "picks": [
+  {
+   "slot": "main",
+   "position": 1,
+   "category": "dev-tools",
+   "repo_id": 507775,
+   "full_name": "elastic/elasticsearch",
+   "html_url": "https://github.com/elastic/elasticsearch",
+   "description": "Free and Open Source, Distributed, RESTful Search Engine",
+   "language": "Java",
+   "topics": [
+    "elasticsearch",
+    "java",
+    "search-engine"
+   ],
+   "license_spdx": "NOASSERTION",
+   "created_at": "2010-02-08T13:20:56Z",
+   "pushed_at": "2026-11-29T21:26:26Z",
+   "stars": 78829,
+   "forks": 26133,
+   "metric_method": "observed",
+   "growth_per_day": 85.76,
+   "score": 48.7,
+   "score_breakdown": {
+    "s_abs": 0.646,
+    "s_rel": 0.0109
+   },
+   "trending_hits": [
+    {
+     "source_id": "java-weekly",
+     "rank": 12,
+     "period": "weekly",
+     "period_stars": 316
+    }
+   ],
+   "observed": {
+    "delta": 88,
+    "hours": 24.6,
+    "base_at": "2026-11-29T07:44:03+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 25 小時增加 +88 星",
+    "也在 Java 週榜第 12 名"
+   ],
+   "notes": [
+    "授權類型無法自動判別，使用前請到專案頁確認"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "分散式的搜尋與分析引擎，能快速搜尋大量資料，也能當向量資料庫用",
+     "features": [
+      "對大量資料做近乎即時的全文搜尋",
+      "支援向量搜尋，可整合生成式 AI 應用",
+      "透過 REST API 存取，可搭配 Kibana 視覺化"
+     ],
+     "audience": "需要建置搜尋功能或分析日誌的開發者、系統管理員與資料工程師",
+     "use_cases": [
+      "替網站或應用程式加入全文搜尋功能",
+      "收集與分析系統日誌、指標及資安日誌",
+      "建置 RAG 等結合生成式 AI 的檢索應用"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要 Docker 與命令列操作，並透過 API 或程式送資料；也可使用 Elastic Cloud 代管服務",
+     "limitations": "本機快速安裝方式只適合開發測試，不可用於正式環境；試用授權一個月後會降為 Basic 版",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "e31269e3adf0d8941a34",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 2,
+   "category": "learning",
+   "repo_id": 895508656,
+   "full_name": "microsoft/ai-agents-for-beginners",
+   "html_url": "https://github.com/microsoft/ai-agents-for-beginners",
+   "description": "18 Lessons to Get Started Building AI Agents",
+   "language": "Jupyter Notebook",
+   "topics": [
+    "agentic-ai",
+    "agentic-framework",
+    "agentic-rag",
+    "ai-agents",
+    "ai-agents-framework",
+    "autogen",
+    "foundry",
+    "foundry-local",
+    "generative-ai",
+    "microsoft-foundry",
+    "semantic-kernel"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2024-11-28T10:42:52Z",
+   "pushed_at": "2026-11-17T09:24:01Z",
+   "stars": 81248,
+   "forks": 26574,
+   "metric_method": "trending_daily",
+   "growth_per_day": 75.0,
+   "score": 47.2,
+   "score_breakdown": {
+    "s_abs": 0.6268,
+    "s_rel": 0.0092
+   },
+   "trending_hits": [
+    {
+     "source_id": "jupyter-daily",
+     "rank": 2,
+     "period": "daily",
+     "period_stars": 75
+    },
+    {
+     "source_id": "jupyter-weekly",
+     "rank": 1,
+     "period": "weekly",
+     "period_stars": 511
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +75 星（Jupyter Notebook 日榜第 2 名）",
+    "也在 Jupyter Notebook 週榜第 1 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "Microsoft 推出的免費課程，用 18 堂課教你從零開始打造 AI Agent",
+     "features": [
+      "18 堂課，每堂有文字教材，多數附短片",
+      "提供用 Python 寫的範例程式碼",
+      "支援 50 多種語言翻譯，包含台灣繁體中文"
+     ],
+     "audience": "想學怎麼開發 AI Agent 的初學開發者；不寫程式的人也可以閱讀教材，了解基本觀念",
+     "use_cases": [
+      "自學 AI Agent 的基本觀念與設計模式",
+      "學習 RAG、MCP、多 Agent 協作等主題",
+      "照著範例程式碼練習開發，最後部署 Agent"
+     ],
+     "barrier": "code",
+     "barrier_note": "教材可以直接閱讀，但要跑範例就得會 Python，也需要 Azure 帳號",
+     "limitations": "範例預設使用 Microsoft Foundry，需要 Azure 帳號；因為含多語翻譯，整個專案下載容量很大",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "607de9973f9647e0bf9d",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 3,
+   "category": "everyday-tools",
+   "repo_id": 397334149,
+   "full_name": "TGX-Android/Telegram-X",
+   "html_url": "https://github.com/TGX-Android/Telegram-X",
+   "description": "The main repository of Telegram X — official alternative Telegram client for Android.",
+   "language": "Java",
+   "topics": [
+    "android",
+    "telegram",
+    "telegram-x"
+   ],
+   "license_spdx": "GPL-3.0",
+   "created_at": "2021-08-17T17:09:25Z",
+   "pushed_at": "2026-11-30T00:08:43Z",
+   "stars": 6275,
+   "forks": 1228,
+   "metric_method": "observed",
+   "growth_per_day": 11.7,
+   "score": 28.1,
+   "score_breakdown": {
+    "s_abs": 0.3678,
+    "s_rel": 0.0187
+   },
+   "trending_hits": [
+    {
+     "source_id": "java-weekly",
+     "rank": 6,
+     "period": "weekly",
+     "period_stars": 45
+    }
+   ],
+   "observed": {
+    "delta": 12,
+    "hours": 24.6,
+    "base_at": "2026-11-29T07:44:03+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 25 小時增加 +12 星",
+    "也在 Java 週榜第 6 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "Telegram 官方推出的另一款 Android 版用戶端 Telegram X 的完整原始碼",
+     "features": [
+      "以 TDLib 為基礎的實驗性 Telegram 用戶端",
+      "提供完整原始碼與自行建置說明",
+      "可比對檢查碼，驗證 APK 是否為原版"
+     ],
+     "audience": "想換一款 Telegram App 的 Android 使用者，以及想研究或參與開發的 Android 開發者",
+     "use_cases": [
+      "在 Android 手機上安裝 Telegram X，用來收發 Telegram 訊息",
+      "從其他來源下載 APK 後，比對檢查碼確認沒有被植入惡意程式碼",
+      "開發者自行建置 App 或提交程式碼貢獻"
+     ],
+     "barrier": "online",
+     "barrier_note": "一般人可直接從 Google Play 或 Huawei AppGallery 安裝；自行建置則需要開發環境與命令列",
+     "limitations": "自行建置至少需要 8GB 記憶體和大量硬碟空間；作者請一般使用者不要在這個儲存庫發問",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "57f575202a55bc1b79ac",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 4,
+   "category": "dev-tools",
+   "repo_id": 11171548,
+   "full_name": "nlohmann/json",
+   "html_url": "https://github.com/nlohmann/json",
+   "description": "JSON for Modern C++",
+   "language": "C++",
+   "topics": [
+    "bson",
+    "cbor",
+    "header-only",
+    "json",
+    "json-diff",
+    "json-merge-patch",
+    "json-parser",
+    "json-patch",
+    "json-pointer",
+    "json-serialization",
+    "messagepack",
+    "msgpack",
+    "rfc-6901",
+    "rfc-6902",
+    "rfc-7049",
+    "rfc-7159",
+    "rfc-8259",
+    "stl-containers",
+    "ubjson"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2013-07-04T08:47:49Z",
+   "pushed_at": "2026-11-29T11:50:09Z",
+   "stars": 51030,
+   "forks": 7588,
+   "metric_method": "observed",
+   "growth_per_day": 10.72,
+   "score": 26.8,
+   "score_breakdown": {
+    "s_abs": 0.3563,
+    "s_rel": 0.0021
+   },
+   "trending_hits": [
+    {
+     "source_id": "cpp-daily",
+     "rank": 13,
+     "period": "daily",
+     "period_stars": 11
+    }
+   ],
+   "observed": {
+    "delta": 11,
+    "hours": 24.6,
+    "base_at": "2026-11-29T07:43:53+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 25 小時增加 +11 星",
+    "也在 C++ 日榜第 13 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "讓 C++ 程式可以像 Python 一樣直覺地讀寫和處理 JSON 資料的函式庫",
+     "features": [
+      "只有一個標頭檔，不需額外依賴就能加進專案",
+      "支援 JSON Pointer、JSON Patch 與 Merge Patch",
+      "可轉換 BSON、CBOR、MessagePack 等二進位格式"
+     ],
+     "audience": "需要在程式中處理 JSON 資料的 C++ 開發者",
+     "use_cases": [
+      "在 C++ 程式中讀取 JSON 設定檔或寫出 JSON 檔案",
+      "比較兩份 JSON 資料的差異並套用修改",
+      "把 STL 容器的資料直接轉成 JSON 格式"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要會寫 C++，並使用支援 C++11 的編譯器",
+     "limitations": "只支援 UTF-8；作者表示記憶體效率與速度並非優先目標，市面上有更快的 JSON 函式庫",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "72aab52d51698b7d49c6",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 5,
+   "category": "everyday-tools",
+   "repo_id": 1125348758,
+   "full_name": "jean-voila/FeurStagram",
+   "html_url": "https://github.com/jean-voila/FeurStagram",
+   "description": "Instagram without Reels, feed or ads: an open-source, updatable Instagram app for Android that keeps DMs and stories.",
+   "language": "Java",
+   "topics": [
+    "android",
+    "android-app",
+    "android-application",
+    "digital-minimalism",
+    "digital-wellbeing",
+    "distraction-blocker",
+    "distraction-free",
+    "doomscrolling",
+    "dopamine-detox",
+    "focus",
+    "instagram",
+    "instagram-client",
+    "instagram-mod",
+    "instagram-patch",
+    "mental-health",
+    "no-reels",
+    "reels-blocker",
+    "screen-time"
+   ],
+   "license_spdx": "GPL-3.0",
+   "created_at": "2025-12-30T15:11:35Z",
+   "pushed_at": "2026-11-20T22:29:59Z",
+   "stars": 1462,
+   "forks": 93,
+   "metric_method": "observed",
+   "growth_per_day": 8.77,
+   "score": 26.3,
+   "score_breakdown": {
+    "s_abs": 0.3299,
+    "s_rel": 0.0604
+   },
+   "trending_hits": [
+    {
+     "source_id": "java-weekly",
+     "rank": 5,
+     "period": "weekly",
+     "period_stars": 30
+    }
+   ],
+   "observed": {
+    "delta": 9,
+    "hours": 24.6,
+    "base_at": "2026-11-29T07:44:02+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 25 小時增加 +9 星",
+    "也在 Java 週榜第 5 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "拿掉 Reels、動態牆和廣告的 Android 版 Instagram，私訊和限時動態照常能用",
+     "features": [
+      "封鎖首頁動態、Reels、探索與廣告，每項都能自己開關",
+      "每日或每週解鎖時數，還有永久鎖定可防止自己放寬限制",
+      "保留私訊、限時動態、搜尋、通知，也可只看追蹤者的動態"
+     ],
+     "audience": "想繼續用 Instagram 聯絡朋友、又想少滑短影片、減少螢幕時間的 Android 使用者",
+     "use_cases": [
+      "只用 Instagram 傳私訊、看朋友的限時動態，不會被 Reels 吸走時間",
+      "設定每天限定時數，時間到了就自動封鎖動態牆",
+      "開啟灰階或隱藏已讀，用起來更專注、更低調"
+     ],
+     "barrier": "install",
+     "barrier_note": "需要在 Android 手機上手動安裝 Play 商店以外的 APK，也可以自己從原始碼編譯",
+     "limitations": "非官方專案，跟 Meta 沒有關係；安裝時可能跳出警告，使用修改版也可能違反 Instagram 服務條款，風險要自己承擔",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "0aa8cbd51d6f01ff40f1",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 6,
+   "category": "everyday-tools",
+   "repo_id": 1277667808,
+   "full_name": "AbdurazaaqMohammed/MP-Manager",
+   "html_url": "https://github.com/AbdurazaaqMohammed/MP-Manager",
+   "description": "Dual pane Android file manager with focus on APKs",
+   "language": "Java",
+   "topics": [
+    "android-filemanager",
+    "apk",
+    "apk-security",
+    "filemanager",
+    "mt-manager"
+   ],
+   "license_spdx": "GPL-3.0",
+   "created_at": "2026-06-23T05:02:07Z",
+   "pushed_at": "2026-11-29T17:53:00Z",
+   "stars": 729,
+   "forks": 97,
+   "metric_method": "observed",
+   "growth_per_day": 7.8,
+   "score": 26.3,
+   "score_breakdown": {
+    "s_abs": 0.3147,
+    "s_rel": 0.1081
+   },
+   "trending_hits": [
+    {
+     "source_id": "java-daily",
+     "rank": 8,
+     "period": "daily",
+     "period_stars": 9
+    }
+   ],
+   "observed": {
+    "delta": 8,
+    "hours": 24.6,
+    "base_at": "2026-11-29T07:43:59+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 25 小時增加 +8 星",
+    "也在 Java 日榜第 8 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "免費開源的 Android 雙視窗檔案管理 App，主打 APK 處理功能",
+     "features": [
+      "雙視窗瀏覽本機、root 與網路儲存空間",
+      "APK 簽署、反編譯、DEX 與資源編輯",
+      "內建 FTP、WebDAV、SMB 及 MCP 伺服器"
+     ],
+     "audience": "想在 Android 手機上管理檔案的使用者，以及需要分析或修改 APK 的進階玩家",
+     "use_cases": [
+      "在手機上用兩個視窗搬移、搜尋檔案或直接瀏覽壓縮檔",
+      "透過 FTP 或 SMB 存取電腦或 NAS 上的檔案",
+      "想找 MT Manager 的開源替代品來修改 APK"
+     ],
+     "barrier": "online",
+     "barrier_note": "從 Releases 下載 APK 安裝即可，需 Android 6.0 以上；部分功能需 root",
+     "limitations": "最低支援 Android 6.0；APK 修改等進階功能需要相關知識；介面翻譯未列出繁體中文",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "1e7c165f2ea7cedc0c97",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 7,
+   "category": "dev-tools",
+   "repo_id": 39840932,
+   "full_name": "google/googletest",
+   "html_url": "https://github.com/google/googletest",
+   "description": "GoogleTest - Google Testing and Mocking Framework",
+   "language": "C++",
+   "topics": [],
+   "license_spdx": "BSD-3-Clause",
+   "created_at": "2015-07-28T15:07:53Z",
+   "pushed_at": "2026-11-28T22:11:15Z",
+   "stars": 39806,
+   "forks": 11007,
+   "metric_method": "observed",
+   "growth_per_day": 7.8,
+   "score": 23.7,
+   "score_breakdown": {
+    "s_abs": 0.3147,
+    "s_rel": 0.002
+   },
+   "trending_hits": [
+    {
+     "source_id": "cpp-weekly",
+     "rank": 4,
+     "period": "weekly",
+     "period_stars": 44
+    }
+   ],
+   "observed": {
+    "delta": 8,
+    "hours": 24.6,
+    "base_at": "2026-11-29T07:43:54+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 25 小時增加 +8 星",
+    "也在 C++ 週榜第 4 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "Google 出的 C++ 測試工具，幫工程師自動檢查程式碼有沒有寫錯",
+     "features": [
+      "自動找出並執行測試，不用一個個手動登記",
+      "內建多種檢查方式，也能自訂檢查條件",
+      "可用不同輸入值或資料型別重複測試，也能平行執行"
+     ],
+     "audience": "開發 C++ 軟體、需要替程式碼寫單元測試的工程師與開發團隊",
+     "use_cases": [
+      "替 C++ 程式寫單元測試，確認功能結果正確",
+      "測試錯誤處理程式，確認程式在特定狀況下會照預期結束",
+      "大型專案如 Chromium、LLVM、OpenCV 用它來測試程式碼"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要會寫 C++ 並自行編譯建置，1.18.x 版至少需要 C++17",
+     "limitations": "1.18.x 版需要 C++17 以上；支援的編譯器與平台依 Google 的 C++ 支援政策；未來計畫依賴 Abseil",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "a5a46caabfd94ff725a7",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "discovery",
+   "position": 1,
+   "category": "security-network",
+   "repo_id": 1473500322,
+   "full_name": "gary23w/f-ck_data_brokers",
+   "html_url": "https://github.com/gary23w/f-ck_data_brokers",
+   "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+   "language": "Python",
+   "topics": [
+    "ccpa",
+    "cli",
+    "data-brokers",
+    "data-deletion",
+    "gdpr",
+    "lgpd",
+    "mcp",
+    "mcp-server",
+    "opt-out",
+    "personal-data",
+    "pipeda",
+    "privacy",
+    "privacy-tools",
+    "python"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2026-11-26T17:53:07Z",
+   "pushed_at": "2026-11-29T22:36:38Z",
+   "stars": 1947,
+   "forks": 218,
+   "metric_method": "lifetime_avg",
+   "growth_per_day": 486.75,
+   "score": null,
+   "score_breakdown": null,
+   "trending_hits": [],
+   "observed": null,
+   "reasons": [
+    "建立 4 天，已有 1,947 星，建立以來平均每天 +487 星"
+   ],
+   "notes": [
+    "建立僅 4 天的新專案，功能與安全性還沒經過時間考驗"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "一個 Python 腳本，幫你寫信要求資料仲介商刪除你的個人資料",
+     "features": [
+      "取得 600 多家登記資料仲介商名單並產生法律刪除信",
+      "透過自己的信箱寄信，或產生寄信網頁手動寄出",
+      "分析仲介商回覆、追蹤未回應者並提供申訴管道"
+     ],
+     "audience": "在意隱私、想讓資料仲介商刪除個資的人，特別是住在美國、歐盟、英國等地區的使用者",
+     "use_cases": [
+      "一次寄出大量刪除與退出請求給美國登記的資料仲介商",
+      "貼上仲介商回覆，讓工具判斷對方說法並寫好回信",
+      "透過支援 MCP 的 AI 助理代為處理寫信與回覆流程"
+     ],
+     "barrier": "code",
+     "barrier_note": "需安裝 Python 3.8 以上並使用命令列操作，另需一個電子郵件信箱",
+     "limitations": "名單來自美國登記資料；無法代過 CAPTCHA 或讀取收件匣；寄信會讓原本沒你資料的仲介商得知姓名、信箱與城市",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "13c160bfe660744ebdc3",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "discovery",
+   "position": 2,
+   "category": "everyday-tools",
+   "repo_id": 1474580438,
+   "full_name": "Ash793318/windows-hardware-monitor",
+   "html_url": "https://github.com/Ash793318/windows-hardware-monitor",
+   "description": "Free open-source Windows hardware monitoring app for CPU, GPU, RAM, SSD temperatures, fan speeds and system performance.",
+   "language": "C#",
+   "topics": [
+    "cpu",
+    "desktop",
+    "desktop-application",
+    "dotnet",
+    "free",
+    "gpu",
+    "hacktoberfest",
+    "hardware",
+    "hardware-monitoring",
+    "libre-hardware-monitor",
+    "monitor",
+    "monitoring",
+    "open-source",
+    "opensource",
+    "performance",
+    "system",
+    "system-monitor",
+    "system-monitoring",
+    "temperature",
+    "windows"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2026-11-27T15:10:30Z",
+   "pushed_at": "2026-11-27T15:11:04Z",
+   "stars": 1212,
+   "forks": 0,
+   "metric_method": "observed",
+   "growth_per_day": 61.4,
+   "score": null,
+   "score_breakdown": null,
+   "trending_hits": [],
+   "observed": {
+    "delta": 63,
+    "hours": 24.6,
+    "base_at": "2026-11-29T07:44:11+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 25 小時增加 +63 星",
+    "建立 3 天，還沒上 GitHub Trending"
+   ],
+   "notes": [
+    "建立僅 3 天的新專案，功能與安全性還沒經過時間考驗"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "免費開源的 Windows 軟體，即時查看電腦各零件的溫度、風扇轉速與效能",
+     "features": [
+      "即時監看 CPU、GPU 溫度、使用率、時脈與電壓",
+      "查看風扇轉速、主機板感測器與 SSD／HDD 溫度",
+      "提供 .NET 監控函式庫，可整合到其他程式"
+     ],
+     "audience": "想了解電腦溫度與效能的一般使用者、玩家、系統管理員與 .NET 開發者",
+     "use_cases": [
+      "打遊戲時檢查顯示卡與處理器溫度是否過高",
+      "電腦變慢或過熱時，比對各零件數值找出散熱問題",
+      "開發者把硬體感測資料整合進自己的診斷或監控軟體"
+     ],
+     "barrier": "online",
+     "barrier_note": "從 Releases 下載 zip 壓縮檔，解壓縮後點兩下 exe 就能執行，不需要用命令列",
+     "limitations": "能讀到哪些數值要看硬體、韌體與驅動程式，不是每台電腦都一樣；部分數值需要系統管理員權限",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "fbb0780266a715b29207",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "discovery",
+   "position": 3,
+   "category": "everyday-tools",
+   "repo_id": 1474581999,
+   "full_name": "Loris-593/notebook-fan-control-windows",
+   "html_url": "https://github.com/Loris-593/notebook-fan-control-windows",
+   "description": "Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management.",
+   "language": "C#",
+   "topics": [
+    "c-sharp",
+    "computer",
+    "desktop-application",
+    "dotnet",
+    "fan-control",
+    "fan-speed-control",
+    "hardware",
+    "laptop",
+    "linux",
+    "mono",
+    "notebook",
+    "open-source",
+    "performance",
+    "system-monitoring",
+    "temperature",
+    "windows"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2026-11-27T15:11:59Z",
+   "pushed_at": "2026-11-27T15:12:28Z",
+   "stars": 1328,
+   "forks": 0,
+   "metric_method": "observed",
+   "growth_per_day": 41.91,
+   "score": null,
+   "score_breakdown": null,
+   "trending_hits": [],
+   "observed": {
+    "delta": 43,
+    "hours": 24.6,
+    "base_at": "2026-11-29T07:44:10+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 25 小時增加 +43 星",
+    "建立 3 天，還沒上 GitHub Trending"
+   ],
+   "notes": [
+    "建立僅 3 天的新專案，功能與安全性還沒經過時間考驗"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "免費開源的 Windows 筆電風扇控制軟體，可自訂散熱設定並監看溫度",
+     "features": [
+      "依筆電型號套用專屬設定檔，調整風扇轉速",
+      "監看可讀取的溫度感測器數值",
+      "依溫度變化自動調節風扇"
+     ],
+     "audience": "想自己管理筆電散熱、調整風扇轉速的 Windows 筆電使用者",
+     "use_cases": [
+      "跑高負載工作時監看 CPU、GPU 溫度並調整風扇",
+      "替自己的筆電型號選用合適的散熱設定檔",
+      "可能用來在溫度變化時讓風扇自動調整轉速"
+     ],
+     "barrier": "install",
+     "barrier_note": "下載壓縮檔解壓縮後執行 exe，有圖形介面，不需要命令列",
+     "limitations": "不是每台筆電都支援，要看韌體與嵌入式控制器；設定錯誤可能影響散熱與硬體穩定",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "782561135226085b0fb4",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 1,
+   "category": "fun-creative",
+   "repo_id": 1396737693,
+   "full_name": "Jetsku/KytyPS5",
+   "html_url": "https://github.com/Jetsku/KytyPS5",
+   "description": "Experimental KytyPS5 U59 with merged shader and renderer fixes; complete sanitized main history and Windows releases.",
+   "language": "C++",
+   "topics": [],
+   "license_spdx": "GPL-2.0",
+   "created_at": "2026-09-30T00:06:09Z",
+   "pushed_at": "2026-11-18T08:46:17Z",
+   "stars": 647,
+   "forks": 62,
+   "metric_method": "trending_daily",
+   "growth_per_day": 2.0,
+   "score": 12.7,
+   "score_breakdown": {
+    "s_abs": 0.159,
+    "s_rel": 0.031
+   },
+   "trending_hits": [
+    {
+     "source_id": "cpp-daily",
+     "rank": 12,
+     "period": "daily",
+     "period_stars": 2
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +2 星（C++ 日榜第 12 名）"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "讓 PS5 遊戲在電腦上執行的實驗版轉譯層（KytyPS5 分支）",
+     "features": [
+      "整合 U59 渲染器與 Demon's Souls 著色器修正",
+      "啟動器會自動掃描資料夾，找出可執行的遊戲",
+      "支援 Windows、Linux，macOS 為實驗性支援"
+     ],
+     "audience": "想在電腦上試玩自己合法取得的 PS5 遊戲、能接受不穩定的玩家與測試者",
+     "use_cases": [
+      "在 Windows 電腦上執行合法取得的 PS5 遊戲備份",
+      "測試遊戲相容性，並回報當機或畫面錯誤",
+      "開發者研究 PS5 GPU 著色器的轉譯與 Vulkan 渲染"
+     ],
+     "barrier": "install",
+     "barrier_note": "可下載現成的 Windows 版本，但電腦需支援 Vulkan 1.3，還要自備合法的遊戲檔案",
+     "limitations": "實驗性質，可能會當機或出現畫面錯誤；作者表示沒有宣稱可達 60 FPS；與 Sony 無關，不提供遊戲",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "d8630bdd896d3a93d99e",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 2,
+   "category": "fun-creative",
+   "repo_id": 241178673,
+   "full_name": "f3d-app/f3d",
+   "html_url": "https://github.com/f3d-app/f3d",
+   "description": "Fast and minimalist 3D viewer.",
+   "language": "C++",
+   "topics": [
+    "3d",
+    "3d-graphics",
+    "3d-viewer",
+    "command-line-tool",
+    "dxf",
+    "fbx",
+    "glb",
+    "gltf",
+    "gltf-viewer",
+    "graphics",
+    "obj",
+    "physically-based-rendering",
+    "raytracing",
+    "rendering",
+    "step",
+    "stl-viewer",
+    "usd",
+    "volume-rendering",
+    "vtk"
+   ],
+   "license_spdx": "BSD-3-Clause",
+   "created_at": "2020-02-17T18:26:59Z",
+   "pushed_at": "2026-11-29T03:44:28Z",
+   "stars": 5118,
+   "forks": 490,
+   "metric_method": "observed",
+   "growth_per_day": 0.97,
+   "score": 7.4,
+   "score_breakdown": {
+    "s_abs": 0.0985,
+    "s_rel": 0.0019
+   },
+   "trending_hits": [
+    {
+     "source_id": "cpp-weekly",
+     "rank": 21,
+     "period": "weekly",
+     "period_stars": 29
+    }
+   ],
+   "observed": {
+    "delta": 1,
+    "hours": 24.6,
+    "base_at": "2026-11-29T07:43:57+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 25 小時增加 +1 星",
+    "也在 C++ 週榜第 21 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "輕巧快速的 3D 模型檢視軟體，可開啟多種 3D 檔案格式",
+     "features": [
+      "支援 glTF、USD、STL、STEP、OBJ、FBX 等格式",
+      "可播放動畫、產生縮圖，支援 PBR 與光線追蹤",
+      "可用命令列與設定檔控制，支援拖放與快捷鍵"
+     ],
+     "audience": "需要快速預覽 3D 模型的設計師、3D 列印玩家、工程師與科學研究人員",
+     "use_cases": [
+      "拖放 3D 模型檔案，快速檢視外觀或動畫",
+      "在檔案管理員中顯示 3D 檔案的縮圖",
+      "用命令列把 3D 模型算圖存成圖片"
+     ],
+     "barrier": "install",
+     "barrier_note": "從下載頁安裝桌面版即可使用，也有瀏覽器版；進階操作需用命令列",
+     "limitations": "沒有傳統選單按鈕介面，不提供資料處理與匯出功能；專案對 AI 生成的貢獻有限制政策",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "114479a49bea2bdbcb2f",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 1,
+   "category": "dev-tools",
+   "repo_id": 204164353,
+   "full_name": "kestra-io/kestra",
+   "html_url": "https://github.com/kestra-io/kestra",
+   "description": "Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions.",
+   "language": "Java",
+   "topics": [
+    "ai-agents",
+    "automation",
+    "control-plane",
+    "data-engineering",
+    "data-orchestration",
+    "data-orchestrator",
+    "devops",
+    "etl",
+    "hacktoberfest",
+    "high-availability",
+    "infra-automation",
+    "infra-ops",
+    "infrastructure-as-code",
+    "java",
+    "low-code",
+    "orchestration",
+    "pipeline",
+    "pipeline-as-code",
+    "scheduler",
+    "workflow"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2019-08-24T13:56:15Z",
+   "pushed_at": "2026-11-29T20:51:34Z",
+   "stars": 30395,
+   "forks": 3556,
+   "metric_method": "observed",
+   "growth_per_day": 6.82,
+   "score": 22.4,
+   "score_breakdown": {
+    "s_abs": 0.2977,
+    "s_rel": 0.0022
+   },
+   "trending_hits": [
+    {
+     "source_id": "java-daily",
+     "rank": 16,
+     "period": "daily",
+     "period_stars": 9
+    }
+   ],
+   "observed": {
+    "delta": 7,
+    "hours": 24.6,
+    "base_at": "2026-11-29T07:44:01+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 25 小時增加 +7 星",
+    "也在 Java 日榜第 16 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "開源的工作流程排程平台，用 YAML 或圖形介面串接資料、基礎設施與 AI 任務",
+     "features": [
+      "支援 YAML、No-Code 編輯器與 AI Copilot 建立流程",
+      "可依排程或即時事件自動觸發工作流程",
+      "內建數百個外掛，可連接資料庫、雲端與 API"
+     ],
+     "audience": "資料工程師、DevOps 與 IT 維運人員，以及需要自動化流程的技術團隊",
+     "use_cases": [
+      "定時從資料庫或雲端儲存空間擷取資料並做 ETL 處理",
+      "檔案到達或收到訊息時自動執行腳本，並發送 Slack 通知",
+      "在流程中串接 LLM 呼叫，建立 AI Agent 或 RAG 工作流程"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要用 Docker 或雲端部署，並懂 YAML 與命令列操作",
+     "limitations": "2.0 版有不相容的變更，升級前要看遷移指南；RBAC 等部分功能只有 Enterprise Edition 才有",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "42afd20267a09e315ea4",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 2,
+   "category": "dev-tools",
+   "repo_id": 44662669,
+   "full_name": "dbeaver/dbeaver",
+   "html_url": "https://github.com/dbeaver/dbeaver",
+   "description": "Free universal database tool and SQL client",
+   "language": "Java",
+   "topics": [
+    "ai",
+    "database",
+    "databricks",
+    "db2",
+    "dbeaver",
+    "erd",
+    "gui",
+    "java",
+    "jdbc",
+    "mysql",
+    "nosql",
+    "oracle",
+    "postgresql",
+    "redshift",
+    "snowflake",
+    "sql",
+    "sqlite",
+    "sqlserver"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2015-10-21T08:26:28Z",
+   "pushed_at": "2026-11-29T21:30:52Z",
+   "stars": 52571,
+   "forks": 4477,
+   "metric_method": "observed",
+   "growth_per_day": 5.85,
+   "score": 20.9,
+   "score_breakdown": {
+    "s_abs": 0.2785,
+    "s_rel": 0.0011
+   },
+   "trending_hits": [
+    {
+     "source_id": "java-daily",
+     "rank": 4,
+     "period": "daily",
+     "period_stars": 8
+    }
+   ],
+   "observed": {
+    "delta": 6,
+    "hours": 24.6,
+    "base_at": "2026-11-29T07:43:58+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 25 小時增加 +6 星",
+    "也在 Java 日榜第 4 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "免費的跨平台資料庫管理工具，可以連線各種資料庫並執行 SQL",
+     "features": [
+      "內建 350 種以上資料庫驅動程式，支援 MySQL、Oracle 等",
+      "提供 SQL 編輯器、資料編輯、ER 圖與資料匯入匯出",
+      "內建 AI 對話，可協助產生與最佳化 SQL 查詢"
+     ],
+     "audience": "開發者、SQL 程式設計師、資料庫管理員與資料分析師",
+     "use_cases": [
+      "連線公司的 PostgreSQL 或 SQL Server，瀏覽和編輯資料表內容",
+      "把資料庫資料匯出，或在不同資料庫之間搬移資料",
+      "不太熟 SQL 時，透過 AI 對話產生查詢語法"
+     ],
+     "barrier": "install",
+     "barrier_note": "下載安裝檔安裝後點圖示就能用，已內建 Java；但連線和查詢資料庫要懂一些資料庫知識",
+     "limitations": "NoSQL 資料庫（如 MongoDB、Redis）需付費 PRO 版；Community 版的 AI 只支援 OpenAI 與 Copilot",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "3804cb1c9c8d0ca6a012",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 3,
+   "category": "dev-tools",
+   "repo_id": 552877440,
+   "full_name": "juspay/hyperswitch",
+   "html_url": "https://github.com/juspay/hyperswitch",
+   "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
+   "language": "Rust",
+   "topics": [
+    "adyen",
+    "beginner-friendly",
+    "featured",
+    "finance",
+    "fintech",
+    "hacktoberfest",
+    "high-performance",
+    "open-source",
+    "orchestration",
+    "payment",
+    "payment-gateway",
+    "payment-integration",
+    "payment-processing",
+    "payments",
+    "payments-platform",
+    "restful-api",
+    "rust",
+    "sdk",
+    "stripe",
+    "works-with-react"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2022-10-17T11:18:28Z",
+   "pushed_at": "2026-11-28T10:19:05Z",
+   "stars": 45946,
+   "forks": 6708,
+   "metric_method": "observed",
+   "growth_per_day": 5.85,
+   "score": 20.9,
+   "score_breakdown": {
+    "s_abs": 0.2785,
+    "s_rel": 0.0013
+   },
+   "trending_hits": [
+    {
+     "source_id": "rust-daily",
+     "rank": 5,
+     "period": "daily",
+     "period_stars": 11
+    }
+   ],
+   "observed": {
+    "delta": 6,
+    "hours": 24.6,
+    "base_at": "2026-11-29T07:43:37+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 25 小時增加 +6 星",
+    "也在 Rust 日榜第 5 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "開源的金流整合平台，讓商家一次串接多家支付服務並自動挑選最佳通道",
+     "features": [
+      "串接 Stripe、Adyen 等 100 多家支付服務商",
+      "智慧路由與失敗重試，作者表示可提高授權成功率",
+      "PCI 合規卡片保管庫、對帳與金流成本監控"
+     ],
+     "audience": "需要處理線上金流的企業、電商平台工程團隊與金融科技開發者",
+     "use_cases": [
+      "從單一 Stripe 串接改為同時使用多家支付服務商",
+      "自動化 2 方與 3 方對帳，減少人工作業",
+      "在網站或 App 加入 Apple Pay、Google Pay 等付款按鈕"
+     ],
+     "barrier": "code",
+     "barrier_note": "可試用免安裝的線上 Sandbox，但實際導入需要 Docker 或雲端部署及串接 API",
+     "limitations": "舊版 React Native SDK 已棄用，需改用 react-native-hyperswitch；Dashboard 須搭配後端運作",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "b6c51a8f8b18def52b97",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 1,
+   "category": "learning",
+   "repo_id": 636693030,
+   "full_name": "GoogleCloudPlatform/generative-ai",
+   "html_url": "https://github.com/GoogleCloudPlatform/generative-ai",
+   "description": "Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform",
+   "language": "Jupyter Notebook",
+   "topics": [
+    "agents",
+    "gcp",
+    "gemini",
+    "gemini-api",
+    "gemini-platform",
+    "gen-ai",
+    "generative-ai",
+    "google",
+    "google-cloud",
+    "google-gemini",
+    "langchain",
+    "large-language-models",
+    "llm",
+    "vertex-ai",
+    "vertex-ai-gemini-api",
+    "vertexai"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2023-05-05T12:31:07Z",
+   "pushed_at": "2026-11-27T17:19:16Z",
+   "stars": 18013,
+   "forks": 4542,
+   "metric_method": "observed",
+   "growth_per_day": 4.87,
+   "score": 19.3,
+   "score_breakdown": {
+    "s_abs": 0.2562,
+    "s_rel": 0.0027
+   },
+   "trending_hits": [
+    {
+     "source_id": "jupyter-weekly",
+     "rank": 3,
+     "period": "weekly",
+     "period_stars": 37
+    }
+   ],
+   "observed": {
+    "delta": 5,
+    "hours": 24.6,
+    "base_at": "2026-11-29T07:43:46+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 25 小時增加 +5 星",
+    "也在 Jupyter Notebook 週榜第 3 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "Google Cloud 官方整理的生成式 AI 範例程式碼與筆記本合集，示範怎麼使用 Gemini",
+     "features": [
+      "Gemini 入門筆記本、函式呼叫與範例 App",
+      "RAG 與 Grounding、Agent Search 搜尋範例",
+      "Imagen、Veo 影像影片與 Chirp 語音範例"
+     ],
+     "audience": "想在 Google Cloud 上開發生成式 AI 應用的開發者與工程師",
+     "use_cases": [
+      "參考範例學習用 Gemini 建立 AI 應用或代理程式",
+      "為網站或企業資料建立搜尋引擎",
+      "用 Imagen、Veo 或 Chirp 開發影像、影片或語音功能"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要 Google Cloud 帳號、Python，並在 Colab 或 Workbench 執行筆記本",
+     "limitations": "不是 Google 官方支援的產品，程式碼僅供示範用途",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "e08c108481419e17dee2",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 2,
+   "category": "learning",
+   "repo_id": 1377599321,
+   "full_name": "ed-donner/undercover",
+   "html_url": "https://github.com/ed-donner/undercover",
+   "description": null,
+   "language": "Jupyter Notebook",
+   "topics": [],
+   "license_spdx": null,
+   "created_at": "2026-09-19T20:44:14Z",
+   "pushed_at": "2026-11-26T16:39:29Z",
+   "stars": 138,
+   "forks": 336,
+   "metric_method": "observed",
+   "growth_per_day": 2.92,
+   "score": 18.5,
+   "score_breakdown": {
+    "s_abs": 0.1979,
+    "s_rel": 0.1462
+   },
+   "trending_hits": [
+    {
+     "source_id": "jupyter-daily",
+     "rank": 15,
+     "period": "daily",
+     "period_stars": 3
+    }
+   ],
+   "observed": {
+    "delta": 3,
+    "hours": 24.6,
+    "base_at": "2026-11-29T07:43:45+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 25 小時增加 +3 星",
+    "也在 Jupyter Notebook 日榜第 15 名"
+   ],
+   "notes": [
+    "未標示授權：使用、修改或轉載前，請先確認作者是否允許"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "三週 AI 工程課程的配套程式碼，帶學員打造虛構旅平險公司的 AI 理賠代理",
+     "features": [
+      "每天的 Jupyter Notebook 實作課與免費模型版本",
+      "逐步打造理賠平台、AI 代理與多代理並行處理",
+      "第三週部署到 AWS，或改用免費的 Render"
+     ],
+     "audience": "修習作者 Udemy 課程、想學 AI 代理架構與正式部署的工程師或開發學習者",
+     "use_cases": [
+      "跟著課程每天的實作，學習打造與部署 AI 代理",
+      "切換到作者各階段的 git 分支，對照自己的成果",
+      "參考理賠代理的安全防護、MCP 與記憶功能設計"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要會用命令列、git、Python，並安裝 coding agent；部分實作需要 AWS 或 Render 帳號",
+     "limitations": "作者表示課程 API 費用通常約 10 美元，也有免費替代方案；UnderCover 是虛構公司，屬教學用途",
+     "based_on": [
+      "readme"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "56df7fb8b6705b23773b",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 3,
+   "category": "learning",
+   "repo_id": 418718534,
+   "full_name": "mrdbourke/pytorch-deep-learning",
+   "html_url": "https://github.com/mrdbourke/pytorch-deep-learning",
+   "description": "Materials for the Learn PyTorch for Deep Learning: Zero to Mastery course.",
+   "language": "Jupyter Notebook",
+   "topics": [
+    "deep-learning",
+    "machine-learning",
+    "pytorch"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2021-10-19T00:49:19Z",
+   "pushed_at": "2026-09-27T23:39:39Z",
+   "stars": 19496,
+   "forks": 5244,
+   "metric_method": "observed",
+   "growth_per_day": 1.95,
+   "score": 11.8,
+   "score_breakdown": {
+    "s_abs": 0.1565,
+    "s_rel": 0.001
+   },
+   "trending_hits": [
+    {
+     "source_id": "jupyter-daily",
+     "rank": 3,
+     "period": "daily",
+     "period_stars": 5
+    }
+   ],
+   "observed": {
+    "delta": 2,
+    "hours": 24.6,
+    "base_at": "2026-11-29T07:43:41+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 25 小時增加 +2 星",
+    "也在 Jupyter Notebook 日榜第 3 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "Zero to Mastery 的 PyTorch 深度學習課程教材，從零開始學到實作專案",
+     "features": [
+      "從 PyTorch 基礎到模型部署共 10 個章節",
+      "每章附練習題、解答與投影片",
+      "可在 Google Colab 直接開啟筆記本練習"
+     ],
+     "audience": "已學過 3～6 個月 Python、想入門機器學習或深度學習的初學者",
+     "use_cases": [
+      "跟著線上書或影片自學 PyTorch 與深度學習概念",
+      "實作 FoodVision 食物影像分類專案，累積作品集",
+      "查閱 PyTorch 速查表與延伸學習資源"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要會寫 Python，並使用 Google Colab 或 Jupyter Notebook 執行程式碼",
+     "limitations": "作者建議先有 3～6 個月 Python 經驗並修過機器學習入門課；最好用桌機瀏覽器邊看邊寫",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "db094a75927697891211",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  }
+ ],
+ "cooldown_excluded": [
+  167174,
+  3351871,
+  6010939,
+  6443435,
+  11125589,
+  11457947,
+  15045751,
+  16752620,
+  19745004,
+  25021196,
+  25135037,
+  26038648,
+  33884891,
+  37912398,
+  41889031,
+  44804216,
+  45721011,
+  48030204,
+  48576134,
+  53370988,
+  58028038,
+  60246359,
+  73561650,
+  74293321,
+  81227005,
+  108102826,
+  109291007,
+  126178683,
+  130578889,
+  130884470,
+  151619717,
+  152870372,
+  153097643,
+  159152904,
+  180190854,
+  180687624,
+  181436799,
+  183483988,
+  212613049,
+  216773481,
+  235901813,
+  263556058,
+  263727855,
+  275386910,
+  291485614,
+  299354207,
+  310659501,
+  316836816,
+  320785435,
+  324829379,
+  330355479,
+  334110599,
+  343965132,
+  344190478,
+  356633717,
+  375741607,
+  382496361,
+  395283401,
+  400501136,
+  414027423,
+  419661684,
+  466390618,
+  468576060,
+  504530845,
+  519859998,
+  522158088,
+  527600676,
+  529623205,
+  531380835,
+  535010087,
+  538180525,
+  541269386,
+  542386106,
+  543101941,
+  543516398,
+  549007739,
+  558188628,
+  559577341,
+  561730219,
+  566931318,
+  572984571,
+  575321313,
+  612354784,
+  638513786,
+  643445235,
+  652712035,
+  655806940,
+  669879380,
+  678973052,
+  679086250,
+  679506386,
+  684776900,
+  685877018,
+  722597620,
+  730753909,
+  730932260,
+  742244656,
+  763852517,
+  767183985,
+  777814395,
+  787076358,
+  795166961,
+  806618581,
+  810861466,
+  819733173,
+  834369920,
+  839037098,
+  850490697,
+  854807707,
+  872857768,
+  876064934,
+  888092115,
+  898345892,
+  903349957,
+  907125224,
+  913030762,
+  920159501,
+  924058625,
+  952632217,
+  956105401,
+  958098700,
+  968905557,
+  975734319,
+  979392131,
+  1008713177,
+  1010318950,
+  1013480284,
+  1015815983,
+  1024661423,
+  1025856648,
+  1028035407,
+  1028432181,
+  1032419366,
+  1032459340,
+  1035029907,
+  1042367133,
+  1054793726,
+  1061953414,
+  1063641074,
+  1069235905,
+  1073224795,
+  1074561042,
+  1078079172,
+  1079356098,
+  1102384337,
+  1104535633,
+  1104583075,
+  1112365301,
+  1112540808,
+  1118085970,
+  1123956658,
+  1126947080,
+  1131202426,
+  1131513930,
+  1132001614,
+  1133141258,
+  1133707766,
+  1133883850,
+  1134144797,
+  1135212071,
+  1135847870,
+  1136590548,
+  1137078255,
+  1139971460,
+  1140229822,
+  1140843380,
+  1143633223,
+  1158722119,
+  1167300963,
+  1174789082,
+  1176011916,
+  1185964118,
+  1192193764,
+  1197477912,
+  1201173969,
+  1206553433,
+  1207219415,
+  1207222725,
+  1212769188,
+  1215569807,
+  1224172037,
+  1226691771,
+  1229774092,
+  1238047523,
+  1241960226,
+  1249703818,
+  1250276806,
+  1252175595,
+  1261204838,
+  1266797999,
+  1274703665,
+  1281033762,
+  1299769220,
+  1300991151,
+  1301657572,
+  1306128367,
+  1310427454,
+  1314510108,
+  1315384578,
+  1322250666,
+  1327214801,
+  1331261687,
+  1336502227,
+  1338532566,
+  1350713137,
+  1356077516,
+  1360910719,
+  1362562155,
+  1363199101,
+  1368913638,
+  1376380844,
+  1387586059,
+  1389416650,
+  1440705679,
+  1443186633,
+  1465281397,
+  1465852099,
+  1466635339,
+  1472451283,
+  1474578991,
+  1474584825,
+  1474586742,
+  1474591563,
+  1474593596,
+  1474596017,
+  1474599413,
+  1474601482,
+  1474605762,
+  1474608806,
+  1474611005
+ ],
+ "suspicious_excluded": [
+  1440956372,
+  1459971684,
+  1467035512,
+  1471422729,
+  1471624301,
+  1472124387
+ ],
+ "suspicious_details": [
+  {
+   "repo_id": 1471422729,
+   "full_name": "alesha-pro/llm.asm",
+   "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+   "stars": 3698,
+   "created_at": "2026-11-25T07:28:51Z",
+   "growth_per_day": 741.7,
+   "trending_floor": 94,
+   "times_seen": 3
+  },
+  {
+   "repo_id": 1472124387,
+   "full_name": "Reukix/Reloc",
+   "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+   "stars": 3298,
+   "created_at": "2026-11-25T17:29:48Z",
+   "growth_per_day": 674.4,
+   "trending_floor": 94,
+   "times_seen": 3
+  },
+  {
+   "repo_id": 1471624301,
+   "full_name": "nexu-io/opengame",
+   "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+   "stars": 3540,
+   "created_at": "2026-11-25T10:35:45Z",
+   "growth_per_day": 570.2,
+   "trending_floor": 94,
+   "times_seen": 3
+  },
+  {
+   "repo_id": 1440956372,
+   "full_name": "storytold/craft-anything",
+   "description": "Craft Anything: understand how any software works, and craft your own.",
+   "stars": 45694,
+   "created_at": "2026-10-31T14:50:00Z",
+   "growth_per_day": 469.8,
+   "trending_floor": 94,
+   "times_seen": 7
+  },
+  {
+   "repo_id": 1459971684,
+   "full_name": "erkamyaman/rust-anything",
+   "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
+   "stars": 11560,
+   "created_at": "2026-11-16T12:10:36Z",
+   "growth_per_day": 407.4,
+   "trending_floor": 94,
+   "times_seen": 7
+  },
+  {
+   "repo_id": 1467035512,
+   "full_name": "4lwayz/portwatch-vi",
+   "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+   "stars": 7675,
+   "created_at": "2026-11-21T23:16:41Z",
+   "growth_per_day": 365.5,
+   "trending_floor": 94,
+   "times_seen": 7
+  }
+ ],
+ "content_excluded": [
+  571581970,
+  1444372497,
+  1469344551,
+  1469441675,
+  1470579726
+ ],
+ "candidate_counts": {
+  "main": 32,
+  "discovery": 3
+ },
+ "classification_stats": {
+  "enabled": true,
+  "reason": null,
+  "known": 783,
+  "classified": 3,
+  "calls": 1,
+  "failed_calls": 0
+ },
+ "summary_stats": {
+  "enabled": true,
+  "reason": null,
+  "model": "claude-opus-5-5",
+  "attempted": 18,
+  "done": 18,
+  "failed": 0,
+  "skipped": 0,
+  "cached": 0,
+  "calls": 18,
+  "input_tokens": 104702,
+  "output_tokens": 10785,
+  "cost_usd": 0.77781
+ }
+}

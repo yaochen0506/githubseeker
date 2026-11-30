@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "db094a75927697891211",
+ "repo_id": 418718534,
+ "full_name": "mrdbourke/pytorch-deep-learning",
+ "created_at": "2026-11-30T08:24:23+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "fb916557f7030f48528fc1e26fd3d1233cb2eb9cb0633d8f6a01db46a14f8baf",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "Zero to Mastery 的 PyTorch 深度學習課程教材，從零開始學到實作專案",
+  "features": [
+   "從 PyTorch 基礎到模型部署共 10 個章節",
+   "每章附練習題、解答與投影片",
+   "可在 Google Colab 直接開啟筆記本練習"
+  ],
+  "audience": "已學過 3～6 個月 Python、想入門機器學習或深度學習的初學者",
+  "use_cases": [
+   "跟著線上書或影片自學 PyTorch 與深度學習概念",
+   "實作 FoodVision 食物影像分類專案，累積作品集",
+   "查閱 PyTorch 速查表與延伸學習資源"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會寫 Python，並使用 Google Colab 或 Jupyter Notebook 執行程式碼",
+  "limitations": "作者建議先有 3～6 個月 Python 經驗並修過機器學習入門課；最好用桌機瀏覽器邊看邊寫",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}
