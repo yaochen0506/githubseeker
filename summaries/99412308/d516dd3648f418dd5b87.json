@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "d516dd3648f418dd5b87",
+ "repo_id": 99412308,
+ "full_name": "apache/seatunnel",
+ "created_at": "2026-12-01T16:36:53+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "946623fdbd74cfbfdbaf01f1fa12eb5dcb008cd05a816db9c3199447a9408140",
+ "has_readme": true,
+ "readme_chars": 3864,
+ "content": {
+  "one_liner": "把大量資料在不同資料庫與系統之間同步搬移的分散式整合工具",
+  "features": [
+   "支援超過 160 種連接器，可串接多種資料來源",
+   "支援即時、CDC 與整個資料庫同步",
+   "可整合影片、圖片、二進位檔與文字資料"
+  ],
+  "audience": "需要在多個資料庫或系統之間搬移、同步大量資料的資料工程師與企業 IT 團隊",
+  "use_cases": [
+   "把資料庫的異動即時同步到另一個系統",
+   "批次將整個資料庫搬移到資料倉儲",
+   "可能用於整合影片、圖片等多媒體資料供後續分析"
+  ],
+  "barrier": "code",
+  "barrier_note": "需自行部署，並撰寫任務設定、選擇 Zeta、Spark 或 Flink 執行引擎",
+  "limitations": "README 未說明明確限制；影片、圖片等多媒體整合需另外參考官方文件設定",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

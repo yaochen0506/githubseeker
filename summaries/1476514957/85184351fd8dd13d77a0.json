@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "85184351fd8dd13d77a0",
+ "repo_id": 1476514957,
+ "full_name": "elkar84/openxcom-windows-strategy-game",
+ "created_at": "2026-12-01T16:36:32+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "968cc83b915bedf2db6f3d2db78e2a0f9b313952d1103b0e46467a7f8e57bec0",
+ "has_readme": true,
+ "readme_chars": 8581,
+ "content": {
+  "one_liner": "重製經典 X-COM 外星人入侵策略遊戲的免費 Windows 遊戲引擎",
+  "features": [
+   "回合制戰術戰鬥，指揮小隊執行任務",
+   "建基地、研究外星科技、製造裝備",
+   "支援社群製作的 Mod 擴充內容"
+  ],
+  "audience": "喜歡回合制策略遊戲、手邊有原版 X-COM 遊戲的 Windows 玩家",
+  "use_cases": [
+   "在現代 Windows 電腦上重玩 UFO Defense 或 Terror from the Deep",
+   "安裝社群 Mod 增加新武器、外星人與任務",
+   "調整遊戲規則與畫面設定，打造自己的戰役"
+  ],
+  "barrier": "install",
+  "barrier_note": "需下載壓縮檔解壓縮執行，並自行提供原版遊戲資源檔",
+  "limitations": "不含原版遊戲素材，須自備正版資源才能玩對應戰役；標示授權為 MIT，README 卻寫 GPL，前後不一致",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

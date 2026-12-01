@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "39030ecea30128c87f85",
+ "repo_id": 1476564391,
+ "full_name": "ghost075364/luau-windows-runtime",
+ "created_at": "2026-12-01T16:36:44+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "4b487dc5b68c5d6913879c1e61e9e6f592fb6eece8856c4c9cad4753cd80b0e8",
+ "has_readme": true,
+ "readme_chars": 5783,
+ "content": {
+  "one_liner": "在 Windows 上不用開 Roblox 就能執行 Luau 腳本的獨立執行環境",
+  "features": [
+   "不需 Roblox 即可直接執行 Luau 腳本",
+   "內建非同步 API、檔案存取與網路功能",
+   "可處理部分 Roblox 相關資料與模型檔案"
+  ],
+  "audience": "會寫 Luau 或 Roblox 腳本的開發者，以及想學 Luau 程式語言的人",
+  "use_cases": [
+   "撰寫自動化腳本，處理重複性的檔案管理工作",
+   "製作處理 Roblox 專案檔案的小工具",
+   "在本機練習 Luau 語言或測試網路 API 流程"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Windows，並且要會撰寫 Luau 腳本、用終端機執行",
+  "limitations": "僅支援 Windows；作者提醒只執行可信任的腳本，可用的模組依安裝的版本而有所不同",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

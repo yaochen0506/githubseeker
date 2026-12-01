@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "2ba3cc52004d44b4de06",
+ "repo_id": 711550638,
+ "full_name": "datawhalechina/llm-universe",
+ "created_at": "2026-12-01T16:35:48+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "92bc0844dbc47ba2fb25cd6ce6ef291120ec24f83245723bd467adf8c56154e8",
+ "has_readme": true,
+ "readme_chars": 3878,
+ "content": {
+  "one_liner": "教初學者用大型語言模型 API 一步步做出個人知識庫問答助手的中文教學",
+  "features": [
+   "統一封裝 GPT、文心、星火、智譜等模型 API",
+   "教你建立向量資料庫與 RAG 檢索問答",
+   "用 Streamlit 部署知識庫助手並評估優化"
+  ],
+  "audience": "會基本 Python、想學大型語言模型應用開發的初學者，不需要 AI 或演算法基礎",
+  "use_cases": [
+   "跟著教學做出能回答自己文件內容的知識庫助手",
+   "學習如何呼叫不同廠商的大型語言模型 API",
+   "了解如何評估並改善 RAG 應用的回答品質"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會基本 Python 並自行設定環境與模型 API 金鑰，不需要 GPU",
+  "limitations": "只有第一部分已完成，第二、三部分仍在撰寫中；內容以簡體中文為主，著重使用 API，不教本機部署開源模型",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "95a92572744d4afdfd0a",
+ "repo_id": 334274271,
+ "full_name": "opensearch-project/OpenSearch",
+ "created_at": "2026-12-01T16:36:48+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "72ca5c081ccb6eaae5827c803533c55dc36562b003f630e831feeef58d802a86",
+ "has_readme": true,
+ "readme_chars": 1370,
+ "content": {
+  "one_liner": "開源的分散式搜尋引擎，可以搜尋和分析大量資料",
+  "features": [
+   "分散式架構的搜尋引擎",
+   "透過 RESTful API 操作",
+   "提供搜尋與可觀測性（observability）功能"
+  ],
+  "audience": "需要架設搜尋或資料分析系統的工程師、系統管理員與企業技術團隊",
+  "use_cases": [
+   "替大量非結構化資料建立搜尋功能",
+   "可能用來分析系統紀錄或監控資料"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要自行架設伺服器，並透過 API 或命令列操作，具備技術背景較適合",
+  "limitations": "README 未說明",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,1824 @@
+{
+ "schema_version": "1",
+ "score_version": "d2",
+ "edition_id": "2026-12-01",
+ "business_date": "2026-12-01",
+ "generated_at": "2026-12-01T16:35:41+08:00",
+ "run_id": "20261201T163255-46607913754.1",
+ "status": "normal",
+ "coverage": {
+  "sources_ok": [
+   "all-daily",
+   "all-weekly",
+   "python-daily",
+   "python-weekly",
+   "typescript-daily",
+   "typescript-weekly",
+   "zh-daily",
+   "zh-weekly",
+   "javascript-daily",
+   "javascript-weekly",
+   "go-daily",
+   "go-weekly",
+   "rust-daily",
+   "rust-weekly",
+   "jupyter-daily",
+   "jupyter-weekly",
+   "cpp-daily",
+   "cpp-weekly",
+   "java-daily",
+   "java-weekly",
+   "new-30d",
+   "new-7d"
+  ],
+  "sources_failed": []
+ },
+ "picks": [
+  {
+   "slot": "main",
+   "position": 1,
+   "category": "ai-agents",
+   "repo_id": 1013480284,
+   "full_name": "davila7/claude-code-templates",
+   "html_url": "https://github.com/davila7/claude-code-templates",
+   "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
+   "language": "Python",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "anthropic",
+    "anthropic-claude",
+    "claude",
+    "claude-code",
+    "claude-code-plugins",
+    "cli",
+    "mcp",
+    "registry"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2025-07-04T01:26:26Z",
+   "pushed_at": "2026-12-01T05:18:43Z",
+   "stars": 34579,
+   "forks": 4191,
+   "metric_method": "observed",
+   "growth_per_day": 213.74,
+   "score": 59.8,
+   "score_breakdown": {
+    "s_abs": 0.7772,
+    "s_rel": 0.0622
+   },
+   "trending_hits": [
+    {
+     "source_id": "python-weekly",
+     "rank": 9,
+     "period": "weekly",
+     "period_stars": 361
+    }
+   ],
+   "observed": {
+    "delta": 287,
+    "hours": 32.2,
+    "base_at": "2026-11-30T08:20:47+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 32 小時增加 +287 星，換算每天約 +214 星",
+    "也在 Python 週榜第 9 名",
+    "再次推薦：每天成長是上次入選（2026-11-22）的 6.5 倍，之後已增加 513 星"
+   ],
+   "notes": [],
+   "repeat_of": "2026-11-22",
+   "repeat_reason": "再次推薦：每天成長是上次入選（2026-11-22）的 6.5 倍，之後已增加 513 星",
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "收錄上千個 Claude Code 擴充元件的開放目錄，一行指令就能安裝",
+     "features": [
+      "超過 1,980 個 skills、agents、指令、MCP 等元件",
+      "CLI 自動放置檔案並合併既有設定，不覆蓋",
+      "內建本機使用分析、對話瀏覽與健康檢查工具"
+     ],
+     "audience": "使用 Claude Code 的開發者，想快速替它加上現成功能、整合外部服務或調整設定的人",
+     "use_cases": [
+      "替 Claude Code 安裝程式碼審查、安全稽核等專門 agent",
+      "串接 GitHub、PostgreSQL、Stripe 等外部服務的 MCP",
+      "在本機瀏覽、搜尋過去和 Claude Code 的對話紀錄"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要已安裝 Claude Code，並會在命令列用 npx 執行指令",
+     "limitations": "1.31.0 版移除多個舊參數；儀表板只在本機 127.0.0.1 運作；Sandboxes 只供參考",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "f17833120bb4e9a8e597",
+    "has_readme": true,
+    "from_cache": true,
+    "attempts": 0,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 2,
+   "category": "dev-tools",
+   "repo_id": 872857768,
+   "full_name": "datazip-inc/olake-go",
+   "html_url": "https://github.com/datazip-inc/olake-go",
+   "description": "OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg and Parquet. Sources: Postgres, MySQL, MongoDB, Oracle, MSSQL, DB2, Kafka, S3. Formerly datazip-inc/olake. Table maintenance lives in datazip-inc/olake-fusion.",
+   "language": "Go",
+   "topics": [
+    "apache-iceberg",
+    "cdc",
+    "change-data-capture",
+    "data-ingestion",
+    "data-pipeline",
+    "database",
+    "elt",
+    "etl",
+    "golang",
+    "hacktoberfest",
+    "iceberg",
+    "kafka",
+    "lakehouse",
+    "olake",
+    "olake-go",
+    "parquet",
+    "replication",
+    "s3"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2024-10-15T07:39:34Z",
+   "pushed_at": "2026-12-01T06:31:55Z",
+   "stars": 2505,
+   "forks": 361,
+   "metric_method": "observed",
+   "growth_per_day": 79.69,
+   "score": 55.9,
+   "score_breakdown": {
+    "s_abs": 0.6355,
+    "s_rel": 0.3286
+   },
+   "trending_hits": [
+    {
+     "source_id": "go-daily",
+     "rank": 1,
+     "period": "daily",
+     "period_stars": 72
+    }
+   ],
+   "observed": {
+    "delta": 107,
+    "hours": 32.2,
+    "base_at": "2026-11-30T08:21:06+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 32 小時增加 +107 星，換算每天約 +80 星",
+    "也在 Go 日榜第 1 名",
+    "再次推薦：每天成長是上次入選（2026-11-29）的 6.7 倍，之後已增加 115 星"
+   ],
+   "notes": [],
+   "repeat_of": "2026-11-29",
+   "repeat_reason": "再次推薦：每天成長是上次入選（2026-11-29）的 6.7 倍，之後已增加 115 星",
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "把資料庫、Kafka 和 S3 的資料同步到 Apache Iceberg 或 Parquet 的開源工具",
+     "features": [
+      "支援 Postgres、MySQL、MongoDB 等多種來源",
+      "支援完整同步、CDC 與增量同步",
+      "提供網頁介面與 CLI 管理同步工作"
+     ],
+     "audience": "需要建置資料湖倉或資料管線的資料工程師與技術團隊",
+     "use_cases": [
+      "將營運資料庫的資料搬到 Iceberg，不需要用 Spark 或 Flink",
+      "讓 Athena、Trino 等工具查詢即時更新的 CDC 資料",
+      "在雲端物件儲存上建置接近即時的資料湖倉"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要用 Docker Compose 部署，還要設定資料庫連線與 Iceberg catalog",
+     "limitations": "Oracle 的 CDC 還在開發中，DB2 與 S3 不支援 CDC，Kafka 只支援 bounded incremental 同步",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "92cd49c0314578855166",
+    "has_readme": true,
+    "from_cache": true,
+    "attempts": 0,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 3,
+   "category": "learning",
+   "repo_id": 344190478,
+   "full_name": "microsoft/AI-For-Beginners",
+   "html_url": "https://github.com/microsoft/AI-For-Beginners",
+   "description": "12 Weeks, 24 Lessons, AI for All!",
+   "language": "Jupyter Notebook",
+   "topics": [
+    "ai",
+    "artificial-intelligence",
+    "cnn",
+    "computer-vision",
+    "deep-learning",
+    "gan",
+    "machine-learning",
+    "microsoft-for-beginners",
+    "nlp",
+    "rnn"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2021-03-03T16:27:36Z",
+   "pushed_at": "2026-11-15T19:46:34Z",
+   "stars": 71451,
+   "forks": 13935,
+   "metric_method": "observed",
+   "growth_per_day": 51.39,
+   "score": 43.2,
+   "score_breakdown": {
+    "s_abs": 0.573,
+    "s_rel": 0.0072
+   },
+   "trending_hits": [
+    {
+     "source_id": "jupyter-weekly",
+     "rank": 10,
+     "period": "weekly",
+     "period_stars": 253
+    }
+   ],
+   "observed": {
+    "delta": 69,
+    "hours": 32.2,
+    "base_at": "2026-11-30T08:21:22+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 32 小時增加 +69 星，換算每天約 +51 星",
+    "也在 Jupyter Notebook 週榜第 10 名",
+    "再次推薦：每天成長是上次入選（2026-11-27）的 2.3 倍，之後已增加 166 星"
+   ],
+   "notes": [],
+   "repeat_of": "2026-11-27",
+   "repeat_reason": "再次推薦：每天成長是上次入選（2026-11-27）的 2.3 倍，之後已增加 166 星",
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "Microsoft 推出的 12 週、24 堂 AI 入門課程，附有實作與測驗",
+     "features": [
+      "涵蓋神經網路、電腦視覺、NLP 與 AI 倫理",
+      "提供 PyTorch 與 TensorFlow 版 Notebook",
+      "附實作 Lab、測驗與 50 多種語言翻譯"
+     ],
+     "audience": "想有系統學習 AI 原理的初學者、學生，以及需要教材的教師",
+     "use_cases": [
+      "照著課表自學深度學習與 AI 基礎概念",
+      "教師拿來當 AI 課程教材並使用測驗",
+      "先跑入門範例，例如圖片分類、文字情緒分析"
+     ],
+     "barrier": "code",
+     "barrier_note": "課文可以直接閱讀，但實作需要設定 Python 開發環境並執行 Notebook",
+     "limitations": "不包含商業應用、傳統機器學習、雲端框架、聊天機器人與深入數學；最新模型可能涵蓋不足",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "7fdcfe7efe46b824410f",
+    "has_readme": true,
+    "from_cache": true,
+    "attempts": 0,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 4,
+   "category": "learning",
+   "repo_id": 711550638,
+   "full_name": "datawhalechina/llm-universe",
+   "html_url": "https://github.com/datawhalechina/llm-universe",
+   "description": "本项目是一个面向小白开发者的大模型应用开发教程，在线阅读地址：https://datawhalechina.github.io/llm-universe/",
+   "language": "Jupyter Notebook",
+   "topics": [
+    "langchain",
+    "rag"
+   ],
+   "license_spdx": null,
+   "created_at": "2023-10-29T16:01:22Z",
+   "pushed_at": "2026-11-25T02:03:27Z",
+   "stars": 14363,
+   "forks": 1455,
+   "metric_method": "observed",
+   "growth_per_day": 6.7,
+   "score": 22.3,
+   "score_breakdown": {
+    "s_abs": 0.2955,
+    "s_rel": 0.0047
+   },
+   "trending_hits": [
+    {
+     "source_id": "jupyter-daily",
+     "rank": 12,
+     "period": "daily",
+     "period_stars": 5
+    }
+   ],
+   "observed": {
+    "delta": 9,
+    "hours": 32.2,
+    "base_at": "2026-11-30T08:21:18+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 32 小時增加 +9 星，換算每天約 +7 星",
+    "也在 Jupyter Notebook 日榜第 12 名"
+   ],
+   "notes": [
+    "未標示授權：使用、修改或轉載前，請先確認作者是否允許"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "教初學者用大型語言模型 API 一步步做出個人知識庫問答助手的中文教學",
+     "features": [
+      "統一封裝 GPT、文心、星火、智譜等模型 API",
+      "教你建立向量資料庫與 RAG 檢索問答",
+      "用 Streamlit 部署知識庫助手並評估優化"
+     ],
+     "audience": "會基本 Python、想學大型語言模型應用開發的初學者，不需要 AI 或演算法基礎",
+     "use_cases": [
+      "跟著教學做出能回答自己文件內容的知識庫助手",
+      "學習如何呼叫不同廠商的大型語言模型 API",
+      "了解如何評估並改善 RAG 應用的回答品質"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要會基本 Python 並自行設定環境與模型 API 金鑰，不需要 GPU",
+     "limitations": "只有第一部分已完成，第二、三部分仍在撰寫中；內容以簡體中文為主，著重使用 API，不教本機部署開源模型",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "2ba3cc52004d44b4de06",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 5,
+   "category": "dev-tools",
+   "repo_id": 227091502,
+   "full_name": "google/perfetto",
+   "html_url": "https://github.com/google/perfetto",
+   "description": "Production-grade client-side tracing, profiling, and analysis for complex software systems.",
+   "language": "C++",
+   "topics": [],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2019-12-10T10:32:44Z",
+   "pushed_at": "2026-12-01T07:58:32Z",
+   "stars": 6865,
+   "forks": 968,
+   "metric_method": "observed",
+   "growth_per_day": 5.21,
+   "score": 20.0,
+   "score_breakdown": {
+    "s_abs": 0.2644,
+    "s_rel": 0.0076
+   },
+   "trending_hits": [
+    {
+     "source_id": "cpp-daily",
+     "rank": 11,
+     "period": "daily",
+     "period_stars": 4
+    }
+   ],
+   "observed": {
+    "delta": 7,
+    "hours": 32.2,
+    "base_at": "2026-11-30T08:21:26+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 32 小時增加 +7 星，換算每天約 +5 星",
+    "也在 C++ 日榜第 11 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "記錄、視覺化並分析軟體與系統運作時間軸（trace）的開源工具組",
+     "features": [
+      "在 Android 與 Linux 記錄整個系統的運作資料",
+      "在瀏覽器本機開啟數 GB 的 trace，不會上傳",
+      "用 SQL 查詢與分析 trace 資料"
+     ],
+     "audience": "Android、Chromium、Linux 系統與 C++／Rust 開發者，以及效能工程師",
+     "use_cases": [
+      "找出 Android App 啟動慢、畫面卡頓或 ANR 的原因",
+      "在自己的程式加入追蹤點，查看各執行緒的時間花在哪裡",
+      "用 SQL 自動分析大量 trace 檔案"
+     ],
+     "barrier": "code",
+     "barrier_note": "網頁版 UI 不用安裝，但記錄與分析需要 adb、命令列或 SQL 等開發知識",
+     "limitations": "全系統記錄只支援 Android 與 Linux；SDK、UI 與 Trace Processor 也能在 macOS、Windows 執行",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "e15548257958de4e0c2a",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 6,
+   "category": "dev-tools",
+   "repo_id": 656264456,
+   "full_name": "langchain4j/langchain4j",
+   "html_url": "https://github.com/langchain4j/langchain4j",
+   "description": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.",
+   "language": "Java",
+   "topics": [
+    "anthropic",
+    "chatgpt",
+    "chroma",
+    "embeddings",
+    "gemini",
+    "gpt",
+    "huggingface",
+    "java",
+    "langchain",
+    "llama",
+    "llm",
+    "llms",
+    "milvus",
+    "ollama",
+    "onnx",
+    "openai",
+    "openai-api",
+    "pgvector",
+    "pinecone",
+    "vector-database"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2023-06-20T15:30:29Z",
+   "pushed_at": "2026-11-30T18:12:45Z",
+   "stars": 13462,
+   "forks": 2722,
+   "metric_method": "observed",
+   "growth_per_day": 5.21,
+   "score": 19.9,
+   "score_breakdown": {
+    "s_abs": 0.2644,
+    "s_rel": 0.0039
+   },
+   "trending_hits": [
+    {
+     "source_id": "java-daily",
+     "rank": 12,
+     "period": "daily",
+     "period_stars": 6
+    }
+   ],
+   "observed": {
+    "delta": 7,
+    "hours": 32.2,
+    "base_at": "2026-11-30T08:21:33+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 32 小時增加 +7 星，換算每天約 +5 星",
+    "也在 Java 日榜第 12 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "讓 Java 開發者用統一的方式串接各家 AI 大型語言模型、打造 AI 應用的程式庫",
+     "features": [
+      "一套 API 支援 20 多家 LLM 與 40 多種向量資料庫",
+      "支援工具呼叫、MCP、RAG 文件檢索與 Agent",
+      "可整合 Spring Boot、Quarkus 等 Java 框架"
+     ],
+     "audience": "使用 Java 開發系統、想在產品中加入 AI 對話或文件問答功能的工程師與企業團隊",
+     "use_cases": [
+      "在 Java 系統中做 AI 助理，例如讓模型查詢訂單狀態",
+      "載入公司文件，做可以根據文件內容回答的問答系統",
+      "切換 OpenAI、Gemini 或本機 Ollama 模型，不必重寫程式碼"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要會寫 Java，環境為 Java 17 以上，並需要 LLM 服務帳號或本機模型",
+     "limitations": "需要 Java 17 以上；功能是否可用取決於所選模型與整合；beta 模組和實驗性 API 未來可能變動",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "c381ea5a3e16cd3d82b7",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 7,
+   "category": "dev-tools",
+   "repo_id": 48418599,
+   "full_name": "apache/fineract",
+   "html_url": "https://github.com/apache/fineract",
+   "description": "Apache Fineract",
+   "language": "Java",
+   "topics": [
+    "apache",
+    "banking",
+    "finance",
+    "fintech",
+    "group-lending",
+    "group-savings",
+    "java",
+    "lending",
+    "loans",
+    "microfinance",
+    "savings",
+    "social-impact",
+    "tech4good"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2015-12-22T08:00:06Z",
+   "pushed_at": "2026-12-01T05:53:19Z",
+   "stars": 2689,
+   "forks": 3038,
+   "metric_method": "observed",
+   "growth_per_day": 4.47,
+   "score": 18.9,
+   "score_breakdown": {
+    "s_abs": 0.2459,
+    "s_rel": 0.0166
+   },
+   "trending_hits": [
+    {
+     "source_id": "java-daily",
+     "rank": 17,
+     "period": "daily",
+     "period_stars": 8
+    }
+   ],
+   "observed": {
+    "delta": 6,
+    "hours": 32.2,
+    "base_at": "2026-11-30T08:21:34+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 32 小時增加 +6 星，換算每天約 +4 星",
+    "也在 Java 日榜第 17 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "開源的核心銀行系統平台，可以用來建置貸款、存款等金融服務",
+     "features": [
+      "提供貸款、儲蓄等核心銀行功能的 API",
+      "支援 Docker、Kubernetes 部署",
+      "可透過 ActiveMQ 或 Kafka 對外發送業務事件"
+     ],
+     "audience": "微型金融機構、金融科技新創，以及有 Java 開發與維運能力的技術團隊",
+     "use_cases": [
+      "微型貸款機構建置貸款與儲蓄帳戶管理系統",
+      "搭配 Mifos X 網頁介面，在本機試用銀行後台功能",
+      "可能用於替沒有銀行帳戶的族群提供金融服務"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要 Java JDK、PostgreSQL 或 Docker，並會用命令列操作",
+     "limitations": "官方 Docker 映像檔不適合正式上線；正式部署複雜且成本高，官方未提供完整指南；MySQL/MariaDB 已不建議使用",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "329538df711f19c1f2d6",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "discovery",
+   "position": 1,
+   "category": "dev-tools",
+   "repo_id": 1478103803,
+   "full_name": "Wangdev0/ebti",
+   "html_url": "https://github.com/Wangdev0/ebti",
+   "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+   "language": "TypeScript",
+   "topics": [
+    "blockchain",
+    "cli",
+    "cryptocurrency",
+    "defi",
+    "ethereum",
+    "market-data",
+    "open-source",
+    "solana",
+    "trading",
+    "typescript"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2026-11-30T16:12:36Z",
+   "pushed_at": "2026-12-01T06:40:28Z",
+   "stars": 960,
+   "forks": 131,
+   "metric_method": "lifetime_avg",
+   "growth_per_day": 960.0,
+   "score": null,
+   "score_breakdown": null,
+   "trending_hits": [],
+   "observed": null,
+   "reasons": [
+    "建立 1 天，已有 960 星，建立以來平均每天 +960 星"
+   ],
+   "notes": [
+    "建立僅 1 天的新專案，功能與安全性還沒經過時間考驗"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "把 Solana、Robinhood Chain 交易和 CSV 檔整理成同一種易讀紀錄的工具",
+     "features": [
+      "把不同來源的交易寫成一句白話描述",
+      "每筆紀錄附雜湊證明，可檢查是否被竄改",
+      "支援匯入券商匯出的 CSV 檔"
+     ],
+     "audience": "會用命令列、想統一整理加密貨幣與券商交易紀錄的開發者或交易者",
+     "use_cases": [
+      "把 Solana 錢包的兌換紀錄轉成看得懂的句子",
+      "合併鏈上交易與券商 CSV 成同一份紀錄",
+      "用 verify 指令檢查紀錄有沒有被修改過"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要安裝 Node 22 以上版本，並在命令列輸入指令操作",
+     "limitations": "驗證只重新計算雜湊，不會重新查詢區塊鏈；CSV 金額需用最小單位，未設定小數位數時照原數字顯示",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "1fecfefb7481dcfc208b",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "discovery",
+   "position": 2,
+   "category": "security-network",
+   "repo_id": 1477246405,
+   "full_name": "EchoStretch/kstuff-ng",
+   "html_url": "https://github.com/EchoStretch/kstuff-ng",
+   "description": null,
+   "language": "C",
+   "topics": [],
+   "license_spdx": "GPL-3.0",
+   "created_at": "2026-11-30T01:52:39Z",
+   "pushed_at": "2026-11-30T20:01:30Z",
+   "stars": 752,
+   "forks": 27,
+   "metric_method": "lifetime_avg",
+   "growth_per_day": 752.0,
+   "score": null,
+   "score_breakdown": null,
+   "trending_hits": [],
+   "observed": null,
+   "reasons": [
+    "建立 1 天，已有 752 星，建立以來平均每天 +752 星"
+   ],
+   "notes": [
+    "建立僅 1 天的新專案，功能與安全性還沒經過時間考驗"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "skipped",
+    "content": null,
+    "model": null,
+    "prompt_version": null,
+    "cache_key": null,
+    "has_readme": null,
+    "from_cache": false,
+    "attempts": 0,
+    "error": "沒有 README 也沒有專案描述"
+   }
+  },
+  {
+   "slot": "discovery",
+   "position": 3,
+   "category": "dev-tools",
+   "repo_id": 1474889702,
+   "full_name": "QuixiAI/nvdriver",
+   "html_url": "https://github.com/QuixiAI/nvdriver",
+   "description": null,
+   "language": "Rust",
+   "topics": [],
+   "license_spdx": "MIT",
+   "created_at": "2026-11-27T20:42:34Z",
+   "pushed_at": "2026-12-01T05:59:59Z",
+   "stars": 2413,
+   "forks": 231,
+   "metric_method": "lifetime_avg",
+   "growth_per_day": 603.25,
+   "score": null,
+   "score_breakdown": null,
+   "trending_hits": [],
+   "observed": null,
+   "reasons": [
+    "建立 4 天，已有 2,413 星，建立以來平均每天 +603 星"
+   ],
+   "notes": [
+    "建立僅 4 天的新專案，功能與安全性還沒經過時間考驗"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "用 Rust 寫的開源 NVIDIA 顯示卡 Linux 驅動程式，可取代官方閉源驅動",
+     "features": [
+      "可直接搭配 CUDA、PyTorch、nvidia-smi 等官方軟體使用",
+      "作者表示可解除官方驅動的 P2P、NVENC 等軟體限制",
+      "作者表示可提升 Tesla V100 記憶體頻寬約 26%"
+     ],
+     "audience": "在 Linux 上使用 NVIDIA GPU 跑 AI 或運算工作的進階使用者、系統管理員與研究人員",
+     "use_cases": [
+      "在多張 Tesla V100 伺服器上跑 PyTorch 訓練或 llama.cpp 推論",
+      "解鎖 CMP 挖礦卡的完整運算能力",
+      "透過 lm-sensors、nvtop 等工具監控 GPU 溫度與用量"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要 Linux、核心標頭檔、Rust 工具鏈，並用命令列編譯與安裝核心模組",
+     "limitations": "只有 Volta（V100）經實機驗證，其餘架構尚待實機測試；電壓調整等選項屬實驗性質",
+     "based_on": [
+      "readme"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "defc41a142cc5a4cc2e7",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 1,
+   "category": "fun-creative",
+   "repo_id": 1476536907,
+   "full_name": "Kite725/doom-engine-windows",
+   "html_url": "https://github.com/Kite725/doom-engine-windows",
+   "description": "Free open-source DOOM engine port for Windows with OpenGL, Vulkan rendering, advanced modding and scripting support.",
+   "language": "C++",
+   "topics": [
+    "3d-graphics",
+    "c-plus-plus",
+    "desktop",
+    "doom",
+    "doom-engine",
+    "fps",
+    "game",
+    "game-development",
+    "game-engine",
+    "games",
+    "gaming",
+    "modding",
+    "mods",
+    "open-source",
+    "opengl",
+    "retro-gaming",
+    "scripting",
+    "vulkan",
+    "windows",
+    "windows-game"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2026-11-29T11:15:25Z",
+   "pushed_at": "2026-11-29T11:19:03Z",
+   "stars": 1062,
+   "forks": 1,
+   "metric_method": "lifetime_avg",
+   "growth_per_day": 531.0,
+   "score": null,
+   "score_breakdown": null,
+   "trending_hits": [],
+   "observed": null,
+   "reasons": [
+    "建立 2 天，已有 1,062 星，建立以來平均每天 +531 星"
+   ],
+   "notes": [
+    "建立僅 2 天的新專案，功能與安全性還沒經過時間考驗"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "在 Windows 電腦上玩經典 DOOM 遊戲與社群模組的遊戲引擎移植版",
+     "features": [
+      "支援 OpenGL 與 Vulkan 繪圖，可調整解析度與畫質",
+      "可載入 WAD 檔、自製地圖與社群模組",
+      "提供腳本功能，可自訂遊戲機制與事件"
+     ],
+     "audience": "喜歡經典 DOOM 的 Windows 玩家，以及想製作 DOOM 模組的創作者",
+     "use_cases": [
+      "用自己擁有的 DOOM 遊戲資料檔，在新版 Windows 上重溫經典",
+      "載入社群製作的地圖、武器或完整改版內容來遊玩",
+      "用腳本功能製作自己的 DOOM 模組或自訂玩法"
+     ],
+     "barrier": "install",
+     "barrier_note": "需下載壓縮檔解壓縮後執行，並自備合法的原版遊戲資料檔",
+     "limitations": "需自備遊戲資料檔；模組相容性與畫面效果視內容與硬體而定。專案標示 MIT，README 卻寫 GPL-3.0，授權說法不一致",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "cc8a97ae0b7e3416d4fb",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 2,
+   "category": "fun-creative",
+   "repo_id": 1476514957,
+   "full_name": "elkar84/openxcom-windows-strategy-game",
+   "html_url": "https://github.com/elkar84/openxcom-windows-strategy-game",
+   "description": "Free open-source X-COM UFO Defense and Terror from the Deep remake with turn-based combat, tactical missions and mod support.",
+   "language": "C++",
+   "topics": [
+    "c-plus-plus",
+    "game",
+    "gaming",
+    "modding",
+    "open-source",
+    "openxcom-game",
+    "pc-game",
+    "sdl",
+    "strategy-game",
+    "strategy-game-engine",
+    "tactical-game",
+    "turn-based-combat",
+    "ufo",
+    "ufo-defense",
+    "video-game",
+    "windows",
+    "xcom",
+    "xcom-terror-from-the-deep",
+    "xcom-ufo-defense"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2026-11-29T10:47:08Z",
+   "pushed_at": "2026-11-29T10:47:50Z",
+   "stars": 1052,
+   "forks": 2,
+   "metric_method": "lifetime_avg",
+   "growth_per_day": 526.0,
+   "score": null,
+   "score_breakdown": null,
+   "trending_hits": [],
+   "observed": null,
+   "reasons": [
+    "建立 2 天，已有 1,052 星，建立以來平均每天 +526 星"
+   ],
+   "notes": [
+    "建立僅 2 天的新專案，功能與安全性還沒經過時間考驗"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "重製經典 X-COM 外星人入侵策略遊戲的免費 Windows 遊戲引擎",
+     "features": [
+      "回合制戰術戰鬥，指揮小隊執行任務",
+      "建基地、研究外星科技、製造裝備",
+      "支援社群製作的 Mod 擴充內容"
+     ],
+     "audience": "喜歡回合制策略遊戲、手邊有原版 X-COM 遊戲的 Windows 玩家",
+     "use_cases": [
+      "在現代 Windows 電腦上重玩 UFO Defense 或 Terror from the Deep",
+      "安裝社群 Mod 增加新武器、外星人與任務",
+      "調整遊戲規則與畫面設定，打造自己的戰役"
+     ],
+     "barrier": "install",
+     "barrier_note": "需下載壓縮檔解壓縮執行，並自行提供原版遊戲資源檔",
+     "limitations": "不含原版遊戲素材，須自備正版資源才能玩對應戰役；標示授權為 MIT，README 卻寫 GPL，前後不一致",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "85184351fd8dd13d77a0",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 3,
+   "category": "fun-creative",
+   "repo_id": 1476487897,
+   "full_name": "Delta-0126/unity-game-modding-framework",
+   "html_url": "https://github.com/Delta-0126/unity-game-modding-framework",
+   "description": "Free open-source Unity game mod loader and plugin framework for Mono, IL2CPP, XNA and .NET games on Windows.",
+   "language": "C#",
+   "topics": [
+    "bepinex",
+    "csharp",
+    "dotnet",
+    "framework",
+    "game-development",
+    "game-modding",
+    "il2cpp",
+    "mod-loader",
+    "modding",
+    "modloader",
+    "mono",
+    "open-source",
+    "patcher",
+    "plugins",
+    "unity",
+    "unity-mono",
+    "unity3d",
+    "windows",
+    "xna",
+    "xna-framework"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2026-11-29T10:12:21Z",
+   "pushed_at": "2026-11-29T10:12:54Z",
+   "stars": 1048,
+   "forks": 0,
+   "metric_method": "lifetime_avg",
+   "growth_per_day": 524.0,
+   "score": null,
+   "score_breakdown": null,
+   "trending_hits": [],
+   "observed": null,
+   "reasons": [
+    "建立 2 天，已有 1,048 星，建立以來平均每天 +524 星"
+   ],
+   "notes": [
+    "建立僅 2 天的新專案，功能與安全性還沒經過時間考驗"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "免費開源的 Windows 遊戲 Mod 載入器，可替 Unity 等遊戲載入外掛",
+     "features": [
+      "載入 Unity Mono 與 IL2CPP 遊戲的 C# 外掛",
+      "透過 Harmony 在執行時修改遊戲方法",
+      "支援 XNA、FNA、MonoGame 等 .NET 遊戲"
+     ],
+     "audience": "想替遊戲加裝 Mod 的 Windows 玩家，以及會寫 C# 的遊戲 Mod 開發者",
+     "use_cases": [
+      "玩家把現成的相容外掛放進指定資料夾，替 Unity 遊戲加裝 Mod",
+      "開發者用 C# 撰寫自己的遊戲外掛並測試",
+      "調整已安裝外掛的設定"
+     ],
+     "barrier": "install",
+     "barrier_note": "需下載 Windows 壓縮檔解壓後執行，並自行放置外掛；自製外掛需會 C#",
+     "limitations": "實際功能視遊戲版本與執行環境而定，並非每款遊戲都適用；第三方外掛會執行程式碼，可能影響穩定與安全，應遵守遊戲條款與防作弊規範",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "7fa9db9a6981263733e9",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 1,
+   "category": "dev-tools",
+   "repo_id": 1476564391,
+   "full_name": "ghost075364/luau-windows-runtime",
+   "html_url": "https://github.com/ghost075364/luau-windows-runtime",
+   "description": "Free standalone Luau runtime for Windows with async APIs, scripting tools, filesystem and networking support.",
+   "language": "Rust",
+   "topics": [
+    "asynchronous",
+    "automation",
+    "cli",
+    "command-line",
+    "cross-platform",
+    "developer-tools",
+    "filesystem",
+    "lua",
+    "luau",
+    "networking",
+    "open-source",
+    "programming-language",
+    "roblox",
+    "runtime",
+    "rust",
+    "scripting",
+    "windows"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2026-11-29T11:49:38Z",
+   "pushed_at": "2026-11-29T11:50:16Z",
+   "stars": 1040,
+   "forks": 0,
+   "metric_method": "lifetime_avg",
+   "growth_per_day": 520.0,
+   "score": null,
+   "score_breakdown": null,
+   "trending_hits": [],
+   "observed": null,
+   "reasons": [
+    "建立 2 天，已有 1,040 星，建立以來平均每天 +520 星"
+   ],
+   "notes": [
+    "建立僅 2 天的新專案，功能與安全性還沒經過時間考驗"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "在 Windows 上不用開 Roblox 就能執行 Luau 腳本的獨立執行環境",
+     "features": [
+      "不需 Roblox 即可直接執行 Luau 腳本",
+      "內建非同步 API、檔案存取與網路功能",
+      "可處理部分 Roblox 相關資料與模型檔案"
+     ],
+     "audience": "會寫 Luau 或 Roblox 腳本的開發者，以及想學 Luau 程式語言的人",
+     "use_cases": [
+      "撰寫自動化腳本，處理重複性的檔案管理工作",
+      "製作處理 Roblox 專案檔案的小工具",
+      "在本機練習 Luau 語言或測試網路 API 流程"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要 Windows，並且要會撰寫 Luau 腳本、用終端機執行",
+     "limitations": "僅支援 Windows；作者提醒只執行可信任的腳本，可用的模組依安裝的版本而有所不同",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "39030ecea30128c87f85",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 2,
+   "category": "dev-tools",
+   "repo_id": 334274271,
+   "full_name": "opensearch-project/OpenSearch",
+   "html_url": "https://github.com/opensearch-project/OpenSearch",
+   "description": "🔎 Open source distributed and RESTful search engine.",
+   "language": "Java",
+   "topics": [
+    "analytics",
+    "apache2",
+    "foss",
+    "java",
+    "search",
+    "search-engine"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2021-01-29T22:10:00Z",
+   "pushed_at": "2026-12-01T03:45:19Z",
+   "stars": 14096,
+   "forks": 3031,
+   "metric_method": "observed",
+   "growth_per_day": 4.47,
+   "score": 18.5,
+   "score_breakdown": {
+    "s_abs": 0.2459,
+    "s_rel": 0.0032
+   },
+   "trending_hits": [
+    {
+     "source_id": "java-daily",
+     "rank": 3,
+     "period": "daily",
+     "period_stars": 6
+    }
+   ],
+   "observed": {
+    "delta": 6,
+    "hours": 32.2,
+    "base_at": "2026-11-30T08:21:31+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 32 小時增加 +6 星，換算每天約 +4 星",
+    "也在 Java 日榜第 3 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "開源的分散式搜尋引擎，可以搜尋和分析大量資料",
+     "features": [
+      "分散式架構的搜尋引擎",
+      "透過 RESTful API 操作",
+      "提供搜尋與可觀測性（observability）功能"
+     ],
+     "audience": "需要架設搜尋或資料分析系統的工程師、系統管理員與企業技術團隊",
+     "use_cases": [
+      "替大量非結構化資料建立搜尋功能",
+      "可能用來分析系統紀錄或監控資料"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要自行架設伺服器，並透過 API 或命令列操作，具備技術背景較適合",
+     "limitations": "README 未說明",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "95a92572744d4afdfd0a",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 3,
+   "category": "dev-tools",
+   "repo_id": 99412308,
+   "full_name": "apache/seatunnel",
+   "html_url": "https://github.com/apache/seatunnel",
+   "description": "SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool.",
+   "language": "Java",
+   "topics": [
+    "apache",
+    "batch",
+    "cdc",
+    "change-data-capture",
+    "data-ingestion",
+    "data-integration",
+    "elt",
+    "embeddings",
+    "high-performance",
+    "llm",
+    "multimodal",
+    "offline",
+    "real-time",
+    "streaming"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2017-08-05T09:14:47Z",
+   "pushed_at": "2026-12-01T07:28:29Z",
+   "stars": 9845,
+   "forks": 2479,
+   "metric_method": "observed",
+   "growth_per_day": 2.98,
+   "score": 15.1,
+   "score_breakdown": {
+    "s_abs": 0.1999,
+    "s_rel": 0.003
+   },
+   "trending_hits": [
+    {
+     "source_id": "java-daily",
+     "rank": 13,
+     "period": "daily",
+     "period_stars": 3
+    }
+   ],
+   "observed": {
+    "delta": 4,
+    "hours": 32.2,
+    "base_at": "2026-11-30T08:21:33+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 32 小時增加 +4 星，換算每天約 +3 星",
+    "也在 Java 日榜第 13 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "把大量資料在不同資料庫與系統之間同步搬移的分散式整合工具",
+     "features": [
+      "支援超過 160 種連接器，可串接多種資料來源",
+      "支援即時、CDC 與整個資料庫同步",
+      "可整合影片、圖片、二進位檔與文字資料"
+     ],
+     "audience": "需要在多個資料庫或系統之間搬移、同步大量資料的資料工程師與企業 IT 團隊",
+     "use_cases": [
+      "把資料庫的異動即時同步到另一個系統",
+      "批次將整個資料庫搬移到資料倉儲",
+      "可能用於整合影片、圖片等多媒體資料供後續分析"
+     ],
+     "barrier": "code",
+     "barrier_note": "需自行部署，並撰寫任務設定、選擇 Zeta、Spark 或 Flink 執行引擎",
+     "limitations": "README 未說明明確限制；影片、圖片等多媒體整合需另外參考官方文件設定",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "d516dd3648f418dd5b87",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 1,
+   "category": "learning",
+   "repo_id": 67353330,
+   "full_name": "esokolov/ml-course-hse",
+   "html_url": "https://github.com/esokolov/ml-course-hse",
+   "description": "Машинное обучение на ФКН ВШЭ",
+   "language": "Jupyter Notebook",
+   "topics": [],
+   "license_spdx": null,
+   "created_at": "2016-09-04T15:36:26Z",
+   "pushed_at": "2026-11-30T13:17:37Z",
+   "stars": 4050,
+   "forks": 1260,
+   "metric_method": "observed",
+   "growth_per_day": 2.23,
+   "score": 12.9,
+   "score_breakdown": {
+    "s_abs": 0.1699,
+    "s_rel": 0.0055
+   },
+   "trending_hits": [
+    {
+     "source_id": "jupyter-daily",
+     "rank": 17,
+     "period": "daily",
+     "period_stars": 3
+    }
+   ],
+   "observed": {
+    "delta": 3,
+    "hours": 32.2,
+    "base_at": "2026-11-30T08:21:19+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 32 小時增加 +3 星，換算每天約 +2 星",
+    "也在 Jupyter Notebook 日榜第 17 名"
+   ],
+   "notes": [
+    "未標示授權：使用、修改或轉載前，請先確認作者是否允許"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "俄羅斯高等經濟大學資訊學院的機器學習課程教材，內容為俄文",
+     "features": [
+      "講義、課堂練習與作業（含理論、實作、競賽）",
+      "提供 2018～2021 年部分課程錄影",
+      "涵蓋線性迴歸、決策樹、梯度提升、推薦系統等"
+     ],
+     "audience": "看得懂俄文、想有系統學習機器學習的學生或自學者",
+     "use_cases": [
+      "依照講義與錄影自學機器學習基礎",
+      "用作業練習 Jupyter Notebook 實作",
+      "教師可能參考課程架構來設計教材"
+     ],
+     "barrier": "code",
+     "barrier_note": "看講義與影片不需安裝，但作業要用 Jupyter Notebook 寫 Python 程式",
+     "limitations": "README 未說明；另外教材以俄文撰寫，且未標示授權",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "b777a81d8307213e8a36",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 1,
+   "category": "security-network",
+   "repo_id": 1476534948,
+   "full_name": "wispbyte-28/mesh-network-vpn-windows",
+   "html_url": "https://github.com/wispbyte-28/mesh-network-vpn-windows",
+   "description": "Free open-source Windows mesh VPN for secure peer-to-peer networking, virtual LANs and private SD-WAN connectivity.",
+   "language": "C++",
+   "topics": [
+    "connectivity",
+    "decentralization",
+    "distributed-systems",
+    "encryption",
+    "ethernet",
+    "mesh-network",
+    "mesh-vpn",
+    "network-security",
+    "networking",
+    "open-source",
+    "peer-to-peer",
+    "private-network",
+    "remote-access",
+    "sd-wan",
+    "sdn",
+    "software-defined-networking",
+    "virtual-lan",
+    "virtual-network",
+    "vpn",
+    "windows"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2026-11-29T11:12:51Z",
+   "pushed_at": "2026-11-29T11:13:34Z",
+   "stars": 1042,
+   "forks": 1,
+   "metric_method": "lifetime_avg",
+   "growth_per_day": 521.0,
+   "score": null,
+   "score_breakdown": null,
+   "trending_hits": [],
+   "observed": null,
+   "reasons": [
+    "建立 2 天，已有 1,042 星，建立以來平均每天 +521 星"
+   ],
+   "notes": [
+    "建立僅 2 天的新專案，功能與安全性還沒經過時間考驗"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "讓不同地點的 Windows 電腦組成加密的私人虛擬區域網路",
+     "features": [
+      "建立或加入虛擬網路，讓遠端裝置像在同一個區域網路",
+      "作者表示連線經過加密與身分驗證",
+      "能直連時走點對點，不行時改用中繼伺服器"
+     ],
+     "audience": "需要連接遠端電腦的 Windows 使用者、遠距團隊、開發者、IT 管理人員與 homelab 玩家",
+     "use_cases": [
+      "在家連回公司或其他地點的電腦遠端工作",
+      "和朋友建立私人虛擬區網玩支援區網連線的多人遊戲",
+      "串連家中伺服器、虛擬機與個人電腦"
+     ],
+     "barrier": "install",
+     "barrier_note": "要下載壓縮檔解壓縮並執行 Windows 程式，還要用網路識別碼加入網路並取得授權",
+     "limitations": "作者表示無法保證完全匿名或沒有安全風險；防火牆、NAT 可能讓連線無法直連；進階設定需要網路知識",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "abaaddbd6e8cd5dcb24a",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  }
+ ],
+ "cooldown_excluded": [
+  167174,
+  507775,
+  3351871,
+  6010939,
+  6443435,
+  11125589,
+  11171548,
+  11457947,
+  15045751,
+  16752620,
+  19745004,
+  25021196,
+  25135037,
+  26038648,
+  33884891,
+  37912398,
+  39840932,
+  41889031,
+  44662669,
+  44804216,
+  45721011,
+  48030204,
+  48576134,
+  53370988,
+  58028038,
+  60246359,
+  73561650,
+  74293321,
+  81227005,
+  104337773,
+  108102826,
+  109291007,
+  126178683,
+  130578889,
+  130884470,
+  151619717,
+  152870372,
+  153097643,
+  159152904,
+  180190854,
+  180687624,
+  181436799,
+  183483988,
+  204164353,
+  212613049,
+  216773481,
+  235901813,
+  241178673,
+  263556058,
+  263727855,
+  275386910,
+  291485614,
+  299354207,
+  310659501,
+  316836816,
+  320785435,
+  324829379,
+  330355479,
+  334110599,
+  343965132,
+  356633717,
+  375741607,
+  382496361,
+  395283401,
+  397334149,
+  400501136,
+  414027423,
+  418718534,
+  419661684,
+  466390618,
+  468576060,
+  504530845,
+  519859998,
+  522158088,
+  527600676,
+  529623205,
+  531380835,
+  535010087,
+  538180525,
+  541269386,
+  542386106,
+  543101941,
+  543516398,
+  549007739,
+  552877440,
+  558188628,
+  559577341,
+  561730219,
+  566931318,
+  572984571,
+  575321313,
+  612354784,
+  636693030,
+  638513786,
+  643445235,
+  652712035,
+  655806940,
+  669879380,
+  678973052,
+  679086250,
+  679506386,
+  684776900,
+  685877018,
+  722597620,
+  730753909,
+  730932260,
+  742244656,
+  763852517,
+  767183985,
+  777814395,
+  787076358,
+  795166961,
+  806618581,
+  810861466,
+  819733173,
+  834369920,
+  839037098,
+  850490697,
+  854807707,
+  876064934,
+  888092115,
+  895508656,
+  898345892,
+  903349957,
+  907125224,
+  913030762,
+  920159501,
+  924058625,
+  952632217,
+  956105401,
+  958098700,
+  968905557,
+  975734319,
+  979392131,
+  1008713177,
+  1010318950,
+  1015815983,
+  1024661423,
+  1025856648,
+  1028035407,
+  1028432181,
+  1032419366,
+  1032459340,
+  1035029907,
+  1042367133,
+  1054793726,
+  1061953414,
+  1063641074,
+  1069235905,
+  1073224795,
+  1074561042,
+  1078079172,
+  1079356098,
+  1102384337,
+  1104535633,
+  1104583075,
+  1112365301,
+  1112540808,
+  1118085970,
+  1123956658,
+  1125348758,
+  1126947080,
+  1131202426,
+  1131513930,
+  1132001614,
+  1133141258,
+  1133707766,
+  1133883850,
+  1134144797,
+  1135212071,
+  1135847870,
+  1136590548,
+  1137078255,
+  1139971460,
+  1140229822,
+  1140843380,
+  1143633223,
+  1158722119,
+  1167300963,
+  1174789082,
+  1176011916,
+  1185964118,
+  1192193764,
+  1197477912,
+  1201173969,
+  1206553433,
+  1207219415,
+  1207222725,
+  1212769188,
+  1215569807,
+  1224172037,
+  1226691771,
+  1229774092,
+  1238047523,
+  1241960226,
+  1249703818,
+  1250276806,
+  1252175595,
+  1261204838,
+  1266797999,
+  1274703665,
+  1277667808,
+  1281033762,
+  1299769220,
+  1300991151,
+  1301657572,
+  1306128367,
+  1310427454,
+  1314510108,
+  1322250666,
+  1327214801,
+  1331261687,
+  1336502227,
+  1338532566,
+  1350713137,
+  1356077516,
+  1360910719,
+  1362562155,
+  1363199101,
+  1368913638,
+  1376380844,
+  1377599321,
+  1383717729,
+  1387586059,
+  1389416650,
+  1396737693,
+  1440705679,
+  1443186633,
+  1465281397,
+  1465852099,
+  1467035512,
+  1473500322,
+  1474578991,
+  1474584825,
+  1474586742,
+  1474593596,
+  1474596017,
+  1474599413,
+  1474608806
+ ],
+ "suspicious_excluded": [
+  1440956372,
+  1459971684,
+  1471422729,
+  1471624301,
+  1472124387,
+  1472451283
+ ],
+ "suspicious_details": [
+  {
+   "repo_id": 1472451283,
+   "full_name": "trustno1-coder/VIctory-NVIDIA",
+   "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
+   "stars": 11107,
+   "created_at": "2026-11-25T23:35:29Z",
+   "growth_per_day": 1280.8,
+   "trending_floor": 143,
+   "times_seen": 3
+  },
+  {
+   "repo_id": 1472124387,
+   "full_name": "Reukix/Reloc",
+   "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+   "stars": 4321,
+   "created_at": "2026-11-25T17:29:48Z",
+   "growth_per_day": 761.8,
+   "trending_floor": 143,
+   "times_seen": 4
+  },
+  {
+   "repo_id": 1440956372,
+   "full_name": "storytold/craft-anything",
+   "description": "Craft Anything: understand how any software works, and craft your own.",
+   "stars": 46577,
+   "created_at": "2026-10-31T14:50:00Z",
+   "growth_per_day": 657.5,
+   "trending_floor": 143,
+   "times_seen": 5
+  },
+  {
+   "repo_id": 1471624301,
+   "full_name": "nexu-io/opengame",
+   "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+   "stars": 4299,
+   "created_at": "2026-11-25T10:35:45Z",
+   "growth_per_day": 565.2,
+   "trending_floor": 143,
+   "times_seen": 4
+  },
+  {
+   "repo_id": 1459971684,
+   "full_name": "erkamyaman/rust-anything",
+   "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
+   "stars": 12263,
+   "created_at": "2026-11-16T12:10:36Z",
+   "growth_per_day": 523.5,
+   "trending_floor": 143,
+   "times_seen": 5
+  },
+  {
+   "repo_id": 1471422729,
+   "full_name": "alesha-pro/llm.asm",
+   "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+   "stars": 4365,
+   "created_at": "2026-11-25T07:28:51Z",
+   "growth_per_day": 496.7,
+   "trending_floor": 143,
+   "times_seen": 4
+  }
+ ],
+ "content_excluded": [
+  571581970,
+  1444372497,
+  1469344551,
+  1469441675,
+  1477414982,
+  1477497151,
+  1478410117
+ ],
+ "candidate_counts": {
+  "main": 20,
+  "discovery": 11
+ },
+ "classification_stats": {
+  "enabled": true,
+  "reason": null,
+  "known": 786,
+  "classified": 14,
+  "calls": 1,
+  "failed_calls": 0
+ },
+ "summary_stats": {
+  "enabled": true,
+  "reason": null,
+  "model": "claude-opus-5-5",
+  "attempted": 14,
+  "done": 17,
+  "failed": 0,
+  "skipped": 1,
+  "cached": 3,
+  "calls": 14,
+  "input_tokens": 64422,
+  "output_tokens": 7903,
+  "cost_usd": 0.500736
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "329538df711f19c1f2d6",
+ "repo_id": 48418599,
+ "full_name": "apache/fineract",
+ "created_at": "2026-12-01T16:36:04+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "5d1fc44be05e79f7360f0dfafc2ec8047c991e91f69e991c8095af61c0158e5a",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "開源的核心銀行系統平台，可以用來建置貸款、存款等金融服務",
+  "features": [
+   "提供貸款、儲蓄等核心銀行功能的 API",
+   "支援 Docker、Kubernetes 部署",
+   "可透過 ActiveMQ 或 Kafka 對外發送業務事件"
+  ],
+  "audience": "微型金融機構、金融科技新創，以及有 Java 開發與維運能力的技術團隊",
+  "use_cases": [
+   "微型貸款機構建置貸款與儲蓄帳戶管理系統",
+   "搭配 Mifos X 網頁介面，在本機試用銀行後台功能",
+   "可能用於替沒有銀行帳戶的族群提供金融服務"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Java JDK、PostgreSQL 或 Docker，並會用命令列操作",
+  "limitations": "官方 Docker 映像檔不適合正式上線；正式部署複雜且成本高，官方未提供完整指南；MySQL/MariaDB 已不建議使用",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

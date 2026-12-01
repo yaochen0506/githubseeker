@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "e15548257958de4e0c2a",
+ "repo_id": 227091502,
+ "full_name": "google/perfetto",
+ "created_at": "2026-12-01T16:35:53+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "1f23327ce228748861f83db04273b5f3c72c2b0ebf99ac5644f0fdb502671357",
+ "has_readme": true,
+ "readme_chars": 3855,
+ "content": {
+  "one_liner": "記錄、視覺化並分析軟體與系統運作時間軸（trace）的開源工具組",
+  "features": [
+   "在 Android 與 Linux 記錄整個系統的運作資料",
+   "在瀏覽器本機開啟數 GB 的 trace，不會上傳",
+   "用 SQL 查詢與分析 trace 資料"
+  ],
+  "audience": "Android、Chromium、Linux 系統與 C++／Rust 開發者，以及效能工程師",
+  "use_cases": [
+   "找出 Android App 啟動慢、畫面卡頓或 ANR 的原因",
+   "在自己的程式加入追蹤點，查看各執行緒的時間花在哪裡",
+   "用 SQL 自動分析大量 trace 檔案"
+  ],
+  "barrier": "code",
+  "barrier_note": "網頁版 UI 不用安裝，但記錄與分析需要 adb、命令列或 SQL 等開發知識",
+  "limitations": "全系統記錄只支援 Android 與 Linux；SDK、UI 與 Trace Processor 也能在 macOS、Windows 執行",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

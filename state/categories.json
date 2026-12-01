@@ -1,7 +1,7 @@
 {
  "schema_version": "1",
  "prompt_version": "e1",
- "updated_at": "2026-11-30T08:21:51+08:00",
+ "updated_at": "2026-12-01T16:35:41+08:00",
  "repos": {
   "8514": {
    "category": "dev-tools",
@@ -4718,6 +4718,90 @@
    "exclude_reason": null,
    "full_name": "nocta1554/windows-video-downloader-gui",
    "classified_at": "2026-11-28T09:30:56+08:00"
+  },
+  "1474889702": {
+   "category": "dev-tools",
+   "exclude_reason": null,
+   "full_name": "QuixiAI/nvdriver",
+   "classified_at": "2026-12-01T16:35:41+08:00"
+  },
+  "1476460812": {
+   "category": "fun-creative",
+   "exclude_reason": null,
+   "full_name": "Ivory-73/cyberpunk-2077-modding-framework",
+   "classified_at": "2026-12-01T16:35:41+08:00"
+  },
+  "1476474556": {
+   "category": "fun-creative",
+   "exclude_reason": null,
+   "full_name": "Forge2104/subnautica-multiplayer-mod",
+   "classified_at": "2026-12-01T16:35:41+08:00"
+  },
+  "1476487897": {
+   "category": "fun-creative",
+   "exclude_reason": null,
+   "full_name": "Delta-0126/unity-game-modding-framework",
+   "classified_at": "2026-12-01T16:35:41+08:00"
+  },
+  "1476514957": {
+   "category": "fun-creative",
+   "exclude_reason": null,
+   "full_name": "elkar84/openxcom-windows-strategy-game",
+   "classified_at": "2026-12-01T16:35:41+08:00"
+  },
+  "1476521428": {
+   "category": "fun-creative",
+   "exclude_reason": null,
+   "full_name": "Willow-01409/windows-handheld-gaming-companion",
+   "classified_at": "2026-12-01T16:35:41+08:00"
+  },
+  "1476534948": {
+   "category": "security-network",
+   "exclude_reason": null,
+   "full_name": "wispbyte-28/mesh-network-vpn-windows",
+   "classified_at": "2026-12-01T16:35:41+08:00"
+  },
+  "1476536907": {
+   "category": "fun-creative",
+   "exclude_reason": null,
+   "full_name": "Kite725/doom-engine-windows",
+   "classified_at": "2026-12-01T16:35:41+08:00"
+  },
+  "1476564391": {
+   "category": "dev-tools",
+   "exclude_reason": null,
+   "full_name": "ghost075364/luau-windows-runtime",
+   "classified_at": "2026-12-01T16:35:41+08:00"
+  },
+  "1477246405": {
+   "category": "security-network",
+   "exclude_reason": null,
+   "full_name": "EchoStretch/kstuff-ng",
+   "classified_at": "2026-12-01T16:35:41+08:00"
+  },
+  "1477414982": {
+   "category": "excluded",
+   "exclude_reason": "cheat",
+   "full_name": "AttilaHuff/roblox-executor-x64",
+   "classified_at": "2026-12-01T16:35:41+08:00"
+  },
+  "1477497151": {
+   "category": "excluded",
+   "exclude_reason": "piracy",
+   "full_name": "oatraven/pro-tools-audio-x64",
+   "classified_at": "2026-12-01T16:35:41+08:00"
+  },
+  "1478103803": {
+   "category": "dev-tools",
+   "exclude_reason": null,
+   "full_name": "Wangdev0/ebti",
+   "classified_at": "2026-12-01T16:35:41+08:00"
+  },
+  "1478410117": {
+   "category": "excluded",
+   "exclude_reason": "piracy",
+   "full_name": "stonemillkeystone33/nsp-box-emulator-x64",
+   "classified_at": "2026-12-01T16:35:41+08:00"
   }
  }
 }
