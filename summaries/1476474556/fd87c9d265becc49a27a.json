@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "fd87c9d265becc49a27a",
+ "repo_id": 1476474556,
+ "full_name": "Forge2104/subnautica-multiplayer-mod",
+ "created_at": "2026-12-02T03:16:24+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "d3edbd43b15801b74eca6911d5289ccc73d0df95ff41ecc7dbbb2b33e3499370",
+ "has_readme": true,
+ "readme_chars": 7439,
+ "content": {
+  "one_liner": "讓 Subnautica 深海迷航可以和朋友連線一起玩的免費多人模組",
+  "features": [
+   "多人同步探索、移動與物品互動",
+   "一起蓋海底基地，共享電力與儲存",
+   "支援 Seamoth、Cyclops 等載具與遊戲內聊天"
+  ],
+  "audience": "有 Windows 電腦、擁有 Subnautica，想和朋友一起合作玩生存遊戲的玩家",
+  "use_cases": [
+   "和朋友連線一起探索海底、收集資源",
+   "多人分工合作建造與管理海底基地",
+   "一起駕駛潛艇出海探險並用聊天室溝通"
+  ],
+  "barrier": "install",
+  "barrier_note": "需 Windows 電腦與 Subnautica 遊戲，下載解壓縮後用桌面啟動器設定，不必使用命令列",
+  "limitations": "非官方模組；所有玩家都要安裝相同版本的模組與相容的遊戲版本，功能可能因版本而異。README 寫 GPL-3.0，與標示的 MIT 不一致",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

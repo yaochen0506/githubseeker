@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "60f6dd5e925db8ef7a95",
+ "repo_id": 158256479,
+ "full_name": "apache/iceberg",
+ "created_at": "2026-12-02T03:16:30+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "47ebed98fe3e72008c18421dbdbb4198007c757da5956438d5606f5488f177eb",
+ "has_readme": true,
+ "readme_chars": 3502,
+ "content": {
+  "one_liner": "一種專門管理超大型分析資料表的開放格式，讓多種大數據引擎能同時安全存取",
+  "features": [
+   "讓大數據資料表像 SQL 資料表一樣可靠好用",
+   "支援 Spark、Trino、Flink、Hive 等引擎共用",
+   "支援 Parquet、ORC、Avro 等檔案格式"
+  ],
+  "audience": "資料工程師、大數據平台開發者，以及需要管理大量分析資料的企業技術團隊",
+  "use_cases": [
+   "讓 Spark 與 Flink 等不同引擎同時讀寫同一批資料表",
+   "在 Java 應用程式中直接操作 Iceberg 資料表",
+   "可能用於建置企業的大型資料湖或資料分析平台"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Java 17 或 21、Gradle 與命令列操作，執行測試還需要 Docker",
+  "limitations": "測試需要 Docker；macOS 可能要另外設定 docker socket；測試容器偶爾會初始化失敗，可能需調整 selinux 設定",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

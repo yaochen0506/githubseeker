@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "ece10822bceb53a70b23",
+ "repo_id": 156211895,
+ "full_name": "micromatch/picomatch",
+ "created_at": "2026-12-02T03:15:53+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "fe00e1cc2162287fbf1c8e7f013dfa73be7307ee574bcf1280a5d5dbaaa39314",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "用 JavaScript 寫的檔名比對工具，判斷路徑是否符合 * 、** 這類萬用字元規則",
+  "features": [
+   "支援 Bash 標準與進階 glob 語法",
+   "可把 glob 規則轉成正規表示式",
+   "沒有任何相依套件，作者表示載入很快"
+  ],
+  "audience": "需要在程式裡依檔名規則篩選檔案的 JavaScript／Node.js 開發者與工具作者",
+  "use_cases": [
+   "在程式中判斷某個檔案路徑是否符合 *.js 等規則",
+   "監看檔案變動時，反覆快速比對大量路徑",
+   "建置工具或測試工具用來挑出要處理的檔案"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要用 npm 安裝，並在 JavaScript 程式裡呼叫它",
+  "limitations": "預設不比對隱藏檔（dotfiles）；輸入字串長度預設上限 65536 字元，超過會出錯",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

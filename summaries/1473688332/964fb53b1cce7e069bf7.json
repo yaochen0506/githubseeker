@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "964fb53b1cce7e069bf7",
+ "repo_id": 1473688332,
+ "full_name": "readmet3xt-lab/foxhound",
+ "created_at": "2026-12-02T03:16:11+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "3d2f322c1f753647873f29c06abd025317290ea061735e0dac02d06bbd39d456",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "讓自己擁有的 Xbox Series 遊戲在 Windows 上執行，並針對 NVIDIA RTX 顯示卡最佳化",
+  "features": [
+   "支援 DLSS 超解析度與 Frame Generation",
+   "Series X 設定可原生輸出 1440p",
+   "啟動器可調整解析度、VRAM 與影格率"
+  ],
+  "audience": "已合法擁有該 Xbox Series 遊戲、使用 NVIDIA RTX 顯示卡的 Windows 玩家",
+  "use_cases": [
+   "在 Windows 電腦上玩自己擁有的 Xbox Series 遊戲",
+   "用 DLSS 提升畫質或順暢度",
+   "開發者可能用診斷版擷取畫面協助除錯"
+  ],
+  "barrier": "install",
+  "barrier_note": "需下載啟動器、自備遊戲檔案，使用 DLSS 還要另外下載 NVIDIA Streamline SDK",
+  "limitations": "不含遊戲檔案；尚無法穩定 30 fps；沒有光線追蹤；第一次執行會卡頓、缺物件；僅在一台電腦測試過",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

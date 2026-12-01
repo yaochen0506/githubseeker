@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "1d0c9b66c514bde7b5dc",
+ "repo_id": 1194353632,
+ "full_name": "chrisryugj/kordoc",
+ "created_at": "2026-12-02T03:15:38+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "414caedbf01b0eb8206a90100b08484d07e373aeaa23ef4af38235c58d5aa527",
+ "has_readme": true,
+ "readme_chars": 7559,
+ "content": {
+  "one_liner": "把韓國公文、PDF、Office 和掃描檔轉成 Markdown，也能反向產生 HWPX 公文",
+  "features": [
+   "HWP、PDF、Office、圖片轉 Markdown，含 OCR",
+   "Markdown 轉 HWPX／HWP 公文，可套用範本",
+   "表單填寫、文件比對、個資遮蔽與校對"
+  ],
+  "audience": "需要處理韓國 HWP 公文的公務員、開發者，以及想讓 AI 讀寫韓文文件的使用者",
+  "use_cases": [
+   "透過 MCP 讓 Claude、Cursor 等 AI 讀取 HWP、PDF、Excel 並填表單",
+   "把大量 HWP 檔批次轉成 Markdown，做 RAG 索引用",
+   "在無法連網的封閉網路環境中，於本機進行 OCR 與文件轉換"
+  ],
+  "barrier": "code",
+  "barrier_note": "需安裝 Node.js 20 以上，用命令列執行；Claude 使用者可從外掛目錄安裝",
+  "limitations": "作者表示表格結構分數與儲存格內容、畫面重現是不同指標；用 --omit=optional 略過選用元件時，OCR 等功能會受限",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

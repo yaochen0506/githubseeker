@@ -1,0 +1,1443 @@
+{
+ "schema_version": "1",
+ "score_version": "d2",
+ "edition_id": "2026-12-02",
+ "business_date": "2026-12-02",
+ "generated_at": "2026-12-02T03:15:27+08:00",
+ "run_id": "20261202T031231-46723628614.1",
+ "status": "normal",
+ "coverage": {
+  "sources_ok": [
+   "all-daily",
+   "all-weekly",
+   "python-daily",
+   "python-weekly",
+   "typescript-daily",
+   "typescript-weekly",
+   "zh-daily",
+   "zh-weekly",
+   "javascript-daily",
+   "javascript-weekly",
+   "go-daily",
+   "go-weekly",
+   "rust-daily",
+   "rust-weekly",
+   "jupyter-daily",
+   "jupyter-weekly",
+   "cpp-daily",
+   "cpp-weekly",
+   "java-daily",
+   "java-weekly",
+   "new-30d",
+   "new-7d"
+  ],
+  "sources_failed": []
+ },
+ "picks": [
+  {
+   "slot": "main",
+   "position": 1,
+   "category": "dev-tools",
+   "repo_id": 1400223752,
+   "full_name": "oxc-project/tsrs",
+   "html_url": "https://github.com/oxc-project/tsrs",
+   "description": "Rust port of the TypeScript 7 type checker",
+   "language": "Rust",
+   "topics": [],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2026-10-01T15:14:18Z",
+   "pushed_at": "2026-12-01T19:08:02Z",
+   "stars": 3508,
+   "forks": 86,
+   "metric_method": "trending_daily",
+   "growth_per_day": 16.0,
+   "score": 31.9,
+   "score_breakdown": {
+    "s_abs": 0.4101,
+    "s_rel": 0.0458
+   },
+   "trending_hits": [
+    {
+     "source_id": "rust-daily",
+     "rank": 2,
+     "period": "daily",
+     "period_stars": 16
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +16 星（Rust 日榜第 2 名）"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "用 Rust 重寫的 TypeScript 7 編譯器與型別檢查器，可以直接替換原版",
+     "features": [
+      "可直接替換 TypeScript 7 編譯器與語言伺服器",
+      "--fast 模式依機器調整檢查數量並加快速度",
+      "可作為 Oxlint 型別感知規則的後端"
+     ],
+     "audience": "使用 TypeScript 開發、想加快型別檢查或降低記憶體用量的程式開發者",
+     "use_cases": [
+      "在大型 TypeScript 專案中取代原版編譯器做型別檢查",
+      "搭配 Oxlint 執行型別感知的程式碼檢查",
+      "在瀏覽器 playground 試用型別檢查與輸出程式碼"
+     ],
+     "barrier": "code",
+     "barrier_note": "需透過 npm 或 pnpm 安裝並在命令列使用，適合熟悉 TypeScript 的開發者",
+     "limitations": "目前仍是預覽版，作者表示目標是 100% 相容但尚有已知差異；不接受 Pull Request；與 Microsoft 無關",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "80e989fb1f3d682f9218",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 2,
+   "category": "ai-agents",
+   "repo_id": 1194353632,
+   "full_name": "chrisryugj/kordoc",
+   "html_url": "https://github.com/chrisryugj/kordoc",
+   "description": "📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 | Korean documents for AI: HWP, HWPX, PDF, Office and scans to Markdown, and Markdown back to HWPX. Library, CLI and MCP server.",
+   "language": "TypeScript",
+   "topics": [
+    "cli",
+    "document-conversion",
+    "document-parser",
+    "docx",
+    "hancom",
+    "hwp",
+    "hwp-parser",
+    "hwpx",
+    "korean",
+    "llm",
+    "markdown",
+    "mcp",
+    "mcp-server",
+    "ocr",
+    "office",
+    "parser",
+    "pdf",
+    "pdf-to-markdown",
+    "rag",
+    "xlsx"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2026-03-28T08:33:25Z",
+   "pushed_at": "2026-12-01T12:58:25Z",
+   "stars": 3197,
+   "forks": 555,
+   "metric_method": "trending_daily",
+   "growth_per_day": 15.0,
+   "score": 31.3,
+   "score_breakdown": {
+    "s_abs": 0.4013,
+    "s_rel": 0.0471
+   },
+   "trending_hits": [
+    {
+     "source_id": "typescript-daily",
+     "rank": 17,
+     "period": "daily",
+     "period_stars": 15
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +15 星（TypeScript 日榜第 17 名）"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "把韓國公文、PDF、Office 和掃描檔轉成 Markdown，也能反向產生 HWPX 公文",
+     "features": [
+      "HWP、PDF、Office、圖片轉 Markdown，含 OCR",
+      "Markdown 轉 HWPX／HWP 公文，可套用範本",
+      "表單填寫、文件比對、個資遮蔽與校對"
+     ],
+     "audience": "需要處理韓國 HWP 公文的公務員、開發者，以及想讓 AI 讀寫韓文文件的使用者",
+     "use_cases": [
+      "透過 MCP 讓 Claude、Cursor 等 AI 讀取 HWP、PDF、Excel 並填表單",
+      "把大量 HWP 檔批次轉成 Markdown，做 RAG 索引用",
+      "在無法連網的封閉網路環境中，於本機進行 OCR 與文件轉換"
+     ],
+     "barrier": "code",
+     "barrier_note": "需安裝 Node.js 20 以上，用命令列執行；Claude 使用者可從外掛目錄安裝",
+     "limitations": "作者表示表格結構分數與儲存格內容、畫面重現是不同指標；用 --omit=optional 略過選用元件時，OCR 等功能會受限",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "1d0c9b66c514bde7b5dc",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 3,
+   "category": "dev-tools",
+   "repo_id": 402945349,
+   "full_name": "StarRocks/starrocks",
+   "html_url": "https://github.com/StarRocks/starrocks",
+   "description": "The world's fastest open query engine for sub-second analytics both on and off the data lakehouse. With the flexibility to support nearly any scenario, StarRocks provides best-in-class performance for multi-dimensional analytics, real-time analytics, and ad-hoc queries. A Linux Foundation project.",
+   "language": "Java",
+   "topics": [
+    "analytics",
+    "big-data",
+    "cloudnative",
+    "database",
+    "datalake",
+    "delta-lake",
+    "distributed-database",
+    "hudi",
+    "iceberg",
+    "join",
+    "lakehouse",
+    "lakehouse-platform",
+    "mpp",
+    "olap",
+    "real-time-analytics",
+    "real-time-updates",
+    "realtime-database",
+    "sql",
+    "star-schema",
+    "vectorized"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2021-09-04T02:29:35Z",
+   "pushed_at": "2026-12-01T19:14:10Z",
+   "stars": 12305,
+   "forks": 2699,
+   "metric_method": "observed",
+   "growth_per_day": 3.36,
+   "score": 16.0,
+   "score_breakdown": {
+    "s_abs": 0.213,
+    "s_rel": 0.0027
+   },
+   "trending_hits": [
+    {
+     "source_id": "java-daily",
+     "rank": 14,
+     "period": "daily",
+     "period_stars": 6
+    },
+    {
+     "source_id": "java-weekly",
+     "rank": 7,
+     "period": "weekly",
+     "period_stars": 25
+    }
+   ],
+   "observed": {
+    "delta": 6,
+    "hours": 42.9,
+    "base_at": "2026-11-30T08:21:33+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 43 小時增加 +6 星，換算每天約 +3 星",
+    "也在 Java 日榜第 14 名、Java 週榜第 7 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "開源的大數據 SQL 查詢引擎，用來快速分析大量資料",
+     "features": [
+      "向量化 SQL 引擎，作者表示可達亞秒級查詢",
+      "相容 MySQL 協定，可接各種 BI 軟體",
+      "免匯入直接查詢 Iceberg、Hudi 等資料湖"
+     ],
+     "audience": "需要分析大量資料的資料工程師、資料分析團隊與企業 IT 部門",
+     "use_cases": [
+      "多維度分析與臨時查詢（ad-hoc）大量資料",
+      "即時分析持續更新的資料，例如依主鍵更新或刪除",
+      "直接查詢資料湖中的資料，不用先搬移"
+     ],
+     "barrier": "code",
+     "barrier_note": "需自行部署伺服器叢集，並會使用 SQL 與命令列",
+     "limitations": "README 未說明",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "1285062110707a6de535",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 4,
+   "category": "dev-tools",
+   "repo_id": 149121954,
+   "full_name": "openjdk/jdk",
+   "html_url": "https://github.com/openjdk/jdk",
+   "description": "JDK main-line development https://openjdk.org/projects/jdk",
+   "language": "Java",
+   "topics": [
+    "java",
+    "jvm",
+    "openjdk"
+   ],
+   "license_spdx": "GPL-2.0",
+   "created_at": "2018-09-17T12:29:20Z",
+   "pushed_at": "2026-12-01T19:07:07Z",
+   "stars": 23601,
+   "forks": 6560,
+   "metric_method": "observed",
+   "growth_per_day": 2.24,
+   "score": 12.8,
+   "score_breakdown": {
+    "s_abs": 0.1701,
+    "s_rel": 0.0009
+   },
+   "trending_hits": [
+    {
+     "source_id": "java-daily",
+     "rank": 1,
+     "period": "daily",
+     "period_stars": 6
+    },
+    {
+     "source_id": "java-weekly",
+     "rank": 1,
+     "period": "weekly",
+     "period_stars": 42
+    }
+   ],
+   "observed": {
+    "delta": 4,
+    "hours": 42.9,
+    "base_at": "2026-11-30T08:21:30+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 43 小時增加 +4 星，換算每天約 +2 星",
+    "也在 Java 日榜第 1 名、Java 週榜第 1 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "Java 開發工具包 JDK 的官方主線開發原始碼",
+     "features": [
+      "JDK 主線開發的原始碼",
+      "附有從原始碼建置 JDK 的說明文件",
+      "與 Java 與 JVM 相關的開源專案"
+     ],
+     "audience": "想研究或參與 Java 平台開發的程式設計師、JVM 開發者",
+     "use_cases": [
+      "依照建置說明，自行從原始碼編譯 JDK",
+      "可能用來研究 Java 與 JVM 的內部實作"
+     ],
+     "barrier": "code",
+     "barrier_note": "需依建置文件用命令列從原始碼編譯，須具備開發經驗",
+     "limitations": "README 未說明",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "fe6fa1f6580921bbf58a",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 5,
+   "category": "dev-tools",
+   "repo_id": 156211895,
+   "full_name": "micromatch/picomatch",
+   "html_url": "https://github.com/micromatch/picomatch",
+   "description": "Blazing fast and accurate glob matcher written JavaScript, with no dependencies and full support for standard and extended Bash glob features, including braces, extglobs, POSIX brackets, and regular expressions. Used by GraphQL, Jest, Astro, Snowpack, Storybook, bulma, Serverless, fdir, Netlify, AWS Amplify, Revogrid, rollup, routify, open-wc, imba, ava, docusaurus, fast-glob, globby, chokidar, anymatch, cloudflare/miniflare, pts, and more than 5 million projects! Please follow picomatch's autho",
+   "language": "JavaScript",
+   "topics": [
+    "fast-glob",
+    "fdir",
+    "find",
+    "glob",
+    "glob-pattern",
+    "globber",
+    "match",
+    "matcher",
+    "matching",
+    "micromatch",
+    "minimatch",
+    "multimatch",
+    "node-glob",
+    "regex",
+    "regexp",
+    "regular-expression"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2018-11-05T12:06:49Z",
+   "pushed_at": "2026-10-08T04:42:11Z",
+   "stars": 1348,
+   "forks": 207,
+   "metric_method": "observed",
+   "growth_per_day": 1.68,
+   "score": 11.0,
+   "score_breakdown": {
+    "s_abs": 0.1426,
+    "s_rel": 0.0125
+   },
+   "trending_hits": [
+    {
+     "source_id": "javascript-daily",
+     "rank": 6,
+     "period": "daily",
+     "period_stars": 2
+    }
+   ],
+   "observed": {
+    "delta": 3,
+    "hours": 42.9,
+    "base_at": "2026-11-30T08:21:03+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 43 小時增加 +3 星，換算每天約 +2 星",
+    "也在 JavaScript 日榜第 6 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "用 JavaScript 寫的檔名比對工具，判斷路徑是否符合 * 、** 這類萬用字元規則",
+     "features": [
+      "支援 Bash 標準與進階 glob 語法",
+      "可把 glob 規則轉成正規表示式",
+      "沒有任何相依套件，作者表示載入很快"
+     ],
+     "audience": "需要在程式裡依檔名規則篩選檔案的 JavaScript／Node.js 開發者與工具作者",
+     "use_cases": [
+      "在程式中判斷某個檔案路徑是否符合 *.js 等規則",
+      "監看檔案變動時，反覆快速比對大量路徑",
+      "建置工具或測試工具用來挑出要處理的檔案"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要用 npm 安裝，並在 JavaScript 程式裡呼叫它",
+     "limitations": "預設不比對隱藏檔（dotfiles）；輸入字串長度預設上限 65536 字元，超過會出錯",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "ece10822bceb53a70b23",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 6,
+   "category": "dev-tools",
+   "repo_id": 27911088,
+   "full_name": "apache/nifi",
+   "html_url": "https://github.com/apache/nifi",
+   "description": "Apache NiFi",
+   "language": "Java",
+   "topics": [
+    "apache",
+    "java",
+    "nifi"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2014-12-12T08:00:05Z",
+   "pushed_at": "2026-12-01T19:11:54Z",
+   "stars": 6349,
+   "forks": 3011,
+   "metric_method": "observed",
+   "growth_per_day": 1.68,
+   "score": 10.8,
+   "score_breakdown": {
+    "s_abs": 0.1426,
+    "s_rel": 0.0026
+   },
+   "trending_hits": [
+    {
+     "source_id": "java-daily",
+     "rank": 15,
+     "period": "daily",
+     "period_stars": 2
+    },
+    {
+     "source_id": "java-weekly",
+     "rank": 10,
+     "period": "weekly",
+     "period_stars": 16
+    }
+   ],
+   "observed": {
+    "delta": 3,
+    "hours": 42.9,
+    "base_at": "2026-11-30T08:21:33+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 43 小時增加 +3 星，換算每天約 +2 星",
+    "也在 Java 日榜第 15 名、Java 週榜第 10 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "在瀏覽器裡用圖形介面設計、自動化資料的處理與傳送流程",
+     "features": [
+      "瀏覽器介面設計、控制與監看資料流程",
+      "追蹤每筆資料從來源到目的地的歷程",
+      "支援叢集擴充、重試機制與 Python 外掛"
+     ],
+     "audience": "需要串接、搬移與處理大量資料的企業資料工程師與系統管理員",
+     "use_cases": [
+      "建立資安、系統監控資料的收集與分送流程",
+      "處理即時事件串流並傳送到不同系統",
+      "為生成式 AI 準備與分送資料的管線"
+     ],
+     "barrier": "code",
+     "barrier_note": "需安裝 Java 21，並用命令列啟動與查詢登入帳密；Python 3.10 為選用",
+     "limitations": "預設使用自簽憑證，瀏覽器會出現安全警告；正式環境需改用受信任憑證。含加密軟體，使用前要確認當地法規",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "5efec7b736bf4e9db6c9",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 7,
+   "category": "dev-tools",
+   "repo_id": 341374920,
+   "full_name": "apache/solr",
+   "html_url": "https://github.com/apache/solr",
+   "description": "Apache Solr open-source search software",
+   "language": "Java",
+   "topics": [
+    "backend",
+    "information-retrieval",
+    "java",
+    "lucene",
+    "nosql",
+    "search",
+    "search-engine",
+    "solr"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2021-02-23T00:12:42Z",
+   "pushed_at": "2026-12-01T19:10:23Z",
+   "stars": 1711,
+   "forks": 874,
+   "metric_method": "observed",
+   "growth_per_day": 0.56,
+   "score": 4.9,
+   "score_breakdown": {
+    "s_abs": 0.0643,
+    "s_rel": 0.0033
+   },
+   "trending_hits": [
+    {
+     "source_id": "java-daily",
+     "rank": 18,
+     "period": "daily",
+     "period_stars": 0
+    }
+   ],
+   "observed": {
+    "delta": 1,
+    "hours": 42.9,
+    "base_at": "2026-11-30T08:21:34+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 43 小時增加 +1 星，換算每天約 +1 星",
+    "也在 Java 日榜第 18 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "以 Apache Lucene 為基礎的開源搜尋平台，可架設全文、向量與地理位置搜尋",
+     "features": [
+      "支援全文、向量與地理位置等多種搜尋",
+      "提供官方 Docker 映像檔與 Kubernetes 支援",
+      "內建 Admin 網頁介面與範例資料"
+     ],
+     "audience": "需要替網站或系統架設搜尋功能的後端工程師與系統管理人員",
+     "use_cases": [
+      "替網站或產品目錄建立全文搜尋功能",
+      "可能用於依地理位置搜尋店家或地點等資料",
+      "可能用於結合向量搜尋的 AI 相關應用"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要用命令列安裝與操作，或熟悉 Docker、Kubernetes 等部署環境",
+     "limitations": "README 未說明",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "0f0b37df6148736ac554",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "discovery",
+   "position": 1,
+   "category": "fun-creative",
+   "repo_id": 1473688332,
+   "full_name": "readmet3xt-lab/foxhound",
+   "html_url": "https://github.com/readmet3xt-lab/foxhound",
+   "description": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title.",
+   "language": "Rust",
+   "topics": [],
+   "license_spdx": "GPL-3.0",
+   "created_at": "2026-11-26T21:26:45Z",
+   "pushed_at": "2026-12-01T18:45:09Z",
+   "stars": 2600,
+   "forks": 376,
+   "metric_method": "lifetime_avg",
+   "growth_per_day": 433.33,
+   "score": null,
+   "score_breakdown": null,
+   "trending_hits": [],
+   "observed": null,
+   "reasons": [
+    "建立 6 天，已有 2,600 星，建立以來平均每天 +433 星"
+   ],
+   "notes": [
+    "建立僅 6 天的新專案，功能與安全性還沒經過時間考驗"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "讓自己擁有的 Xbox Series 遊戲在 Windows 上執行，並針對 NVIDIA RTX 顯示卡最佳化",
+     "features": [
+      "支援 DLSS 超解析度與 Frame Generation",
+      "Series X 設定可原生輸出 1440p",
+      "啟動器可調整解析度、VRAM 與影格率"
+     ],
+     "audience": "已合法擁有該 Xbox Series 遊戲、使用 NVIDIA RTX 顯示卡的 Windows 玩家",
+     "use_cases": [
+      "在 Windows 電腦上玩自己擁有的 Xbox Series 遊戲",
+      "用 DLSS 提升畫質或順暢度",
+      "開發者可能用診斷版擷取畫面協助除錯"
+     ],
+     "barrier": "install",
+     "barrier_note": "需下載啟動器、自備遊戲檔案，使用 DLSS 還要另外下載 NVIDIA Streamline SDK",
+     "limitations": "不含遊戲檔案；尚無法穩定 30 fps；沒有光線追蹤；第一次執行會卡頓、缺物件；僅在一台電腦測試過",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "964fb53b1cce7e069bf7",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "discovery",
+   "position": 2,
+   "category": "everyday-tools",
+   "repo_id": 1475466497,
+   "full_name": "Nwflower/Reims-Go",
+   "html_url": "https://github.com/Nwflower/Reims-Go",
+   "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+   "language": "Go",
+   "topics": [
+    "golang",
+    "gpu-acceleration",
+    "macos",
+    "qemu",
+    "reims-vgpu",
+    "virtual-machine",
+    "vulkan",
+    "wails",
+    "whpx",
+    "windows"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2026-11-28T10:38:22Z",
+   "pushed_at": "2026-12-01T16:28:34Z",
+   "stars": 1408,
+   "forks": 132,
+   "metric_method": "lifetime_avg",
+   "growth_per_day": 352.0,
+   "score": null,
+   "score_breakdown": null,
+   "trending_hits": [],
+   "observed": null,
+   "reasons": [
+    "建立 4 天，已有 1,408 星，建立以來平均每天 +352 星"
+   ],
+   "notes": [
+    "建立僅 4 天的新專案，功能與安全性還沒經過時間考驗"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "在 Windows 電腦上執行有顯示卡加速的 macOS 虛擬機的桌面軟體",
+     "features": [
+      "透過 Vulkan 用 Windows 獨立顯示卡加速 macOS 畫面",
+      "從 Apple 直接下載安裝檔，點幾下就能安裝",
+      "支援剪貼簿、共用資料夾、拖放檔案與輸入法"
+     ],
+     "audience": "想在 Windows 電腦上體驗或研究 macOS、且擁有 NVIDIA 獨立顯示卡的使用者",
+     "use_cases": [
+      "在 Windows 電腦上建立 macOS 虛擬機，用於個人學習研究",
+      "用 SSH 或 VS Code Remote-SSH 連進 macOS 虛擬機",
+      "用還原點與複製功能管理多個虛擬機"
+     ],
+     "barrier": "install",
+     "barrier_note": "需 64 位元 Windows 10/11、開啟虛擬化、支援 Vulkan 的獨立顯示卡、16 GB 記憶體",
+     "limitations": "開發初期，主要只測過 NVIDIA RTX；AMD 與內顯未驗證；需 150 GB 空間；macOS 授權僅限 Apple 硬體",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "6561480ba1e3c4505b64",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "discovery",
+   "position": 3,
+   "category": "fun-creative",
+   "repo_id": 1476474556,
+   "full_name": "Forge2104/subnautica-multiplayer-mod",
+   "html_url": "https://github.com/Forge2104/subnautica-multiplayer-mod",
+   "description": "Free open-source Subnautica multiplayer mod for cooperative underwater exploration, shared bases, vehicles and survival on Windows.",
+   "language": "C#",
+   "topics": [
+    "c-sharp",
+    "co-op",
+    "cooperative",
+    "csharp",
+    "game-mod",
+    "gaming",
+    "mod",
+    "modding",
+    "multiplayer",
+    "multiplayer-game",
+    "nitrox",
+    "open-source",
+    "pc-gaming",
+    "subnautica",
+    "survival-game",
+    "unity",
+    "unity3d",
+    "windows"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2026-11-29T09:54:36Z",
+   "pushed_at": "2026-11-29T09:55:47Z",
+   "stars": 717,
+   "forks": 0,
+   "metric_method": "lifetime_avg",
+   "growth_per_day": 239.0,
+   "score": null,
+   "score_breakdown": null,
+   "trending_hits": [],
+   "observed": null,
+   "reasons": [
+    "建立 3 天，已有 717 星，建立以來平均每天 +239 星"
+   ],
+   "notes": [
+    "建立僅 3 天的新專案，功能與安全性還沒經過時間考驗"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "讓 Subnautica 深海迷航可以和朋友連線一起玩的免費多人模組",
+     "features": [
+      "多人同步探索、移動與物品互動",
+      "一起蓋海底基地，共享電力與儲存",
+      "支援 Seamoth、Cyclops 等載具與遊戲內聊天"
+     ],
+     "audience": "有 Windows 電腦、擁有 Subnautica，想和朋友一起合作玩生存遊戲的玩家",
+     "use_cases": [
+      "和朋友連線一起探索海底、收集資源",
+      "多人分工合作建造與管理海底基地",
+      "一起駕駛潛艇出海探險並用聊天室溝通"
+     ],
+     "barrier": "install",
+     "barrier_note": "需 Windows 電腦與 Subnautica 遊戲，下載解壓縮後用桌面啟動器設定，不必使用命令列",
+     "limitations": "非官方模組；所有玩家都要安裝相同版本的模組與相容的遊戲版本，功能可能因版本而異。README 寫 GPL-3.0，與標示的 MIT 不一致",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "fd87c9d265becc49a27a",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 1,
+   "category": "dev-tools",
+   "repo_id": 158256479,
+   "full_name": "apache/iceberg",
+   "html_url": "https://github.com/apache/iceberg",
+   "description": "Apache Iceberg",
+   "language": "Java",
+   "topics": [
+    "apache",
+    "hacktoberfest",
+    "iceberg"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2018-11-19T16:26:46Z",
+   "pushed_at": "2026-12-01T16:11:54Z",
+   "stars": 9461,
+   "forks": 3722,
+   "metric_method": "observed",
+   "growth_per_day": 0.56,
+   "score": 4.8,
+   "score_breakdown": {
+    "s_abs": 0.0643,
+    "s_rel": 0.0006
+   },
+   "trending_hits": [
+    {
+     "source_id": "java-weekly",
+     "rank": 17,
+     "period": "weekly",
+     "period_stars": 10
+    }
+   ],
+   "observed": {
+    "delta": 1,
+    "hours": 42.9,
+    "base_at": "2026-11-30T08:21:37+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 43 小時增加 +1 星，換算每天約 +1 星",
+    "也在 Java 週榜第 17 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "一種專門管理超大型分析資料表的開放格式，讓多種大數據引擎能同時安全存取",
+     "features": [
+      "讓大數據資料表像 SQL 資料表一樣可靠好用",
+      "支援 Spark、Trino、Flink、Hive 等引擎共用",
+      "支援 Parquet、ORC、Avro 等檔案格式"
+     ],
+     "audience": "資料工程師、大數據平台開發者，以及需要管理大量分析資料的企業技術團隊",
+     "use_cases": [
+      "讓 Spark 與 Flink 等不同引擎同時讀寫同一批資料表",
+      "在 Java 應用程式中直接操作 Iceberg 資料表",
+      "可能用於建置企業的大型資料湖或資料分析平台"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要 Java 17 或 21、Gradle 與命令列操作，執行測試還需要 Docker",
+     "limitations": "測試需要 Docker；macOS 可能要另外設定 docker socket；測試容器偶爾會初始化失敗，可能需調整 selinux 設定",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "60f6dd5e925db8ef7a95",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 2,
+   "category": "dev-tools",
+   "repo_id": 160999,
+   "full_name": "apache/zookeeper",
+   "html_url": "https://github.com/apache/zookeeper",
+   "description": "Apache ZooKeeper",
+   "language": "Java",
+   "topics": [
+    "apache",
+    "configuration-management",
+    "consensus",
+    "coordination",
+    "database",
+    "distributed-configuration",
+    "distributed-database",
+    "distributed-systems",
+    "hacktoberfest",
+    "java",
+    "key-value",
+    "service-discovery",
+    "zab",
+    "zookeeper"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2009-03-27T15:41:56Z",
+   "pushed_at": "2026-11-25T15:41:32Z",
+   "stars": 12838,
+   "forks": 7326,
+   "metric_method": "observed",
+   "growth_per_day": 0.0,
+   "score": 0.0,
+   "score_breakdown": {
+    "s_abs": 0.0,
+    "s_rel": 0.0
+   },
+   "trending_hits": [
+    {
+     "source_id": "java-weekly",
+     "rank": 14,
+     "period": "weekly",
+     "period_stars": 5
+    }
+   ],
+   "observed": {
+    "delta": 0,
+    "hours": 42.9,
+    "base_at": "2026-11-30T08:21:36+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 43 小時增加 +0 星，換算每天約 +0 星",
+    "也在 Java 週榜第 14 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "讓多台伺服器協調運作、共享設定資料的分散式協調服務",
+     "features": [
+      "分散式系統的協調與共識",
+      "集中管理分散式設定",
+      "服務探索與 key-value 資料儲存"
+     ],
+     "audience": "建置或維運分散式系統的後端工程師、系統管理員",
+     "use_cases": [
+      "多台伺服器之間共享與同步設定資料",
+      "可能用於讓服務彼此找到對方（服務探索）",
+      "可能作為分散式應用程式的協調中心"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要 Java 環境，從原始碼建置時要用 Maven 命令列",
+     "limitations": "README 未說明",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "6e595d3ac901352661a3",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 3,
+   "category": "dev-tools",
+   "repo_id": 7613257,
+   "full_name": "SeleniumHQ/selenium",
+   "html_url": "https://github.com/SeleniumHQ/selenium",
+   "description": "A browser automation framework and ecosystem.",
+   "language": "Java",
+   "topics": [
+    "dotnet",
+    "java",
+    "javascript",
+    "python",
+    "ruby",
+    "rust",
+    "selenium",
+    "webdriver"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2013-01-14T21:40:56Z",
+   "pushed_at": "2026-12-01T17:53:00Z",
+   "stars": 34620,
+   "forks": 8737,
+   "metric_method": "observed",
+   "growth_per_day": 0.0,
+   "score": 0.0,
+   "score_breakdown": {
+    "s_abs": 0.0,
+    "s_rel": 0.0
+   },
+   "trending_hits": [
+    {
+     "source_id": "java-weekly",
+     "rank": 4,
+     "period": "weekly",
+     "period_stars": 26
+    }
+   ],
+   "observed": {
+    "delta": 0,
+    "hours": 42.9,
+    "base_at": "2026-11-30T08:21:34+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 43 小時增加 +0 星，換算每天約 +0 星",
+    "也在 Java 週榜第 4 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "用程式自動操作網頁瀏覽器的工具組，支援各大主流瀏覽器",
+     "features": [
+      "實作 W3C WebDriver 標準來控制瀏覽器",
+      "支援 Java、Python、Ruby、.NET、JavaScript 等語言",
+      "提供 Grid 可集中管理多個瀏覽器執行"
+     ],
+     "audience": "需要做網頁自動化或自動化測試的軟體工程師、測試人員，以及想參與開發的貢獻者",
+     "use_cases": [
+      "寫程式自動測試網站在不同瀏覽器上的功能",
+      "用無頭模式在背景執行 Chrome、Edge、Firefox 測試",
+      "可能用來自動化重複的網頁操作流程"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要會寫程式；參與開發還需安裝 Bazel、JDK 17 以上等開發環境",
+     "limitations": "此 README 寫給貢獻者，使用教學需看使用手冊；Apple Silicon Mac 目前需 Rosetta，Windows 需處理長路徑限制",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "3dd0df1690579dc6d09d",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  }
+ ],
+ "cooldown_excluded": [
+  167174,
+  507775,
+  3351871,
+  6010939,
+  6443435,
+  11125589,
+  11171548,
+  11457947,
+  15045751,
+  16752620,
+  19745004,
+  25021196,
+  25135037,
+  26038648,
+  33884891,
+  37912398,
+  39840932,
+  41889031,
+  44662669,
+  44804216,
+  45721011,
+  48030204,
+  48418599,
+  48576134,
+  53370988,
+  58028038,
+  60246359,
+  67353330,
+  73561650,
+  74293321,
+  81227005,
+  99412308,
+  104337773,
+  108102826,
+  109291007,
+  126178683,
+  130578889,
+  130884470,
+  151619717,
+  152870372,
+  153097643,
+  159152904,
+  180190854,
+  180687624,
+  181436799,
+  183483988,
+  204164353,
+  212613049,
+  216773481,
+  227091502,
+  235901813,
+  241178673,
+  263556058,
+  263727855,
+  275386910,
+  291485614,
+  299354207,
+  310659501,
+  316836816,
+  320785435,
+  324829379,
+  330355479,
+  334110599,
+  334274271,
+  343965132,
+  344190478,
+  356633717,
+  375741607,
+  382496361,
+  395283401,
+  397334149,
+  400501136,
+  414027423,
+  418718534,
+  419661684,
+  466390618,
+  468576060,
+  504530845,
+  519859998,
+  522158088,
+  527600676,
+  529623205,
+  531380835,
+  535010087,
+  538180525,
+  541269386,
+  542386106,
+  543101941,
+  543516398,
+  549007739,
+  552877440,
+  558188628,
+  559577341,
+  561730219,
+  566931318,
+  572984571,
+  575321313,
+  612354784,
+  636693030,
+  638513786,
+  643445235,
+  652712035,
+  655806940,
+  656264456,
+  669879380,
+  678973052,
+  679086250,
+  679506386,
+  684776900,
+  685877018,
+  711550638,
+  722597620,
+  730753909,
+  730932260,
+  742244656,
+  763852517,
+  767183985,
+  777814395,
+  787076358,
+  795166961,
+  806618581,
+  810861466,
+  819733173,
+  834369920,
+  839037098,
+  850490697,
+  854807707,
+  872857768,
+  876064934,
+  888092115,
+  895508656,
+  898345892,
+  903349957,
+  907125224,
+  913030762,
+  920159501,
+  924058625,
+  950355259,
+  952632217,
+  956105401,
+  958098700,
+  968905557,
+  975734319,
+  979392131,
+  1008713177,
+  1010318950,
+  1013480284,
+  1015815983,
+  1024661423,
+  1025856648,
+  1028035407,
+  1028432181,
+  1032419366,
+  1032459340,
+  1035029907,
+  1042367133,
+  1054793726,
+  1061953414,
+  1063641074,
+  1069235905,
+  1073224795,
+  1074561042,
+  1078079172,
+  1079356098,
+  1102384337,
+  1104535633,
+  1104583075,
+  1112365301,
+  1112540808,
+  1118085970,
+  1123956658,
+  1125348758,
+  1126947080,
+  1131202426,
+  1131513930,
+  1132001614,
+  1133141258,
+  1133707766,
+  1133883850,
+  1134144797,
+  1135212071,
+  1135847870,
+  1136590548,
+  1137078255,
+  1139971460,
+  1140229822,
+  1140843380,
+  1143633223,
+  1158722119,
+  1167300963,
+  1174789082,
+  1176011916,
+  1185964118,
+  1192193764,
+  1197477912,
+  1201173969,
+  1206553433,
+  1207219415,
+  1207222725,
+  1212769188,
+  1215569807,
+  1224172037,
+  1226691771,
+  1229774092,
+  1238047523,
+  1241960226,
+  1249703818,
+  1250276806,
+  1252175595,
+  1261204838,
+  1266797999,
+  1274703665,
+  1277667808,
+  1281033762,
+  1299769220,
+  1300991151,
+  1301657572,
+  1306128367,
+  1310427454,
+  1314510108,
+  1322250666,
+  1327214801,
+  1331261687,
+  1336502227,
+  1338532566,
+  1350713137,
+  1356077516,
+  1360910719,
+  1362562155,
+  1363199101,
+  1368913638,
+  1376380844,
+  1377599321,
+  1383717729,
+  1387586059,
+  1389416650,
+  1396737693,
+  1443186633,
+  1444573070,
+  1450963843,
+  1465281397,
+  1465852099,
+  1466635339,
+  1467035512,
+  1473500322,
+  1474889702,
+  1477246405,
+  1478103803
+ ],
+ "suspicious_excluded": [
+  1459971684,
+  1471422729,
+  1471624301,
+  1472124387
+ ],
+ "suspicious_details": [
+  {
+   "repo_id": 1472124387,
+   "full_name": "Reukix/Reloc",
+   "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+   "stars": 4457,
+   "created_at": "2026-11-25T17:29:48Z",
+   "growth_per_day": 648.5,
+   "trending_floor": 145,
+   "times_seen": 5
+  },
+  {
+   "repo_id": 1459971684,
+   "full_name": "erkamyaman/rust-anything",
+   "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
+   "stars": 12546,
+   "created_at": "2026-11-16T12:10:36Z",
+   "growth_per_day": 551.7,
+   "trending_floor": 145,
+   "times_seen": 5
+  },
+  {
+   "repo_id": 1471624301,
+   "full_name": "nexu-io/opengame",
+   "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+   "stars": 4487,
+   "created_at": "2026-11-25T10:35:45Z",
+   "growth_per_day": 529.9,
+   "trending_floor": 145,
+   "times_seen": 5
+  },
+  {
+   "repo_id": 1471422729,
+   "full_name": "alesha-pro/llm.asm",
+   "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+   "stars": 4522,
+   "created_at": "2026-11-25T07:28:51Z",
+   "growth_per_day": 461.1,
+   "trending_floor": 145,
+   "times_seen": 5
+  }
+ ],
+ "content_excluded": [
+  571581970,
+  1444372497,
+  1469441675,
+  1477414982,
+  1477497151,
+  1478410117
+ ],
+ "candidate_counts": {
+  "main": 12,
+  "discovery": 3
+ },
+ "classification_stats": {
+  "enabled": true,
+  "reason": null,
+  "known": 800,
+  "classified": 5,
+  "calls": 1,
+  "failed_calls": 0
+ },
+ "summary_stats": {
+  "enabled": true,
+  "reason": null,
+  "model": "claude-opus-5-5",
+  "attempted": 13,
+  "done": 13,
+  "failed": 0,
+  "skipped": 0,
+  "cached": 0,
+  "calls": 13,
+  "input_tokens": 61589,
+  "output_tokens": 6723,
+  "cost_usd": 0.467756
+ }
+}

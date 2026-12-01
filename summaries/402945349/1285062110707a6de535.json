@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "1285062110707a6de535",
+ "repo_id": 402945349,
+ "full_name": "StarRocks/starrocks",
+ "created_at": "2026-12-02T03:15:43+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "1dcf0fbea3fc03f5ba66aca245465e55c92d3784c3509638ac69bf676d92cc13",
+ "has_readme": true,
+ "readme_chars": 4438,
+ "content": {
+  "one_liner": "開源的大數據 SQL 查詢引擎，用來快速分析大量資料",
+  "features": [
+   "向量化 SQL 引擎，作者表示可達亞秒級查詢",
+   "相容 MySQL 協定，可接各種 BI 軟體",
+   "免匯入直接查詢 Iceberg、Hudi 等資料湖"
+  ],
+  "audience": "需要分析大量資料的資料工程師、資料分析團隊與企業 IT 部門",
+  "use_cases": [
+   "多維度分析與臨時查詢（ad-hoc）大量資料",
+   "即時分析持續更新的資料，例如依主鍵更新或刪除",
+   "直接查詢資料湖中的資料，不用先搬移"
+  ],
+  "barrier": "code",
+  "barrier_note": "需自行部署伺服器叢集，並會使用 SQL 與命令列",
+  "limitations": "README 未說明",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}
