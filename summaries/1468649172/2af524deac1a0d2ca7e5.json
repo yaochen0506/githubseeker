@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "2af524deac1a0d2ca7e5",
+ "repo_id": 1468649172,
+ "full_name": "DeadInternetStudios/100x-engineer-skill",
+ "created_at": "2026-12-03T01:35:57+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "001a5fb95f5c73cbdceac1c1593e33676b63a45e53b407daba4e17c1689db4a8",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "讓 AI 寫程式助理把功能做完整，並逐塊驗證、審查後產出報告的技能包",
+  "features": [
+   "把工作拆成小區塊，逐一做形式化驗證",
+   "由第二個 AI 模型輪流審查程式碼與畫面",
+   "產出含截圖、測試結果的報告與決策紀錄"
+  ],
+  "audience": "使用 Claude Code、Cursor、Codex 或 Pi 開發軟體，想讓 AI 交出更可靠成果的工程師",
+  "use_cases": [
+   "替既有 App 新增功能，例如在股票研究 App 加入與大盤比較的圖表",
+   "從一句話需求從零做出小型 App，例如預算管理 App",
+   "睡前交代工作，隔天回來看報告與截圖"
+  ],
+  "barrier": "code",
+  "barrier_note": "需安裝 Node.js 22 以上、AI 程式助理，並用命令列安裝工具",
+  "limitations": "一般執行要花數小時並消耗大量 AI 方案額度；不適合小修改；驗證只涵蓋模型與其範圍",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

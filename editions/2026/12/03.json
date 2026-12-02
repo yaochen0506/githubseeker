@@ -1,0 +1,990 @@
+{
+ "schema_version": "1",
+ "score_version": "d2",
+ "edition_id": "2026-12-03",
+ "business_date": "2026-12-03",
+ "generated_at": "2026-12-03T01:35:26+08:00",
+ "run_id": "20261203T013221-46933663395.1",
+ "status": "normal",
+ "coverage": {
+  "sources_ok": [
+   "all-daily",
+   "all-weekly",
+   "python-daily",
+   "python-weekly",
+   "typescript-daily",
+   "typescript-weekly",
+   "zh-daily",
+   "zh-weekly",
+   "javascript-daily",
+   "javascript-weekly",
+   "go-daily",
+   "go-weekly",
+   "rust-daily",
+   "rust-weekly",
+   "jupyter-daily",
+   "jupyter-weekly",
+   "cpp-daily",
+   "cpp-weekly",
+   "java-daily",
+   "java-weekly",
+   "new-30d",
+   "new-7d"
+  ],
+  "sources_failed": []
+ },
+ "picks": [
+  {
+   "slot": "main",
+   "position": 1,
+   "category": "dev-tools",
+   "repo_id": 1207222725,
+   "full_name": "google-labs-code/design.md",
+   "html_url": "https://github.com/google-labs-code/design.md",
+   "description": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.",
+   "language": "TypeScript",
+   "topics": [],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2026-04-10T17:54:59Z",
+   "pushed_at": "2026-11-18T02:55:33Z",
+   "stars": 29298,
+   "forks": 2371,
+   "metric_method": "observed",
+   "growth_per_day": 42.99,
+   "score": 41.4,
+   "score_breakdown": {
+    "s_abs": 0.5477,
+    "s_rel": 0.0147
+   },
+   "trending_hits": [
+    {
+     "source_id": "typescript-weekly",
+     "rank": 18,
+     "period": "weekly",
+     "period_stars": 182
+    }
+   ],
+   "observed": {
+    "delta": 40,
+    "hours": 22.3,
+    "base_at": "2026-12-02T03:14:10+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +40 星",
+    "也在 TypeScript 週榜第 18 名",
+    "再次推薦：每天成長是上次入選（2026-11-21）的 2.2 倍，之後已增加 311 星"
+   ],
+   "notes": [],
+   "repeat_of": "2026-11-21",
+   "repeat_reason": "再次推薦：每天成長是上次入選（2026-11-21）的 2.2 倍，之後已增加 311 星",
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "一種文件格式，把網站或 App 的視覺風格整理成 AI 寫程式助手讀得懂的說明檔",
+     "features": [
+      "用 YAML 記錄顏色、字型、間距等設計數值",
+      "用文字說明設計理由與套用方式",
+      "命令列工具可檢查格式、對比度與版本差異"
+     ],
+     "audience": "讓 AI 協助寫介面的設計師與前端工程師，以及維護設計系統的團隊",
+     "use_cases": [
+      "讓 AI 寫程式助手依照品牌的配色與字型產生介面",
+      "檢查設計檔的顏色對比是否符合 WCAG 無障礙標準",
+      "把設計數值匯出成 Tailwind 或 DTCG 格式給開發使用"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要會用 npm 與命令列，並能撰寫 YAML 與 Markdown 檔案",
+     "limitations": "規格版本目前標示為 alpha，內容可能還會調整",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "1e5001ef8a31964a8ce4",
+    "has_readme": true,
+    "from_cache": true,
+    "attempts": 0,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 2,
+   "category": "learning",
+   "repo_id": 104337773,
+   "full_name": "1c7/chinese-independent-developer",
+   "html_url": "https://github.com/1c7/chinese-independent-developer",
+   "description": "👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么",
+   "language": null,
+   "topics": [
+    "china",
+    "indie",
+    "indie-developer"
+   ],
+   "license_spdx": null,
+   "created_at": "2017-09-21T11:08:23Z",
+   "pushed_at": "2026-12-02T12:46:01Z",
+   "stars": 62458,
+   "forks": 5665,
+   "metric_method": "observed",
+   "growth_per_day": 37.61,
+   "score": 39.8,
+   "score_breakdown": {
+    "s_abs": 0.5288,
+    "s_rel": 0.006
+   },
+   "trending_hits": [
+    {
+     "source_id": "zh-daily",
+     "rank": 8,
+     "period": "daily",
+     "period_stars": 44
+    },
+    {
+     "source_id": "zh-weekly",
+     "rank": 4,
+     "period": "weekly",
+     "period_stars": 158
+    }
+   ],
+   "observed": {
+    "delta": 35,
+    "hours": 22.3,
+    "base_at": "2026-12-02T03:14:13+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +35 星",
+    "也在中文專案日榜第 8 名、中文專案週榜第 4 名",
+    "再次推薦：每天成長是上次入選（2026-11-20）的 2.1 倍，之後已增加 266 星"
+   ],
+   "notes": [
+    "未標示授權：使用、修改或轉載前，請先確認作者是否允許"
+   ],
+   "repeat_of": "2026-11-20",
+   "repeat_reason": "再次推薦：每天成長是上次入選（2026-11-20）的 2.1 倍，之後已增加 266 星",
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "整理中國獨立開發者做的網站與 App 清單，看看大家在做什麼",
+     "features": [
+      "依日期收錄網站與 App，附一句話介紹",
+      "標示開發中、已上線、已關閉三種狀態",
+      "另有程式設計師版、遊戲版等子版面"
+     ],
+     "audience": "想找實用小工具的一般使用者，以及想了解其他人在做什麼副業專案的開發者",
+     "use_cases": [
+      "瀏覽清單，找 PDF 處理、AI 生圖、休息提醒等現成小工具",
+      "開發者透過 Pull Request 或 Issue 投稿自己的作品",
+      "觀察獨立開發者近期常做的產品類型"
+     ],
+     "barrier": "online",
+     "barrier_note": "直接在網頁上閱讀清單就好；主版面收錄的產品大多打開就能用",
+     "limitations": "內容為簡體中文；只收錄網站或 App，不收開發者工具和論壇型網站；各產品由作者自述，有些需要付費",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "a6a42762851a7441ae63",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 3,
+   "category": "learning",
+   "repo_id": 876064934,
+   "full_name": "patchy631/ai-engineering-hub",
+   "html_url": "https://github.com/patchy631/ai-engineering-hub",
+   "description": "In-depth tutorials on LLMs, RAGs and real-world AI agent applications.",
+   "language": "Jupyter Notebook",
+   "topics": [
+    "agents",
+    "ai",
+    "llms",
+    "machine-learning",
+    "mcp",
+    "rag"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2024-10-21T10:43:24Z",
+   "pushed_at": "2026-11-01T04:39:16Z",
+   "stars": 42222,
+   "forks": 6744,
+   "metric_method": "observed",
+   "growth_per_day": 17.2,
+   "score": 31.6,
+   "score_breakdown": {
+    "s_abs": 0.4199,
+    "s_rel": 0.0041
+   },
+   "trending_hits": [
+    {
+     "source_id": "jupyter-daily",
+     "rank": 3,
+     "period": "daily",
+     "period_stars": 12
+    }
+   ],
+   "observed": {
+    "delta": 16,
+    "hours": 22.3,
+    "base_at": "2026-12-02T03:14:40+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +16 星",
+    "也在 Jupyter Notebook 日榜第 3 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "收錄 90 多個 AI 實作範例的教學庫，涵蓋 LLM、RAG 與 AI 代理",
+     "features": [
+      "依初、中、高級分類的 93+ 個 AI 專案範例",
+      "涵蓋 OCR、聊天介面、RAG、語音、MCP 等主題",
+      "包含模型比較、微調與正式上線系統範例"
+     ],
+     "audience": "想學習或實作 AI 應用的開發者、工程師與研究人員，從初學到進階都有",
+     "use_cases": [
+      "照著範例在自己電腦上做本機 OCR 或類 ChatGPT 聊天介面",
+      "建立能和文件、影片或程式碼對話的 RAG 系統",
+      "參考多代理範例打造自動寫書、股票分析等工作流程"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要會 Python 與命令列，部分專案還需本機模型或各家 AI 服務帳號",
+     "limitations": "README 未說明",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "29ff3947bb544b47a6b0",
+    "has_readme": true,
+    "from_cache": true,
+    "attempts": 0,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 4,
+   "category": "dev-tools",
+   "repo_id": 807776416,
+   "full_name": "apache/polaris",
+   "html_url": "https://github.com/apache/polaris",
+   "description": "Apache Polaris, the interoperable, open source catalog for Apache Iceberg",
+   "language": "Java",
+   "topics": [
+    "apache",
+    "catalog",
+    "iceberg",
+    "lakehouse",
+    "metadata",
+    "opencatalog",
+    "polaris"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2024-05-29T18:44:27Z",
+   "pushed_at": "2026-12-02T11:36:09Z",
+   "stars": 2130,
+   "forks": 582,
+   "metric_method": "observed",
+   "growth_per_day": 1.07,
+   "score": 8.0,
+   "score_breakdown": {
+    "s_abs": 0.1056,
+    "s_rel": 0.005
+   },
+   "trending_hits": [
+    {
+     "source_id": "java-daily",
+     "rank": 9,
+     "period": "daily",
+     "period_stars": 1
+    }
+   ],
+   "observed": {
+    "delta": 1,
+    "hours": 22.3,
+    "base_at": "2026-12-02T03:15:03+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +1 星",
+    "也在 Java 日榜第 9 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "開源的 Apache Iceberg 資料目錄服務，讓多種資料引擎共用同一份資料表",
+     "features": [
+      "實作 Iceberg REST API 的資料目錄",
+      "支援 Spark、Flink、Trino 等多種引擎",
+      "可串接 Hive、BigQuery 與外部權限控管"
+     ],
+     "audience": "建置資料湖倉（lakehouse）的資料工程師與平台維運人員",
+     "use_cases": [
+      "讓 Spark、Trino 等不同引擎存取同一批 Iceberg 資料表",
+      "在本機、Docker 或 Kubernetes 架設資料目錄伺服器",
+      "整合既有 Hive 或 BigQuery 目錄做統一管理"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要 Java 21 以上、Docker 27 以上，並會使用命令列與 Gradle",
+     "limitations": "未設定帳密時會使用預設憑證 POLARIS,root,s3cr3t；執行整合測試前須先啟動 Docker",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "2a5e2557bb0d6d244f90",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 5,
+   "category": "dev-tools",
+   "repo_id": 58194180,
+   "full_name": "strimzi/strimzi-kafka-operator",
+   "html_url": "https://github.com/strimzi/strimzi-kafka-operator",
+   "description": "Apache Kafka® running on Kubernetes",
+   "language": "Java",
+   "topics": [
+    "data-stream",
+    "data-streaming",
+    "data-streams",
+    "hacktoberfest",
+    "kafka",
+    "kafka-connect",
+    "kafka-streams",
+    "kubernetes",
+    "kubernetes-controller",
+    "kubernetes-operator",
+    "messaging",
+    "openshift"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2016-05-06T08:52:33Z",
+   "pushed_at": "2026-12-02T14:50:28Z",
+   "stars": 5990,
+   "forks": 1584,
+   "metric_method": "observed",
+   "growth_per_day": 0.0,
+   "score": 0.0,
+   "score_breakdown": {
+    "s_abs": 0.0,
+    "s_rel": 0.0
+   },
+   "trending_hits": [
+    {
+     "source_id": "java-daily",
+     "rank": 11,
+     "period": "daily",
+     "period_stars": 0
+    }
+   ],
+   "observed": {
+    "delta": 0,
+    "hours": 22.3,
+    "base_at": "2026-12-02T03:15:03+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +0 星",
+    "也在 Java 日榜第 11 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "讓 Apache Kafka 叢集能在 Kubernetes 或 OpenShift 上部署與運作的工具",
+     "features": [
+      "在 Kubernetes 或 OpenShift 上執行 Kafka 叢集",
+      "支援多種部署設定方式",
+      "容器映像檔有簽章並附 SBOM 可供驗證"
+     ],
+     "audience": "需要在 Kubernetes 或 OpenShift 環境中架設與維運 Kafka 的工程師與維運團隊",
+     "use_cases": [
+      "在 Kubernetes 叢集上架設 Kafka 處理資料串流",
+      "用 Minikube 或 Kind 在本機快速試用 Kafka",
+      "可能用於企業內部訊息傳遞系統的維運"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要 Kubernetes 或 OpenShift 環境，並熟悉命令列操作與 Kafka 概念",
+     "limitations": "0.49.0 之前的版本需用公鑰驗證容器簽章；IBM Z (s390x) 測試為社群自發，非官方背書",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "53afe3f9834ae92529e3",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "discovery",
+   "position": 1,
+   "category": "everyday-tools",
+   "repo_id": 1480450111,
+   "full_name": "mxhm11cr/WSM",
+   "html_url": "https://github.com/mxhm11cr/WSM",
+   "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+   "language": "C++",
+   "topics": [],
+   "license_spdx": null,
+   "created_at": "2026-12-02T08:36:55Z",
+   "pushed_at": "2026-12-02T15:29:22Z",
+   "stars": 430,
+   "forks": 32,
+   "metric_method": "lifetime_avg",
+   "growth_per_day": 430.0,
+   "score": null,
+   "score_breakdown": null,
+   "trending_hits": [],
+   "observed": null,
+   "reasons": [
+    "建立 1 天，已有 430 星，建立以來平均每天 +430 星"
+   ],
+   "notes": [
+    "未標示授權：使用、修改或轉載前，請先確認作者是否允許",
+    "建立僅 1 天的新專案，功能與安全性還沒經過時間考驗"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "在 Windows 桌面上直接執行 macOS 應用程式，像一般視窗一樣使用",
+     "features": [
+      "macOS App 以獨立視窗顯示，有自己的工作列圖示",
+      "App 資料庫，可開啟 .dmg、.pkg、.app 安裝",
+      "共用剪貼簿、存取 Windows 磁碟、捷徑整合"
+     ],
+     "audience": "想在 Windows 電腦上使用 Mac 專屬軟體、硬體規格足夠的使用者",
+     "use_cases": [
+      "在 Windows 上開啟 Safari 瀏覽網頁",
+      "透過 Mac App Store 安裝並使用 Mac App",
+      "用 Mac App 開啟存放在 Windows 磁碟中的檔案"
+     ],
+     "barrier": "install",
+     "barrier_note": "需下載安裝程式，啟用硬體虛擬化，並透過精靈下載 macOS，需 6 GB 以上 RAM",
+     "limitations": "不是每個 Mac App 都能用，部分整合仍在改進；冷開機約需 47 秒；需支援 Vulkan 的 GPU 與約 19 GB 空間",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "777103942f539821a87c",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "discovery",
+   "position": 2,
+   "category": "ai-agents",
+   "repo_id": 1468649172,
+   "full_name": "DeadInternetStudios/100x-engineer-skill",
+   "html_url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+   "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+   "language": "JavaScript",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "cursor",
+    "formal-verification"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2026-11-23T11:06:07Z",
+   "pushed_at": "2026-12-02T14:07:01Z",
+   "stars": 3548,
+   "forks": 375,
+   "metric_method": "observed",
+   "growth_per_day": 376.13,
+   "score": null,
+   "score_breakdown": null,
+   "trending_hits": [],
+   "observed": {
+    "delta": 350,
+    "hours": 22.3,
+    "base_at": "2026-12-02T03:15:17+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +350 星",
+    "建立 10 天，還沒上 GitHub Trending"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "讓 AI 寫程式助理把功能做完整，並逐塊驗證、審查後產出報告的技能包",
+     "features": [
+      "把工作拆成小區塊，逐一做形式化驗證",
+      "由第二個 AI 模型輪流審查程式碼與畫面",
+      "產出含截圖、測試結果的報告與決策紀錄"
+     ],
+     "audience": "使用 Claude Code、Cursor、Codex 或 Pi 開發軟體，想讓 AI 交出更可靠成果的工程師",
+     "use_cases": [
+      "替既有 App 新增功能，例如在股票研究 App 加入與大盤比較的圖表",
+      "從一句話需求從零做出小型 App，例如預算管理 App",
+      "睡前交代工作，隔天回來看報告與截圖"
+     ],
+     "barrier": "code",
+     "barrier_note": "需安裝 Node.js 22 以上、AI 程式助理，並用命令列安裝工具",
+     "limitations": "一般執行要花數小時並消耗大量 AI 方案額度；不適合小修改；驗證只涵蓋模型與其範圍",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "2af524deac1a0d2ca7e5",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "discovery",
+   "position": 3,
+   "category": "dev-tools",
+   "repo_id": 1475098914,
+   "full_name": "lobomfz/VIctory-xmem",
+   "html_url": "https://github.com/lobomfz/VIctory-xmem",
+   "description": null,
+   "language": "Rust",
+   "topics": [],
+   "license_spdx": "GPL-3.0",
+   "created_at": "2026-11-28T02:16:43Z",
+   "pushed_at": "2026-12-02T16:13:46Z",
+   "stars": 1410,
+   "forks": 308,
+   "metric_method": "lifetime_avg",
+   "growth_per_day": 282.0,
+   "score": null,
+   "score_breakdown": null,
+   "trending_hits": [],
+   "observed": null,
+   "reasons": [
+    "建立 5 天，已有 1,410 星，建立以來平均每天 +282 星"
+   ],
+   "notes": [
+    "建立僅 5 天的新專案，功能與安全性還沒經過時間考驗"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "讓 VIctory 在搭載 AMD 顯示卡的 Linux 上執行，並用修改過的驅動程式提升效率",
+     "features": [
+      "修改 RADV 驅動，讓遊戲記憶體直接對應到 GPU",
+      "支援 FSR 4、畫格生成與光線追蹤等設定",
+      "可比對 Xbox 畫面與錄製畫面差異的診斷工具"
+     ],
+     "audience": "使用 Linux 與 AMD 顯示卡、熟悉命令列，並且自己有遊戲傾印檔的玩家或開發者",
+     "use_cases": [
+      "在 Linux 電腦上用 AMD 顯示卡執行自己傾印的遊戲",
+      "調整解析度、細節距離與升頻設定，在畫質和流暢度之間取捨",
+      "比對 Xbox 主機畫面與本機錄製畫面，找出畫面差異"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要 Linux、AMD 顯示卡和 Wine，要用命令列執行腳本來編譯 Mesa 等元件",
+     "limitations": "不含遊戲檔案，需要自備傾印檔；作者只在一台機器上測試過。第一次啟動要花幾分鐘建立約 6 GiB 快取；記憶體低於 12 GiB 時畫面會卡頓",
+     "based_on": [
+      "readme"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "5cb860f84c6631729852",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  }
+ ],
+ "cooldown_excluded": [
+  160999,
+  167174,
+  507775,
+  3351871,
+  6010939,
+  6443435,
+  7613257,
+  11125589,
+  11171548,
+  11457947,
+  15045751,
+  16752620,
+  19745004,
+  25021196,
+  25135037,
+  26038648,
+  27911088,
+  33884891,
+  37912398,
+  39840932,
+  41889031,
+  44662669,
+  44804216,
+  45721011,
+  48030204,
+  48418599,
+  48576134,
+  53370988,
+  58028038,
+  60246359,
+  67353330,
+  73561650,
+  74293321,
+  81227005,
+  99412308,
+  108102826,
+  109291007,
+  126178683,
+  130578889,
+  130884470,
+  149121954,
+  151619717,
+  152870372,
+  153097643,
+  156211895,
+  158256479,
+  159152904,
+  180190854,
+  180687624,
+  181436799,
+  183483988,
+  204164353,
+  212613049,
+  216773481,
+  227091502,
+  235901813,
+  241178673,
+  263556058,
+  263727855,
+  275386910,
+  291485614,
+  299354207,
+  310659501,
+  316836816,
+  320785435,
+  324829379,
+  330355479,
+  334110599,
+  334274271,
+  341374920,
+  343965132,
+  344190478,
+  356633717,
+  375741607,
+  382496361,
+  395283401,
+  397334149,
+  400501136,
+  402945349,
+  414027423,
+  418718534,
+  419661684,
+  466390618,
+  468576060,
+  504530845,
+  519859998,
+  522158088,
+  529623205,
+  531380835,
+  535010087,
+  538180525,
+  541269386,
+  542386106,
+  543101941,
+  543516398,
+  549007739,
+  552877440,
+  558188628,
+  559577341,
+  561730219,
+  566931318,
+  572984571,
+  575321313,
+  612354784,
+  636693030,
+  638513786,
+  643445235,
+  652712035,
+  655806940,
+  656264456,
+  669879380,
+  678973052,
+  679086250,
+  679506386,
+  684776900,
+  685877018,
+  711550638,
+  722597620,
+  730753909,
+  730932260,
+  742244656,
+  763852517,
+  767183985,
+  777814395,
+  787076358,
+  795166961,
+  806618581,
+  810861466,
+  819733173,
+  834369920,
+  839037098,
+  850490697,
+  854807707,
+  872857768,
+  888092115,
+  898345892,
+  903349957,
+  907125224,
+  913030762,
+  920159501,
+  924058625,
+  950355259,
+  952632217,
+  956105401,
+  958098700,
+  968905557,
+  975734319,
+  979392131,
+  1008713177,
+  1010318950,
+  1013480284,
+  1015815983,
+  1024661423,
+  1025856648,
+  1028035407,
+  1028432181,
+  1032419366,
+  1032459340,
+  1035029907,
+  1042367133,
+  1054793726,
+  1061953414,
+  1063641074,
+  1069235905,
+  1073224795,
+  1074561042,
+  1078079172,
+  1079356098,
+  1102384337,
+  1104535633,
+  1104583075,
+  1112365301,
+  1112540808,
+  1118085970,
+  1123956658,
+  1125348758,
+  1126947080,
+  1131202426,
+  1131513930,
+  1132001614,
+  1133141258,
+  1133707766,
+  1133883850,
+  1134144797,
+  1135212071,
+  1135847870,
+  1136590548,
+  1137078255,
+  1139971460,
+  1140229822,
+  1140843380,
+  1143633223,
+  1158722119,
+  1167300963,
+  1174789082,
+  1176011916,
+  1185964118,
+  1192193764,
+  1194353632,
+  1197477912,
+  1201173969,
+  1206553433,
+  1207219415,
+  1212769188,
+  1215569807,
+  1224172037,
+  1226691771,
+  1229774092,
+  1238047523,
+  1241960226,
+  1249703818,
+  1250276806,
+  1252175595,
+  1261204838,
+  1266797999,
+  1274703665,
+  1277667808,
+  1281033762,
+  1299769220,
+  1300991151,
+  1301657572,
+  1306128367,
+  1310427454,
+  1314510108,
+  1322250666,
+  1327214801,
+  1331261687,
+  1336502227,
+  1338532566,
+  1350713137,
+  1356077516,
+  1360910719,
+  1362562155,
+  1363199101,
+  1368913638,
+  1376380844,
+  1377599321,
+  1383717729,
+  1387586059,
+  1389416650,
+  1396737693,
+  1400223752,
+  1444573070,
+  1449548089,
+  1450963843,
+  1458720005,
+  1465281397,
+  1465852099,
+  1466635339,
+  1467035512,
+  1471422729,
+  1472124387,
+  1473688332,
+  1474889702,
+  1475466497,
+  1477246405,
+  1478103803
+ ],
+ "suspicious_excluded": [
+  1443186633,
+  1459971684,
+  1471624301,
+  1473500322
+ ],
+ "suspicious_details": [
+  {
+   "repo_id": 1473500322,
+   "full_name": "gary23w/f-ck_data_brokers",
+   "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+   "stars": 3975,
+   "created_at": "2026-11-26T17:53:07Z",
+   "growth_per_day": 498.6,
+   "trending_floor": 130,
+   "times_seen": 3
+  },
+  {
+   "repo_id": 1459971684,
+   "full_name": "erkamyaman/rust-anything",
+   "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
+   "stars": 13000,
+   "created_at": "2026-11-16T12:10:36Z",
+   "growth_per_day": 487.9,
+   "trending_floor": 130,
+   "times_seen": 5
+  },
+  {
+   "repo_id": 1443186633,
+   "full_name": "libracoder/kiri",
+   "description": "A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative",
+   "stars": 15466,
+   "created_at": "2026-11-02T16:11:30Z",
+   "growth_per_day": 457.8,
+   "trending_floor": 130,
+   "times_seen": 4
+  },
+  {
+   "repo_id": 1471624301,
+   "full_name": "nexu-io/opengame",
+   "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+   "stars": 4881,
+   "created_at": "2026-11-25T10:35:45Z",
+   "growth_per_day": 423.4,
+   "trending_floor": 130,
+   "times_seen": 5
+  }
+ ],
+ "content_excluded": [
+  571581970,
+  1444372497,
+  1469441675,
+  1477414982,
+  1477497151,
+  1478410117,
+  1479234983
+ ],
+ "candidate_counts": {
+  "main": 5,
+  "discovery": 3
+ },
+ "classification_stats": {
+  "enabled": true,
+  "reason": null,
+  "known": 805,
+  "classified": 4,
+  "calls": 1,
+  "failed_calls": 0
+ },
+ "summary_stats": {
+  "enabled": true,
+  "reason": null,
+  "model": "claude-opus-5-5",
+  "attempted": 6,
+  "done": 8,
+  "failed": 0,
+  "skipped": 0,
+  "cached": 2,
+  "calls": 6,
+  "input_tokens": 37750,
+  "output_tokens": 3313,
+  "cost_usd": 0.301832
+ }
+}

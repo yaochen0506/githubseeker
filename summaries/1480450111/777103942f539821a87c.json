@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "777103942f539821a87c",
+ "repo_id": 1480450111,
+ "full_name": "mxhm11cr/WSM",
+ "created_at": "2026-12-03T01:35:51+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "36becc126ea43a4a82003df3bac6af37f29e093721d3fda26f9eb6a32f727c0a",
+ "has_readme": true,
+ "readme_chars": 5146,
+ "content": {
+  "one_liner": "在 Windows 桌面上直接執行 macOS 應用程式，像一般視窗一樣使用",
+  "features": [
+   "macOS App 以獨立視窗顯示，有自己的工作列圖示",
+   "App 資料庫，可開啟 .dmg、.pkg、.app 安裝",
+   "共用剪貼簿、存取 Windows 磁碟、捷徑整合"
+  ],
+  "audience": "想在 Windows 電腦上使用 Mac 專屬軟體、硬體規格足夠的使用者",
+  "use_cases": [
+   "在 Windows 上開啟 Safari 瀏覽網頁",
+   "透過 Mac App Store 安裝並使用 Mac App",
+   "用 Mac App 開啟存放在 Windows 磁碟中的檔案"
+  ],
+  "barrier": "install",
+  "barrier_note": "需下載安裝程式，啟用硬體虛擬化，並透過精靈下載 macOS，需 6 GB 以上 RAM",
+  "limitations": "不是每個 Mac App 都能用，部分整合仍在改進；冷開機約需 47 秒；需支援 Vulkan 的 GPU 與約 19 GB 空間",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

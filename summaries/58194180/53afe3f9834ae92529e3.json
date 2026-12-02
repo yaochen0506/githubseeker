@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "53afe3f9834ae92529e3",
+ "repo_id": 58194180,
+ "full_name": "strimzi/strimzi-kafka-operator",
+ "created_at": "2026-12-03T01:35:44+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "4d0499209788605b0d7d9fcc3a2a40e8af7d75f60cbb30f9bcaf4077e58cc25b",
+ "has_readme": true,
+ "readme_chars": 5040,
+ "content": {
+  "one_liner": "讓 Apache Kafka 叢集能在 Kubernetes 或 OpenShift 上部署與運作的工具",
+  "features": [
+   "在 Kubernetes 或 OpenShift 上執行 Kafka 叢集",
+   "支援多種部署設定方式",
+   "容器映像檔有簽章並附 SBOM 可供驗證"
+  ],
+  "audience": "需要在 Kubernetes 或 OpenShift 環境中架設與維運 Kafka 的工程師與維運團隊",
+  "use_cases": [
+   "在 Kubernetes 叢集上架設 Kafka 處理資料串流",
+   "用 Minikube 或 Kind 在本機快速試用 Kafka",
+   "可能用於企業內部訊息傳遞系統的維運"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Kubernetes 或 OpenShift 環境，並熟悉命令列操作與 Kafka 概念",
+  "limitations": "0.49.0 之前的版本需用公鑰驗證容器簽章；IBM Z (s390x) 測試為社群自發，非官方背書",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

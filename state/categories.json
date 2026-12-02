@@ -1,7 +1,7 @@
 {
  "schema_version": "1",
  "prompt_version": "e1",
- "updated_at": "2026-12-02T03:15:27+08:00",
+ "updated_at": "2026-12-03T01:35:26+08:00",
  "repos": {
   "8514": {
    "category": "dev-tools",
@@ -4233,6 +4233,12 @@
    "full_name": "hitkeeen/blender-ai-mcp-addon",
    "classified_at": "2026-11-17T09:54:24+08:00"
   },
+  "1455879258": {
+   "category": "dev-tools",
+   "exclude_reason": null,
+   "full_name": "pithings/unkernel",
+   "classified_at": "2026-12-03T01:35:26+08:00"
+  },
   "1456134750": {
    "category": "fun-creative",
    "exclude_reason": null,
@@ -4749,6 +4755,12 @@
    "full_name": "QuixiAI/nvdriver",
    "classified_at": "2026-12-01T16:35:41+08:00"
   },
+  "1475098914": {
+   "category": "dev-tools",
+   "exclude_reason": null,
+   "full_name": "lobomfz/VIctory-xmem",
+   "classified_at": "2026-12-03T01:35:26+08:00"
+  },
   "1475466497": {
    "category": "everyday-tools",
    "exclude_reason": null,
@@ -4832,6 +4844,18 @@
    "exclude_reason": "piracy",
    "full_name": "stonemillkeystone33/nsp-box-emulator-x64",
    "classified_at": "2026-12-01T16:35:41+08:00"
+  },
+  "1479234983": {
+   "category": "excluded",
+   "exclude_reason": "adult",
+   "full_name": "paipiange/uncensored-nsfw-ai-zh",
+   "classified_at": "2026-12-03T01:35:26+08:00"
+  },
+  "1480450111": {
+   "category": "everyday-tools",
+   "exclude_reason": null,
+   "full_name": "mxhm11cr/WSM",
+   "classified_at": "2026-12-03T01:35:26+08:00"
   }
  }
 }
