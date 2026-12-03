@@ -1,11 +1,11 @@
 {
  "schema_version": "1",
- "updated_at": "2026-12-03T01:35:18+08:00",
- "business_date": "2026-12-03",
- "last_run_id": "20261203T013221-46933663395.1",
+ "updated_at": "2026-12-04T03:35:07+08:00",
+ "business_date": "2026-12-04",
+ "last_run_id": "20261204T033230-47186081576.1",
  "last_run_complete": true,
- "last_complete_run_id": "20261203T013221-46933663395.1",
- "last_complete_at": "2026-12-03T01:35:18+08:00",
+ "last_complete_run_id": "20261204T033230-47186081576.1",
+ "last_complete_at": "2026-12-04T03:35:07+08:00",
  "sources": [
   {
    "source_id": "all-daily",
@@ -16,7 +16,7 @@
   {
    "source_id": "all-weekly",
    "status": "ok",
-   "rows": 15,
+   "rows": 16,
    "error": null
   },
   {
@@ -34,7 +34,7 @@
   {
    "source_id": "typescript-daily",
    "status": "ok",
-   "rows": 18,
+   "rows": 19,
    "error": null
   },
   {
@@ -52,13 +52,13 @@
   {
    "source_id": "zh-weekly",
    "status": "ok",
-   "rows": 21,
+   "rows": 22,
    "error": null
   },
   {
    "source_id": "javascript-daily",
    "status": "ok",
-   "rows": 10,
+   "rows": 9,
    "error": null
   },
   {
@@ -70,13 +70,13 @@
   {
    "source_id": "go-daily",
    "status": "ok",
-   "rows": 13,
+   "rows": 14,
    "error": null
   },
   {
    "source_id": "go-weekly",
    "status": "ok",
-   "rows": 14,
+   "rows": 15,
    "error": null
   },
   {
@@ -100,7 +100,7 @@
   {
    "source_id": "jupyter-weekly",
    "status": "ok",
-   "rows": 20,
+   "rows": 21,
    "error": null
   },
   {
@@ -130,7 +130,7 @@
   {
    "source_id": "new-30d",
    "status": "ok",
-   "rows": 100,
+   "rows": 99,
    "error": null
   },
   {
@@ -141,9 +141,9 @@
   }
  ],
  "counts": {
-  "source_hits": 529,
-  "observations": 299,
-  "unresolved": 0,
+  "source_hits": 533,
+  "observations": 297,
+  "unresolved": 2,
   "tracking": 200
  },
  "api_usage": {

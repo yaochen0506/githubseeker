@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "920d620faa71cc69d10f",
+ "repo_id": 1481116531,
+ "full_name": "wrong-nebula/forma",
+ "created_at": "2026-12-04T03:35:54+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "c4ddaba4f0038170f70c85d215b98f79dafa5ba9e367fc764b07b8537c7365c7",
+ "has_readme": true,
+ "readme_chars": 7393,
+ "content": {
+  "one_liner": "用 Rust 寫成的輕量 3D 建模引擎，讓 AI 代理取代 headless Blender 來建模",
+  "features": [
+   "提供 CLI、WASM 與 MCP server 三種使用方式",
+   "內建布林運算、快照與不需 GPU 的預覽算圖",
+   "可匯出 glTF（.glb）等 3D 檔案格式"
+  ],
+  "audience": "開發 AI 代理的工程師、需要自動產生 3D 模型或 CAD 零件的開發者",
+  "use_cases": [
+   "讓 AI 代理透過 MCP 自動建出 3D 模型並匯出 .glb",
+   "在雲端、Edge 或瀏覽器環境以 WASM 執行 3D 建模",
+   "可能用於自動產生 3D 列印用零件"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會用命令列、npm 或設定 MCP 客戶端，並搭配 AI 代理使用",
+  "limitations": "作者表示比 Blender 更快、更省資源，但只是作者自己的測試結果；3D 列印等功能仍在規劃中",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

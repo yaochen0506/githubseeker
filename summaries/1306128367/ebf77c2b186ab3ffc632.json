@@ -1,0 +1,32 @@
+{
+ "schema_version": "1",
+ "cache_key": "ebf77c2b186ab3ffc632",
+ "repo_id": 1306128367,
+ "full_name": "andrewyng/openworker",
+ "created_at": "2026-12-04T03:35:28+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "a03fa9fd66fdb8b539c31cf94eec2c2eb22e4d2261470799635a1d78c21257aa",
+ "has_readme": true,
+ "readme_chars": 10299,
+ "content": {
+  "one_liner": "在自己電腦上執行的 AI 工作助理桌面 App，能幫忙研究、寫文件、審查程式碼與處理日常任務",
+  "features": [
+   "把筆記與檔案整理成簡報摘要、文件、試算表與報告",
+   "串接 GitHub、Slack、電子郵件與行事曆等工具",
+   "重要動作需使用者核准，並保留操作紀錄"
+  ],
+  "audience": "想用 AI 處理文書與例行工作的上班族，以及想打造 AI 代理應用程式的開發者",
+  "use_cases": [
+   "把資料夾裡的會議紀錄整理成一頁式摘要",
+   "排程自動產生每日晨報或每週報告",
+   "在 Slack 標記 @OpenWorker 交辦任務，結果回到討論串"
+  ],
+  "barrier": "install",
+  "barrier_note": "需下載安裝 macOS 或 Windows App，並設定 AI 模型 API 金鑰或本機 Ollama",
+  "limitations": "目前為公開測試版；Windows 版尚未完成程式碼簽章，SmartScreen 會跳出警告",
+  "based_on": [
+   "readme"
+  ]
+ }
+}

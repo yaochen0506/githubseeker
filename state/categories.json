@@ -1,7 +1,7 @@
 {
  "schema_version": "1",
  "prompt_version": "e1",
- "updated_at": "2026-12-03T01:35:26+08:00",
+ "updated_at": "2026-12-04T03:35:21+08:00",
  "repos": {
   "8514": {
    "category": "dev-tools",
@@ -3855,6 +3855,12 @@
    "full_name": "oxc-project/tsrs",
    "classified_at": "2026-12-02T03:15:27+08:00"
   },
+  "1403307052": {
+   "category": "security-network",
+   "exclude_reason": null,
+   "full_name": "jiwoochris/artex-global",
+   "classified_at": "2026-12-04T03:35:21+08:00"
+  },
   "1407950271": {
    "category": "ai-models",
    "exclude_reason": null,
@@ -4599,6 +4605,12 @@
    "full_name": "Zettrox/ztrx",
    "classified_at": "2026-11-25T19:16:20+08:00"
   },
+  "1471167766": {
+   "category": "ai-models",
+   "exclude_reason": null,
+   "full_name": "baidu/Unlimited-SVG",
+   "classified_at": "2026-12-04T03:35:21+08:00"
+  },
   "1471422729": {
    "category": "ai-models",
    "exclude_reason": null,
@@ -4856,6 +4868,12 @@
    "exclude_reason": null,
    "full_name": "mxhm11cr/WSM",
    "classified_at": "2026-12-03T01:35:26+08:00"
+  },
+  "1481116531": {
+   "category": "ai-agents",
+   "exclude_reason": null,
+   "full_name": "wrong-nebula/forma",
+   "classified_at": "2026-12-04T03:35:21+08:00"
   }
  }
 }

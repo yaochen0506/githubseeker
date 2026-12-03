@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "ca84e6201431cb77c8d9",
+ "repo_id": 522158088,
+ "full_name": "zhayujie/CowAgent",
+ "created_at": "2026-12-04T03:35:48+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "afda0320620ec7c7db2b0e1da94caae22fdf76417dbd1969cffb96917d2cf4ea",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "開源的個人 AI 助理，能規劃任務、使用工具，並靠記憶越用越懂你",
+  "features": [
+   "自動拆解任務，搭配工具與技能一步步完成",
+   "長期記憶與自動整理的個人知識庫",
+   "支援多種 AI 模型與 Telegram、Slack 等通訊軟體"
+  ],
+  "audience": "想擁有 24 小時個人 AI 助理的人，以及想自建或擴充 AI Agent 的開發者",
+  "use_cases": [
+   "在 Telegram、Slack 或 LINE 以外的通訊軟體中與 AI 助理對話",
+   "讓 AI 定時執行排程任務、搜尋網頁並整理資料",
+   "建立多個分工的 Agent 團隊協作處理複雜工作"
+  ],
+  "barrier": "online",
+  "barrier_note": "可用雲端版或下載桌面版、手機 App；自行架設則需命令列或 Docker",
+  "limitations": "手機 App 仍為公開測試版；架在伺服器上需自行設定密碼與開放連接埠",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}
