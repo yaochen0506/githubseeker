@@ -13,7 +13,7 @@ from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
 
-from . import store
+from . import catalog, store
 from .rank import to_date
 from .summarize import BARRIER_LABELS
 
@@ -323,6 +323,10 @@ def build_site(data_dir, out_dir, site_cfg, score_cfg, code_version, cat_cfg=Non
     for edition in editions:
         store.write_json(out / "data" / "editions" / f"{edition['edition_id']}.json", edition)
     store.write_json(out / "data" / "directory.json", directory)
+    # 給 AI agent 讀的專案參考目錄
+    for rel, text in catalog.build(editions, cat_cfg, category_state, site_cfg).items():
+        (out / rel).parent.mkdir(parents=True, exist_ok=True)
+        (out / rel).write_text(text, encoding="utf-8")
     if editions:
         store.write_json(out / "data" / "latest.json", editions[-1])
     status = store.read_json(Path(data_dir) / "status.json")

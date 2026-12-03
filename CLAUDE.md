@@ -36,6 +36,7 @@
 - `radar/editorial.py`：入選理由與提醒（不用 AI）
 - `radar/summarize.py`：README 清理、`claude -p` 呼叫（訂閱權杖、無工具、JSON schema）、簡體與大陸用語檢查、快取、預算
 - `radar/classify.py`：批次呼叫 Claude 分類、不收錄標記、`state/categories.json` 快取
+- `radar/catalog.py`：給 AI agent 的專案參考目錄（`llms.txt`、`agents/*.md`、`agents/catalog.json`），外部文字壓成一行並標明是資料不是指令
 - `radar/site.py`：從資料分支重建網站、RSS、JSON、專案名錄；重複標示由歷史精選推算（不改已發布資料）；部署檢查
 - `site/templates/`、`site/static/`：網頁範本（Jinja2 自動跳脫）與 CSS／JS
 - `schema/`：run、edition、tracking、status 的 JSON Schema
