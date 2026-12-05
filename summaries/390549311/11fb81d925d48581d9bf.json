@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "11fb81d925d48581d9bf",
+ "repo_id": 390549311,
+ "full_name": "Moriafly/SaltPlayerSource",
+ "created_at": "2026-12-05T11:42:19+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "94de038bc0fd5433fa8fdc891a8e45dbffffdaeb0676ae4e92970d26f87d7985",
+ "has_readme": true,
+ "readme_chars": 5615,
+ "content": {
+  "one_liner": "Salt Player 是一款播放手機和電腦裡音樂檔的播放器 App",
+  "features": [
+   "支援 Android、iPhone/iPad、Windows 多個平台",
+   "支援小米、vivo、OPPO、魅族等手機系統的特殊功能",
+   "這個儲存庫用來發布新版本和收集意見回饋"
+  ],
+  "audience": "手機或電腦裡存有音樂檔、想找一款本機播放器的一般使用者",
+  "use_cases": [
+   "在 Android 手機上播放自己下載的音樂檔",
+   "在支援的車機系統（如 CarWith）上播放音樂",
+   "在 Windows 電腦透過 Microsoft Store 或 Steam 安裝來聽音樂"
+  ],
+  "barrier": "online",
+  "barrier_note": "從 Google Play、App Store 或 Microsoft Store 等商店下載就能使用",
+  "limitations": "Android 需 6.0 以上；Google Play 版和標準版互不相容；2024 年起不再支援 DSD 格式；華為音樂控制中心不支援",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

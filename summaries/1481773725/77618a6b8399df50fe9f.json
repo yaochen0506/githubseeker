@@ -1,0 +1,32 @@
+{
+ "schema_version": "1",
+ "cache_key": "77618a6b8399df50fe9f",
+ "repo_id": 1481773725,
+ "full_name": "MiniMax-AI/MiniMax-M4",
+ "created_at": "2026-12-05T11:41:23+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "ea23240cf85bbc08dd8d337fa11c0579001d56aba657fcacdfa73ddd672d8a7e",
+ "has_readme": true,
+ "readme_chars": 1654,
+ "content": {
+  "one_liner": "MiniMax 預告推出的超大型開放權重多模態 AI 模型 M4",
+  "features": [
+   "總參數 2.74T 的 MoE 架構，原生支援多模態",
+   "支援 100 萬 token 的超長上下文",
+   "KV 快取可移到 SSD，作者表示不影響延遲"
+  ],
+  "audience": "AI 研究人員、需要自行部署大型語言模型的企業與開發者",
+  "use_cases": [
+   "作者表示擅長長時間的程式撰寫任務",
+   "用來執行 AI 代理（agent）類型的任務",
+   "研究人員可能用來閱讀技術報告、了解大型模型訓練方法"
+  ],
+  "barrier": "code",
+  "barrier_note": "權重尚未釋出，未來自行部署需要程式能力與大量高階運算硬體",
+  "limitations": "模型權重尚未釋出，目前只有技術報告；授權方式未標示",
+  "based_on": [
+   "readme"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "0e52280e1827d96259b0",
+ "repo_id": 430744346,
+ "full_name": "dmtrKovalenko/fframes",
+ "created_at": "2026-12-05T11:40:22+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "37d0c241193ebb2860821eb413f09d749d33b6c403f8e0ea53f4f50df03e25be",
+ "has_readme": true,
+ "readme_chars": 7827,
+ "content": {
+  "one_liner": "用 Rust 程式碼產生影片的框架，適合交給 AI 代理快速製作動畫影片",
+  "features": [
+   "用程式碼組成每一格畫面，支援 SVG、3D 與 GPU 著色器",
+   "內建即時預覽視窗，可拖曳時間軸逐格檢視",
+   "作者表示算圖速度比 Remotion 快 30 倍以上"
+  ],
+  "audience": "想用程式或 AI 代理批次製作動態影片的 Rust 開發者、動態設計相關工作者",
+  "use_cases": [
+   "請 AI 代理用程式碼製作產品發表或宣傳影片",
+   "為 Podcast 或直式短影片加上音訊視覺化與字幕",
+   "為研討會每場演講批次產生開場畫面"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要安裝 Rust、ffmpeg 相關函式庫，並使用命令列與撰寫程式碼",
+  "limitations": "非 macOS／Linux 平台需從原始碼編譯，最多約 20 分鐘；Windows 需另裝 FFmpeg 9.0 與 LLVM，不支援內建編解碼器功能",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

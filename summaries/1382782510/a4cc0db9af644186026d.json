@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "a4cc0db9af644186026d",
+ "repo_id": 1382782510,
+ "full_name": "Hao0321/Editkin",
+ "created_at": "2026-12-05T11:40:36+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "e782af783e5ee7bc121569605b630b9ecbcbea3cb7f1192861a27ccd1924e3bc",
+ "has_readme": true,
+ "readme_chars": 4606,
+ "content": {
+  "one_liner": "在自己電腦上執行的影片剪輯軟體，可讓 AI 代理透過指令幫忙剪片",
+  "features": [
+   "可編輯的時間軸，素材會自動對齊剪輯點",
+   "提供 MCP 工具，讓 Codex、Claude Code 等 AI 剪片",
+   "內建浮動畫框、2.5D 透視等動態效果預設"
+  ],
+  "audience": "想自行建置或參與開發剪輯軟體的開發者，以及想用 AI 代理自動剪片的進階使用者",
+  "use_cases": [
+   "搭配 Video Autopilot Kit，讓 AI 代理分析素材並產生可再修改的剪輯計畫",
+   "在瀏覽器版匯入素材、預覽並編輯時間軸",
+   "可能用於延續開發這份停止更新的開源版本"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Node.js 22.13 以上與命令列操作，桌面版另需 Rust 與媒體執行環境",
+  "limitations": "原始碼停在 0.15.0 預覽版，之後不再更新；瀏覽器版無法輸出影片也不會自動儲存；不含簽章安裝檔與部分素材、模型",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

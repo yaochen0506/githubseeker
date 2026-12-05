@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "10129ce723aa93206a2d",
+ "repo_id": 1211139949,
+ "full_name": "tt-a1i/archify",
+ "created_at": "2026-12-05T11:41:04+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "f5f9ef5795c3d92ca322492f218ea88aa43dcf09228ad55b50d98673b74bea8f",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "透過 AI 助理，把想法、計畫或程式碼變成可互動的圖表網頁",
+  "features": [
+   "支援 10 種圖表，輸出可分享的單一 HTML 檔",
+   "架構診斷：找出程式碼的相依循環與複雜熱點",
+   "故事模式可匯出 1080p 影片，也能解說 PR"
+  ],
+  "audience": "使用 Claude Code、Codex、Cursor 等 AI 助理的開發者，以及想把計畫畫成圖表的人",
+  "use_cases": [
+   "讓 AI 讀取程式碼專案，畫出系統架構圖",
+   "把旅遊行程或學習計畫做成可互動的網頁",
+   "審查 PR 時，在架構圖上標出改了哪些地方"
+  ],
+  "barrier": "code",
+  "barrier_note": "需先有 Claude Code 等 AI 助理並用命令列安裝；產出的 HTML 用瀏覽器即可開",
+  "limitations": "架構診斷僅支援 JS/TS、Python、Java、Go、Rust、C/C++；HTML 裡的外部網站與地圖連結需要連網",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

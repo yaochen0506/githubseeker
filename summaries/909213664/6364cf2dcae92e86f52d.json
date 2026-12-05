@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "6364cf2dcae92e86f52d",
+ "repo_id": 909213664,
+ "full_name": "TauricResearch/TradingAgents",
+ "created_at": "2026-12-05T11:41:47+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "c60636dc420c337050d4bba5b5232dd103908f0558e007a86094ca7ce9dd6273",
+ "has_readme": true,
+ "readme_chars": 3266,
+ "content": {
+  "one_liner": "在終端機裡用 AI 代理人研究股票、總經與投資風險的工具",
+  "features": [
+   "主代理人分派股票、總經、量化、風險專家代理人",
+   "回答中每個數字都標註資料來源",
+   "可匯出 PDF 報告，也能自訂代理人與技能"
+  ],
+  "audience": "想用 AI 輔助做公司財報、估值與市場研究，而且會用命令列的投資研究者",
+  "use_cases": [
+   "查詢某家公司的財報、估值與新聞並產生分析報告",
+   "做 DCF 估值或財報公布前的預覽",
+   "檢視投資組合的風險與波動"
+  ],
+  "barrier": "code",
+  "barrier_note": "需用 npm 或安裝程式安裝，在終端機操作，並準備 Tauric 或其他 AI 服務的 API key",
+  "limitations": "只做研究與回答，不會幫你下單交易；使用其他模型時，財報與新聞資料仍需 Tauric API key",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

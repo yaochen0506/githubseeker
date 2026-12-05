@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "f7a2b8c9e05d821f7fe8",
+ "repo_id": 496221318,
+ "full_name": "nilaoda/N_m3u8DL-RE",
+ "created_at": "2026-12-05T11:42:12+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "8635f225b74e4bf90bfff28fd9ab5af875906f129a676876f9a6c143999ad92e",
+ "has_readme": true,
+ "readme_chars": 4886,
+ "content": {
+  "one_liner": "跨平台的串流影片下載工具，支援 DASH、HLS、MSS 點播與直播",
+  "features": [
+   "下載 MPD/M3U8/ISM 串流，支援點播與直播錄製",
+   "可讀取 Cookie 檔案與設定檔，保存常用選項",
+   "內建 merge、mux 等工具，搭配 FFmpeg 合併影音"
+  ],
+  "audience": "熟悉命令列、需要下載或錄製串流影片的進階使用者與技術研究者",
+  "use_cases": [
+   "下載有合法權限的 HLS 或 DASH 點播影片",
+   "錄製 DASH/HLS 直播串流並存成檔案",
+   "把分開的影片、音訊與字幕合併成同一個檔案"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要在終端機用命令列參數操作，合併混流功能需另外安裝 FFmpeg",
+  "limitations": "僅供學習研究，只能下載有合法權限的內容；舊版 Windows 終端機可能不支援；網路不穩時不建議開啟 live-pipe-mux",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

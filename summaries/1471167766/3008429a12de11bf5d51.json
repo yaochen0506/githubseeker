@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "3008429a12de11bf5d51",
+ "repo_id": 1471167766,
+ "full_name": "baidu/Unlimited-SVG",
+ "created_at": "2026-12-05T11:42:01+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "0b7f6b697a1e7576c28155840407fae6512872fe5ced8e023c63d0cf2b3029ff",
+ "has_readme": true,
+ "readme_chars": 3130,
+ "content": {
+  "one_liner": "把任何圖片重新畫成結構清楚、可以編輯的 SVG 向量圖的 AI 模型",
+  "features": [
+   "把圖片轉成可編輯的 SVG 向量圖",
+   "作者表示能保留小字、細線與精確位置",
+   "每次只啟用約 0.5B 參數，可在本機部署"
+  ],
+  "audience": "需要把圖片轉成向量圖的設計師、開發者與 AI 研究人員，要會操作 GPU 與命令列",
+  "use_cases": [
+   "把 CAD 圖、流程圖、圖表轉成精確的 SVG",
+   "把照片或自然場景重新畫成向量風格的 SVG",
+   "可能用來在本機取代付費的大型 AI API 做圖片轉向量"
+  ],
+  "barrier": "code",
+  "barrier_note": "本機執行需要 Linux、NVIDIA GPU 和命令列；另有 Hugging Face Spaces 線上展示",
+  "limitations": "需要 x86-64 Linux 和支援 BF16 的 NVIDIA GPU；溫度要依圖片類型調整，照片溫度太低可能產生重複的線條",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "c5ecb50db11d983ad11f",
+ "repo_id": 283046497,
+ "full_name": "airbytehq/airbyte",
+ "created_at": "2026-12-05T11:42:25+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "399977922b18039841d446975efb1be053866ef52651eeeb898a0f52fb423164",
+ "has_readme": true,
+ "readme_chars": 4765,
+ "content": {
+  "one_liner": "開源資料搬運工具，把 API、資料庫和檔案的資料同步到資料倉儲或 AI 應用",
+  "features": [
+   "提供 700 多個現成連接器（connector）",
+   "AI agent 可透過 Airbyte MCP 管理資料管線",
+   "可用免寫程式的 Connector Builder 自建連接器"
+  ],
+  "audience": "資料工程師、資料分析團隊，以及需要整合多個資料來源的企業技術人員",
+  "use_cases": [
+   "把 MySQL、PostgreSQL 的資料定期同步到 Snowflake 或 BigQuery",
+   "讓 Claude 等 AI agent 排查同步問題、讀取記錄檔",
+   "搭配 Airflow 或 Dagster 排程資料同步作業"
+  ],
+  "barrier": "code",
+  "barrier_note": "可註冊 Airbyte Cloud 使用，自架需部署 Airbyte Core，設定資料管線需要資料工程知識",
+  "limitations": "AI agent 直接讀取即時資料與搜尋功能僅限 Airbyte Cloud，且只能讀取；部分安全功能屬 Enterprise 版",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

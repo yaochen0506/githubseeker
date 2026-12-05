@@ -77,15 +77,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "用 Rust 程式碼產生影片的框架，適合交給 AI 代理快速製作動畫影片",
+     "features": [
+      "用程式碼組成每一格畫面，支援 SVG、3D 與 GPU 著色器",
+      "內建即時預覽視窗，可拖曳時間軸逐格檢視",
+      "作者表示算圖速度比 Remotion 快 30 倍以上"
+     ],
+     "audience": "想用程式或 AI 代理批次製作動態影片的 Rust 開發者、動態設計相關工作者",
+     "use_cases": [
+      "請 AI 代理用程式碼製作產品發表或宣傳影片",
+      "為 Podcast 或直式短影片加上音訊視覺化與字幕",
+      "為研討會每場演講批次產生開場畫面"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要安裝 Rust、ffmpeg 相關函式庫，並使用命令列與撰寫程式碼",
+     "limitations": "非 macOS／Linux 平台需從原始碼編譯，最多約 20 分鐘；Windows 需另裝 FFmpeg 9.0 與 LLVM，不支援內建編解碼器功能",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "0e52280e1827d96259b0",
     "has_readme": true,
     "from_cache": false,
     "attempts": 1,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要（success：You've hit your session limit · resets 3am (UTC)）"
+    "error": null
    }
   },
   {
@@ -140,15 +161,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "把 Claude Code、Codex 等 AI 寫程式助手集中管理的桌面工作台",
+     "features": [
+      "自動接手任務與 Bug，多個 Agent 互相委派協作",
+      "額度用完自動換帳號或等恢復後繼續執行",
+      "在飛書、Slack 等群組中替你以唯讀方式回答程式問題"
+     ],
+     "audience": "已經在使用 Claude Code、Codex 等 AI 程式助手的軟體開發者與團隊",
+     "use_cases": [
+      "把多個 Bug 交給不同 Agent 平行處理，驗收後再合併",
+      "同事在 Slack 或釘釘詢問程式碼，由 Agent 讀程式碼回覆",
+      "用 Android 或鴻蒙手機查看進度、回覆確認"
+     ],
+     "barrier": "code",
+     "barrier_note": "有現成安裝檔，但需先安裝並登入至少一個 Agent CLI，且要懂 Git 開發流程",
+     "limitations": "定時、預約與群組答疑需電腦保持喚醒；macOS 僅 ad-hoc 簽名需手動解除隔離；部分 Agent 功能不全",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "d2f9c0cbf130de1ba0c3",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -196,15 +238,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "在自己電腦上執行的影片剪輯軟體，可讓 AI 代理透過指令幫忙剪片",
+     "features": [
+      "可編輯的時間軸，素材會自動對齊剪輯點",
+      "提供 MCP 工具，讓 Codex、Claude Code 等 AI 剪片",
+      "內建浮動畫框、2.5D 透視等動態效果預設"
+     ],
+     "audience": "想自行建置或參與開發剪輯軟體的開發者，以及想用 AI 代理自動剪片的進階使用者",
+     "use_cases": [
+      "搭配 Video Autopilot Kit，讓 AI 代理分析素材並產生可再修改的剪輯計畫",
+      "在瀏覽器版匯入素材、預覽並編輯時間軸",
+      "可能用於延續開發這份停止更新的開源版本"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要 Node.js 22.13 以上與命令列操作，桌面版另需 Rust 與媒體執行環境",
+     "limitations": "原始碼停在 0.15.0 預覽版，之後不再更新；瀏覽器版無法輸出影片也不會自動儲存；不含簽章安裝檔與部分素材、模型",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "a4cc0db9af644186026d",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -265,15 +328,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "裝進 AI 寫程式助理，幫你設計出專業好看介面的 AI 技能包",
+     "features": [
+      "依產品類型自動產生完整設計系統",
+      "內建數十種 UI 風格、配色與字型搭配",
+      "支援 React、Flutter 等 22 種技術框架"
+     ],
+     "audience": "使用 Claude Code、Cursor 等 AI 寫程式工具，想做出好看網頁或 App 介面的開發者",
+     "use_cases": [
+      "請 AI 助理替 SaaS 或餐廳網站設計登陸頁",
+      "替既有 App 套用新的視覺主題風格",
+      "檢查介面是否有常見 UI/UX 錯誤設計"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要 Python 3、用命令列安裝，並搭配 Claude Code 等 AI 寫程式工具",
+     "limitations": "搜尋結果只提供設計建議，不會自動改寫 App；品牌、Logo 等進階功能屬付費版",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
-    "cache_key": "c3ad9f93d5d5e016a748",
+    "cache_key": "59fb674f8d39cad1af50",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -324,15 +408,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "收集知名品牌網站的 DESIGN.md 設計說明檔，讓 AI 照著風格做出介面",
+     "features": [
+      "提供多個知名網站分析出的 DESIGN.md 檔",
+      "涵蓋 AI、開發工具、金融、電商等類別",
+      "純 Markdown 格式，不需特殊工具"
+     ],
+     "audience": "使用 AI 寫程式工具做網頁的開發者、設計師與 vibe coding 愛好者",
+     "use_cases": [
+      "把 Stripe 風格的 DESIGN.md 放進專案，請 AI 做出類似質感的頁面",
+      "用 Google Stitch 等工具產生風格一致的介面",
+      "可能用來快速製作產品的 landing page"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要有程式專案，並搭配 AI 寫程式代理工具或 Google Stitch 使用",
+     "limitations": "README 未說明",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "f89ca69adcb8d83d9ea3",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -394,15 +499,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "透過 AI 助理，把想法、計畫或程式碼變成可互動的圖表網頁",
+     "features": [
+      "支援 10 種圖表，輸出可分享的單一 HTML 檔",
+      "架構診斷：找出程式碼的相依循環與複雜熱點",
+      "故事模式可匯出 1080p 影片，也能解說 PR"
+     ],
+     "audience": "使用 Claude Code、Codex、Cursor 等 AI 助理的開發者，以及想把計畫畫成圖表的人",
+     "use_cases": [
+      "讓 AI 讀取程式碼專案，畫出系統架構圖",
+      "把旅遊行程或學習計畫做成可互動的網頁",
+      "審查 PR 時，在架構圖上標出改了哪些地方"
+     ],
+     "barrier": "code",
+     "barrier_note": "需先有 Claude Code 等 AI 助理並用命令列安裝；產出的 HTML 用瀏覽器即可開",
+     "limitations": "架構診斷僅支援 JS/TS、Python、Java、Go、Rust、C/C++；HTML 裡的外部網站與地圖連結需要連網",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "10129ce723aa93206a2d",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -443,15 +569,35 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "幫 Antigravity 桌面版加上 Token 用量、模型額度與上下文監控面板的外掛",
+     "features": [
+      "即時顯示 Token 構成、上下文預算與壓縮進度",
+      "模型額度看板、輸出速度對比與用量熱力圖",
+      "費用參考換算、多帳號額度管理與介面中文化"
+     ],
+     "audience": "經常使用 Antigravity 桌面客戶端、想掌握 Token 用量與模型額度的使用者",
+     "use_cases": [
+      "查看 5 小時與每週額度剩餘量及重置倒數",
+      "依模型比較輸出速度與首字延遲，挑選合適模型",
+      "把用量換算成 API 參考金額，和訂閱費用比較"
+     ],
+     "barrier": "code",
+     "barrier_note": "需安裝 Antigravity 與 Node.js，可執行安裝腳本，進階管理需用命令列",
+     "limitations": "主要在 Windows 驗證，macOS 未實機測試；費用僅供參考；免 TUN 需自備本地代理；輔助程式可能被防毒軟體誤報",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "ea488dbce5a2092e4a4e",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -484,15 +630,35 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "用一張家用顯示卡從零訓練的 3.26 億參數小型語言模型與完整訓練流程",
+     "features": [
+      "包含資料串流、預訓練、SFT 微調完整流程",
+      "提供可直接下載的基礎版與對話版模型權重",
+      "內建終端機聊天介面，可在本機與模型對話"
+     ],
+     "audience": "想了解或親手訓練小型語言模型的開發者、學生與 AI 研究愛好者",
+     "use_cases": [
+      "下載對話版權重，在自己電腦的終端機和模型聊天",
+      "參考完整程式碼，用一般顯示卡練習從零訓練語言模型",
+      "閱讀作者整理的 9 個重大錯誤紀錄，學習避開 PyTorch 訓練陷阱"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要 Python 環境、使用命令列，並從 Hugging Face 下載模型權重",
+     "limitations": "模型權重採 CC-BY-NC-4.0 授權，因訓練資料含非商用內容，不能用於商業產品",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "c877f33d1e27f8322f1a",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -526,15 +692,34 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "MiniMax 預告推出的超大型開放權重多模態 AI 模型 M4",
+     "features": [
+      "總參數 2.74T 的 MoE 架構，原生支援多模態",
+      "支援 100 萬 token 的超長上下文",
+      "KV 快取可移到 SSD，作者表示不影響延遲"
+     ],
+     "audience": "AI 研究人員、需要自行部署大型語言模型的企業與開發者",
+     "use_cases": [
+      "作者表示擅長長時間的程式撰寫任務",
+      "用來執行 AI 代理（agent）類型的任務",
+      "研究人員可能用來閱讀技術報告、了解大型模型訓練方法"
+     ],
+     "barrier": "code",
+     "barrier_note": "權重尚未釋出，未來自行部署需要程式能力與大量高階運算硬體",
+     "limitations": "模型權重尚未釋出，目前只有技術報告；授權方式未標示",
+     "based_on": [
+      "readme"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "77618a6b8399df50fe9f",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -573,15 +758,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "在 Windows 電腦上執行的 AI 助理，能把你說的話打進任何軟體，也能代你操作 Telegram",
+     "features": [
+      "語音聽寫：用 Whisper 把說話內容打進任何 App",
+      "AI 代理操作 Windows，並依權限代你讀寫 Telegram",
+      "可選 ChatGPT、Claude、Ollama 等多種 AI 模型"
+     ],
+     "audience": "想用語音打字、希望 AI 助理幫忙處理 Telegram 訊息與電腦操作的 Windows 使用者",
+     "use_cases": [
+      "在任何軟體裡用說的代替打字，例如寫信或寫文件",
+      "透過自己的 Telegram 機器人遠端請 AI 代理處理事情",
+      "設定 Allow/Ask/Never 規則，讓 AI 代你回覆 Telegram 訊息"
+     ],
+     "barrier": "install",
+     "barrier_note": "需在 Windows 10/11 安裝程式，並準備 AI 帳號或 API key",
+     "limitations": "安裝程式尚未簽章，可能出現 SmartScreen 警告；安裝需下載 5～20 分鐘；Windows 版沒有 macOS 版的部分 Telegram 介面功能",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "1f8a4db9ce3b9f6edef4",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -646,15 +852,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "讓 AI 模型直接產生圖表、表單等互動介面的開發框架",
+     "features": [
+      "OpenUI Lang 語言，邊串流邊即時顯示介面",
+      "內建圖表、表單、表格等元件與聊天介面",
+      "支援 React、Vue、Svelte、Angular"
+     ],
+     "audience": "想在 AI 聊天機器人或應用程式中顯示互動介面的前端與 AI 開發者",
+     "use_cases": [
+      "打造 AI 助理，回答時直接顯示圖表或表格",
+      "讓 LangChain 代理程式輸出可互動的表單與介面",
+      "用 AI 產生電子郵件內容並匯出 HTML"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要會 TypeScript 或 JavaScript 前端開發，並串接 AI 模型",
+     "limitations": "作者表示比 JSON 最多少用 67% token，尚未獨立驗證；官方聲明沒有發行任何加密貨幣",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "9eae07dd8058cf8ab64d",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -708,15 +935,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "在終端機裡用 AI 代理人研究股票、總經與投資風險的工具",
+     "features": [
+      "主代理人分派股票、總經、量化、風險專家代理人",
+      "回答中每個數字都標註資料來源",
+      "可匯出 PDF 報告，也能自訂代理人與技能"
+     ],
+     "audience": "想用 AI 輔助做公司財報、估值與市場研究，而且會用命令列的投資研究者",
+     "use_cases": [
+      "查詢某家公司的財報、估值與新聞並產生分析報告",
+      "做 DCF 估值或財報公布前的預覽",
+      "檢視投資組合的風險與波動"
+     ],
+     "barrier": "code",
+     "barrier_note": "需用 npm 或安裝程式安裝，在終端機操作，並準備 Tauric 或其他 AI 服務的 API key",
+     "limitations": "只做研究與回答，不會幫你下單交易；使用其他模型時，財報與新聞資料仍需 Tauric API key",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "6364cf2dcae92e86f52d",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -763,15 +1011,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "讓 AI 寫程式助理照著規格、流程與範本來開發軟體的工具包",
+     "features": [
+      "內建規格驅動開發（SDD）流程，從規格做到程式碼",
+      "可加裝修 bug 與點子評估的擴充流程",
+      "能用 preset、擴充與 workflow 自訂團隊流程"
+     ],
+     "audience": "使用 GitHub Copilot 等 AI 寫程式助理的開發者與軟體團隊",
+     "use_cases": [
+      "先寫好功能規格，再讓 AI 助理規劃、拆任務並實作",
+      "找出 bug 原因、修正並記錄驗證結果",
+      "蒐集證據，判斷一個產品點子值不值得投入"
+     ],
+     "barrier": "code",
+     "barrier_note": "需安裝 Python 3.11+、uv，用命令列操作，並搭配支援的 AI 寫程式助理",
+     "limitations": "社群目錄的元件未經審核，安裝或執行前應自行檢查原始碼；指令需在助理聊天中逐一執行並檢視結果",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "971e53743a9cde966320",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -807,15 +1076,35 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "把任何圖片重新畫成結構清楚、可以編輯的 SVG 向量圖的 AI 模型",
+     "features": [
+      "把圖片轉成可編輯的 SVG 向量圖",
+      "作者表示能保留小字、細線與精確位置",
+      "每次只啟用約 0.5B 參數，可在本機部署"
+     ],
+     "audience": "需要把圖片轉成向量圖的設計師、開發者與 AI 研究人員，要會操作 GPU 與命令列",
+     "use_cases": [
+      "把 CAD 圖、流程圖、圖表轉成精確的 SVG",
+      "把照片或自然場景重新畫成向量風格的 SVG",
+      "可能用來在本機取代付費的大型 AI API 做圖片轉向量"
+     ],
+     "barrier": "code",
+     "barrier_note": "本機執行需要 Linux、NVIDIA GPU 和命令列；另有 Hugging Face Spaces 線上展示",
+     "limitations": "需要 x86-64 Linux 和支援 BF16 的 NVIDIA GPU；溫度要依圖片類型調整，照片溫度太低可能產生重複的線條",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "3008429a12de11bf5d51",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -862,15 +1151,35 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "在 Windows 電腦上安裝 Android 應用程式（APK 檔）的工具",
+     "features": [
+      "在 Windows 上安裝 APK 格式的 Android App",
+      "提供 PowerShell 安裝腳本，引導完成安裝",
+      "支援 ARM64、x86、x64 裝置"
+     ],
+     "audience": "想在 Windows 電腦上安裝、使用 Android App 的使用者",
+     "use_cases": [
+      "把下載好的 APK 檔安裝到 Windows 上使用",
+      "可能搭配 WSA（Windows 的 Android 子系統）安裝 App"
+     ],
+     "barrier": "install",
+     "barrier_note": "需下載安裝包、執行 PowerShell 腳本或手動安裝憑證與相依套件，需要管理員權限",
+     "limitations": "需要 Windows 10 Build 17763 以上，至少 400MB 空間；手動安裝需開啟側載模式並安裝憑證",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "90a728bfd790115ab24b",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -921,15 +1230,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "跨平台的串流影片下載工具，支援 DASH、HLS、MSS 點播與直播",
+     "features": [
+      "下載 MPD/M3U8/ISM 串流，支援點播與直播錄製",
+      "可讀取 Cookie 檔案與設定檔，保存常用選項",
+      "內建 merge、mux 等工具，搭配 FFmpeg 合併影音"
+     ],
+     "audience": "熟悉命令列、需要下載或錄製串流影片的進階使用者與技術研究者",
+     "use_cases": [
+      "下載有合法權限的 HLS 或 DASH 點播影片",
+      "錄製 DASH/HLS 直播串流並存成檔案",
+      "把分開的影片、音訊與字幕合併成同一個檔案"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要在終端機用命令列參數操作，合併混流功能需另外安裝 FFmpeg",
+     "limitations": "僅供學習研究，只能下載有合法權限的內容；舊版 Windows 終端機可能不支援；網路不穩時不建議開啟 live-pipe-mux",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "f7a2b8c9e05d821f7fe8",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -970,15 +1300,35 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "Salt Player 是一款播放手機和電腦裡音樂檔的播放器 App",
+     "features": [
+      "支援 Android、iPhone/iPad、Windows 多個平台",
+      "支援小米、vivo、OPPO、魅族等手機系統的特殊功能",
+      "這個儲存庫用來發布新版本和收集意見回饋"
+     ],
+     "audience": "手機或電腦裡存有音樂檔、想找一款本機播放器的一般使用者",
+     "use_cases": [
+      "在 Android 手機上播放自己下載的音樂檔",
+      "在支援的車機系統（如 CarWith）上播放音樂",
+      "在 Windows 電腦透過 Microsoft Store 或 Steam 安裝來聽音樂"
+     ],
+     "barrier": "online",
+     "barrier_note": "從 Google Play、App Store 或 Microsoft Store 等商店下載就能使用",
+     "limitations": "Android 需 6.0 以上；Google Play 版和標準版互不相容；2024 年起不再支援 DSD 格式；華為音樂控制中心不支援",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "11fb81d925d48581d9bf",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -1042,15 +1392,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "開源資料搬運工具，把 API、資料庫和檔案的資料同步到資料倉儲或 AI 應用",
+     "features": [
+      "提供 700 多個現成連接器（connector）",
+      "AI agent 可透過 Airbyte MCP 管理資料管線",
+      "可用免寫程式的 Connector Builder 自建連接器"
+     ],
+     "audience": "資料工程師、資料分析團隊，以及需要整合多個資料來源的企業技術人員",
+     "use_cases": [
+      "把 MySQL、PostgreSQL 的資料定期同步到 Snowflake 或 BigQuery",
+      "讓 Claude 等 AI agent 排查同步問題、讀取記錄檔",
+      "搭配 Airflow 或 Dagster 排程資料同步作業"
+     ],
+     "barrier": "code",
+     "barrier_note": "可註冊 Airbyte Cloud 使用，自架需部署 Airbyte Core，設定資料管線需要資料工程知識",
+     "limitations": "AI agent 直接讀取即時資料與搜尋功能僅限 Airbyte Cloud，且只能讀取；部分安全功能屬 Enterprise 版",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "c5ecb50db11d983ad11f",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   }
  ],
@@ -1433,16 +1804,17 @@
  },
  "summary_stats": {
   "enabled": true,
-  "reason": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要",
+  "reason": null,
   "model": "claude-opus-5-5",
-  "attempted": 18,
-  "done": 0,
-  "failed": 18,
+  "attempted": 36,
+  "done": 18,
+  "failed": 0,
   "skipped": 0,
   "cached": 0,
-  "calls": 1,
-  "input_tokens": 0,
-  "output_tokens": 0,
-  "cost_usd": 0.0
- }
+  "calls": 19,
+  "input_tokens": 107824,
+  "output_tokens": 11295,
+  "cost_usd": 0.771544
+ },
+ "summary_backfilled_at": "2026-12-05T11:42:25+08:00"
 }

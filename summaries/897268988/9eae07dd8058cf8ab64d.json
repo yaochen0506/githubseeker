@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "9eae07dd8058cf8ab64d",
+ "repo_id": 897268988,
+ "full_name": "thesysdev/openui",
+ "created_at": "2026-12-05T11:41:41+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "e356085735dbb0b295b685cbc2c65124778a960d95f4e7cd7ac38cd2d6d0f648",
+ "has_readme": true,
+ "readme_chars": 8905,
+ "content": {
+  "one_liner": "讓 AI 模型直接產生圖表、表單等互動介面的開發框架",
+  "features": [
+   "OpenUI Lang 語言，邊串流邊即時顯示介面",
+   "內建圖表、表單、表格等元件與聊天介面",
+   "支援 React、Vue、Svelte、Angular"
+  ],
+  "audience": "想在 AI 聊天機器人或應用程式中顯示互動介面的前端與 AI 開發者",
+  "use_cases": [
+   "打造 AI 助理，回答時直接顯示圖表或表格",
+   "讓 LangChain 代理程式輸出可互動的表單與介面",
+   "用 AI 產生電子郵件內容並匯出 HTML"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會 TypeScript 或 JavaScript 前端開發，並串接 AI 模型",
+  "limitations": "作者表示比 JSON 最多少用 67% token，尚未獨立驗證；官方聲明沒有發行任何加密貨幣",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}
