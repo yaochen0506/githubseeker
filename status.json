@@ -1,94 +1,94 @@
 {
  "schema_version": "1",
- "updated_at": "2026-12-04T03:35:07+08:00",
- "business_date": "2026-12-04",
- "last_run_id": "20261204T033230-47186081576.1",
+ "updated_at": "2026-12-05T09:02:10+08:00",
+ "business_date": "2026-12-05",
+ "last_run_id": "20261205T085931-47458291631.1",
  "last_run_complete": true,
- "last_complete_run_id": "20261204T033230-47186081576.1",
- "last_complete_at": "2026-12-04T03:35:07+08:00",
+ "last_complete_run_id": "20261205T085931-47458291631.1",
+ "last_complete_at": "2026-12-05T09:02:10+08:00",
  "sources": [
   {
    "source_id": "all-daily",
-   "status": "ok",
-   "rows": 16,
-   "error": null
-  },
-  {
-   "source_id": "all-weekly",
-   "status": "ok",
-   "rows": 16,
-   "error": null
-  },
-  {
-   "source_id": "python-daily",
-   "status": "ok",
-   "rows": 24,
-   "error": null
-  },
-  {
-   "source_id": "python-weekly",
-   "status": "ok",
-   "rows": 15,
-   "error": null
-  },
-  {
-   "source_id": "typescript-daily",
-   "status": "ok",
-   "rows": 19,
-   "error": null
-  },
-  {
-   "source_id": "typescript-weekly",
-   "status": "ok",
-   "rows": 19,
-   "error": null
-  },
-  {
-   "source_id": "zh-daily",
-   "status": "ok",
-   "rows": 21,
-   "error": null
-  },
-  {
-   "source_id": "zh-weekly",
-   "status": "ok",
-   "rows": 22,
-   "error": null
-  },
-  {
-   "source_id": "javascript-daily",
-   "status": "ok",
-   "rows": 9,
-   "error": null
-  },
-  {
-   "source_id": "javascript-weekly",
    "status": "ok",
    "rows": 11,
    "error": null
   },
   {
-   "source_id": "go-daily",
+   "source_id": "all-weekly",
    "status": "ok",
    "rows": 14,
    "error": null
   },
   {
-   "source_id": "go-weekly",
+   "source_id": "python-daily",
+   "status": "ok",
+   "rows": 14,
+   "error": null
+  },
+  {
+   "source_id": "python-weekly",
+   "status": "ok",
+   "rows": 17,
+   "error": null
+  },
+  {
+   "source_id": "typescript-daily",
+   "status": "ok",
+   "rows": 17,
+   "error": null
+  },
+  {
+   "source_id": "typescript-weekly",
+   "status": "ok",
+   "rows": 20,
+   "error": null
+  },
+  {
+   "source_id": "zh-daily",
+   "status": "ok",
+   "rows": 20,
+   "error": null
+  },
+  {
+   "source_id": "zh-weekly",
+   "status": "ok",
+   "rows": 20,
+   "error": null
+  },
+  {
+   "source_id": "javascript-daily",
+   "status": "ok",
+   "rows": 6,
+   "error": null
+  },
+  {
+   "source_id": "javascript-weekly",
+   "status": "ok",
+   "rows": 9,
+   "error": null
+  },
+  {
+   "source_id": "go-daily",
    "status": "ok",
    "rows": 15,
+   "error": null
+  },
+  {
+   "source_id": "go-weekly",
+   "status": "ok",
+   "rows": 18,
    "error": null
   },
   {
    "source_id": "rust-daily",
    "status": "ok",
-   "rows": 15,
+   "rows": 8,
    "error": null
   },
   {
    "source_id": "rust-weekly",
    "status": "ok",
-   "rows": 7,
+   "rows": 12,
    "error": null
   },
   {
@@ -100,37 +100,37 @@
   {
    "source_id": "jupyter-weekly",
    "status": "ok",
-   "rows": 21,
+   "rows": 19,
    "error": null
   },
   {
    "source_id": "cpp-daily",
    "status": "ok",
-   "rows": 13,
+   "rows": 10,
    "error": null
   },
   {
    "source_id": "cpp-weekly",
    "status": "ok",
-   "rows": 21,
+   "rows": 18,
    "error": null
   },
   {
    "source_id": "java-daily",
    "status": "ok",
-   "rows": 18,
+   "rows": 16,
    "error": null
   },
   {
    "source_id": "java-weekly",
    "status": "ok",
-   "rows": 18,
+   "rows": 20,
    "error": null
   },
   {
    "source_id": "new-30d",
    "status": "ok",
-   "rows": 99,
+   "rows": 100,
    "error": null
   },
   {
@@ -141,9 +141,9 @@
   }
  ],
  "counts": {
-  "source_hits": 533,
-  "observations": 297,
-  "unresolved": 2,
+  "source_hits": 504,
+  "observations": 404,
+  "unresolved": 1,
   "tracking": 200
  },
  "api_usage": {
@@ -155,11 +155,11 @@
    "used_by_headers": 2
   },
   "core": {
-   "requests": 299,
+   "requests": 405,
    "limit": 5000,
    "remaining_first": 4999,
-   "remaining_last": 4701,
-   "used_by_headers": 299
+   "remaining_last": 4595,
+   "used_by_headers": 405
   }
  }
 }
