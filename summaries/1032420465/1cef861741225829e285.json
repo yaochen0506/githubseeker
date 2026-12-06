@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "1cef861741225829e285",
+ "repo_id": 1032420465,
+ "full_name": "figma/mcp-server-guide",
+ "created_at": "2026-12-06T08:12:06+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "c0c817246ef9c685afa3cf7c141370f3196964aee4d0257093dc899704c31445",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "教你把 Figma 設計資料接到 AI 程式助理，讓 AI 依設計稿產生程式碼",
+  "features": [
+   "從選取的 Figma 畫框產生程式碼",
+   "擷取變數、元件與版面資料給 AI 參考",
+   "讓 AI 直接在 Figma 畫布建立或修改內容"
+  ],
+  "audience": "使用 Figma 的設計師與前端工程師，以及用 AI 程式助理寫程式的產品團隊",
+  "use_cases": [
+   "複製 Figma 畫框連結，請 AI 助理照設計稿寫出 SwiftUI 或 React 程式碼",
+   "把設計系統的顏色、間距等變數帶進程式碼中使用",
+   "把網頁擷取轉成 Figma 設計稿（功能陸續開放中）"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Figma 帳號，並在 VS Code、Cursor、Claude Code 等工具中設定 MCP",
+  "limitations": "讀取資料有次數限制，Starter 方案每月僅 6 次；寫入畫布功能為 Beta，日後將改為付費；選取範圍太大可能出錯",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

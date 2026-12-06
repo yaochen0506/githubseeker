@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "ca6e127470cb9805b06c",
+ "repo_id": 1373493776,
+ "full_name": "margelo/nitro-ui",
+ "created_at": "2026-12-06T08:13:58+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "e92ead32782b4fc6278a13d6891fbeb0157ecce8819a14fbc5d445b559696625",
+ "has_readme": true,
+ "readme_chars": 751,
+ "content": {
+  "one_liner": "讓開發者用 React 和 TypeScript 寫出原生 iOS 與 Android App 的框架",
+  "features": [
+   "在主執行緒同步繪製真正的 UIKit 與 Android 原生畫面",
+   "依 TypeScript 規格自動產生 Swift、Kotlin 呼叫介面",
+   "預設用 Lynx Starlight 排版，也可改用 Yoga"
+  ],
+  "audience": "會 React 與 TypeScript 的手機 App 工程師，或 React Native、Expo 開發者",
+  "use_cases": [
+   "用 React 開發同時支援 iOS 與 Android 的原生 App",
+   "在 App 中直接呼叫 Swift 或 Kotlin 寫的原生功能",
+   "把既有 React Native 或 Expo 專案遷移過來"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會寫程式並使用命令列；iOS 開發需 Apple Silicon Mac 與 Xcode 27",
+  "limitations": "iOS 需 Apple Silicon Mac 與 Xcode 27；Android 需 Mac 或 x86-64 的 Linux、Windows",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

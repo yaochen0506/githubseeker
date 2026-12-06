@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "7f11f694b49bf266ab08",
+ "repo_id": 808045485,
+ "full_name": "LadybirdBrowser/ladybird",
+ "created_at": "2026-12-06T08:13:20+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "ce696307937b13819cd170dac7bd758fd55dbea5676b8b51de7167fa825cfb8f",
+ "has_readme": true,
+ "readme_chars": 2179,
+ "content": {
+  "one_liner": "從頭打造、不依賴現有引擎的獨立網頁瀏覽器",
+  "features": [
+   "採用依網頁標準自行開發的全新瀏覽器引擎",
+   "多程序架構，不同網站在各自的沙盒中執行",
+   "內建 JavaScript、WebAssembly 與影音播放支援"
+  ],
+  "audience": "想嘗鮮試用獨立瀏覽器的使用者，以及關注瀏覽器技術的開發者",
+  "use_cases": [
+   "下載 alpha 版試用，並回報無法正常顯示的網站",
+   "開發者自行編譯原始碼，參與瀏覽器開發"
+  ],
+  "barrier": "install",
+  "barrier_note": "可下載 Linux 或 macOS 的 alpha 版；Windows 需透過 WSL2，自行編譯需會用命令列",
+  "limitations": "目前是 alpha 版，部分網站無法正常運作，有時會當掉",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

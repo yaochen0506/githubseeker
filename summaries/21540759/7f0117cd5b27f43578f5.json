@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "7f0117cd5b27f43578f5",
+ "repo_id": 21540759,
+ "full_name": "avelino/awesome-go",
+ "created_at": "2026-12-06T08:14:23+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "1ec027744821296d2cae24e32d57ea101a754408a8974fd7c78ee8382015bb3e",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "精選整理 Go 語言好用框架、函式庫與軟體的分類清單",
+  "features": [
+   "依主題分類，涵蓋 AI、資料庫、網頁框架等上百類",
+   "每個專案附一句簡短說明",
+   "另外整理電子書、教學、研討會等學習資源"
+  ],
+  "audience": "使用 Go 語言的開發者，以及想了解 Go 生態系有哪些工具的人",
+  "use_cases": [
+   "開發時尋找適合的 Go 函式庫，例如資料庫驅動或網頁框架",
+   "瀏覽 AI、音訊等分類，了解有哪些 Go 開源工具",
+   "透過電子書與教學清單學習 Go 語言"
+  ],
+  "barrier": "online",
+  "barrier_note": "直接在網頁上瀏覽清單就好，不過清單裡的工具大多要會寫程式才能用",
+  "limitations": "作者表示清單裡可能有已經停止維護或不適合的專案，歡迎使用者提交 pull request 修正",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

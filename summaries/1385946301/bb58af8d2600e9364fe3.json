@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "bb58af8d2600e9364fe3",
+ "repo_id": 1385946301,
+ "full_name": "Niko1221/Strata",
+ "created_at": "2026-12-06T08:11:27+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "a15e5882d377ab327c825e4f89a85186bbb92aad2dbc8ad150877d1f969de4d4",
+ "has_readme": true,
+ "readme_chars": 4553,
+ "content": {
+  "one_liner": "在自己的電腦上離線執行大型 AI 模型，可以聊天、寫程式、處理圖片",
+  "features": [
+   "Windows、Linux、Mac 都有一鍵安裝的桌面 App",
+   "依顯示卡記憶體大小提供不同的模型套件",
+   "可接 Claude Code 等寫程式工具使用"
+  ],
+  "audience": "想在自己電腦上使用 AI、不想註冊帳號的人，以及有中高階顯示卡或 Apple Silicon Mac 的使用者",
+  "use_cases": [
+   "在本機和 AI 聊天、處理檔案與圖片，不用上傳到雲端",
+   "讓 Claude Code、Codex CLI 等工具改用本機模型",
+   "依自己顯示卡的記憶體挑選合適的模型套件來執行"
+  ],
+  "barrier": "install",
+  "barrier_note": "要下載安裝桌面 App 並挑選模型，需要有支援的顯示卡或 M1 以上的 Mac，不用註冊帳號",
+  "limitations": "模型檔案大約 10～28 GB，需要足夠的顯示卡記憶體或 RAM；AMD RX 6000 系列屬實驗性支援，Intel Arc 只支援 Linux",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

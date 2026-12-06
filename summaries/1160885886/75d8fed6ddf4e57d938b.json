@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "75d8fed6ddf4e57d938b",
+ "repo_id": 1160885886,
+ "full_name": "ravindu644/Droidspaces-OSS",
+ "created_at": "2026-12-06T08:11:20+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "82bfc7bedeec43307b5161dce4cbbd99c52c7905af0ec42e7af1a711efd6f4a7",
+ "has_readme": true,
+ "readme_chars": 5057,
+ "content": {
+  "one_liner": "在已 root 的 Android 手機或 Linux 電腦上，用容器執行完整 Linux 系統",
+  "features": [
+   "不用模擬器或虛擬機，各發行版用自己的 init 開機",
+   "內建 NAT、Gateway、macvlan 網路模式",
+   "支援手機桌面環境、GPU 加速、容器內跑 Docker"
+  ],
+  "audience": "已將手機 root、想在手機或電腦上跑完整 Linux 的進階玩家與開發者",
+  "use_cases": [
+   "在手機上執行 Ubuntu、Debian、Arch 等 Linux 發行版",
+   "把手機當成家用伺服器，搭配 Tailscale 或 Docker",
+   "在手機上開啟 KDE Plasma 等 Linux 桌面環境"
+  ],
+  "barrier": "code",
+  "barrier_note": "Android 需 root 且核心要有特定設定，多數原廠核心不支援；Linux 需 root 權限",
+  "limitations": "屬特權容器，容器內惡意 root 程式可能影響主機；勿執行不信任的程式，硬體存取與特權模式需要時才開啟",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

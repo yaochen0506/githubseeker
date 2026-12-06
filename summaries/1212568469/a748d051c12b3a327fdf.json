@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "a748d051c12b3a327fdf",
+ "repo_id": 1212568469,
+ "full_name": "ArnasDon/wacrm",
+ "created_at": "2026-12-06T08:11:53+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "485841f0a450d26266c9351041d3b7025b7b6625528643aa1ac94129188fe6e3",
+ "has_readme": true,
+ "readme_chars": 7702,
+ "content": {
+  "one_liner": "可以自己架設的 WhatsApp 客戶管理系統範本，團隊能共用收件匣",
+  "features": [
+   "多人共用一個 WhatsApp 號碼的收件匣與對話指派",
+   "銷售流程看板、聯絡人管理與群發訊息",
+   "免寫程式的自動化流程與 AI 回覆助理"
+  ],
+  "audience": "用 WhatsApp 接待客戶的中小企業團隊，以及想自己掌握資料、不想按人頭付費的開發者",
+  "use_cases": [
+   "客服團隊多人輪流回覆同一個 WhatsApp 商業號碼",
+   "用 Meta 核准的範本群發促銷訊息並追蹤已讀狀況",
+   "串接自己的 OpenAI 或 Anthropic 金鑰，依常見問題自動草擬回覆"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 fork 程式碼、設定 Supabase、Meta WhatsApp Business API 與主機環境變數",
+  "limitations": "這是範本而不是現成服務，需自行架設維護；要使用官方 WhatsApp Business API；介面只支援英、韓、葡、西語",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

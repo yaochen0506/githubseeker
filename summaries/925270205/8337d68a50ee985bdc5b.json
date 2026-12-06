@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "8337d68a50ee985bdc5b",
+ "repo_id": 925270205,
+ "full_name": "trycua/cua",
+ "created_at": "2026-12-06T08:12:49+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "aeba9a80032b1e30e679590967b39cc6aca8d14b7ff6c92a3bad8d5285e641b9",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "讓 AI 代理人操作電腦桌面、虛擬機與沙箱的開源工具組",
+  "features": [
+   "Cua Spaces 桌面 App 給代理人完整虛擬桌面",
+   "Cua Driver 讓代理人操作三大系統的 App",
+   "Lume 在 Apple Silicon 建立 macOS／Linux VM"
+  ],
+  "audience": "開發 AI 代理人的工程師、研究電腦操作代理人的研究者，以及想讓團隊與代理人共用電腦的人",
+  "use_cases": [
+   "讓 AI 代理人在背景操作計算機等桌面 App 並驗證結果",
+   "在 Mac 上建立 macOS 虛擬機並用 SSH 連線",
+   "用 Cua Bench 建立任務來評估代理人表現"
+  ],
+  "barrier": "code",
+  "barrier_note": "多數元件需用命令列或 SDK 安裝；Spaces App 需 macOS 26 以上",
+  "limitations": "Spaces 個人免費，Pro、Teams 需付費；部分採 FSL 授權；CUA-S1 為早期研究版；多個舊套件已停止維護",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "b0ecdf80513ad558864a",
+ "repo_id": 658928958,
+ "full_name": "ollama/ollama",
+ "created_at": "2026-12-06T08:13:01+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "9686ccd6f1f4381f8e09a0a3918ff2db5a3f247e4f6f2d1a3dd61c10518e0e2e",
+ "has_readme": true,
+ "readme_chars": 9045,
+ "content": {
+  "one_liner": "在自己電腦或雲端執行 Gemma、Qwen、DeepSeek 等開放 AI 模型的工具",
+  "features": [
+   "支援 macOS、Windows、Linux 與 Docker",
+   "可直接和模型對話，也提供 REST API",
+   "可串接 Claude Code、Codex 等工具"
+  ],
+  "audience": "想在本機使用開放 AI 模型、重視隱私的使用者，以及要開發 AI 應用的開發者",
+  "use_cases": [
+   "在自己電腦上和 Gemma 等模型聊天",
+   "搭配 OpenClaw 在 WhatsApp、Telegram 等平台當個人 AI 助理",
+   "搭配 Open WebUI 等社群介面使用圖形化聊天"
+  ],
+  "barrier": "code",
+  "barrier_note": "可下載安裝，但啟動模型與串接功能主要要用命令列操作",
+  "limitations": "README 未說明",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

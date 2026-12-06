@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "6b72f39cf4068fe4ac0a",
+ "repo_id": 521655652,
+ "full_name": "Infisical/infisical",
+ "created_at": "2026-12-06T08:11:33+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "1377b3d7f3f232dbd9b894ba477eddc08c5697b152332e039569633a0c9db218",
+ "has_readme": true,
+ "readme_chars": 9611,
+ "content": {
+  "one_liner": "開源資安平台，集中管理密碼金鑰、憑證、特權存取與 AI 代理權限",
+  "features": [
+   "集中管理各環境的機密設定，支援版本紀錄與定期輪替",
+   "簽發、追蹤與更新 X.509 憑證，到期前會提醒",
+   "讓 AI 代理呼叫 API 時不必直接拿到真正的憑證"
+  ],
+  "audience": "開發團隊、DevOps 與資安人員，以及需要管理伺服器、資料庫存取權限的 IT 團隊",
+  "use_cases": [
+   "把散落各處的 API 金鑰、資料庫密碼集中管理並同步到 GitHub、AWS",
+   "掃描 git 紀錄找出外洩的密碼，並在提交前擋下",
+   "讓 Claude Code 等 AI 代理安全呼叫外部服務"
+  ],
+  "barrier": "code",
+  "barrier_note": "可註冊 Infisical Cloud 使用，但整合與自架需要 Docker、CLI 和開發知識",
+  "limitations": "主程式採 MIT 授權，但 ee 目錄內的企業功能需要購買 Infisical 授權",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

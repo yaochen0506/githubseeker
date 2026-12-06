@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "ff812cff84419e29f828",
+ "repo_id": 720999514,
+ "full_name": "kunkundi/crossdesk",
+ "created_at": "2026-12-06T08:13:14+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "7e70ea1415ce60fe0ce7a9a492a77d57e1bba217627a5cbfb0424da4b82b44a3",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "輕量的跨平台遠端桌面軟體，用電腦、手機或瀏覽器就能遠端操控其他電腦",
+  "features": [
+   "支援 Windows、macOS、Linux 主機，可從 App 或網頁操控",
+   "區網直連、DeskHub 多台桌面同時預覽與群組控制",
+   "雙窗格檔案傳輸，也能透過 MCP 讓 Agent 操作電腦"
+  ],
+  "audience": "需要遠端操控自己或他人電腦的一般使用者、管理多台電腦的人，以及想自架服務的技術人員",
+  "use_cases": [
+   "在外用手機或瀏覽器連回家裡電腦操作",
+   "在區網內用 IP 與密碼直連另一台電腦，不經雲端服務",
+   "在同一畫面監看多台電腦並批次傳送檔案"
+  ],
+  "barrier": "install",
+  "barrier_note": "被控制的電腦要安裝軟體；控制端可以用 App 或網頁，不用寫程式",
+  "limitations": "手機與網頁只能當控制端；HarmonyOS、CLI、MCP 仍在開發中；開啟信任裝置限制後，舊版用戶端與 CLI、MCP 無法連線",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

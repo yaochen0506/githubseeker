@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "14ac348399fa5a0536fb",
+ "repo_id": 793375104,
+ "full_name": "Shubhamsaboo/awesome-llm-apps",
+ "created_at": "2026-12-06T08:14:29+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "7dc6be3f5d1cb1b0a1873bd9c85b5794c8acb0a337dcf6eea6a8b5026dbadcb0",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "收錄 100 多個免費開源 AI Agent、Agent 技能與 RAG 應用的範本合集",
+  "features": [
+   "涵蓋語音、多代理團隊、MCP、RAG 等多種範本",
+   "支援 Claude、Gemini、GPT、DeepSeek 等模型",
+   "可替 Claude Code 等程式代理加裝新技能"
+  ],
+  "audience": "想學習或打造 AI Agent、RAG 應用的開發者，以及想找現成範本改用的創業者",
+  "use_cases": [
+   "把部落格文章轉成有旁白的 Podcast 節目",
+   "用白話提問分析 CSV 或 Excel 資料",
+   "對自己的 PDF 文件提問並取得回答"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要用命令列下載程式碼、安裝 Python 環境，多數範本還需要 AI 模型的 API 金鑰",
+  "limitations": "README 未說明",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

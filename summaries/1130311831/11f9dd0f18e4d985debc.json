@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "11f9dd0f18e4d985debc",
+ "repo_id": 1130311831,
+ "full_name": "yuaotian/antigravity-proxy",
+ "created_at": "2026-12-06T08:14:42+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "c40c1fb0fc6152e2327b6514b494ecf98fbcfa50b6df81b101c88483915d08b0",
+ "has_readme": true,
+ "readme_chars": 11532,
+ "content": {
+  "one_liner": "讓 Windows 上的 Antigravity 不用開 TUN 模式也能走代理的補丁工具",
+  "features": [
+   "只代理 Antigravity 相關程式，支援 SOCKS5／HTTP",
+   "不需 TUN 模式與管理員權限，放進安裝目錄即生效",
+   "IDE 插件顯示代理狀態、日誌與 Token 用量"
+  ],
+  "audience": "在 Windows 上使用 Antigravity IDE、桌面版或 CLI，且需要透過代理連線的使用者",
+  "use_cases": [
+   "讓 Antigravity 走指定代理，又不影響系統其他網路流量",
+   "在 IDE 聊天框查看 Token、上下文與額度用量",
+   "在 JetBrains、Zed、VS Code 透過 ACP 使用 Antigravity 時走代理"
+  ],
+  "barrier": "install",
+  "barrier_note": "需 Windows 與現成代理軟體，可裝 IDE 插件或執行 PowerShell 安裝腳本",
+  "limitations": "僅支援 Windows，WSL 不能用；Antigravity 更新可能刪除補丁需修復；可能被防毒軟體攔截",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

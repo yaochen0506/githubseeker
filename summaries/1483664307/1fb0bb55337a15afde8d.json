@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "1fb0bb55337a15afde8d",
+ "repo_id": 1483664307,
+ "full_name": "okimesem1983/blender-ai-mcp-addon",
+ "created_at": "2026-12-06T08:12:20+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "82571c6554e6e683b8ed68a11fe8e248cb3789e3afb3b841c47467c7c1801f40",
+ "has_readme": true,
+ "readme_chars": 6426,
+ "content": {
+  "one_liner": "Blender 外掛，讓你用聊天方式請 AI 檢查場景、建立物件和設定材質",
+  "features": [
+   "內建 21 種場景工具，可建立、編輯、截圖與匯出",
+   "支援 OpenAI、Claude、Gemini、Ollama 等模型",
+   "可設定管理者、執行者、審查者的多 AI 協作流程"
+  ],
+  "audience": "想加快製作速度的 3D 美術、想自動化重複工作的技術美術，以及把 AI 工具接上 Blender 的開發者",
+  "use_cases": [
+   "請 AI 建立有展示台、攝影機和三盞燈的產品展示場景",
+   "把選取的物件複製成整齊排列的五個",
+   "從 Poly Haven 等素材庫搜尋並匯入適合的素材"
+  ],
+  "barrier": "install",
+  "barrier_note": "需安裝 Blender 4.2 以上並匯入外掛 ZIP，再填入 AI 服務的連線金鑰或使用本機 Ollama",
+  "limitations": "發行版只支援 Windows x64；Python 檢查不是安全沙箱；聊天紀錄只保留在本次工作階段；需選用支援工具呼叫的模型",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

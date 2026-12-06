@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "1e2c6a2b19d88afadbe0",
+ "repo_id": 182502850,
+ "full_name": "GopeedLab/gopeed",
+ "created_at": "2026-12-06T08:13:26+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "b9eb4b4b6e1238f17284029f619310d27f23756f0c310fc46eecc036d9137f6a",
+ "has_readme": true,
+ "readme_chars": 5060,
+ "content": {
+  "one_liner": "免費開源的下載管理軟體，支援 HTTP、BT、磁力連結、m3u8 等多種下載方式",
+  "features": [
+   "支援 HTTP、FTP、HLS、BitTorrent、磁力連結與 ed2k",
+   "可暫停、續傳、分類管理，並搭配瀏覽器擴充功能",
+   "可用 JavaScript 擴充功能增加影片平台等下載來源"
+  ],
+  "audience": "常下載大型檔案、BT 種子或線上影片的一般使用者，以及想自動化下載的進階使用者",
+  "use_cases": [
+   "用磁力連結或 BT 種子下載檔案，並設定做種上限",
+   "把 m3u8 影片片段下載並合併成一個可播放的檔案",
+   "從 Chrome 或 Firefox 直接把下載交給 Gopeed 處理"
+  ],
+  "barrier": "online",
+  "barrier_note": "Windows、macOS、Linux、Android、iOS 都有現成安裝檔，下載就能用",
+  "limitations": "README 未說明",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "8d00c8d794da5772a6af",
+ "repo_id": 1181927,
+ "full_name": "bitcoin/bitcoin",
+ "created_at": "2026-12-06T08:14:35+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "b9f2baab355f5615e1f2fed14147bedb2c35b0f003c71cb89fef9b2543bc412b",
+ "has_readme": true,
+ "readme_chars": 3104,
+ "content": {
+  "one_liner": "Bitcoin Core 的開發原始碼，可以連上比特幣網路，下載並驗證區塊和交易",
+  "features": [
+   "連上比特幣 P2P 網路，完整驗證區塊與交易",
+   "內建錢包功能，可以選擇要不要編譯進去",
+   "可以選擇編譯圖形使用者介面"
+  ],
+  "audience": "想參與 Bitcoin Core 開發、測試或審查程式碼的開發者，以及想自己架設比特幣完整節點的人",
+  "use_cases": [
+   "自己架設比特幣完整節點，獨立驗證交易",
+   "測試別人提交的程式碼修改，協助專案審查",
+   "透過 Transifex 協助翻譯 Bitcoin Core 介面"
+  ],
+  "barrier": "code",
+  "barrier_note": "這個儲存庫要自己編譯原始碼；一般使用者應該改用官方提供的現成安裝檔",
+  "limitations": "master 分支不保證完全穩定，穩定版請看正式發布的版本；翻譯不接受用 GitHub PR 提交",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

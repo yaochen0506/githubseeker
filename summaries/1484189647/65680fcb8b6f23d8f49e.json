@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "65680fcb8b6f23d8f49e",
+ "repo_id": 1484189647,
+ "full_name": "vercel-labs/tui",
+ "created_at": "2026-12-06T08:12:25+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "537ec03275a5e3fd55485fab9dcb0ec6ac2b946457127c2ca5a2ce7a2a1be2fe",
+ "has_readme": true,
+ "readme_chars": 3402,
+ "content": {
+  "one_liner": "用 TypeScript 寫終端機程式，還能編譯成單一原生執行檔的函式庫",
+  "features": [
+   "內建清單、表格、輸入框、對話框等介面元件",
+   "支援 Markdown、圖表、圖片與動畫效果",
+   "內含 MCP server，讓 AI agent 操作執行中的程式"
+  ],
+  "audience": "想用 TypeScript 開發終端機（命令列）介面程式的開發者",
+  "use_cases": [
+   "製作能在終端機用方向鍵選擇、輸入的互動式工具",
+   "做出能邊打字邊篩選百萬行記錄檔的檢視器",
+   "讓 AI agent 透過 MCP 讀取並操作終端機程式"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會寫 TypeScript，並安裝 Node.js 24 以上；編譯執行檔還要 clang 和 linker",
+  "limitations": "仍在實驗階段，1.0 版前 API 會變動；作者表示原生執行檔啟動約 2 毫秒，此為作者自測數據",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

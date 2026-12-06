@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "42216062f3034e9725f0",
+ "repo_id": 1346499044,
+ "full_name": "jub0t/Concat",
+ "created_at": "2026-12-06T08:13:33+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "1fe7ec884f7959bcbbe54f7f7ed41ad58bf2443ae4880d7319d98fce54235e6f",
+ "has_readme": true,
+ "readme_chars": 7329,
+ "content": {
+  "one_liner": "免費開源的影片剪輯軟體，可當作 CapCut 的替代品，全部在本機執行",
+  "features": [
+   "自動字幕、人聲分離、文字轉語音與聲音複製",
+   "去背、綠幕、關鍵影格與 100 多種特效轉場",
+   "無浮水印，最高可匯出 4K 60 影片"
+  ],
+  "audience": "想免費剪短影音或 YouTube 影片、不想註冊帳號或上傳素材的創作者",
+  "use_cases": [
+   "剪輯 TikTok、Reels、Shorts 短影音並自動加字幕",
+   "製作教學影片、螢幕錄影或 Podcast 精華片段",
+   "讓 Claude 等 AI 代理透過 MCP 自動剪輯影片"
+  ],
+  "barrier": "install",
+  "barrier_note": "下載安裝 macOS、Windows、Linux 或 Android 版即可使用，不需帳號",
+  "limitations": "目前仍是 beta 版；Windows 與 macOS 版未簽章，可能被系統擋下需手動允許；Windows ARM 版暫停",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}
