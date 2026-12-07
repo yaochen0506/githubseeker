@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "abea0a3816b6a7f5a59c",
+ "repo_id": 1126407668,
+ "full_name": "fluxerapp/fluxer",
+ "created_at": "2026-12-07T08:20:35+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "ae092603eee71a5913ebdd3502d5a6001a5ac756f5770c90ad5fa00b5d818a03",
+ "has_readme": true,
+ "readme_chars": 3257,
+ "content": {
+  "one_liner": "免費開源的即時通訊與語音通話 App，適合朋友、群組和社群使用",
+  "features": [
+   "即時文字訊息與 VoIP 語音通話",
+   "支援 Windows、macOS、Linux、Android、iOS",
+   "可以在自己的伺服器上架設（self-hosting）"
+  ],
+  "audience": "想找開源聊天軟體的朋友群、社群經營者，以及想自己架設聊天伺服器的技術人員",
+  "use_cases": [
+   "朋友或群組之間傳訊息、語音通話",
+   "經營線上社群的交流空間",
+   "組織在自家伺服器架設聊天服務"
+  ],
+  "barrier": "online",
+  "barrier_note": "下載現成 App 或用瀏覽器開啟就能用；自行架設伺服器則需要 Docker 等技術能力",
+  "limitations": "GitHub Issues 已關閉，問題回報要到官方回饋網站並登入 Fluxer 帳號；Windows 與 Linux 需下載符合處理器的版本",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

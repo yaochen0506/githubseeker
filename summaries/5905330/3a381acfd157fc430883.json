@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "3a381acfd157fc430883",
+ "repo_id": 5905330,
+ "full_name": "greensock/GSAP",
+ "created_at": "2026-12-07T08:21:10+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "2afe3e81de077816f07bfab30118ffee3599106be5671aa88cc1151f0b5b3dd5",
+ "has_readme": true,
+ "readme_chars": 3249,
+ "content": {
+  "one_liner": "給網頁開發者用的 JavaScript 動畫函式庫，可以替網頁元素加上各種動畫",
+  "features": [
+   "可製作 CSS、SVG、canvas、顏色等動畫",
+   "ScrollTrigger 外掛可做出隨捲動觸發的動畫",
+   "提供文字拆分、圖形變形、路徑移動等外掛"
+  ],
+  "audience": "網頁前端工程師、互動網頁設計師，以及使用 React、Vue 開發網站的人",
+  "use_cases": [
+   "替網站加上隨頁面捲動播放的動畫效果",
+   "製作 SVG 圖形變形或沿路徑移動的動畫",
+   "製作網路廣告動畫，作者表示主要廣告聯播網不把 GSAP 算進檔案大小"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會寫 JavaScript，並透過 NPM 或 CDN 把函式庫加進網頁專案",
+  "limitations": "採用 GreenSock 自訂的免費授權，不是一般開源授權；作者表示含商業用途在內都可免費使用",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

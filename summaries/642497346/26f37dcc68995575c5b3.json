@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "26f37dcc68995575c5b3",
+ "repo_id": 642497346,
+ "full_name": "langfuse/langfuse",
+ "created_at": "2026-12-07T08:20:16+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "de0d9cabef6e82ad8a6859a29a8d3275c7508a06e455cee5b22a57db1aa80ec0",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "開源 AI 工程平台，追蹤、評估和管理 AI 應用與 Agent 的每一次呼叫",
+  "features": [
+   "追蹤 LLM 呼叫與 Agent 行為，方便除錯",
+   "集中管理 Prompt 版本，還有測試用的 Playground",
+   "評估 AI 輸出品質，並統計成本與延遲"
+  ],
+  "audience": "開發 AI 應用或 Agent 的工程師、AI 產品團隊，以及需要控管 AI 使用成本的企業",
+  "use_cases": [
+   "記錄 AI 客服或 Agent 的對話過程，找出回答出錯的地方",
+   "團隊一起修改 Prompt 並做版本控管，不用改動程式碼",
+   "透過 AI Gateway 統一管理模型金鑰，統計每個人的 AI 花費"
+  ],
+  "barrier": "code",
+  "barrier_note": "可以用 Langfuse Cloud 或用 Docker 自行架設，但要在程式裡接 SDK 或 API 才能使用",
+  "limitations": "Topics、Skill Management、AI Gateway 目前還是 beta；ee 資料夾不採用 MIT 授權",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

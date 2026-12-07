@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "594c1935f22510a74d7b",
+ "repo_id": 1407972121,
+ "full_name": "jesdga95/basalt",
+ "created_at": "2026-12-07T08:19:09+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "56ee3e7f16326dbe03b22638a901eae99d7ce79b0a17bf9dc7e1d0422010e370",
+ "has_readme": true,
+ "readme_chars": 4278,
+ "content": {
+  "one_liner": "在自己電腦的 NVIDIA Blackwell 顯示卡上執行大型語言模型的推論引擎",
+  "features": [
+   "支援 Qwen、DeepSeek、Gemma 4 等多種模型",
+   "顯示記憶體放不下的部分可放到系統 RAM",
+   "伺服器相容 OpenAI 與 Anthropic API"
+  ],
+  "audience": "擁有 NVIDIA Blackwell 顯示卡或 DGX Spark、想在本機跑 AI 模型的開發者",
+  "use_cases": [
+   "在本機架設相容 OpenAI API 的 AI 聊天伺服器",
+   "讓模型讀取 PDF、文字文件與圖片",
+   "用部分 Qwen 模型分析影片內容"
+  ],
+  "barrier": "code",
+  "barrier_note": "需 Blackwell GPU、CUDA 13，並用命令列與設定檔啟動，必要時得從原始碼編譯",
+  "limitations": "只支援 Blackwell GPU；預先編譯的 Linux 版無法在 Ubuntu 22.04 執行；影片功能需 FFmpeg 且僅部分模型支援",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

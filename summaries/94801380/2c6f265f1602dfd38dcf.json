@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "2c6f265f1602dfd38dcf",
+ "repo_id": 94801380,
+ "full_name": "The-Art-of-Hacking/h4cker",
+ "created_at": "2026-12-07T08:21:36+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "3a6d0704dab361c58ce8196c4eb46557136d96d274d25d80daaf19e5d905fdff",
+ "has_readme": true,
+ "readme_chars": 2104,
+ "content": {
+  "one_liner": "資安學習資源大全，整理數千份駭客技術、鑑識與 AI 安全的參考資料",
+  "features": [
+   "涵蓋攻擊、防禦、雲端、AI 安全等領域分類資料",
+   "整理資安證照準備路線與考試參考資料",
+   "提供自建實驗環境、速查表與工具索引"
+  ],
+  "audience": "想學資安、準備資安證照，或從事滲透測試與事件應變的學習者與從業人員",
+  "use_cases": [
+   "準備 CompTIA、ISC2、Cisco 等資安證照時查找學習資料",
+   "搭配 Omar Santos 的書籍或影片課程當作補充教材",
+   "建立自己的資安練習實驗環境"
+  ],
+  "barrier": "online",
+  "barrier_note": "在 GitHub 網頁上就能瀏覽資料；實際操作工具與實驗則需要技術能力",
+  "limitations": "README 未說明",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

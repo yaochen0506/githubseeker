@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "c83081a1f1c189ed0b90",
+ "repo_id": 1052050442,
+ "full_name": "datawhalechina/hello-agents",
+ "created_at": "2026-12-07T08:21:23+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "b05b7cfeb3bb11910d350850fe8aff257533e164383a433c2e521241e727e20d",
+ "has_readme": true,
+ "readme_chars": 6262,
+ "content": {
+  "one_liner": "Datawhale 社區出品的免費中文教學，從零教你理解並動手打造 AI 智慧代理（Agent）",
+  "features": [
+   "16 章從原理、框架到實戰案例的系統化教學",
+   "附完整配套程式碼與自製 HelloAgents 框架",
+   "提供線上閱讀、PDF 下載與部分影片課程"
+  ],
+  "audience": "具備基礎 Python 能力、想學習打造 AI Agent 的開發者、學生與自學者",
+  "use_cases": [
+   "系統性自學 AI Agent 的概念、歷史與 ReAct 等經典設計方法",
+   "跟著範例實作智慧旅行助理、深度研究 Agent、賽博小鎮等專案",
+   "準備 Agent 相關職缺的面試題目"
+  ],
+  "barrier": "code",
+  "barrier_note": "可線上閱讀，但實作需會 Python 並了解如何透過 API 呼叫大型語言模型",
+  "limitations": "內容為簡體中文；採 CC BY-NC-SA 4.0 授權，不可商業使用；PDF 含 Datawhale 浮水印",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

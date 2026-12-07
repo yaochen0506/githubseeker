@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "50644f8d1fc7c0aa26cf",
+ "repo_id": 1236183038,
+ "full_name": "Asymptote-Labs/agent-beacon",
+ "created_at": "2026-12-07T08:20:03+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "ec5e9bf00da3dcdf85449e860d4188974f188b27c313d85593ca08114a204c3c",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "記錄 Claude Code、Cursor 等 AI 程式助理的工作過程，整理成之後能重複使用的知識",
+  "features": [
+   "跨 20 多種 AI 程式助理收集工作階段紀錄",
+   "把除錯方法、修正與流程整理成共享記憶",
+   "內建本機儀表板，可回放每次互動細節"
+  ],
+  "audience": "同時使用多種 AI 程式助理的軟體開發者與團隊管理者",
+  "use_cases": [
+   "讓 Cursor 學到的除錯經驗，之後也能給 Codex 使用",
+   "回頭查看 AI 助理執行過的指令、檔案修改與 token 用量",
+   "可能用於在 CI 流程中記錄 AI 助理的執行紀錄"
+  ],
+  "barrier": "code",
+  "barrier_note": "要在 macOS、Linux 或 Windows 上安裝，並用命令列操作，也要會用 AI 程式助理",
+  "limitations": "設定時預設選 Beacon Cloud，確認後紀錄就會上傳，想只存在本機要改選 Local；自訂檢視外掛無法完全阻擋資料外傳，只能安裝自己信任的",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

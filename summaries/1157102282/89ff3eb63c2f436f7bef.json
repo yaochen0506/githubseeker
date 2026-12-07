@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "89ff3eb63c2f436f7bef",
+ "repo_id": 1157102282,
+ "full_name": "cheaper-inference/OmniRoute",
+ "created_at": "2026-12-07T08:19:57+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "23beaad328ec94303a68d292593eb7121fc581c7c639064e894f178f25fdef7b",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "把幾十家 AI 服務的免費額度整合成同一個 API 入口的開源閘道",
+  "features": [
+   "一個相容 OpenAI 的入口串接 412 家 AI 供應商",
+   "額度用完自動換下一家，並追蹤剩餘額度",
+   "提示詞壓縮省 token，金鑰在本機加密"
+  ],
+  "audience": "常用 Claude Code、Cursor、Codex 等 AI 寫程式工具，想省 AI 費用的開發者",
+  "use_cases": [
+   "讓 Claude Code、Cline 等工具輪流使用多家免費 AI 額度",
+   "在儀表板查看各家免費額度還剩多少",
+   "用 auto 模式讓系統自動挑選快速或便宜的模型"
+  ],
+  "barrier": "code",
+  "barrier_note": "需自行安裝架設、註冊各家 AI 帳號取得金鑰，並設定開發工具連線",
+  "limitations": "免費額度來自第三方，各家自訂限制與條款；作者表示實際可用約每月 1.11 億 token，遠低於標題數字",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

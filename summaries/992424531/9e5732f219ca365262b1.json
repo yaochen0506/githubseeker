@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "9e5732f219ca365262b1",
+ "repo_id": 992424531,
+ "full_name": "donutbrowser/donutbrowser",
+ "created_at": "2026-12-07T08:19:32+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "24ea61814c1dba1f1dc52e3d215a86e35f9a9cc4d935470269516e5f8ab6b198",
+ "has_readme": true,
+ "readme_chars": 6323,
+ "content": {
+  "one_liner": "開源防偵測瀏覽器，每個帳號用獨立設定檔，各有自己的指紋、Cookie 與代理",
+  "features": [
+   "每個設定檔有獨立瀏覽器指紋與 Cookie",
+   "每個設定檔可設不同代理或 VPN",
+   "同步操作多個設定檔，支援 AI agent 連接"
+  ],
+  "audience": "需要同時管理多個網站帳號、重視隱私的人，以及想做瀏覽器自動化的開發者",
+  "use_cases": [
+   "在同一台電腦管理多個帳號，避免網站把帳號連在一起",
+   "替不同帳號設定不同國家的代理連線",
+   "用 Playwright 或 AI agent 自動操作瀏覽器"
+  ],
+  "barrier": "install",
+  "barrier_note": "下載 macOS、Windows 或 Linux 安裝檔即可使用；自動化功能需要會寫程式",
+  "limitations": "瀏覽器自動化、遠端 MCP 與內建 agent 需付費方案；Linux AppImage 可能需另裝 libfuse2",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

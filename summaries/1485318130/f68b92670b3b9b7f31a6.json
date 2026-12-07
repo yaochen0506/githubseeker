@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "f68b92670b3b9b7f31a6",
+ "repo_id": 1485318130,
+ "full_name": "atomsprout/vphone-windows",
+ "created_at": "2026-12-07T08:19:45+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "5e6c08264071bbc13ff5dfdef062c54efbf8d75146d302ac54dfe67df5b7bafb",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "在 Windows 電腦上用視窗模擬一支完整的 iPhone，執行 iOS 系統",
+  "features": [
+   "用 QEMU 模擬 iPhone，畫面交給顯示卡繪製",
+   "用滑鼠觸控、鍵盤輸入，選單可截圖和調整音量",
+   "可安裝未加密的 .ipa App，也能用指令稿控制"
+  ],
+  "audience": "想在 Windows 上試玩 iOS 的技術愛好者、開發者與逆向工程研究者",
+  "use_cases": [
+   "在 Windows 視窗裡操作 iOS 主畫面、設定和 Safari",
+   "安裝並測試未加密的 iOS App，例如 Metal App",
+   "用 PowerShell 或 Python 指令稿自動控制虛擬手機"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 WSL2、Ubuntu、支援 Vulkan 的顯示卡，並花幾小時自己製作手機映像檔",
+  "limitations": "早期版本，速度慢，只在一台電腦上測過；安裝程式不含 iOS；聲音小、相機沒有畫面，OpenGL ES App 無法執行",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

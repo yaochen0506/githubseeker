@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "6a24396a3ab57b7ca520",
+ "repo_id": 1485412935,
+ "full_name": "HKUDS/Game-Anything",
+ "created_at": "2026-12-07T08:19:38+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "03909261a897c044049873a48e81928d628d1c9a724455a45514a8d430c93a7f",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "用 AI 程式助理把想學的知識變成瀏覽器遊戲，邊玩邊學",
+  "features": [
+   "跟 AI 程式助理描述學習目標，自動做成網頁遊戲",
+   "ga 指令工具可建立、檢查、打包並發布遊戲",
+   "遊戲也能當 AI Agent 訓練環境，附 Q-learning 等基準"
+  ],
+  "audience": "想用遊戲學習或教學的開發者、教育工作者，以及研究 AI Agent 訓練的人",
+  "use_cases": [
+   "把排序演算法、樂理、法庭證據規則等知識做成互動遊戲",
+   "在 GameHub 遊玩社群做的 16 款學習遊戲或投稿自己的作品",
+   "把遊戲當成強化學習環境，訓練並比較 AI Agent 策略"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Node.js 20.10 以上、命令列操作，以及 Claude Code、Codex 等 AI 程式助理",
+  "limitations": "要上架 GameHub 的遊戲需通過 ga verify 檢查，並同時提供英文與簡體中文版本",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

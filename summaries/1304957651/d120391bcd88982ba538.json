@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "d120391bcd88982ba538",
+ "repo_id": 1304957651,
+ "full_name": "RinDig/icm-architect",
+ "created_at": "2026-12-07T08:19:04+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "69eac354cdfdabff8b57d5ca23903cf8bd0bb1ea429c2df0128450e958cf9dd4",
+ "has_readme": true,
+ "readme_chars": 3896,
+ "content": {
+  "one_liner": "讓 AI 助理把工作流程或想法整理成有編號的資料夾結構，方便 AI 一步步執行",
+  "features": [
+   "把描述的工作流程轉成資料夾與 Markdown 工作區",
+   "盤點現有資料夾並提出重新整理的搬移計畫",
+   "每個步驟都設檢查點，提早發現錯誤"
+  ],
+  "audience": "已在用 Claude Code、Codex、Gemini CLI 等 AI 助理工具，想整理工作流程的人",
+  "use_cases": [
+   "把一套重複的工作流程整理成 AI 能照步驟執行的工作區",
+   "把雜亂的既有資料夾或筆記庫重新整理成清楚的結構",
+   "整理逐字稿與研究資料，並核對引文是否符合原始來源"
+  ],
+  "barrier": "install",
+  "barrier_note": "需把技能資料夾放進 AI 助理指定的位置；Claude apps 可壓縮後上傳",
+  "limitations": "資料夾名稱必須維持 icm-architect；附帶的 Python 檢查腳本需要能執行指令的環境，沒有的話可略過",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

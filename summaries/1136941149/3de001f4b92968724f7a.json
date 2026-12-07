@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "3de001f4b92968724f7a",
+ "repo_id": 1136941149,
+ "full_name": "guohuiyuan/go-music-dl",
+ "created_at": "2026-12-07T08:20:41+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "609a666a04c687f7e02e80caa10657c8d0f6864fda5de32149b30309e5fddb89",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "跨多個音樂平台搜尋、試聽並下載歌曲的工具，有桌面版、手機版和網頁版",
+  "features": [
+   "同時搜尋網易雲、QQ、酷狗、Spotify 等 10 多個平台",
+   "下載單曲、歌單、專輯，部分平台支援無損音質",
+   "管理本機音樂，也能讓 AI 透過 API 控制網頁播放器"
+  ],
+  "audience": "想從多個音樂平台找歌、下載收藏的音樂愛好者，也適合想串接 AI 點歌的技術使用者",
+  "use_cases": [
+   "貼上歌單或專輯分享連結，一次批次下載整份清單",
+   "瀏覽各平台排行榜和每日推薦，直接試聽或下載",
+   "整理電腦裡的本機音樂，自動讀取封面與歌詞"
+  ],
+  "barrier": "install",
+  "barrier_note": "下載桌面版或 Android APK 就能用；iOS 需自行重新簽章，部分平台需要 Cookie",
+  "limitations": "QQ 下載需有效 Cookie；Apple Music、Spotify 只能下載試聽片段；AI 介面預設沒有驗證，不要直接開放到網際網路",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

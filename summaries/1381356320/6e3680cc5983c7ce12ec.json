@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "6e3680cc5983c7ce12ec",
+ "repo_id": 1381356320,
+ "full_name": "alexgreensh/anidoodle",
+ "created_at": "2026-12-07T08:20:47+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "15811fbd231ee340a4fabc35c842dd0bc01425d468d9430cd7fbeadf8a564aae",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "讓 AI 助理用程式碼畫出手繪風插圖、動畫與配樂影片的外掛工具",
+  "features": [
+   "32 種手繪風格，附作畫過程縮時影片",
+   "用程式碼作曲，提供 21 種音樂風格",
+   "產品發表影片範本，輸出多種畫面比例"
+  ],
+  "audience": "使用 Claude Code、Codex 等 AI 助理的設計師、行銷人員與網站開發者",
+  "use_cases": [
+   "替網站製作主視覺插圖、404 頁面與互動吉祥物",
+   "為產品發表製作配樂的宣傳影片",
+   "把照片重製成木刻、刮畫等風格，或製作繪畫教學"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要在 Claude Code、Codex 等 AI 助理中安裝，部分功能要用命令列執行",
+  "limitations": "真實樂器音色需另外安裝選用的音效包；沒裝的話，配樂仍可正常播放",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

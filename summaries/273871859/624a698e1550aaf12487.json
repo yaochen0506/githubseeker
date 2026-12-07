@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "624a698e1550aaf12487",
+ "repo_id": 273871859,
+ "full_name": "juanfont/headscale",
+ "created_at": "2026-12-07T08:21:54+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "df75eb2542cccb904da5623c6dcddbba8a227ed3d797cc6d8a9fae6a79523be5",
+ "has_readme": true,
+ "readme_chars": 5081,
+ "content": {
+  "one_liner": "開源、可自己架設的 Tailscale 控制伺服器，用來管理自己的私人 VPN 網路",
+  "features": [
+   "取代 Tailscale 官方控制伺服器，可自己架設",
+   "交換 WireGuard 公鑰並分配用戶端 IP 位址",
+   "管理使用者邊界、機器分享與路由公告"
+  ],
+  "audience": "想自己架設伺服器的玩家、家用實驗室愛好者，以及小型開源組織",
+  "use_cases": [
+   "個人在自己的伺服器上架設 Tailscale 私人網路，串連家中與外出裝置",
+   "小型開源組織建立單一 tailnet 讓成員連線",
+   "在個人實驗環境中測試 VPN 網路架構"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要自備伺服器，並透過命令列安裝、設定與管理 headscale",
+  "limitations": "只支援單一 tailnet，適合個人或小型組織；官方不支援也不鼓勵用反向代理或容器執行；與 Tailscale Inc. 無關",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

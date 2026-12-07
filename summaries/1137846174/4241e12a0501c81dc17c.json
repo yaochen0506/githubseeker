@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "4241e12a0501c81dc17c",
+ "repo_id": 1137846174,
+ "full_name": "xai-org/x-algorithm",
+ "created_at": "2026-12-07T08:20:22+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "9e3f2a8fffb735d12395241802090e7b25258a108c6e165484ce3e8bc1c59e43",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "X 平台「為你推薦」動態牆用來挑選和排序貼文的核心程式碼",
+  "features": [
+   "結合追蹤帳號與未追蹤帳號的貼文來源",
+   "用 transformer 模型預測互動機率並排序",
+   "依封鎖、靜音與標籤過濾貼文是否顯示"
+  ],
+  "audience": "想了解 X 推薦機制的研究者、工程師、記者與內容創作者",
+  "use_cases": [
+   "研究 X 如何決定「為你推薦」裡出現哪些貼文",
+   "查看排序權重與過濾規則，了解貼文可能被限制觸及的原因",
+   "用合成資料試跑 Phoenix 模型的概念驗證訓練"
+  ],
+  "barrier": "code",
+  "barrier_note": "內容是 Rust 等程式碼，需要能閱讀程式碼，試跑模型需會用命令列",
+  "limitations": "程式碼中的預設參數不一定等於正式環境實際運作的設定；README 另有說明部分內容不在此 repo",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

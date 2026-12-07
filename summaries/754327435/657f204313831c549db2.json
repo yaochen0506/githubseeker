@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "657f204313831c549db2",
+ "repo_id": 754327435,
+ "full_name": "throneproj/Throne",
+ "created_at": "2026-12-07T08:21:48+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "5fe8058fc9f35a97b15b3d7ed74062d245e7389f8d1ac3f6727231a9a3c06804",
+ "has_readme": true,
+ "readme_chars": 2534,
+ "content": {
+  "one_liner": "跨平台的桌面代理軟體，以 sing-box 為核心管理代理連線",
+  "features": [
+   "管理代理設定檔與訂閱，支援多種訂閱格式",
+   "依規則分流，可當系統代理或用 Tun 模式",
+   "支援 Shadowsocks、VLESS、WireGuard 等多種協定"
+  ],
+  "audience": "已有代理或 VPN 節點、想在 Windows、macOS、Linux 上用圖形介面管理連線的使用者",
+  "use_cases": [
+   "匯入訂閱連結，在電腦上切換不同代理節點",
+   "設定規則，讓特定流量走代理、其他直連",
+   "在伺服器或容器中以無介面模式執行，用 thronectl 控制"
+  ],
+  "barrier": "install",
+  "barrier_note": "需下載安裝程式並自備代理節點；macOS 需用終端機指令解除隔離",
+  "limitations": "macOS 版沒有簽署憑證，需手動解除隔離並移到應用程式資料夾；Clash 與 Shadowsocks 訂閱格式只有部分支援",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

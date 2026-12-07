@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "8afd617a3a11d1f0d375",
+ "repo_id": 1092104931,
+ "full_name": "CarterPerez-dev/Cybersecurity-Projects",
+ "created_at": "2026-12-07T08:21:30+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "3a42872c43cb9eae015cdb11edd772992cb0cb4f1da48ccd6127f8b5c69f05af",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "收錄 70 個從入門到進階的資安實作專案，並附上證照路線與學習資源",
+  "features": [
+   "分成入門前、初級、中級、進階四級的資安專案原始碼",
+   "10 條職涯路線的證照指南，如 SOC 分析師、滲透測試",
+   "整理資安工具、課程、社群與框架等學習資源"
+  ],
+  "audience": "想學資安或寫程式的初學者、準備資安證照或轉職的人，以及需要作品集的資安從業者",
+  "use_cases": [
+   "從單一檔案、註解詳細的 Python 入門專案開始學資安與寫程式",
+   "參考證照路線規劃 SOC 分析師或滲透測試職涯",
+   "可能拿專案當成自己資安作品集的參考或起點"
+  ],
+  "barrier": "code",
+  "barrier_note": "專案是原始碼形式，需要會使用命令列並安裝 Python、Go 等開發環境",
+  "limitations": "部分專案仍在開發中，只有「Learn More」說明、尚未附原始碼；鍵盤側錄、木馬等專案涉及道德考量，僅供教學",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

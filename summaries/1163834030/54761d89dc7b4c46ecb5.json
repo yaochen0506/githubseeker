@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "54761d89dc7b4c46ecb5",
+ "repo_id": 1163834030,
+ "full_name": "CloakHQ/CloakBrowser",
+ "created_at": "2026-12-07T08:21:43+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "311ee9cfe6349f071dfac6ff729a41c07de1d0d4c28b79c2ebaa27ddfd7dbe81",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "改過原始碼的 Chromium 瀏覽器，讓自動化程式不容易被網站認成機器人",
+  "features": [
+   "在 C++ 原始碼層修改 108 處瀏覽器指紋",
+   "可直接取代 Playwright／Puppeteer，只要換 import",
+   "humanize 模式模擬真人滑鼠、打字與捲動"
+  ],
+  "audience": "做網頁自動化、資料爬取、測試或 AI 代理的 Python、JavaScript 開發者",
+  "use_cases": [
+   "讓爬蟲程式通過 Cloudflare Turnstile 等機器人檢查",
+   "替 browser-use、Crawl4AI 等 AI 代理工具換成隱匿瀏覽器",
+   "用 Manager 圖形介面管理多個各自獨立指紋的瀏覽器設定檔"
+  ],
+  "barrier": "code",
+  "barrier_note": "需用 pip 或 npm 安裝並撰寫程式，每次啟動都要用 Email 取得的授權金鑰",
+  "limitations": "每次啟動需授權金鑰，免費版只能同時開 1 個 session；不會破解 CAPTCHA、不內建代理；首次需下載約 200MB；檢測結果為作者自測",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

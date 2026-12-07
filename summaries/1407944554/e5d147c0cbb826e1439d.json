@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "e5d147c0cbb826e1439d",
+ "repo_id": 1407944554,
+ "full_name": "grapedjuice/ytm-rs",
+ "created_at": "2026-12-07T08:19:21+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "3da55bba79f618826962370b70bc06e570dadca969d7accd7a0d8b34b45a97c2",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "用 Rust 寫成的 YouTube Music 桌面 App，支援 Windows、macOS、Linux",
+  "features": [
+   "逐字同步的卡拉 OK 歌詞，支援翻譯與拼音",
+   "30 種主題、等化器、無縫播放與交叉淡入淡出",
+   "下載歌曲離線聽、最多 16 人一起聽"
+  ],
+  "audience": "想在電腦上聽 YouTube Music，又希望 App 輕巧不吃記憶體的使用者",
+  "use_cases": [
+   "在電腦上播放 YouTube Music，一邊看同步歌詞",
+   "把 Spotify 的播放清單轉移到 YouTube Music",
+   "和朋友開 jam，同時聽同一首歌"
+  ],
+  "barrier": "install",
+  "barrier_note": "下載對應系統的安裝檔來安裝，需要 YouTube Music 帳號登入",
+  "limitations": "macOS 版未經 Apple 公證，第一次開啟要手動允許；Linux 部分套件版本不會自動更新",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}
