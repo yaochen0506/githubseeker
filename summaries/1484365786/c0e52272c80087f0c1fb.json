@@ -1,0 +1,32 @@
+{
+ "schema_version": "1",
+ "cache_key": "c0e52272c80087f0c1fb",
+ "repo_id": 1484365786,
+ "full_name": "MiniMax-AI/MFlashKV",
+ "created_at": "2026-12-08T14:10:45+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "1674074aa6cc078394cd885f9bf5e55155064679ee20499525a23fe342c78cc8",
+ "has_readme": true,
+ "readme_chars": 6744,
+ "content": {
+  "one_liner": "讓 GPU 或 Ascend 加速器直接透過網路讀寫 NVMe SSD 資料區塊的底層工具",
+  "features": [
+   "加速器核心程式可直接讀寫 SSD 的 4 KiB 區塊",
+   "支援 NVIDIA CUDA 與華為 Ascend 950 兩種後端",
+   "Linux 核心模組接管 NVMe 控制器並開放佇列"
+  ],
+  "audience": "從事 AI 基礎設施、高效能運算或儲存系統開發的工程師與研究人員",
+  "use_cases": [
+   "讓 GPU 程式不經檔案系統，直接從遠端 SSD 讀取資料區塊",
+   "在 Ascend 950 上用 UDMA 存取同一台主機的 SSD",
+   "可能用於大型模型推論時存放與讀取 KV 快取資料"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Linux、Hopper 以上 GPU 或 Ascend 950、RDMA 網卡，並自行編譯核心模組",
+  "limitations": "接管期間 Linux 無法存取該 SSD；寫入會直接覆蓋區塊、可能毀損檔案系統，應使用可清空的專用 SSD",
+  "based_on": [
+   "readme"
+  ]
+ }
+}

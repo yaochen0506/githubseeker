@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "5d68aedca8631288e851",
+ "repo_id": 1487029964,
+ "full_name": "shengshu-ai/Vidu-S3",
+ "created_at": "2026-12-08T14:11:28+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "460cddd8cd510778cdfaef72f7b3102513c9c9705b407b518091afc4c253fbc9",
+ "has_readme": true,
+ "readme_chars": 8841,
+ "content": {
+  "one_liner": "開源 AI 影片模型，可即時驅動虛擬人物對話，或即時改造攝影機畫面與影片",
+  "features": [
+   "Avatar：讓肖像照對嘴說話、做動作並與人對話",
+   "Editing：用文字或參考圖即時改變影片外觀與場景",
+   "作者表示可在多張消費級 GPU 上串流 1080p"
+  ],
+  "audience": "擁有多張高階 NVIDIA GPU 伺服器的 AI 研究者、開發者與影音技術團隊",
+  "use_cases": [
+   "上傳人像照片，透過語音或文字與虛擬角色即時互動",
+   "對攝影機畫面即時換裝、換道具或換背景",
+   "用指令列把自己的影片和音訊離線產生成 MP4"
+  ],
+  "barrier": "code",
+  "barrier_note": "需 Linux GPU 伺服器與命令列安裝，並準備 Hugging Face 帳號及 DashScope 金鑰",
+  "limitations": "Studio 需 8 張 NVIDIA GPU（建議各 32 GB 以上）、70–150 GB 硬碟空間；CLI 需 4 張 GPU；須遵守社群授權條款",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

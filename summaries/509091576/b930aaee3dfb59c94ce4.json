@@ -1,0 +1,30 @@
+{
+ "schema_version": "1",
+ "cache_key": "b930aaee3dfb59c94ce4",
+ "repo_id": 509091576,
+ "full_name": "SagerNet/sing-box",
+ "created_at": "2026-12-08T14:13:07+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "af9da745df0045a109ec91bac5ec1706df3734aac718ca4c2ef9a679bd89a3c1",
+ "has_readme": true,
+ "readme_chars": 80,
+ "content": {
+  "one_liner": "用 Go 寫成的通用代理（proxy）平台",
+  "features": [
+   "作者稱為「通用」的代理平台",
+   "以 Go 語言開發"
+  ],
+  "audience": "需要架設或使用網路代理、懂技術的使用者與開發者",
+  "use_cases": [
+   "可能用於架設或執行網路代理服務"
+  ],
+  "barrier": "code",
+  "barrier_note": "README 未說明安裝方式，推測需要具備技術能力並自行設定",
+  "limitations": "README 未說明",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

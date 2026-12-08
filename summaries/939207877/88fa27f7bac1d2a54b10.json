@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "88fa27f7bac1d2a54b10",
+ "repo_id": 939207877,
+ "full_name": "mg-chao/snow-shot",
+ "created_at": "2026-12-08T14:11:57+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "8033dbc87a38c3502fac1d28ddf4a66cf549f82d068237dc4f8ae4416e267a88",
+ "has_readme": true,
+ "readme_chars": 4014,
+ "content": {
+  "one_liner": "免費開源的 Windows 與 macOS 截圖和螢幕錄影軟體",
+  "features": [
+   "區域、視窗截圖與滾動長截圖，可加註箭頭、文字、馬賽克",
+   "離線 OCR 擷取文字、讀取 QR Code，可將圖片釘選在最上層",
+   "螢幕錄影含系統或麥克風聲音，可匯出影片或 GIF"
+  ],
+  "audience": "常需要截圖、標註說明或錄製操作畫面的 Windows 與 macOS 使用者",
+  "use_cases": [
+   "擷取整個長網頁並加上編號步驟，製作操作教學",
+   "把截圖裡的文字轉成可複製的文字",
+   "錄下操作過程並匯出成 GIF 分享給同事"
+  ],
+  "barrier": "online",
+  "barrier_note": "下載對應系統的安裝檔即可使用，macOS 需 15 以上版本",
+  "limitations": "macOS 需 15 以上；Mini 版沒有 QR、表格辨識、翻譯等功能；翻譯與 AI 轉換需用線上服務",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

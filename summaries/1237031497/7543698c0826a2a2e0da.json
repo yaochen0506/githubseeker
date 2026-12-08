@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "7543698c0826a2a2e0da",
+ "repo_id": 1237031497,
+ "full_name": "simplifaisoul/osiris",
+ "created_at": "2026-12-08T14:13:03+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "2c3b270a771676630902e7294212886ae99984889a9349d52966def636390bbc",
+ "has_readme": true,
+ "readme_chars": 10799,
+ "content": {
+  "one_liner": "把航班、監視器、地震、新聞等即時公開資料整合到同一張地圖上的情報儀表板",
+  "features": [
+   "16 種可切換圖層，如航班、地震、火災、衛星",
+   "全球 17,000 多支公開路況監視器，含台灣",
+   "OI 助理可用自己的 AI 金鑰問答與預測"
+  ],
+  "audience": "關心國際情勢的人、記者、研究人員，以及對公開來源情報（OSINT）有興趣的人",
+  "use_cases": [
+   "在地圖上即時查看台北等地的公開路況監視器畫面",
+   "查看全球即時地震、火災與 24 小時新聞直播",
+   "查詢加密貨幣錢包或人名是否在美國 OFAC 制裁名單"
+  ],
+  "barrier": "online",
+  "barrier_note": "有線上 Demo 可直接瀏覽；自架需 Docker，AI 功能需自備模型 API 金鑰",
+  "limitations": "衝突區域是人工維護清單，非即時量測；德州監視器為定時更新的快照；未設定掃描服務時 RECON 工具無法使用",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

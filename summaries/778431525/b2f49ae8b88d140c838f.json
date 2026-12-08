@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "b2f49ae8b88d140c838f",
+ "repo_id": 778431525,
+ "full_name": "microsoft/graphrag",
+ "created_at": "2026-12-08T14:11:34+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "b74aa50b0f2bfe51701737a55b91564ac80d8ad0108ff614d5a1e442812f7ff3",
+ "has_readme": true,
+ "readme_chars": 3228,
+ "content": {
+  "one_liner": "用 LLM 把大量文字整理成知識圖譜，讓 AI 更能回答關於私有資料的問題",
+  "features": [
+   "從非結構化文字中擷取結構化資料",
+   "建立知識圖譜作為 AI 問答的參考脈絡",
+   "提供提示詞調整（Prompt Tuning）指南"
+  ],
+  "audience": "想研究或打造 RAG 問答系統的開發者、AI 研究人員與資料工程師",
+  "use_cases": [
+   "讓 LLM 根據公司內部文件等私有資料回答問題",
+   "把大量文件整理成人物、事物之間的關係圖",
+   "可能用於研究比較不同 RAG 方法的效果"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Python 環境、會用命令列，並需準備 LLM 的 API 使用權限",
+  "limitations": "研究專案，已進入維護模式不再加新功能；非微軟正式支援產品；建立索引可能很花錢，現成設定效果未必最好",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "f2bc99e835854efa028f",
+ "repo_id": 995029641,
+ "full_name": "ruvnet/ruflo",
+ "created_at": "2026-12-08T14:11:17+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "9aa6864ed06e9dec244fe168f83467ae84575db1b5117c270e9971de17e9d18c",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "替 Claude Code、Codex 加上多個 AI 代理人協作、記憶與監控主控台的工具",
+  "features": [
+   "提供 100 多個專門代理人，可組成團隊協作",
+   "向量記憶與自我學習，跨工作階段保存記憶",
+   "Mission Control 主控台監控代理人、用量與成本"
+  ],
+  "audience": "使用 Claude Code、Codex 等 AI 程式助手的軟體開發者",
+  "use_cases": [
+   "在專案中讓 AI 代理人找出缺少的測試並自動補上",
+   "在主控台追蹤代理人的工作紀錄、token 用量與花費",
+   "用手機 App 透過區域網路查看電腦上的工作狀態"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要在命令列執行 npx 指令，並搭配 Claude Code 2.1.287 以上或 Codex",
+  "limitations": "外掛 mods 會以你的帳號權限執行，安裝前要先檢查程式碼；手機配對碼等同密碼；向量搜尋在資料量小時可能不比較快",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

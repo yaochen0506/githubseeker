@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "74d1782fd7d9157f362d",
+ "repo_id": 1486935620,
+ "full_name": "bigedpauprof1983/commonvault",
+ "created_at": "2026-12-08T14:12:10+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "e4770d576ec6d6b8b0cf77de522be796fd86660393a5126a9332341bcf59c5bd",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "在 Blender 裡直接搜尋、拖放免費開放授權 3D 模型與材質的外掛",
+  "features": [
+   "搜尋數十萬個 CC0、CC-BY 模型、材質與天空 HDRI",
+   "拖進場景自動下載、設定真實比例與材質",
+   "自動整理 CC-BY 作者標示清單，可一鍵複製"
+  ],
+  "audience": "室內設計、遊戲場景、產品視覺、動畫創作者，以及需要免費素材的師生與 Blender 愛好者",
+  "use_cases": [
+   "快速用沙發、燈具、植物等模型布置室內場景",
+   "為產品渲染套用大理石、木紋等 PBR 材質與天空光源",
+   "課堂作業或作品集取得授權清楚的免費 3D 素材"
+  ],
+  "barrier": "install",
+  "barrier_note": "需安裝 Blender 4.2 以上並從 ZIP 安裝擴充功能，不需帳號",
+  "limitations": "發行版本針對 Windows x64；首次搜尋需建立索引；新下載需連網；CC-BY 素材須標示作者",
+  "based_on": [
+   "readme",
+   "topics"
+  ]
+ }
+}

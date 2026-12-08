@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "65bcaa19c37dd9507e0b",
+ "repo_id": 344191198,
+ "full_name": "microsoft/Data-Science-For-Beginners",
+ "created_at": "2026-12-08T14:12:44+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "fcd1c3911b4b233ae679f963f1c524284bd129dcef0d06e1ef809061e4bb0222",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "Microsoft 推出的免費資料科學入門課程，共 10 週 20 堂課",
+  "features": [
+   "每課有課前與課後小測驗、作業及解答",
+   "涵蓋資料倫理、SQL、Python、視覺化與雲端",
+   "提供多國語言翻譯，含台灣繁體中文"
+  ],
+  "audience": "想入門資料科學的學生、自學者，以及想拿來授課的老師",
+  "use_cases": [
+   "學生依序自學 20 堂課，邊做專案邊學資料分析",
+   "老師在課堂上使用這套教材與測驗",
+   "和朋友組讀書會一起完成課程內容"
+  ],
+  "barrier": "code",
+  "barrier_note": "課文可以直接閱讀，但練習需要寫 Python，並且得架設 Jupyter 或 Codespaces 環境",
+  "limitations": "Python 課程建議先具備程式基礎；含翻譯的完整下載檔案很大；用 Docsify 離線瀏覽時無法顯示 notebook",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

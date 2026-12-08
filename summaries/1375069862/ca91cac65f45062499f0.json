@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "ca91cac65f45062499f0",
+ "repo_id": 1375069862,
+ "full_name": "jaredpalmer/kev",
+ "created_at": "2026-12-08T14:10:39+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "9829c21cb90c1734d23072467ba77af350926cc77c88ce5028bdc10554400394",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "可自行訓練與執行的小型決策模型，回答是非、選擇與評分題並附上機率",
+  "features": [
+   "一次請求可問是非、選擇、評分三類問題",
+   "預設輸出校準過的機率，方便判斷信心",
+   "提供 0.8B 到 27B 四種大小，可自行微調"
+  ],
+  "audience": "想在自己機器上跑分類決策模型的開發者，或想替代 Jev 的 TypeSafe 使用者",
+  "use_cases": [
+   "把客服工單分派到對應部門，信心不足時轉給真人",
+   "用自己標註的資料微調，處理自訂的分類或升級規則",
+   "把既有呼叫 Jev 的 Python 程式改接到本機 Kev 伺服器"
+  ],
+  "barrier": "code",
+  "barrier_note": "本機執行需 Python 3.12/3.13、uv 與命令列；部署需 Modal 帳號；網頁版可先試用",
+  "limitations": "pip install kev 會裝到別的套件；作者表示文件過長準確度會下降；27B 需 80 GB GPU；與 Jev 的比較並非對照實驗",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

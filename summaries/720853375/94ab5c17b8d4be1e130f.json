@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "94ab5c17b8d4be1e130f",
+ "repo_id": 720853375,
+ "full_name": "DataExpert-io/data-engineer-handbook",
+ "created_at": "2026-12-08T14:12:38+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "762738629a95016662a94c883c734a77a9d28be5721ffead4ba1128d17a520f8",
+ "has_readme": true,
+ "readme_chars": 10908,
+ "content": {
+  "one_liner": "整理學習資料工程所需資源的清單，包含書籍、課程、社群與工具",
+  "features": [
+   "列出書籍、Podcast、電子報與白皮書等學習資源",
+   "整理資料工程相關工具與公司分類清單",
+   "提供免費初階與中階 boot camp 的入口"
+  ],
+  "audience": "想入門或進修資料工程的學習者、準備資料工程面試或證照的人",
+  "use_cases": [
+   "依照入門路線圖規劃資料工程學習方向",
+   "尋找資料工程書籍、課程與證照資訊",
+   "找可以加入的資料工程社群與值得追蹤的創作者"
+  ],
+  "barrier": "online",
+  "barrier_note": "直接在網頁上瀏覽連結清單即可；參加 boot camp 實作則需另外安裝軟體",
+  "limitations": "README 未說明；清單內含部分付費課程與折扣碼，內容以英文資源為主",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

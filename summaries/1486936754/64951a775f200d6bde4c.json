@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "64951a775f200d6bde4c",
+ "repo_id": 1486936754,
+ "full_name": "onuncapca1973/patchmind-free-api-for-blender",
+ "created_at": "2026-12-08T14:12:16+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "7c725ae8c3a928f66da2d7437f9c243aeeedec5d0ebbb2453c8c03872e4e4ffa",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "Blender 免費 AI 外掛，只修改你選取的區域、面或物件",
+  "features": [
+   "框選區域、選面或點物件，只改選取的部分",
+   "可換材質、加雕刻細節、替換部件或清除瑕疵",
+   "每次修改存成獨立圖層，不覆蓋原始檔案"
+  ],
+  "audience": "使用 Blender 的 3D 美術、角色與道具設計者、遊戲開發者，以及學生與愛好者",
+  "use_cases": [
+   "在磚牆局部加上青苔與裂痕，打破重複的貼圖",
+   "把模特兒身上的針織外套換成皮革材質並加上銅扣",
+   "替遊戲素材快速做出不同關卡用的材質版本"
+  ],
+  "barrier": "install",
+  "barrier_note": "需在 Windows x64 安裝 Blender 4.2 以上並載入 ZIP 外掛，生成時要連網",
+  "limitations": "發布版本只支援 Windows x64 與 Blender 4.2 以上；生成時需連網，選取區域會傳到免費服務，忙碌時要排隊",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

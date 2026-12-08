@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "d3ff1acdae9b75cfa9c4",
+ "repo_id": 1355349898,
+ "full_name": "flectar/mail",
+ "created_at": "2026-12-08T14:10:03+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "dd3eb3fdc394d88e968e94b7d5ee8551e4b4c52e730de0629740c92dceea3757",
+ "has_readme": true,
+ "readme_chars": 9211,
+ "content": {
+  "one_liner": "用 Rust 打造的輕量郵件軟體，整合郵件、行事曆與聯絡人",
+  "features": [
+   "整合郵件、行事曆、聯絡人與檔案，可離線使用",
+   "支援 Gmail、Outlook 及 IMAP、JMAP 等標準",
+   "預設封鎖遠端圖片，不用 WebView 顯示郵件"
+  ],
+  "audience": "嫌一般郵件軟體太耗記憶體、想要輕快又重視隱私的電子郵件使用者",
+  "use_cases": [
+   "在同一個 App 管理多個工作與個人信箱，用顏色區分",
+   "從 Thunderbird、Apple Mail 等匯入既有帳號與郵件",
+   "在舊電腦上可能用來取代較耗資源的郵件軟體"
+  ],
+  "barrier": "install",
+  "barrier_note": "可下載安裝檔，但多為未簽署預覽版；iOS 需側載，Gmail 登入可能需自行設定",
+  "limitations": "仍在開發、尚未穩定；HTML 郵件顯示屬實驗性質，複雜郵件可能顯示錯誤；內建 Gmail 登入尚未提供",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

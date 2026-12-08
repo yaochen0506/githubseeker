@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "d3ad3363cfc5013bd909",
+ "repo_id": 1007360921,
+ "full_name": "trymirai/uzu",
+ "created_at": "2026-12-08T14:11:39+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "0591879175bd2e7e463dca0317cabafedcaef4eca83747ade788e415251fcfa1",
+ "has_readme": true,
+ "readme_chars": 6397,
+ "content": {
+  "one_liner": "在自己的電腦上快速執行 AI 語言模型的推論引擎",
+  "features": [
+   "用命令列瀏覽、下載模型並直接對話",
+   "提供相容 OpenAI 格式的本機 API 伺服器",
+   "提供 Rust、Python、Swift 等多種 SDK"
+  ],
+  "audience": "想在 Mac 等裝置上本機執行 AI 模型的開發者與技術使用者",
+  "use_cases": [
+   "在 Mac 上離線和下載的語言模型聊天",
+   "架設本機 API，讓既有程式改接自己電腦上的模型",
+   "開發 App 時內嵌 AI 模型，包括 Android 應用"
+  ],
+  "barrier": "code",
+  "barrier_note": "需用 Homebrew 與命令列安裝，需 Apple Silicon Mac 與 macOS 27 以上",
+  "limitations": "Vulkan 後端仍屬實驗性質，品質與穩定度不如 Metal；Windows 需特定 JDK 版本以免驅動當機",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

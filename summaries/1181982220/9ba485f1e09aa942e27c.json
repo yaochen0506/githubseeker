@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "9ba485f1e09aa942e27c",
+ "repo_id": 1181982220,
+ "full_name": "jackwener/OpenCLI",
+ "created_at": "2026-12-08T14:10:32+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "f8c470ea810a5d2b612391e5768fcf2d3b728fe18348d6ffde770294f8c74150",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "把網站變成命令列指令，讓 AI 代理用你已登入的 Chrome 操作網頁",
+  "features": [
+   "內建 Bilibili、Reddit、Twitter/X 等網站指令",
+   "AI 代理可在網頁上點擊、填表、擷取資料",
+   "可自行撰寫或修復網站轉接器（adapter）"
+  ],
+  "audience": "使用 Claude Code、Cursor 等 AI 代理的開發者，以及需要自動化網頁操作的技術使用者",
+  "use_cases": [
+   "請 AI 代理幫忙查看小紅書通知或填寫網頁表單",
+   "用指令抓取知乎熱門或 HackerNews 等網站內容",
+   "為尚未支援的網站寫一個可重複使用的擷取指令"
+  ],
+  "barrier": "code",
+  "barrier_note": "需安裝 OpenCLIApp 或 Node.js 20.18.1 以上，加上 Chrome 擴充功能，並使用命令列",
+  "limitations": "需搭配 Chrome/Chromium 與 Browser Bridge 擴充功能；多個分頁同時跑時，需要畫面載入的指令可能卡住",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

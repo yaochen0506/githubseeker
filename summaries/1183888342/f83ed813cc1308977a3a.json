@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "f83ed813cc1308977a3a",
+ "repo_id": 1183888342,
+ "full_name": "stablyai/orca",
+ "created_at": "2026-12-08T14:10:15+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "8e8de5127326fac4ae69e02a0c793050997eb9df357a3bd42ec19ae9d8aed2fe",
+ "has_readme": true,
+ "readme_chars": 5653,
+ "content": {
+  "one_liner": "用自己的 AI 訂閱，同時指揮多個寫程式的 AI 代理一起工作的工具",
+  "features": [
+   "在 Slack、Linear、GitHub 請機器人修 bug 並送出 PR",
+   "把大任務拆給多個代理在獨立工作區平行處理",
+   "手機 App 可接收通知並遠端回覆代理"
+  ],
+  "audience": "已經在用 Claude Code、Codex 等 AI 寫程式工具的軟體開發者與工程團隊",
+  "use_cases": [
+   "在 Slack 交代機器人修 bug，回來審查測試過的 pull request",
+   "排程每晚自動更新套件或每週整理待辦議題",
+   "離開電腦時用手機查看並回覆代理的提問"
+  ],
+  "barrier": "code",
+  "barrier_note": "有桌面版與手機 App，但需要自備 Claude Code 等 AI 代理訂閱，還要熟悉 Git 與程式開發",
+  "limitations": "需自備 AI 代理訂閱；會蒐集匿名使用資料，可以選擇關閉",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "fcd35e0d7d68f33a389a",
+ "repo_id": 1486392858,
+ "full_name": "liebridunin1973/meshmuse",
+ "created_at": "2026-12-08T14:10:58+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "f656616b647910c3e12a8b7d7c3d1c7085cd17116d56e241022a398708bc2553",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "在 Blender 裡用文字對話，讓 AI 幫你建立物件、材質和燈光",
+  "features": [
+   "在 3D 視窗側欄聊天，AI 分步驟建模、上材質、打光",
+   "每批變更前自動存檢查點，可審閱、復原",
+   "內建 MCP 伺服器，讓外部 AI 工具操作場景"
+  ],
+  "audience": "Blender 使用者、設計師、遊戲開發者、師生，以及想快速搭場景的 Blender 新手",
+  "use_cases": [
+   "用一句話快速搭出房間、桌面角落或產品展示場景",
+   "遊戲開發者快速製作關卡草模與打光",
+   "讓桌面 AI 聊天 App 或編輯器代理直接操作 Blender 場景"
+  ],
+  "barrier": "install",
+  "barrier_note": "需安裝 Blender 4.2 以上並載入擴充套件，另需本機模型伺服器或雲端 API 金鑰",
+  "limitations": "發行版針對 Windows x64；使用時 Blender 須保持開啟；需支援工具呼叫的模型，小模型適合單一任務",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

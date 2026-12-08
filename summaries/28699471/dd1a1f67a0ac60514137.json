@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "dd1a1f67a0ac60514137",
+ "repo_id": 28699471,
+ "full_name": "lukasz-madon/awesome-remote-job",
+ "created_at": "2026-12-08T14:10:08+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "087ab75ee6e4f4a4ef79b0560575aaec6d7307b286ca3cb827f9343618fc232f",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "整理遠端工作相關資源的清單，包含求職網站、文章、書籍與工具",
+  "features": [
+   "收錄大量遠端職缺網站與職缺彙整平台",
+   "整理遠端工作的文章、影片、書籍與 Podcast",
+   "列出共居空間、社群、活動與協作工具"
+  ],
+  "audience": "想找遠端工作的求職者、數位遊牧者，以及想管理遠端團隊的主管",
+  "use_cases": [
+   "依職務類型找適合的遠端職缺網站",
+   "閱讀文章或書籍，學習遠端工作與溝通技巧",
+   "尋找海外的共居或共同工作空間"
+  ],
+  "barrier": "online",
+  "barrier_note": "直接在網頁上瀏覽清單即可，不用安裝任何軟體",
+  "limitations": "README 未說明；部分職缺網站需付費會員才能查看及應徵職缺，且內容以英文為主",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}
