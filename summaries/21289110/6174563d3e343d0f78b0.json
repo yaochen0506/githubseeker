@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "6174563d3e343d0f78b0",
+ "repo_id": 21289110,
+ "full_name": "vinta/awesome-python",
+ "created_at": "2026-12-09T11:49:08+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "c90f33a1909c8b39093029a1c66e797dca507c891a85ac3cfdc6054302a776f6",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "依用途分類整理的 Python 框架、函式庫與工具精選清單",
+  "features": [
+   "涵蓋 AI、網頁、資料、資安等數十個分類",
+   "每個工具附一句英文簡短說明",
+   "README 表示另有網站可搜尋與篩選專案"
+  ],
+  "audience": "想找合適 Python 工具的程式開發者、學生與資料分析人員",
+  "use_cases": [
+   "想用 Python 做某件事時，查有哪些現成工具可選",
+   "瀏覽 AI 代理、語音辨識、OCR 等領域的熱門函式庫",
+   "查找中文斷詞、繁簡轉換等中文處理工具"
+  ],
+  "barrier": "online",
+  "barrier_note": "打開網頁就能瀏覽清單，但要實際使用清單裡的工具，需要會寫 Python",
+  "limitations": "作者自稱是帶有主觀觀點的精選清單；內容以英文撰寫，且含付費贊助版位",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

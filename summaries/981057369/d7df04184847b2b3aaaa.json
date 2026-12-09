@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "d7df04184847b2b3aaaa",
+ "repo_id": 981057369,
+ "full_name": "ageron/handson-mlp",
+ "created_at": "2026-12-09T11:51:34+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "55188ae7dc2151e1fbef0c0c9cfde2751ba4d89813bf351efecca24be8b570dd",
+ "has_readme": true,
+ "readme_chars": 2373,
+ "content": {
+  "one_liner": "O'Reilly 機器學習書的配套 Jupyter 筆記本，用 Python 教機器學習與深度學習基礎",
+  "features": [
+   "書中範例程式碼與習題解答",
+   "使用 Scikit-Learn、PyTorch、Hugging Face",
+   "可在 Colab 線上執行，免安裝"
+  ],
+  "audience": "想學機器學習與深度學習的 Python 學習者，特別是該書讀者",
+  "use_cases": [
+   "搭配書本逐章練習並對照習題解答",
+   "在 Colab 上直接跑範例，體驗機器學習流程",
+   "可能作為課堂或自學的機器學習教材"
+  ],
+  "barrier": "code",
+  "barrier_note": "可用 Colab 線上執行，但內容是 Python 程式碼，需具備寫程式基礎",
+  "limitations": "Colab 為暫時環境，資料會被刪除需自行下載；建議 Python 3.12，部分套件尚不支援 3.13",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

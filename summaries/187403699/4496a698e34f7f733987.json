@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "4496a698e34f7f733987",
+ "repo_id": 187403699,
+ "full_name": "FiloSottile/age",
+ "created_at": "2026-12-09T11:51:45+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "d2c6b35a7eae1d88fcd9057ba73836cb2a441dc6bf25a9a0bb0b6514d24afc4b",
+ "has_readme": true,
+ "readme_chars": 5225,
+ "content": {
+  "one_liner": "簡單好用的檔案加密工具，也能當成 Go 函式庫使用",
+  "features": [
+   "用短小明確的金鑰或密碼加密檔案",
+   "支援多位收件者及 SSH 金鑰加密",
+   "內建後量子加密金鑰（v1.3.0 起）"
+  ],
+  "audience": "需要加密保護檔案的工程師、系統管理員，以及熟悉命令列的使用者",
+  "use_cases": [
+   "用密碼加密檔案再傳送或備份",
+   "用對方 GitHub 帳號上的 SSH 公鑰加密檔案給對方",
+   "一次加密給多人，讓每個收件者都能解密"
+  ],
+  "barrier": "code",
+  "barrier_note": "需透過套件管理工具安裝，並在命令列輸入指令操作",
+  "limitations": "舊版非後量子金鑰未來可能被破解，作者建議換新金鑰並重新加密；SSH 金鑰不支援 ssh-agent，也不是後量子金鑰",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

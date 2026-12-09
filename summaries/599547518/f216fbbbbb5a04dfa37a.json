@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "f216fbbbbb5a04dfa37a",
+ "repo_id": 599547518,
+ "full_name": "vllm-project/vllm",
+ "created_at": "2026-12-09T11:50:11+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "8a86383a37ea318dc5b2b5f054f48f48dd0c3ffb9befdcbe86f20c72facc6dd2",
+ "has_readme": true,
+ "readme_chars": 3577,
+ "content": {
+  "one_liner": "讓大型語言模型在自己的伺服器上跑得更快、更省記憶體的開源引擎",
+  "features": [
+   "作者表示具備頂尖吞吐量與高效記憶體管理",
+   "提供相容 OpenAI 的 API 伺服器",
+   "支援 Hugging Face 上 200 多種模型架構"
+  ],
+  "audience": "需要自行架設大型語言模型服務的工程師、AI 研究人員與企業技術團隊",
+  "use_cases": [
+   "在自家 GPU 伺服器上架設 Llama、Qwen 等模型的 API 服務",
+   "用多張 GPU 分散執行 DeepSeek-V3 等大型模型",
+   "研究人員進行大型語言模型推論相關實驗"
+  ],
+  "barrier": "code",
+  "barrier_note": "需用 uv 或 pip 透過命令列安裝，通常需要 GPU 等硬體與 Python 環境",
+  "limitations": "README 未說明",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "f672aa2e005863671716",
+ "repo_id": 1165277268,
+ "full_name": "Panniantong/Agent-Reach",
+ "created_at": "2026-12-09T11:48:56+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "09faf493d36adffd7ffc4af4005c79bf8047843b4ce4ee478aa268dd82af659a",
+ "has_readme": true,
+ "readme_chars": 4559,
+ "content": {
+  "one_liner": "讓 AI Agent 能搜尋、讀取 X、Reddit、YouTube、小紅書等平台內容的命令列工具",
+  "features": [
+   "支援 B 站、YouTube 字幕與語音轉文字",
+   "可讀取小紅書、Reddit、X 等需登入的平台",
+   "每個平台都有備用工具，失敗時自動切換"
+  ],
+  "audience": "使用 Claude Code、Codex 等 AI Agent，想讓 AI 讀取更多網路平台內容的人",
+  "use_cases": [
+   "讓 AI 整理 YouTube 或 B 站影片字幕內容",
+   "讓 AI 搜尋小紅書筆記、Reddit 討論串與留言",
+   "查詢雪球股票行情或 LinkedIn、BOSS 直聘職缺"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要已安裝能執行命令的 AI Agent，由 Agent 透過命令列安裝 uv 與相關工具",
+  "limitations": "X、Facebook、Instagram 屬實驗功能，可能隨時失效；建議用小號登入；勿從 PyPI 安裝同名套件",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

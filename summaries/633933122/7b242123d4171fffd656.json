@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "7b242123d4171fffd656",
+ "repo_id": 633933122,
+ "full_name": "datawhalechina/llm-cookbook",
+ "created_at": "2026-12-09T11:51:23+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "774f1a8b5c939077a6aaea9be50e0b29932941f767ffe9fa33fdc42baff02532",
+ "has_readme": true,
+ "readme_chars": 5254,
+ "content": {
+  "one_liner": "吳恩達大型語言模型系列課程的簡體中文翻譯版，附可執行範例程式碼",
+  "features": [
+   "翻譯並重現 11 門吳恩達 LLM 課程",
+   "從 Prompt 到 RAG、模型微調的完整學習路線",
+   "提供線上閱讀、PDF 與中文 Prompt 範例"
+  ],
+  "audience": "具備基礎 Python 能力、想入門 LLM 應用開發的開發者",
+  "use_cases": [
+   "依必修課程順序，學習如何設計 Prompt 並呼叫 OpenAI API",
+   "學習用 LangChain 打造能查詢個人資料的問答應用",
+   "選修 RAG、模型微調、Gradio 介面等進階主題"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會 Python 與 Jupyter Notebook，並準備至少一組 LLM API（建議 OpenAI）",
+  "limitations": "內容為簡體中文；使用 OpenAI 以外的 API 需自行修改程式碼；採 CC 姓名標示-非商業性授權",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

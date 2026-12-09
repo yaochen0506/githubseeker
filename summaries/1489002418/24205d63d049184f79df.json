@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "24205d63d049184f79df",
+ "repo_id": 1489002418,
+ "full_name": "bunnymarcus/nano-banana-3-api",
+ "created_at": "2026-12-09T11:49:43+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "6bc16a452e1d67aff89acc62828178a7fc5f522506755854aeed2d6d0b5f9b6e",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "透過 Runblob 的 API，用程式呼叫 Google Nano Banana 系列模型來產生和編輯圖片",
+  "features": [
+   "提供 Python、Node.js 與 cURL 範例程式",
+   "文字生圖、修圖，最多可放 10 張參考圖",
+   "支援 1K 到 4K 輸出、11 種長寬比"
+  ],
+  "audience": "想在自己的程式或服務裡加入 AI 生圖功能的開發者",
+  "use_cases": [
+   "用文字描述產生貼紙、海報、資訊圖表等圖片",
+   "上傳照片進行編輯，或讓角色在多張圖中保持一致",
+   "在伺服器上批次產生圖片，用 webhook 接收結果"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會寫 Python 或 Node.js 等程式，並申請 Runblob API 金鑰、按次付費",
+  "limitations": "Nano Banana 3 尚未在 Runblob 上線，目前範例用 Nano Banana Pro；按次計費；圖片都帶有 SynthID 浮水印",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

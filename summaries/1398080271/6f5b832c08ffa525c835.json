@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "6f5b832c08ffa525c835",
+ "repo_id": 1398080271,
+ "full_name": "storytold/photocraft",
+ "created_at": "2026-12-09T11:49:32+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "9c930b498d34021cc66e652d07ef765a797643a8c088ce41183dea7f89c23102",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "用 Rust 從頭打造、操作方式仿照 Photoshop 的開源修圖軟體",
+  "features": [
+   "圖層、遮色片、調整圖層與圖層樣式",
+   "可開啟、編輯並儲存 PSD 分層檔案",
+   "可用指令列或 MCP server 讓 AI 操作"
+  ],
+  "audience": "想找免費、可離線使用的 Photoshop 替代軟體的攝影與設計使用者",
+  "use_cases": [
+   "用調整圖層修照片的色調，而且不會破壞原始像素",
+   "開啟並修改別人提供的 PSD、GIMP 或 Krita 檔案",
+   "可能讓 AI agent 透過指令自動處理大量圖片"
+  ],
+  "barrier": "online",
+  "barrier_note": "README 列出下載區，可以安裝現成的桌面 App；要從原始碼建置才需要 Rust 開發環境",
+  "limitations": "作者表示 309 個 PSD 測試檔中有 307 個重存後顯示一致；HEIC 與 Affinity 檔只能讀取，無法讀取 AVIF 與 JPEG XL",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "cb83e26f4ca2ce691e69",
+ "repo_id": 1134426800,
+ "full_name": "sickn33/agentic-awesome-skills",
+ "created_at": "2026-12-09T11:49:54+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "4693aef96f8b82538aac41f0267812648bf0d1a9e7a43d98141deee657d0f37b",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "收錄 3,000 多個 AI 程式助理「技能說明書」的開源資料庫，可挑選後安裝使用",
+  "features": [
+   "3,355 個以上可安裝的 SKILL.md 技能說明",
+   "AAS Core 讓 AI 搜尋目錄、記錄選用技能並預覽計畫",
+   "依領域分類的外掛包，如網站開發、資安、資料分析"
+  ],
+  "audience": "使用 Claude Code、Codex、Cursor、Gemini CLI 等 AI 程式助理的開發者",
+  "use_cases": [
+   "替 AI 程式助理安裝網站開發、測試或資安相關技能",
+   "讓 Codex 或 Claude 依專案挑選技能並先預覽變更計畫",
+   "製作文件、簡報或資料分析時套用對應的外掛技能包"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 AI 程式助理及 GitHub CLI 等命令列工具才能安裝技能",
+  "limitations": "npm 發布暫停，需改從 GitHub 安裝；套用與復原功能仍屬實驗性；驗證通過不代表技能合適或安全",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

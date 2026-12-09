@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "ade4fac67dee5d84a390",
+ "repo_id": 1165361576,
+ "full_name": "cactus-compute/cactus",
+ "created_at": "2026-12-09T11:50:16+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "04b7210b12bcb87e07b1cd9157ad7aa6dd09825aefeec766f8a7ad4c0a60627f",
+ "has_readme": true,
+ "readme_chars": 2326,
+ "content": {
+  "one_liner": "用一個 Python 套件，在自己的裝置上執行文字、語音與影像 AI 模型",
+  "features": [
+   "Needle 模型可呼叫工具、擷取結構化資料",
+   "Whistle 可將七種語言的語音轉成文字",
+   "Mirage 可描述圖片並擷取其中資料"
+  ],
+  "audience": "想在手機、電腦等裝置上本機執行 AI 功能的 Python 開發者",
+  "use_cases": [
+   "在本機把錄音檔轉成附時間標記的逐字稿",
+   "讓 AI 依指令呼叫自己寫好的程式功能",
+   "可能用於從圖片中擷取結構化資訊"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Python 3.9 以上，並且會寫 Python 程式或使用命令列",
+  "limitations": "語音預設只吃 16 kHz WAV；Mac MLX 功能需要 Apple silicon、macOS 26；預設會匿名回傳使用統計，可以關閉",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

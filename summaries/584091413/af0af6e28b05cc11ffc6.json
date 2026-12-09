@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "af0af6e28b05cc11ffc6",
+ "repo_id": 584091413,
+ "full_name": "m14r41/PentestingEverything",
+ "created_at": "2026-12-09T11:51:29+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "2f691bf5dbe3e78702288a1e49aec7fa2e5579b53c0c4c34e96989a6822577c8",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "整理滲透測試方法、工具與參考文件的資安知識庫網站",
+  "features": [
+   "涵蓋 Web、API、行動、雲端等 23 個資安領域",
+   "整理 212 個以上工具與 104 份參考 PDF",
+   "提供可安裝到 Claude、Cursor 的 Agent Skill"
+  ],
+  "audience": "滲透測試人員、漏洞賞金獵人、資安測試與 AppSec 從業人員",
+  "use_cases": [
+   "查詢某類測試（如 Android、API）該用哪些工具",
+   "依照方法論與檢查清單進行經授權的資安評估",
+   "透過 AI agent 搭配知識庫進行測試或安全撰碼"
+  ],
+  "barrier": "online",
+  "barrier_note": "瀏覽網站就能查閱；Agent Skill 需要命令列安裝，實際測試工具也需要專業技能",
+  "limitations": "作者表示 Agent Skill 會在主動測試前確認授權並限制請求頻率；Firewall 模組仍在製作中",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

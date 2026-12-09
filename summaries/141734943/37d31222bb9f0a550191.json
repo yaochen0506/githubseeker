@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "37d31222bb9f0a550191",
+ "repo_id": 141734943,
+ "full_name": "sngyai/Sequoia-X",
+ "created_at": "2026-12-09T11:50:28+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "6aa92cc3d4f3c71c9393db18418ea3a512b7f3bff4a51943c75a9f8844dab964",
+ "has_readme": true,
+ "readme_chars": 2957,
+ "content": {
+  "one_liner": "中國 A 股自動選股系統，收盤後自動掃描技術型態並推送到飛書",
+  "features": [
+   "內建海龜突破、RPS 相對強度等 7 種選股策略",
+   "支援 TickFlow、BaoStock 等多種行情來源",
+   "行情存在本地 SQLite，可排程每日自動執行"
+  ],
+  "audience": "投資中國 A 股、會用 Python 或命令列，想自動化技術面選股的使用者",
+  "use_cases": [
+   "每個交易日收盤後自動篩選符合突破型態的 A 股",
+   "把選股結果自動推送到飛書群組",
+   "監控 A 股定向增發公告"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Python 3.10 以上或 Docker，用命令列設定行情來源與飛書 Webhook",
+  "limitations": "只支援 A 股；Docker 映像只能跑 amd64，ARM 主機需要模擬；用 Tushare 要有 Token；AkShare 請求較多、比較慢",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

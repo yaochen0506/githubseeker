@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "da017d5c1f41c6b3116d",
+ "repo_id": 1410961834,
+ "full_name": "BaaRai/ARTEX",
+ "created_at": "2026-12-09T11:48:50+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "185a9e79ca5ce8f57bb2ef1f1a01d0b4cfcfd4d0b0fc9efdaea823a2098545cc",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "自架的 AI 自動滲透測試平台，用多個 AI 代理找出資安漏洞並附上證據",
+  "features": [
+   "規劃代理拆解目標，執行代理用真實工具測試",
+   "錄下 HTTP 流量，每個漏洞都附上請求與回應",
+   "人工審核、測試範圍限制與預算控管"
+  ],
+  "audience": "資安滲透測試人員、紅隊、漏洞賞金獵人，以及有自架需求的資安團隊",
+  "use_cases": [
+   "對已授權的網站或系統進行自動化滲透測試",
+   "漏洞修補後，讓 retester 代理重新驗證是否已修好",
+   "用瀏覽器擴充功能錄下登入後的流量，再交給 AI 分析"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要用命令列以 Docker 部署，並設定 Anthropic、OpenAI 相容 API 或本機 Ollama 模型",
+  "limitations": "共享瀏覽器在 Linux 上以 --no-sandbox 執行，有安全風險；Windows、macOS 的 Docker Desktop 需要額外設定",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

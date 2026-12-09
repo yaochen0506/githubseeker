@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "0b54c1e0692d88c613b3",
+ "repo_id": 1488329923,
+ "full_name": "RitOnchain/awesome-claude-trading",
+ "created_at": "2026-12-09T11:49:37+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "59871d15b8d1d2e84e467f6aee8ba2476bf7d352efe53093655ad78fb54ca8f0",
+ "has_readme": true,
+ "readme_chars": 5431,
+ "content": {
+  "one_liner": "結合 Claude 的免費量化交易課程與工具包，從基礎教到策略回測",
+  "features": [
+   "7 階段學習地圖與 30 天學習計畫",
+   "44 個研究策略白話解說，附 13 個 Python 回測",
+   "Claude 交易用提示詞、MCP 與 Claude Code 設定"
+  ],
+  "audience": "想學量化交易的初學者、想用 Claude 輔助交易研究的人，以及準備量化面試者",
+  "use_cases": [
+   "依照 30 天計畫，每天一小時自學量化交易基礎",
+   "複製現成提示詞，請 Claude 解釋策略或檢討回測結果",
+   "準備量化交易相關職缺的面試"
+  ],
+  "barrier": "code",
+  "barrier_note": "閱讀教材只要瀏覽器；執行回測需要 Python，或使用 Claude Code",
+  "limitations": "作者強調內容僅供教育用途，不構成投資建議；交易有虧損風險，應先用模擬交易。非 Anthropic 官方專案",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

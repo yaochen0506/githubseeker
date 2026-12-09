@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "b0c0db17c3f72b033d9a",
+ "repo_id": 1233418417,
+ "full_name": "bookorbit/bookorbit",
+ "created_at": "2026-12-09T11:49:02+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "7c5284f453a5c4c5ce45b286ad16c2fd8544aa9b57239dc00cde1fd69b39c650",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "自己架設的電子書、PDF、有聲書與漫畫書庫，閱讀進度可跨裝置同步",
+  "features": [
+   "內建網頁閱讀器，支援 EPUB、PDF、漫畫與有聲書",
+   "Kobo、KOReader、網頁與手機 App 同步進度與畫線",
+   "電子書搭配有聲書邊聽邊讀，逐字標示"
+  ],
+  "audience": "擁有大量電子書或有聲書、想自己管理書庫並跨裝置閱讀的讀者",
+  "use_cases": [
+   "在 iPhone 聽有聲書，晚上改用 Kobo 從同一句接著讀",
+   "整理書庫並自動抓取書籍資料與封面",
+   "家人共用伺服器，各自擁有帳號與閱讀紀錄"
+  ],
+  "barrier": "code",
+  "barrier_note": "需用 Docker 架設伺服器並編輯設定檔；也可改用付費代管服務或先試用線上 Demo",
+  "limitations": "iOS App 需 iOS 26 以上；Demo 部分管理功能受限；資料庫須放本機儲存，網路磁碟書庫須設為唯讀",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "e3e4edbaa52286587082",
+ "repo_id": 591945410,
+ "full_name": "TokisanGames/Terrain3D",
+ "created_at": "2026-12-09T11:51:02+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "85cc90b922d8473e6ce9a307cd516c0ceedf02ba48f619ed7789fd754f70c654",
+ "has_readme": true,
+ "readme_chars": 1552,
+ "content": {
+  "one_liner": "給 Godot 4 遊戲引擎用的地形系統，可以直接編輯大型 3D 地形",
+  "features": [
+   "地形雕塑、挖洞、貼圖繪製、上色與濕潤效果",
+   "支援最大約 65.5x65.5 公里地形與多層細節",
+   "可匯入 Unity、Unreal 等工具的高度圖"
+  ],
+  "audience": "使用 Godot 4 製作 3D 遊戲、需要戶外地形的遊戲開發者",
+  "use_cases": [
+   "在 Godot 4 遊戲中建立並雕塑山丘、谷地等地形",
+   "把其他地形工具做好的高度圖匯入 Godot 使用",
+   "在地形上大量擺放植被等物件"
+  ],
+  "barrier": "code",
+  "barrier_note": "需安裝 Godot 4 並加裝此擴充套件，搭配遊戲開發知識使用",
+  "limitations": "最多支援 32 種貼圖、10 層細節；作者表示效能很高，但未提供實測數據",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

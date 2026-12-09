@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "b1e55940869db4d1a738",
+ "repo_id": 67768325,
+ "full_name": "zeux/meshoptimizer",
+ "created_at": "2026-12-09T11:49:18+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "e85f10d848269d6e123fe1a1abc79276c1d298703b27cd8a0c37d63314e6403e",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "讓 3D 模型檔案變小、在 GPU 上畫得更快的 C/C++ 函式庫",
+  "features": [
+   "調整三角形與頂點順序，提升 GPU 繪製效率",
+   "把頂點資料量化成較小格式，減少記憶體用量",
+   "附帶 gltfpack 命令列工具，自動優化 glTF 檔"
+  ],
+  "audience": "遊戲、3D 繪圖引擎開發者，以及需要處理大量 3D 模型的技術人員",
+  "use_cases": [
+   "遊戲開發時優化 3D 模型，讓畫面繪製更順暢",
+   "用 gltfpack 壓縮 glTF 模型檔，減少檔案大小",
+   "移除模型中不會顯示的重複或退化三角形"
+  ],
+  "barrier": "code",
+  "barrier_note": "需會寫 C/C++ 並整合進專案；gltfpack 也要用命令列操作",
+  "limitations": "優化步驟有順序要求；overdraw 優化在 PowerVR、Apple 等行動 GPU 上可能沒有效益，建議實際測量效能",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

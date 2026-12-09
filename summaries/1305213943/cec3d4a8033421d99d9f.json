@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "cec3d4a8033421d99d9f",
+ "repo_id": 1305213943,
+ "full_name": "DuarteSantos8/openGym",
+ "created_at": "2026-12-09T11:50:22+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "b47df64e52bcbee0fbf6f8a4ceac7853771f1d2a12b2045a5d4355ff65c30697",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "開源的健身與體重紀錄 App，可排課表、記錄訓練、看練到哪些肌群",
+  "features": [
+   "超過 5,600 個動作庫與肌群人體圖，可排每週課表",
+   "訓練時自動帶入重量、組間計時、偵測個人紀錄",
+   "支援 iPhone、Apple Watch、Android 與自架伺服器同步"
+  ],
+  "audience": "上健身房做重訓、想自己掌握訓練資料、不想付訂閱費的人",
+  "use_cases": [
+   "在 iPhone 或 Android 上單機記錄每次重訓的組數與重量",
+   "從 Strong、Hevy、FitNotes 匯入舊的訓練紀錄",
+   "追蹤體重變化並用進度照片比較前後差異"
+  ],
+  "barrier": "online",
+  "barrier_note": "手機版可從 App Store 或 APK 直接安裝、免帳號；自架則需 Docker",
+  "limitations": "Android APK 檔案較大（約 315～760 MB）；Google Play 版仍在封閉測試；手機搭配自架伺服器需設定 HTTPS 網域",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

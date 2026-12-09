@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "245ca80cc6e331947106",
+ "repo_id": 395341383,
+ "full_name": "jrouwe/JoltPhysics",
+ "created_at": "2026-12-09T11:50:56+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "090df3c593a62fda3e9d0a1581e5dd5cb70e984134e2323d20bcb812e6b5aae4",
+ "has_readme": true,
+ "readme_chars": 9014,
+ "content": {
+  "one_liner": "用 C++ 寫的物理引擎，模擬遊戲和 VR 裡物體的碰撞與運動",
+  "features": [
+   "剛體、約束、布料等軟體物體的物理模擬",
+   "射線與形狀碰撞偵測，支援多執行緒同時查詢",
+   "車輛、遊戲角色、布娃娃與 GPU 頭髮模擬"
+  ],
+  "audience": "開發遊戲、VR 應用或遊戲引擎的程式設計師",
+  "use_cases": [
+   "在遊戲中模擬物體掉落、堆疊與碰撞",
+   "製作可駕駛的車輛、機車或坦克",
+   "透過 Godot 或 Unreal 外掛在遊戲引擎中使用"
+  ],
+  "barrier": "code",
+  "barrier_note": "需會 C++ 並用 Visual Studio、Clang 或 GCC 編譯整合",
+  "limitations": "物理模擬是近似結果，主要適合遊戲或 VR；頭髮碰撞目前只支援部分形狀",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}
