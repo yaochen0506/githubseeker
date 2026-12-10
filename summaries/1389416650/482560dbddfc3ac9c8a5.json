@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "482560dbddfc3ac9c8a5",
+ "repo_id": 1389416650,
+ "full_name": "egoist/mygo",
+ "created_at": "2026-12-10T15:44:15+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "4a8cdc6a5af3c8fc06429d34f2767244962738e889be0573c168702fe3a2cfef",
+ "has_readme": true,
+ "readme_chars": 2342,
+ "content": {
+  "one_liner": "讓開發者用 Go 寫桌面 App，可以用原生介面，也可以用網頁前端",
+  "features": [
+   "視窗可以顯示網頁，或用 GPU 繪製的原生介面",
+   "內建選單、系統匣、通知、自動更新等桌面功能",
+   "同一個 App 也能打包成 iOS 和 Android 版"
+  ],
+  "audience": "會寫 Go 的開發者，想做跨平台桌面或手機 App 的人",
+  "use_cases": [
+   "用網頁技術做介面、用 Go 處理後端邏輯的桌面工具",
+   "做出 Windows、macOS、Linux 的安裝檔並簽署發佈",
+   "把同一個 App 上架到 App Store 和 Google Play"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會寫 Go，安裝 Go 1.27.3 以上版本；做網頁前端還需要 Bun",
+  "limitations": "README 未說明明確限制；作者表示 App 檔案只有幾 MB，記憶體和 CPU 用量都很低",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

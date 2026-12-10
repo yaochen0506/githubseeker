@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "cef6a761ff883d75d72a",
+ "repo_id": 1489890511,
+ "full_name": "tiann/iDroid",
+ "created_at": "2026-12-10T15:42:38+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "95fb0f142383cd032a609162cf3f631031284eb706cd0c7d64b888fd39e04063",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "在 Android 手機的 App 裡直接執行原版 iOS 系統，開到主畫面",
+  "features": [
+   "不靠 CPU 模擬，iOS 程式直接在手機 arm64 處理器上跑",
+   "App 自動從 Apple 伺服器下載所需韌體並完成設定",
+   "支援觸控、音效，可安裝未加密的 .ipa 應用程式"
+  ],
+  "audience": "想在 Android 手機上體驗 iOS 的玩家，以及對系統底層技術有興趣的開發者",
+  "use_cases": [
+   "在高規格 Android 手機上開啟 iOS 主畫面操作體驗",
+   "安裝自己編譯、未加密的 iOS App 來測試",
+   "開發者研究 iOS 系統服務如何運作"
+  ],
+  "barrier": "install",
+  "barrier_note": "需安裝 APK、到開發人員選項或 ADB 調整設定，並下載約 11 GB 韌體",
+  "limitations": "開發中；需 arm64、8 GB 記憶體、50 GB 空間；App Store 加密 App 無法執行；韌體受 Apple 授權約束",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

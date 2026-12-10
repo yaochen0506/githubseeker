@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "0f8e77a667a4bff10ace",
+ "repo_id": 1490551692,
+ "full_name": "BladesmithNote/DolphinPro",
+ "created_at": "2026-12-10T15:43:53+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "cfd52302c248a8a2210c7213c392e1be7f1b3369ad528c354620bc5f9c88999e",
+ "has_readme": true,
+ "readme_chars": 11360,
+ "content": {
+  "one_liner": "非官方的 Windows 強化版 Dolphin，可在電腦上玩 GameCube 與 Wii 遊戲",
+  "features": [
+   "提供安裝程式與免安裝的可攜版",
+   "作者表示針對新款 Intel、AMD CPU 做效能調校",
+   "內建熱門遊戲的畫面與手把設定檔"
+  ],
+  "audience": "想在 Windows 電腦上玩 GameCube、Wii 遊戲，又希望安裝與設定簡單一點的玩家",
+  "use_cases": [
+   "在 Windows 電腦上用較高解析度遊玩自己的 GameCube 遊戲",
+   "透過 Netplay 和朋友連線對戰，例如格鬥或賽車遊戲",
+   "套用高解析度材質包或 Riivolution 模組"
+  ],
+  "barrier": "install",
+  "barrier_note": "需要 Windows 10/11 64 位元電腦，下載安裝檔或可攜版，並自備遊戲映像檔",
+  "limitations": "非官方版本；只有 Windows 版，沒有 Linux 版；介面只有英文；部分較少用的原版功能測試較少",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

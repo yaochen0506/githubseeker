@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "5585bcecbc10ffae4abb",
+ "repo_id": 575321313,
+ "full_name": "langbot-app/LangBot",
+ "created_at": "2026-12-10T15:42:15+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "180506b6aaf49c21fcc502f9ae7bc8fb0987fedde7b328814b0d0a3e87b90485",
+ "has_readme": true,
+ "readme_chars": 6590,
+ "content": {
+  "one_liner": "把 ChatGPT、DeepSeek 等 AI 接上 LINE、Discord 等聊天軟體的機器人平台",
+  "features": [
+   "支援多輪對話、工具呼叫與內建知識庫 (RAG)",
+   "一套系統接上 LINE、Discord、Slack、QQ 等平台",
+   "網頁管理介面與視覺化工作流程，有外掛市集"
+  ],
+  "audience": "想在聊天軟體群組或官方帳號放 AI 客服、助理的企業、社群管理者與開發者",
+  "use_cases": [
+   "在 Slack、Discord、Telegram 放 AI 客服，依知識庫回答問題",
+   "把 n8n、Dify 工作流程接到企業微信、釘釘，自動處理業務",
+   "用 AI 協助管理 QQ、Discord 群組的內容與互動"
+  ],
+  "barrier": "install",
+  "barrier_note": "可用官方 Cloud 版或一行指令安裝，再到網頁面板設定，需要 AI 模型與聊天平台帳號",
+  "limitations": "工作流程功能仍是 Beta 版；其他限制 README 未說明",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

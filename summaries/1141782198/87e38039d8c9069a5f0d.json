@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "87e38039d8c9069a5f0d",
+ "repo_id": 1141782198,
+ "full_name": "jamiepine/voicebox",
+ "created_at": "2026-12-10T15:43:22+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "9e798fa02ae4a24ebed8490e9ed4f2287233c36095cf2b03075332e15ec35e7c",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "在自己電腦上執行的 AI 語音工作室，可以複製聲音、生成語音、語音輸入",
+  "features": [
+   "用幾秒鐘的錄音複製聲音，支援 23 種語言",
+   "全系統快速鍵語音輸入，自動轉成文字",
+   "多軌編輯器，可製作 Podcast 與有聲書"
+  ],
+  "audience": "想自己做配音、有聲書、Podcast 的創作者，或重視隱私、想要語音輸入的使用者",
+  "use_cases": [
+   "把文章或故事轉成有分章節的 M4B 有聲書或 MP3",
+   "按住快速鍵說話，把逐字稿貼到任何文字欄位",
+   "用多種聲音在時間軸上編排對話或 Podcast"
+  ],
+  "barrier": "install",
+  "barrier_note": "需下載安裝 macOS、Windows 或 Linux 版 App，並下載 AI 模型，有 GPU 較佳",
+  "limitations": "0.7 是最後支援 Intel Mac 的版本；OmniVoice 模型限非商業使用；表情標籤只有 Chatterbox Turbo 支援",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

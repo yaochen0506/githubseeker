@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "5c01d04b1f56e56267ef",
+ "repo_id": 1370839144,
+ "full_name": "agentvivekkumar/dontbemichael",
+ "created_at": "2026-12-10T15:42:00+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "b5ef330beda2c2bcc53b70aef8aee4154b6118997bf8554fadd96f892695a722",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "在自己電腦上用 Claude Code 組一間 AI 辦公室，替小型企業分工處理日常事務",
+  "features": [
+   "由經理 Michael 分派工作給財務、客服、業務等 AI 成員",
+   "每位成員可連接各自的信箱，自動讀信、回信或存草稿",
+   "需要決策的事項集中到「Needs you」看板讓老闆核准"
+  ],
+  "audience": "已有 Claude 方案、想用 AI 分擔行政、客服與行銷工作的小型企業主",
+  "use_cases": [
+   "讓客服成員定時檢查客服信箱並回覆客戶來信",
+   "每個工作日早上 9 點自動追蹤未付款的發票",
+   "老闆在寄出前逐封審核並修改 AI 撰寫的業務信件"
+  ],
+  "barrier": "install",
+  "barrier_note": "需下載 Mac 或 Windows 桌面 App，並有 Claude 方案或 Anthropic API key",
+  "limitations": "目前不支援 Outlook 與 Microsoft 365 信箱；其他信箱需用 IMAP 與應用程式密碼連接",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

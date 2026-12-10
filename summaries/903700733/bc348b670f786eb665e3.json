@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "bc348b670f786eb665e3",
+ "repo_id": 903700733,
+ "full_name": "ahmedkhaleel2004/gitdiagram",
+ "created_at": "2026-12-10T15:44:10+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "64337e8d16d4e20d4fd5566967466ced608bb09b08c57e1dd5b5782fbcd8ac79",
+ "has_readme": true,
+ "readme_chars": 2860,
+ "content": {
+  "one_liner": "把 GitHub 專案變成互動式架構圖和約一分鐘的講解影片",
+  "features": [
+   "用 AI 產生互動式架構圖並附說明",
+   "產生約一分鐘、有旁白的講解影片",
+   "點元件可跳到對應程式碼，可匯出 PNG"
+  ],
+  "audience": "想快速了解陌生程式專案結構的開發者、學生，以及想看懂專案用途的一般人",
+  "use_cases": [
+   "把 GitHub 網址的 hub 改成 diagram，直接看專案架構圖",
+   "觀看或下載專案講解影片，含字幕的橫式或直式 MP4",
+   "讓 AI 助理透過 MCP 查詢公開專案的架構"
+  ],
+  "barrier": "online",
+  "barrier_note": "直接開網頁就能用；私人專案需 GitHub token，自行架設則需寫程式環境",
+  "limitations": "產生新影片目前為搶先體驗；自行架設需 Bun、Cloudflare R2、Upstash Redis 與 AI API 金鑰",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

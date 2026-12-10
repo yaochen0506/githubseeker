@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "42e709b8de83622eaf02",
+ "repo_id": 1103012935,
+ "full_name": "openclaw/openclaw",
+ "created_at": "2026-12-10T15:43:00+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "694db0de053d7544296605fc9a6274362aa7218e694786a29965258450ee0a54",
+ "has_readme": true,
+ "readme_chars": 5753,
+ "content": {
+  "one_liner": "在自己電腦上執行的開源 AI 助理，能在 WhatsApp、Telegram 等聊天軟體裡使用",
+  "features": [
+   "串接 Discord、iMessage、Slack 等 20 多種聊天平台",
+   "可自由切換 Claude、Codex 或本機 AI 模型",
+   "記憶、狀態與帳密資料存放在自己的裝置上"
+  ],
+  "audience": "想擁有自己的 AI 助理、重視資料掌控，且願意自行安裝設定的進階使用者",
+  "use_cases": [
+   "在平常用的聊天軟體裡直接跟個人 AI 助理對話",
+   "架設讓多人共用的 AI 助理，例如團隊的 Slack",
+   "透過外掛和技能擴充助理能做的事"
+  ],
+  "barrier": "code",
+  "barrier_note": "需用命令列執行安裝程式並完成設定精靈，還要準備 AI 模型的存取權限",
+  "limitations": "預設每天檢查更新，會回傳版本、平台與大略位置；未設定沙箱時工具直接在主機上執行，需注意安全",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

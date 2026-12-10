@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "273c9c4e2749220fbca3",
+ "repo_id": 1185590488,
+ "full_name": "rohitg00/ai-engineering-from-scratch",
+ "created_at": "2026-12-10T15:44:34+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "c37693e16629370391cf1eca72d8f746e9450b2b2851bfd4683ecfdd1c41616a",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "免費開源的 AI 工程課程，從零開始實作模型、檢索系統與 AI Agent",
+  "features": [
+   "542 堂課、20 個階段，支援 Python、Rust 等語言",
+   "可把程式設計 Agent 變成家教，附程度測驗與學習計畫",
+   "三個實作專案，附參考解答與本機評分工具"
+  ],
+  "audience": "想學 AI 工程、LLM 應用或 AI Agent 開發的學習者與開發者，最好已具備程式基礎",
+  "use_cases": [
+   "在網站上直接閱讀課程，從環境設定一路學到 Agent 開發",
+   "用 Claude Code 或 Codex 當家教，依程度測驗結果逐課學習",
+   "專注學習 MCP 或 Agent Skills 的主題路線"
+  ],
+  "barrier": "code",
+  "barrier_note": "網站可直接閱讀；實作需 Python 3.10+、Node.js 等環境並使用命令列",
+  "limitations": "AI 家教需先裝好 Node.js、npx 與支援 skill 的 coding agent；防火牆專案不提供持久授權或沙箱",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

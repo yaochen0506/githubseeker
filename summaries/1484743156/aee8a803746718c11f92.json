@@ -1,0 +1,32 @@
+{
+ "schema_version": "1",
+ "cache_key": "aee8a803746718c11f92",
+ "repo_id": 1484743156,
+ "full_name": "Covex-Code/covex-neuron",
+ "created_at": "2026-12-10T15:43:17+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "27d1700ad46cb007861f7dac522da9c76fbe1c70f1072d478022fa41e973f9ff",
+ "has_readme": true,
+ "readme_chars": 8309,
+ "content": {
+  "one_liner": "在 AWS Trainium 晶片上執行大型語言模型的 vLLM 加速分支版本",
+  "features": [
+   "提供與 OpenAI 相容的 API 與串流輸出",
+   "支援文字、圖片、影片、語音等多種模型",
+   "只收錄作者表示快 5% 以上的最佳化"
+  ],
+  "audience": "在 AWS Trainium 上部署 AI 模型服務的工程師與機器學習團隊",
+  "use_cases": [
+   "在 Trainium2 / Trn3 上架設 Llama、Qwen3 等模型的推論服務",
+   "作者表示可讓 Qwen3-ASR 語音辨識吞吐量提升約 35%",
+   "可能用於比較原版 vllm-neuron 的效能"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 AWS Trainium 執行個體、Python 環境，並用命令列安裝與啟動",
+  "limitations": "外掛仍為 Beta；不支援 LoRA、Pipeline 平行、Chunked prefill 等；多數模型尚無效能提升數據",
+  "based_on": [
+   "readme"
+  ]
+ }
+}

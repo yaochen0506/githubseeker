@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "ff5e81278cf12374f5a0",
+ "repo_id": 1490563376,
+ "full_name": "RapidMartinRenew/XMRigEnhanced",
+ "created_at": "2026-12-10T15:43:34+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "00bd3a2f3fdca32c434622f28a7824e4f8bb75ce3941149d6522ed4bdb92d761",
+ "has_readme": true,
+ "readme_chars": 9783,
+ "content": {
+  "one_liner": "非官方的 Windows 版 XMRig 挖礦軟體，用 CPU 挖 Monero 門羅幣",
+  "features": [
+   "圖形化設定工具，自動產生 config.json",
+   "提供安裝程式與免安裝的可攜版",
+   "即時顯示算力、shares 與 CPU 溫度"
+  ],
+  "audience": "想用 Windows 電腦的 CPU 挖 Monero、又不想手動改設定檔的使用者",
+  "use_cases": [
+   "輸入 Monero 錢包地址並選擇礦池，用電腦 CPU 挖礦",
+   "透過系統匣在背景執行挖礦，並監看算力與溫度",
+   "用設定工具開啟 Large Pages 來提升算力"
+  ],
+  "barrier": "install",
+  "barrier_note": "需要 64 位元 Windows 10/11，以及 Monero 錢包地址和礦池",
+  "limitations": "這是非官方打包版，防毒軟體常會攔截，作者建議只從本專案 Releases 下載；挖礦會長時間高溫耗電；介面僅有英文",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

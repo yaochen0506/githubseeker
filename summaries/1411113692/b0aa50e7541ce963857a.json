@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "b0aa50e7541ce963857a",
+ "repo_id": 1411113692,
+ "full_name": "RuoJi6/ARTEX",
+ "created_at": "2026-12-10T15:44:57+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "f5d26eecb50a3a1b600461e4eac011a7722c0ac86ae1479cf8dc862435ff22b0",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "用 AI agent 自動進行滲透測試的開源系統",
+  "features": [
+   "AI agent 自主執行滲透測試與探索資產",
+   "資產圖、任務流程與人在環路審批管理",
+   "支援一鍵安裝、備份遷移與頁面更新"
+  ],
+  "audience": "需要進行授權資安檢測的資安人員與開發團隊",
+  "use_cases": [
+   "對自有系統進行授權的滲透測試與資產盤點",
+   "從 ScopeSentry 同步資產資料供 agent 探索",
+   "可能用於團隊協作審批與流量錄製檢視"
+  ],
+  "barrier": "code",
+  "barrier_note": "需安裝設定，依賴 PostgreSQL 資料庫與 LLM 的 API Key",
+  "limitations": "更新會中斷執行中任務；在線 Demo 只用模擬資料不執行真實掃描；只能恢復到相同或更新版本。",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}
