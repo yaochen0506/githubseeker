@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "f89d8ec38def17349952",
+ "repo_id": 600544354,
+ "full_name": "AI4Finance-Foundation/FinGPT",
+ "created_at": "2026-12-11T00:53:19+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "d90998bdeccf7aade122d0888bdce21c0fd844c5a9ee4bc15f1553bc07276d90",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "開源的金融大型語言模型，可以做財經新聞情緒分析和股價走勢預測",
+  "features": [
+   "金融新聞與推文情緒分析模型",
+   "FinGPT-Forecaster 預測美股下週走勢",
+   "提供金融訓練資料集與微調教學"
+  ],
+  "audience": "研究金融 AI 的研究人員、開發者，以及對 AI 股市分析有興趣的人",
+  "use_cases": [
+   "在線上 Demo 輸入美股代號，取得公司分析與下週股價預測",
+   "分析財經新聞或推文的正面、負面情緒",
+   "用自己的市場資料微調模型，可能用於其他市場"
+  ],
+  "barrier": "code",
+  "barrier_note": "有線上 Demo 可試用；完整使用需要 Python 環境和 GPU",
+  "limitations": "Forecaster 只用美股 DOW 30 資料訓練，其他市場要自己收集資料再微調；在本機執行需要 GPU",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

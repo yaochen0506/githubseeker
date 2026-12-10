@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "423869f92dce859f0aa2",
+ "repo_id": 564689243,
+ "full_name": "man-group/ArcticDB",
+ "created_at": "2026-12-11T00:53:59+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "98a453ce27b898aa28dafcd8e9f1e985b1665a87eb3c3d57e8a0b5413a6745c1",
+ "has_readme": true,
+ "readme_chars": 8014,
+ "content": {
+  "one_liner": "給 Python 資料分析用的資料庫，可以把 Pandas 表格存到雲端或本機",
+  "features": [
+   "直接讀寫 Pandas DataFrame 到 S3 或本機 LMDB",
+   "保存資料歷史版本，可回到過去並建立快照",
+   "處理大量時間序列資料，支援篩選與彙總"
+  ],
+  "audience": "使用 Python 與 Pandas 的資料科學家、量化金融分析師與交易研究人員",
+  "use_cases": [
+   "儲存與查詢多年的大量股票、證券時間序列資料",
+   "追蹤資料的歷史版本，回頭比對過去的資料狀態",
+   "在 Python 中對大型資料集做篩選、彙總與新增欄位"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會寫 Python，用 pip 或 conda 安裝，並設定 S3 或本機儲存空間",
+  "limitations": "採 BSL 授權，用於正式營運、商業環境或資料庫服務需付費授權；各版本會在指定日期轉為 Apache 2.0",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

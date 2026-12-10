@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "1f1a359ba81d1c06214a",
+ "repo_id": 357897199,
+ "full_name": "netbirdio/netbird",
+ "created_at": "2026-12-11T00:54:40+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "297835b41db52c3024123ceaa78329d19263ef4be5568769c11b8587b6a728e7",
+ "has_readme": true,
+ "readme_chars": 7786,
+ "content": {
+  "one_liner": "用 WireGuard 把分散各地的電腦、裝置連成安全的私人網路",
+  "features": [
+   "裝置間自動點對點加密連線，免開防火牆埠",
+   "網頁管理介面集中設定存取權限與群組",
+   "支援 SSO、MFA 與裝置狀態檢查"
+  ],
+  "audience": "需要遠端連回公司或家中設備的 IT 管理者、企業團隊與進階家庭使用者",
+  "use_cases": [
+   "讓員工從外地安全連回公司內部伺服器",
+   "在外連回家裡的 NAS、Raspberry Pi 等設備",
+   "控管 AI agent 存取 LLM API 與內部資源（Beta）"
+  ],
+  "barrier": "install",
+  "barrier_note": "雲端版需在各裝置安裝用戶端並註冊帳號；自架需 Linux VM、Docker 與網域",
+  "limitations": "main 分支開發中可能不穩定，請用正式版本；部分目錄採 AGPLv3 授權；Agent 功能仍為 Beta",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

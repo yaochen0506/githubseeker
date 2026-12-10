@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "25648847526812ee5a52",
+ "repo_id": 461147335,
+ "full_name": "ageron/handson-ml3",
+ "created_at": "2026-12-11T00:54:27+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "9af22fd107ada6c6173dd49358faec58f7aa0cab06544afc96e58faa49b8f741",
+ "has_readme": true,
+ "readme_chars": 3692,
+ "content": {
+  "one_liner": "搭配 O'Reilly 機器學習書籍的 Jupyter 筆記本範例與習題解答",
+  "features": [
+   "書中範例程式碼與習題解答",
+   "涵蓋 Scikit-Learn、Keras、TensorFlow 2",
+   "可在 Colab 線上執行或本機安裝"
+  ],
+  "audience": "想用 Python 學習機器學習與深度學習基礎的學生與自學者，特別是本書讀者",
+  "use_cases": [
+   "閱讀《Hands-on Machine Learning》第 3 版時對照執行範例",
+   "練習書中習題後核對解答",
+   "在 Colab 上免安裝試跑機器學習程式碼"
+  ],
+  "barrier": "code",
+  "barrier_note": "可用 Colab 線上開啟，但內容是 Python 程式碼，需懂程式才能真正學習",
+  "limitations": "Colab 是暫時環境，資料會被刪除需自行下載；建議 Python 3.10；Mac 可能遇到 SSL 錯誤",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "9a3206bc26d0454e1a7e",
+ "repo_id": 1391691935,
+ "full_name": "phforner0/Xendroid-Plus",
+ "created_at": "2026-12-11T00:53:53+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "b9b5cf46247d88ef4f47086258349d1c798ed8c4d14b74163b7e37aa7f04df06",
+ "has_readme": true,
+ "readme_chars": 9837,
+ "content": {
+  "one_liner": "在 Android 手機或平板上玩 Xbox 360 遊戲的模擬器",
+  "features": [
+   "支援手把與觸控的遊戲庫和遊戲內選單、即時存檔",
+   "針對熱門遊戲自動套用各遊戲專屬設定",
+   "效能 HUD、畫面放大銳化與 GPU 驅動管理"
+  ],
+  "audience": "擁有高階 Android 手機、想在手機上重溫自己 Xbox 360 遊戲的玩家",
+  "use_cases": [
+   "用 Snapdragon 手機接手把玩自己備份的 Xbox 360 遊戲",
+   "在區域網路透過 System Link 和朋友連線對戰",
+   "把手機畫面輸出到外接螢幕遊玩"
+  ],
+  "barrier": "install",
+  "barrier_note": "需自行下載安裝 APK，並自備從自有光碟或主機備份的遊戲檔",
+  "limitations": "屬實驗性質，部分遊戲會有畫面錯誤或無法啟動；需 Android 10 以上 64 位元 ARM，建議 Snapdragon 8 Gen 2 以上",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

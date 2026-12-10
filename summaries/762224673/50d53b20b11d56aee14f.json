@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "50d53b20b11d56aee14f",
+ "repo_id": 762224673,
+ "full_name": "amazon-science/chronos-forecasting",
+ "created_at": "2026-12-11T00:53:07+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "1697ba0c568e129e9fec874a80b67a63f5d98f570d7a7a1c27d2e6ca7348b18d",
+ "has_readme": true,
+ "readme_chars": 5478,
+ "content": {
+  "one_liner": "Amazon 推出的預訓練模型，用過去的時間序列資料預測未來走勢",
+  "features": [
+   "提供 Chronos-3 等多種大小的預訓練預測模型",
+   "支援單變量、多變量與加入外部因素的預測",
+   "可用文字描述即將發生的事件來調整預測"
+  ],
+  "audience": "需要做數值預測的資料分析師、研究人員與 Python 開發者",
+  "use_cases": [
+   "預測接下來一天的價格高點",
+   "依照排定的流量變化預測伺服器 CPU 需求",
+   "研究人員比較時間序列預測模型的準確度"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要用 pip 安裝 Python 套件並撰寫程式碼呼叫模型",
+  "limitations": "base 與 large 模型需要 GPU；用文字調整預測需要 AWS 憑證，並會透過 Amazon Bedrock 呼叫 Claude",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

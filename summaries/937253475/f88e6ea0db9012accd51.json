@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "f88e6ea0db9012accd51",
+ "repo_id": 937253475,
+ "full_name": "anthropics/claude-code",
+ "created_at": "2026-12-11T00:52:55+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "e8cbcd186a30ac0c6cf15f4075632b536ac487b8f3961c2905f450886673fd1f",
+ "has_readme": true,
+ "readme_chars": 1934,
+ "content": {
+  "one_liner": "在終端機裡用自然語言指揮 AI 幫你讀懂程式碼、寫程式和處理 git",
+  "features": [
+   "理解整個專案的程式碼並解釋複雜程式",
+   "執行例行開發任務、處理 git 流程",
+   "可在終端機、IDE 或 GitHub 上使用"
+  ],
+  "audience": "會寫程式、想用 AI 加快開發速度的軟體開發者",
+  "use_cases": [
+   "請 AI 解釋一段看不懂的程式碼",
+   "用自然語言指示完成重複性的開發工作",
+   "在 GitHub 上標記 @claude 協助處理專案"
+  ],
+  "barrier": "code",
+  "barrier_note": "需在 macOS、Linux 或 Windows 安裝並於命令列執行 claude 指令",
+  "limitations": "npm 安裝方式已不建議使用；使用時會蒐集使用資料、對話資料與回饋",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

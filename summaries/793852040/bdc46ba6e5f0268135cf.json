@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "bdc46ba6e5f0268135cf",
+ "repo_id": 793852040,
+ "full_name": "bex-co/bex",
+ "created_at": "2026-12-11T00:52:45+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "a08f3e1aa8480aaf9c2e6c2846e5d468e9ea984d56b3d6464bc6ae68609d4cb0",
+ "has_readme": true,
+ "readme_chars": 6500,
+ "content": {
+  "one_liner": "開源、可自架的 Render 替代方案，把 Git 程式碼自動建置並部署成網站服務",
+  "features": [
+   "Git push 後自動建置、部署並設定 HTTPS",
+   "提供代管 PostgreSQL、Key Value、日誌與監控",
+   "支援 MCP，讓 AI 代理也能直接部署管理"
+  ],
+  "audience": "想在自己的主機上架設類似 Render、Heroku 部署平台的開發者與平台工程團隊",
+  "use_cases": [
+   "在自己的 Hetzner 主機上架設團隊專用的部署平台",
+   "用 render.yaml 設定檔把網站服務和資料庫一起部署",
+   "透過 Claude Code 等 AI 代理在對話中直接部署應用程式"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Docker、Go 1.25+、kubectl、kind 等工具，並熟悉命令列與 Kubernetes",
+  "limitations": "仍在積極開發中，尚不適合正式上線使用，API 與設定可能變動；部分功能需額外服務或設定",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

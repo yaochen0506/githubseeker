@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "5994fb99f921d182393f",
+ "repo_id": 1360317755,
+ "full_name": "JakeATX/llamAmpere",
+ "created_at": "2026-12-11T00:53:13+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "d65545d0548c59a83f60085142777aa075f5839743c67ac1a280a0e77aaf3089",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "專為 NVIDIA RTX 30 系列顯示卡調校的 llama.cpp 版本，讓 AI 語言模型在自己電腦上跑得更快",
+  "features": [
+   "針對 Ampere 顯示卡最佳化，作者表示速度可達原版數倍",
+   "依 8～24 GB 顯示卡提供對應模型檔與一鍵 preset",
+   "提供相容 OpenAI 的 API 伺服器、網頁介面，也支援圖片"
+  ],
+  "audience": "擁有 RTX 3070～3090 顯示卡、想在自己電腦上離線執行大型語言模型的進階使用者",
+  "use_cases": [
+   "用 RTX 3090 在本機執行 Qwen 或 Inkling 模型處理超長文件",
+   "架設本機的 OpenAI 相容伺服器，給程式或 AI agent 呼叫",
+   "在 8～12 GB 的顯示卡上用本機模型讀圖、聊天"
+  ],
+  "barrier": "code",
+  "barrier_note": "需 RTX 30 系列顯示卡與 R550 以上驅動，並用命令列下載模型、啟動伺服器",
+  "limitations": "僅支援 RTX 30 系列；8～12 GB 卡速度受 PCIe 與系統 RAM 影響，小卡 preset 一次只服務一個請求",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

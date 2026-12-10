@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "c828cf4c88477471f545",
+ "repo_id": 1405750733,
+ "full_name": "laravel/rust",
+ "created_at": "2026-12-11T00:52:33+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "27fa8c0a0929a59061f036bcf50c15d88fe6ac6326f83b4218a5e18ca0ccb4d0",
+ "has_readme": true,
+ "readme_chars": 1318,
+ "content": {
+  "one_liner": "用 Rust 打造網站的全端開發框架，內建建網站常用的基本功能",
+  "features": [
+   "內建路由、請求驗證與資料庫 ORM",
+   "可搭配 React 或 Vue 製作前端畫面",
+   "支援背景工作、工作流程與即時事件廣播"
+  ],
+  "audience": "想用 Rust 開發網站或大型網路應用程式的軟體工程師",
+  "use_cases": [
+   "開發需要資料庫與使用者驗證的網站應用程式",
+   "建置需要背景處理工作或即時通知的服務",
+   "可能用於打造規模較大、要求穩定的商業系統"
+  ],
+  "barrier": "code",
+  "barrier_note": "這是給開發者用的框架，需要會寫程式並熟悉 Rust 等開發環境",
+  "limitations": "README 未說明",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

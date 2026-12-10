@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "71f8980586b20f1946a5",
+ "repo_id": 1405750645,
+ "full_name": "laravel/rust-framework",
+ "created_at": "2026-12-11T00:54:04+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "d09b7905b9655f0a4abb97410584db20c6c57ac4d0689521e7a7f0a925b0c0fc",
+ "has_readme": true,
+ "readme_chars": 1679,
+ "content": {
+  "one_liner": "用 Rust 打造的 Laravel 網站開發框架核心程式碼",
+  "features": [
+   "內建路由、請求驗證與資料庫 ORM",
+   "支援背景工作、排程任務與即時事件廣播",
+   "可搭配 Inertia 做前後端整合"
+  ],
+  "audience": "會用 Rust 開發網站後端的工程師，或熟悉 Laravel、想改用 Rust 的開發者",
+  "use_cases": [
+   "用 Rust 開發需要資料庫與登入工作階段的網站應用程式",
+   "處理背景工作與需要容錯的長時間流程",
+   "可能用於需要即時通知功能的網站"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會寫 Rust 程式並熟悉網站後端開發",
+  "limitations": "這裡只是框架核心程式碼，要開發應用程式應改用 Laravel for Rust 的主要儲存庫",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

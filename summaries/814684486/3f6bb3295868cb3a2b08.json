@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "3f6bb3295868cb3a2b08",
+ "repo_id": 814684486,
+ "full_name": "longbridge/gpui-kit",
+ "created_at": "2026-12-11T00:54:10+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "b57f3440525aa3325d31a045e140191857eaef5ee4fe4d821a975b67a91253d9",
+ "has_readme": true,
+ "readme_chars": 9015,
+ "content": {
+  "one_liner": "用 Rust 和 GPUI 開發跨平台桌面應用程式的介面元件框架",
+  "features": [
+   "提供 75 個以上表單、導覽、表格等介面元件",
+   "內建程式碼編輯器、資料表格與可拖曳面板",
+   "支援 macOS、Windows、Linux 與 WebAssembly"
+  ],
+  "audience": "想用 Rust 開發桌面應用程式的工程師，以及要打造自有設計系統的開發團隊",
+  "use_cases": [
+   "開發需要大量資料表格的桌面軟體，例如交易或看盤工具",
+   "打造內建程式碼編輯器與分割面板的開發工具",
+   "讓已發行的應用程式透過 JavaScript 擴充外掛"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會寫 Rust 程式，並用 Cargo 等命令列工具建置專案",
+  "limitations": "作者表示可達 120 FPS 等效能；只使用 GPUI Fast 時須關閉預設功能，否則仍會編譯原版 GPUI",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

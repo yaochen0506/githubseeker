@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "a7cb002636d2b75a3a29",
+ "repo_id": 1320312899,
+ "full_name": "noctalia-dev/umbriel",
+ "created_at": "2026-12-11T00:53:30+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "b44d151981e443787ff32a1fd8e093921daebdfcafa31bc8d849baa2db0280ca",
+ "has_readme": true,
+ "readme_chars": 3199,
+ "content": {
+  "one_liner": "給 Linux 桌面用的 Wayland 視窗合成器，管理視窗排列與視覺效果",
+  "features": [
+   "捲動、dwindle、master、堆疊等多種視窗排列",
+   "模糊、陰影、圓角與流暢動畫等視覺效果",
+   "支援 HDR、可變更新率等遊戲顯示功能"
+  ],
+  "audience": "熟悉 Linux、想自訂桌面環境並兼顧工作與遊戲的進階使用者",
+  "use_cases": [
+   "搭配 Noctalia 桌面外殼，打造完整的 Linux 桌面",
+   "用分頁群組與 scratchpad 整理多個工作視窗",
+   "在支援的硬體上開啟 HDR 與可變更新率玩遊戲"
+  ],
+  "barrier": "code",
+  "barrier_note": "需 Linux 系統，透過套件或原始碼安裝，並用 TOML 檔設定",
+  "limitations": "HDR、可變更新率等功能需硬體與應用程式支援；功能範圍依 SCOPE.md 規範",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

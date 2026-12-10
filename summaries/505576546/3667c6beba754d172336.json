@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "3667c6beba754d172336",
+ "repo_id": 505576546,
+ "full_name": "zed-industries/gpui",
+ "created_at": "2026-12-11T00:52:17+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "6abd6944a4b87e3990625f64917504b7b5cbc92a738e8f1ccbe3082df5e1267c",
+ "has_readme": true,
+ "readme_chars": 3158,
+ "content": {
+  "one_liner": "用 Rust 打造桌面與網頁應用程式介面的開源框架，靠 GPU 加速繪圖",
+  "features": [
+   "支援 macOS、Windows、Linux 與瀏覽器，iOS 為實驗性支援",
+   "類似 Tailwind 的樣式寫法與 Flexbox 排版",
+   "類似 React 的宣告式畫面，但不用 Virtual DOM"
+  ],
+  "audience": "想用 Rust 開發跨平台桌面或網頁應用程式的程式開發者",
+  "use_cases": [
+   "用 Rust 開發可在 macOS、Windows、Linux 執行的桌面軟體",
+   "透過 WebAssembly 把應用程式介面放到瀏覽器執行",
+   "作者表示 Zed 編輯器與 Delta 都是用它打造"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會寫 Rust，並安裝最新穩定版 Rust 開發環境",
+  "limitations": "尚未到 1.0 版，更新可能有不相容的 API 變動；不保證最低支援的 Rust 版本；部分相依套件需自行修補",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

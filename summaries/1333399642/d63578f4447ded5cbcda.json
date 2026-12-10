@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "d63578f4447ded5cbcda",
+ "repo_id": 1333399642,
+ "full_name": "google/artemis",
+ "created_at": "2026-12-11T00:53:02+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "346250178eb07ebe75e6c8d268cd81fb1ddd8092e7032d4b94d8da00293c8e6d",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "用自然語言下指令，讓 AI 像真人一樣操作 Android 手機完成任務與測試",
+  "features": [
+   "用一般文字描述，就能跨 App 自動執行操作流程",
+   "透過 MCP 串接 Claude Code、Codex 等 AI 助手",
+   "網頁控制台可即時看手機畫面並重播執行過程"
+  ],
+  "audience": "Android App 開發者、行動裝置測試工程師，以及想用 AI 助手操控手機的技術人員",
+  "use_cases": [
+   "在 AI 助手裡要求建置 App、裝到手機並檢查登入後畫面",
+   "讓 AI 在 Google Maps 規劃路線後，再開 YouTube 播放歌曲",
+   "整合進 pytest 或 CI/CD 流程做自動化測試"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Android 手機開啟 USB 偵錯或使用模擬器，並透過命令列執行啟動腳本",
+  "limitations": "會在手機安裝輔助服務；Flash 模式沒有任務規劃與最終報告；目前只支援 Android，iOS 還在規劃中",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}
