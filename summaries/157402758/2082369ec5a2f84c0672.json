@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "2082369ec5a2f84c0672",
+ "repo_id": 157402758,
+ "full_name": "safing/portmaster",
+ "created_at": "2026-12-12T02:12:50+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "53e0ecec43e137118fdf7a8ba19e055c695c1b392d2c5b29e7abad3b43d774ec",
+ "has_readme": true,
+ "readme_chars": 3751,
+ "content": {
+  "one_liner": "免費開源的電腦防火牆，監控並封鎖應用程式的網路連線，保護隱私",
+  "features": [
+   "監控所有網路活動，可封鎖任何連線",
+   "自動封鎖追蹤器與惡意軟體，支援安全 DNS",
+   "可設定全域或個別 App 的規則"
+  ],
+  "audience": "在意上網隱私、想掌控電腦連線的 Windows 與 Linux 桌機使用者",
+  "use_cases": [
+   "查看哪些軟體在背景偷偷連網並加以封鎖",
+   "自動擋掉廣告、追蹤器與惡意網域",
+   "付費使用 SPN 隱私網路隱藏連線來源"
+  ],
+  "barrier": "install",
+  "barrier_note": "需在 Windows 或 Linux 下載安裝程式，會以系統服務執行",
+  "limitations": "僅支援 Windows 與 Linux；網路紀錄、流量統計與 SPN 為付費功能；介面仍使用 Electron",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

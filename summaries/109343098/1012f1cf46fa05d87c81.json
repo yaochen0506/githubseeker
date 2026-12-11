@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "1012f1cf46fa05d87c81",
+ "repo_id": 109343098,
+ "full_name": "serhii-londar/open-source-mac-os-apps",
+ "created_at": "2026-12-12T02:10:33+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "fac10a08eb946fb96f9a47d55bbe19fe01b2d87fede109016d07f2c336d904c2",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "整理超過千款 macOS 開源免費應用程式的分類清單",
+  "features": [
+   "收錄 1418 款 App，分成 53 個類別",
+   "每款附簡短說明與使用的程式語言",
+   "可透過網頁版或 Telegram 頻道追蹤新 App"
+  ],
+  "audience": "想找免費開源 Mac 軟體的使用者，以及想參與開源專案的開發者",
+  "use_cases": [
+   "找免費的 Mac 錄音、聽寫或會議逐字稿工具",
+   "依類別瀏覽影音播放、筆記、視窗管理等軟體",
+   "開發者挑選想參與貢獻的開源專案"
+  ],
+  "barrier": "online",
+  "barrier_note": "清單本身打開網頁就能看，但各 App 需另外下載安裝",
+  "limitations": "README 未說明；清單只負責收錄，各 App 的品質與安裝方式要自行查看",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

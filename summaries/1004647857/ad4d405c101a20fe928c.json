@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "ad4d405c101a20fe928c",
+ "repo_id": 1004647857,
+ "full_name": "OpenWhispr/openwhispr",
+ "created_at": "2026-12-12T02:11:51+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "d881ed4faa496dc39f38de2f2e291d5c815a93a8eec3fb9567a9792dedde05b4",
+ "has_readme": true,
+ "readme_chars": 7511,
+ "content": {
+  "one_liner": "按快速鍵說話，就把語音轉成文字貼到游標位置的桌面聽寫軟體",
+  "features": [
+   "全域快速鍵語音聽寫並自動貼上，可邊說邊翻譯",
+   "自動偵測 Zoom、Teams 會議並轉錄、辨識說話者",
+   "可選本機離線模型或雲端模型，內建筆記功能"
+  ],
+  "audience": "常打字寫文件、開線上會議需要逐字稿，且在意隱私的 macOS、Windows、Linux 使用者",
+  "use_cases": [
+   "在任何軟體中用說的取代打字，例如寫信或聊天",
+   "線上會議自動轉成逐字稿並標出誰在說話",
+   "把現有的錄音或影片檔拖進去轉成文字"
+  ],
+  "barrier": "online",
+  "barrier_note": "下載現成安裝檔即可使用；本機功能免帳號，雲端進階功能需登入或付費",
+  "limitations": "Intel Mac 無法使用部分模型、說話者辨識與語意搜尋；免費雲端每週限 2,000 字，進階功能需付費方案",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

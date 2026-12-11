@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "276748f403da3d33510b",
+ "repo_id": 1149107700,
+ "full_name": "betterleaks/betterleaks",
+ "created_at": "2026-12-12T02:13:02+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "11f10fe90350a7ddfe12666f0bbce6815954aa7f17a61752d3c860998c9a7092",
+ "has_readme": true,
+ "readme_chars": 6555,
+ "content": {
+  "one_liner": "掃描程式碼、Git 紀錄和容器映像檔，找出外洩的密碼與金鑰",
+  "features": [
+   "掃描 Git、GitHub、S3、容器映像檔等來源",
+   "可驗證找到的金鑰是否仍有效，也可選擇撤銷",
+   "可把文字中的機密資料替換成 [REDACTED]"
+  ],
+  "audience": "軟體開發者、資安人員，以及負責維護程式碼庫或 CI 流程的工程團隊",
+  "use_cases": [
+   "檢查 Git 專案的歷史紀錄裡有沒有不小心提交的 API 金鑰",
+   "掃描 Docker 容器映像檔各層，找出殘留的機密資料",
+   "把記錄檔中的密碼遮蔽後再分享給他人"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要使用命令列操作，可透過 Homebrew 或 Docker 安裝；自訂規則要撰寫設定檔",
+  "limitations": "v2 尚在開發中，正式版推出前套件管理工具與 Docker latest 可能仍是 v1；作者表示速度約為 Gitleaks 的 30 倍",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

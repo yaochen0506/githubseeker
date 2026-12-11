@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "e29309d7ecb03b20c639",
+ "repo_id": 1164477708,
+ "full_name": "mksglu/context-mode",
+ "created_at": "2026-12-12T02:10:28+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "5d7005a29c77df8bfc0658d12b4b31029860aa0007b676c2d6019c28676b980e",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "讓 AI 寫程式助理少讀大量工具輸出、節省上下文空間的免費本機外掛",
+  "features": [
+   "在本機沙箱執行指令，只回傳需要的部分",
+   "用 SQLite FTS5 建立索引，可搜尋完整輸出",
+   "支援 Claude Code、Codex 等 11 種 AI 助理"
+  ],
+  "audience": "使用 Claude Code、Codex、Gemini CLI 等 AI 寫程式助理的開發者",
+  "use_cases": [
+   "讓 AI 助理讀取大型日誌或原始碼檔案，而不塞滿上下文",
+   "抓取長篇文件網頁後只搜尋需要的段落",
+   "整理測試結果、git 紀錄或 Docker 日誌的重點"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Node 24.15.0 以上並用命令列安裝，Windows 另需 Git for Windows",
+  "limitations": "作者表示可省下約 99% 上下文用量，但屬自測數據；另有需訂閱的 Gateway 付費服務與外掛分開",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

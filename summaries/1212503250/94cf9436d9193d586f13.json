@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "94cf9436d9193d586f13",
+ "repo_id": 1212503250,
+ "full_name": "citrolabs/ego-lite",
+ "created_at": "2026-12-12T02:11:34+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "b5060e1b14b43f5838c2e1074855db9cb0d1c8a4f354c779ee334f13ce93ae8f",
+ "has_readme": true,
+ "readme_chars": 6629,
+ "content": {
+  "one_liner": "讓 Claude Code、Codex 等 AI 助理用你已登入的瀏覽器自動操作網頁的瀏覽器",
+  "features": [
+   "每個 AI 助理有獨立 Space，不會搶走你的分頁",
+   "可匯入 Chrome 的登入狀態、Cookie 與書籤",
+   "多個任務可在不同 Space 同時進行"
+  ],
+  "audience": "已經在使用 Claude Code、Codex 等 AI 程式助理，並想讓它們自動操作網頁的人",
+  "use_cases": [
+   "讓 AI 助理在背景同時整理多筆潛在客戶資料",
+   "讓 AI 助理擷取多個競爭對手網站的資訊",
+   "用一般文字描述，請 AI 助理在已登入的網站上完成操作"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要安裝 App，並在 Claude Code、Codex 等命令列 AI 助理中下指令使用",
+  "limitations": "目前僅支援 macOS 與 Windows，Linux 尚在規劃中；累積經驗加速功能尚未推出。速度與成本優勢為作者自行測試的結果",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

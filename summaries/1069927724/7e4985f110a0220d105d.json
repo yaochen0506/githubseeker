@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "7e4985f110a0220d105d",
+ "repo_id": 1069927724,
+ "full_name": "usemoss/moss",
+ "created_at": "2026-12-12T02:10:06+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "61e0e5afac3f5b9c406eddb94613ccd4419f4639a1fda5fed83076a8cb5727bf",
+ "has_readme": true,
+ "readme_chars": 5545,
+ "content": {
+  "one_liner": "提供低延遲 AI 語言模型服務，回答前可先搜尋你的資料，適合語音與 AI 代理",
+  "features": [
+   "相容 OpenAI 的 API，改網址和金鑰即可沿用",
+   "可指定資料索引，模型回答前先搜尋資料",
+   "提供 Python、Node 等 SDK 與多種整合範例"
+  ],
+  "audience": "開發語音客服、網頁或長時間運作 AI 代理的工程師與團隊",
+  "use_cases": [
+   "打造電話客服語音代理，串接 LiveKit、Vapi 等平台",
+   "讓 AI 根據自家常見問題資料回答，查無資料時明說不知道",
+   "在雲端瀏覽器中執行代理，自動完成網頁任務"
+  ],
+  "barrier": "code",
+  "barrier_note": "需註冊帳號取得專案金鑰，並用 Python 或 Node 寫程式呼叫 API",
+  "limitations": "屬付費託管服務，依點數計費；此 repo 不含模型與閘道。部分 SDK 採 PolyForm Shield 授權；效能數據為作者表示",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

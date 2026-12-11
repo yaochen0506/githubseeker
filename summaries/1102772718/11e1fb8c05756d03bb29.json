@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "11e1fb8c05756d03bb29",
+ "repo_id": 1102772718,
+ "full_name": "datawhalechina/diy-llm",
+ "created_at": "2026-12-12T02:12:45+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "8cd978a60205a41f6c7b323fa894ba6b6f5618004e6ed38b98f2d4972ffb252f",
+ "has_readme": true,
+ "readme_chars": 6825,
+ "content": {
+  "one_liner": "以 Stanford CS336 為基礎，用中文教你從零打造大型語言模型的課程",
+  "features": [
+   "16 章中文講義，涵蓋分詞器到多模態",
+   "6 個漸進式程式作業，附可執行實作",
+   "提供 PDF 講義與線上閱讀，可離線學習"
+  ],
+  "audience": "熟悉 Python、PyTorch 與數學基礎，想深入了解 LLM 建構流程的學生或工程師",
+  "use_cases": [
+   "跟著章節自學 Transformer、MoE、分散式訓練等原理",
+   "動手實作 BPE 分詞器並訓練一個極簡語言模型",
+   "用 SFT 與 GRPO 訓練模型解數學題，並做模型評測"
+  ],
+  "barrier": "code",
+  "barrier_note": "需熟練 Python、PyTorch 與數學；完整訓練需要 GPU，可用雲端算力",
+  "limitations": "沒有 GPU 只能學理論與部分 CPU 除錯；章節編號與原版不一一對應；非商業授權；第 1、16 章仍在更新",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

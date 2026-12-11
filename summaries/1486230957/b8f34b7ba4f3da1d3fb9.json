@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "b8f34b7ba4f3da1d3fb9",
+ "repo_id": 1486230957,
+ "full_name": "skuza-oss/vodka",
+ "created_at": "2026-12-12T02:12:09+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "e2793b9306758b418b4c40b77a1a4f5747aad81008c314a42810174576d942d3",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "在 Windows 電腦上執行自備 Xbox Series 遊戲的相容層與啟動器",
+  "features": [
+   "圖形化啟動器，可設定路徑、按鍵、畫質並自動檢查更新",
+   "支援 DLSS、FSR 畫面生成與超寬螢幕顯示",
+   "原生鍵盤滑鼠操作與 PC 環境一鍵檢查修正"
+  ],
+  "audience": "擁有 NVIDIA RTX 顯示卡、想在 Windows PC 上執行自備 Xbox Series 遊戲的玩家",
+  "use_cases": [
+   "用自己提供的 Xbox Series 遊戲副本在 PC 上遊玩",
+   "在 21:9 或 16:10 螢幕上以原生解析度遊玩",
+   "開關動態模糊、景深等後製特效調整畫面"
+  ],
+  "barrier": "install",
+  "barrier_note": "需 Windows 10/11、NVIDIA RTX 顯示卡、支援 AVX2 的 CPU，並自備遊戲檔案",
+  "limitations": "只支援 NVIDIA 顯示卡，AMD、Intel 不支援；不含遊戲檔案需自備；模組有完整電腦權限；部分特效開關仍屬實驗性",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

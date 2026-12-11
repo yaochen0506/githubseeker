@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "19fcb4c0ca2c18619414",
+ "repo_id": 849553306,
+ "full_name": "anthropics/claude-quickstarts",
+ "created_at": "2026-12-12T02:12:33+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "34b34e45ee81e7ba61ba1bb3a6255d6ab1c61a7317efb74dd848531d073e5688",
+ "has_readme": true,
+ "readme_chars": 10314,
+ "content": {
+  "one_liner": "Anthropic 官方範例合集，教開發者用 Claude API 快速做出可部署的 AI 應用",
+  "features": [
+   "客服助理、財務資料分析等現成範例專案",
+   "示範 Claude 操作電腦桌面與瀏覽器",
+   "Managed Agents 串接 Slack、Linear、Sentry 等"
+  ],
+  "audience": "想用 Claude API 開發 AI 應用或自動化代理程式的軟體開發者",
+  "use_cases": [
+   "以客服範例為基礎，打造能查詢知識庫的 AI 客服系統",
+   "建立每個工作日自動整理 Slack 與 GitHub 動態的摘要機器人",
+   "讓 AI 代理自動審查 pull request 並提出修正"
+  ],
+  "barrier": "code",
+  "barrier_note": "需下載程式碼、安裝相依套件，並申請 Claude API key 設為環境變數",
+  "limitations": "部分範例僅示範介面，作者註明不是正式產品程式碼；macOS 電腦操作範例建議在虛擬機中執行",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

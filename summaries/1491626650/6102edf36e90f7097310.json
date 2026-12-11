@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "6102edf36e90f7097310",
+ "repo_id": 1491626650,
+ "full_name": "anomalyco/tear",
+ "created_at": "2026-12-12T02:11:17+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "e6589122c2b355cea181225f989fdccef3cdf1906d1d7aac678f9bdc378d53bd",
+ "has_readme": true,
+ "readme_chars": 4674,
+ "content": {
+  "one_liner": "幫軟體開發者找出並行、狀態與通訊協定錯誤的自動化測試工具組",
+  "features": [
+   "用上千種操作順序測試真實程式，每步檢查規則",
+   "支援 TypeScript、Rust、Swift 屬性測試",
+   "失敗時縮到最短步驟，並可在任何電腦精確重現"
+  ],
+  "audience": "需要測試並行與系統互動問題的軟體工程師，以及使用 AI 程式助理的開發者",
+  "use_cases": [
+   "在測試階段抓出同時操作造成的資料遺失或重複領取錯誤",
+   "把客戶端、伺服器或瀏覽器與後端一起放進可重現的測試",
+   "讓 Claude Code 等程式助理替專案加上第一個測試"
+  ],
+  "barrier": "code",
+  "barrier_note": "需會寫 TypeScript、Rust 或 Swift 程式碼，並用 npm 或 cargo 等命令列工具安裝",
+  "limitations": "外部服務（如 LLM、金流 API）需由 tear 模擬；使用手冊尚未架設網站，需在 GitHub 上閱讀",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

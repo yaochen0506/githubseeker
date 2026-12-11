@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "baae4b5ea1fd7f063642",
+ "repo_id": 1491559010,
+ "full_name": "51bodila/all-uncensored-ai",
+ "created_at": "2026-12-12T02:11:00+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "0602b2aa415a2d1b78eb86c9af8970030da69fad226dd9b9693403ec9bbc8ffc",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "一個指令就能在自己電腦上裝好離線、不審查的 AI 聊天模型",
+  "features": [
+   "自動偵測 GPU、記憶體與硬碟並挑選合適模型",
+   "自動安裝 Ollama 與模型，依記憶體調整對話長度",
+   "用 20 個問題測試拒答情況與回應速度"
+  ],
+  "audience": "想在自己電腦或手機上離線、私密使用 AI，又不想被拒答的使用者",
+  "use_cases": [
+   "在電腦上離線和 AI 聊天，不需帳號、資料不上傳",
+   "依手機記憶體找出適合的模型，在 PocketPal AI App 裡使用",
+   "比較不審查版與原廠版模型對同一問題的回答"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要在終端機執行安裝指令和 uai 指令，也需要 Python 3.9 以上；手機版改照步驟操作 App",
+  "limitations": "只在 RTX 3060 與 Windows 11 實測過，Mac、Linux、手機尚未測試；分割多檔的模型須改用 llama.cpp",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}
