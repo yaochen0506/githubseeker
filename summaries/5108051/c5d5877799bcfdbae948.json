@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "c5d5877799bcfdbae948",
+ "repo_id": 5108051,
+ "full_name": "opencv/opencv",
+ "created_at": "2026-12-13T15:36:42+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "562246f92e3983a7074cb3111a9e4ad7a799743e18561addd6fabaee0b003723",
+ "has_readme": true,
+ "readme_chars": 1151,
+ "content": {
+  "one_liner": "開源的電腦視覺程式庫，讓程式能處理與分析圖片和影像",
+  "features": [
+   "提供電腦視覺相關功能",
+   "支援影像處理",
+   "與深度學習相關（依主題標籤）"
+  ],
+  "audience": "開發電腦視覺、影像處理或 AI 應用的程式開發者與研究人員",
+  "use_cases": [
+   "在自己的軟體中加入影像處理功能",
+   "可能用於開發結合深度學習的影像辨識應用"
+  ],
+  "barrier": "code",
+  "barrier_note": "這是給程式使用的程式庫，需要會寫程式（例如 C++）才能使用",
+  "limitations": "README 提到 4.x 版已不再接受新修正，新開發都在 5.x；其他限制 README 未說明",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

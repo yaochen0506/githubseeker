@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "bde197e758ef638ccefc",
+ "repo_id": 1285405925,
+ "full_name": "GitHubSecurityLab/gh-secure",
+ "created_at": "2026-12-13T15:38:11+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "73ee63627c630e4a9398fa8a7e66b5219a63efe2c248874a2a0a5da53efefd57",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "用指令一次幫 GitHub 專案開啟分支保護、密鑰掃描等安全功能",
+  "features": [
+   "一次啟用分支保護、Dependabot 等五項安全設定",
+   "提供互動模式、直接執行模式與模擬執行",
+   "檢查工作流程是否缺少建置來源證明"
+  ],
+  "audience": "在 GitHub 上維護開源專案、具有管理或維護權限的專案擁有者",
+  "use_cases": [
+   "替自己的開源專案快速開啟官方建議的安全功能",
+   "查看專案目前的安全設定狀態，找出缺少的項目",
+   "透過 Copilot CLI 等 AI 助理詢問並啟用缺少的安全功能"
+  ],
+  "barrier": "code",
+  "barrier_note": "需安裝並登入 GitHub CLI，在終端機輸入指令操作，且須有專案管理權限",
+  "limitations": "私人或內部專案可能需付費授權；不啟用基本密鑰掃描；作者表示無法保證完全安全",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

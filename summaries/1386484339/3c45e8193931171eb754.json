@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "3c45e8193931171eb754",
+ "repo_id": 1386484339,
+ "full_name": "bohr109/cs329z-learning-notes",
+ "created_at": "2026-12-13T15:35:47+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "19683dd15bb16f4cbbb43d63bb69fd8f60e1f7b1cb7dcbbac687aef2e73bda53",
+ "has_readme": true,
+ "readme_chars": 5306,
+ "content": {
+  "one_liner": "Stanford CS 329Z 課程的非官方社群學習筆記，教你打造、測試與除錯 AI agent",
+  "features": [
+   "17 份課程講義導讀與 60 多篇實務筆記",
+   "依程度提供學習路線，並附名詞解釋表",
+   "附可搭配 AI 助理使用的學習提示詞"
+  ],
+  "audience": "想認識或正在開發 AI agent 的人，以及跟著 CS 329Z 課程自學的人；懂一點 API 會更好上手",
+  "use_cases": [
+   "從零開始了解 AI agent 的運作循環",
+   "開發 agent 遇到問題時，查詢相關的實務案例，例如何時該停止",
+   "照課程順序搭配講義導讀自學 CS 329Z"
+  ],
+  "barrier": "online",
+  "barrier_note": "筆記直接在網頁上閱讀即可；若要自己執行範例 agent，就需要在電腦上執行程式",
+  "limitations": "非官方筆記，與 Stanford 無關；投影片與錄影屬原作者所有，不在本授權範圍內",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

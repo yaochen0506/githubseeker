@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "60eeea9c7af737ee38f6",
+ "repo_id": 799527113,
+ "full_name": "abhinavxd/libredesk",
+ "created_at": "2026-12-13T15:35:29+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "e4e31631f97115103b10f8a4d9ea0d12a0b29f3096f9c2ab9369809234ec17ea",
+ "has_readme": true,
+ "readme_chars": 2967,
+ "content": {
+  "one_liner": "可以自己架設的開源客服系統，把 Email、網站即時聊天和 WhatsApp 集中處理",
+  "features": [
+   "共用收件匣整合 Email、即時聊天與 WhatsApp",
+   "多語言知識庫，搭配 AI 助理回答問題",
+   "自動分派、SLA 管理與滿意度統計"
+  ],
+  "audience": "需要客服系統、想自己掌控資料的中小企業、電商或客服團隊",
+  "use_cases": [
+   "在官網加上即時聊天視窗，讓客服團隊回覆顧客",
+   "把客服信箱和 WhatsApp 訊息集中到同一個介面分派處理",
+   "建立常見問題知識庫，讓 AI 先回答顧客提問"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要用 Docker、Railway 或命令列架設，並準備 Postgres 和 Redis",
+  "limitations": "README 未說明",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

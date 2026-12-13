@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "74c6f806f497fd09aca0",
+ "repo_id": 984341155,
+ "full_name": "lemonade-sdk/lemonade",
+ "created_at": "2026-12-13T15:36:52+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "3efddafd54b2846458717b2ead9d700e56c4b3f4c5da87e326068e65abbbcf89",
+ "has_readme": true,
+ "readme_chars": 9080,
+ "content": {
+  "one_liner": "在自己電腦的 GPU、NPU 上執行 AI 模型，免費又保有隱私的本機 AI 伺服器",
+  "features": [
+   "支援聊天、寫程式、語音、圖片生成等多種模型",
+   "相容 OpenAI、Anthropic、Ollama API",
+   "內建模型管理器，可瀏覽與下載模型"
+  ],
+  "audience": "想在自己電腦上跑 AI 的使用者，特別是 AMD Ryzen AI、Radeon 電腦的使用者，以及開發者",
+  "use_cases": [
+   "在本機與 AI 聊天，不必把資料傳到雲端",
+   "把現有支援 OpenAI API 的 App 改接到本機模型",
+   "開發者把 Embeddable Lemonade 打包進自己的應用程式"
+  ],
+  "barrier": "install",
+  "barrier_note": "需在 Windows、Linux 或 macOS 安裝軟體，進階用法要用命令列或寫程式",
+  "limitations": "各功能依硬體與作業系統支援不同，部分後端為實驗性質；雲端轉送功能也屬實驗性",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

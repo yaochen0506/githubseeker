@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "35b13c513d5aba934a4f",
+ "repo_id": 1312779182,
+ "full_name": "steelbrain/reims-vgpu",
+ "created_at": "2026-12-13T15:37:26+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "3222f1d56288d0aaf49f5f712babcb6f4b4f9d8a410c45abeaeecfb5ffee0d82",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "讓在 QEMU 虛擬機裡執行的 macOS 也能使用電腦 GPU 加速繪圖",
+  "features": [
+   "透過主機 Vulkan 驅動提供虛擬 GPU 加速",
+   "支援 Linux、Windows、Apple silicon 主機",
+   "附 reims-ctl 工具建立與管理 macOS 虛擬機"
+  ],
+  "audience": "想在 Linux、Windows 或 Mac 上用虛擬機跑 macOS，且熟悉命令列與系統設定的進階使用者",
+  "use_cases": [
+   "在 Linux 或 Windows 電腦上以虛擬機執行有圖形加速的 macOS",
+   "在 Apple silicon Mac 上建立 arm64 macOS 虛擬機",
+   "可能用於在虛擬機中測試不同版本的 macOS"
+  ],
+  "barrier": "code",
+  "barrier_note": "需用命令列從原始碼編譯安裝，並準備 Vulkan 驅動與 KVM 或 Hypervisor 環境",
+  "limitations": "Beta 版，表現依主機與 GPU 而異；Linux 需 7.2 以上核心；Windows 不支援 GPU 影片編碼，也沒有 HDR 輸出",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

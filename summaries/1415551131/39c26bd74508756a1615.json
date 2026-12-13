@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "39c26bd74508756a1615",
+ "repo_id": 1415551131,
+ "full_name": "Ray-lea/Argus",
+ "created_at": "2026-12-13T15:35:14+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "53d73c271fb4cf361b5448b37492f65e9e83e1555a8757528574790ffa4c8d7a",
+ "has_readme": true,
+ "readme_chars": 4457,
+ "content": {
+  "one_liner": "用 Rust 打造的 Windows 工作管理員替代品，介面現代、資訊更豐富",
+  "features": [
+   "處理程序管理、批次結束與調整優先順序",
+   "CPU 溫度、磁碟健康與 30 天資源歷史回溯",
+   "查檔案被誰占用、連接埠與連線查詢"
+  ],
+  "audience": "想要比內建工作管理員更快、資訊更多的 Windows 10／11 使用者",
+  "use_cases": [
+   "檔案刪不掉時，把檔案拖進視窗找出占用它的程式",
+   "回看過去某時刻電腦變慢時，是哪個程式最吃資源",
+   "取代系統工作管理員，用 Ctrl + Shift + Esc 開啟"
+  ],
+  "barrier": "online",
+  "barrier_note": "下載現成安裝版或免安裝版即可使用，需 Windows 10 22H2 以上",
+  "limitations": "CPU 溫度需開啟核心感測器；正式版尚未有 Windows 數位簽章；效能數據為作者表示",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "fe1ed01b5781c4c17526",
+ "repo_id": 432476753,
+ "full_name": "lizhipay/acg-faka",
+ "created_at": "2026-12-13T15:37:38+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "1d96e31f7b689a5fd9a83289191f388fb4ee1995bbeddecd0a1df86bad5a6fd2",
+ "has_readme": true,
+ "readme_chars": 2059,
+ "content": {
+  "one_liner": "用 PHP 架設的開源個人商店系統，可以自動發送序號卡密",
+  "features": [
+   "卡密自動發貨、優惠券、限時秒殺與會員分級定價",
+   "支付外掛化，支援分站、推廣分潤與店鋪對接",
+   "應用商店可安裝外掛和模板，並支援一鍵線上升級"
+  ],
+  "audience": "想自己架設數位商品商店、會管理伺服器的站長或開發者",
+  "use_cases": [
+   "架設販售遊戲點數或軟體序號的網站，付款後自動發貨",
+   "讓會員開設分站並代售主站商品，賺取差價",
+   "透過 Hook 開發外掛，讓論壇 VIP 自動開通"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要伺服器，以及 Docker 或 PHP 8、MySQL 環境，還要設定偽靜態",
+  "limitations": "作者聲明本程式僅供學習研究，未取得合法資質時嚴禁商業使用；升級前要先備份資料庫",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

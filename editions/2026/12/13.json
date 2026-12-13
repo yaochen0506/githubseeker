@@ -87,15 +87,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "用 Rust 打造的 Windows 工作管理員替代品，介面現代、資訊更豐富",
+     "features": [
+      "處理程序管理、批次結束與調整優先順序",
+      "CPU 溫度、磁碟健康與 30 天資源歷史回溯",
+      "查檔案被誰占用、連接埠與連線查詢"
+     ],
+     "audience": "想要比內建工作管理員更快、資訊更多的 Windows 10／11 使用者",
+     "use_cases": [
+      "檔案刪不掉時，把檔案拖進視窗找出占用它的程式",
+      "回看過去某時刻電腦變慢時，是哪個程式最吃資源",
+      "取代系統工作管理員，用 Ctrl + Shift + Esc 開啟"
+     ],
+     "barrier": "online",
+     "barrier_note": "下載現成安裝版或免安裝版即可使用，需 Windows 10 22H2 以上",
+     "limitations": "CPU 溫度需開啟核心感測器；正式版尚未有 Windows 數位簽章；效能數據為作者表示",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "39c26bd74508756a1615",
     "has_readme": true,
     "from_cache": false,
     "attempts": 1,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要（success：You've hit your session limit · resets 6:50pm (UTC)）"
+    "error": null
    }
   },
   {
@@ -153,15 +174,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "自動幫你領取 Epic、Steam、GOG 等商店免費遊戲的瀏覽器擴充功能",
+     "features": [
+      "定時檢查五大商店並自動領取免費遊戲",
+      "列出目前與即將推出的免費遊戲，可只列出不領取",
+      "保存無法自動兌換的序號，方便複製"
+     ],
+     "audience": "常在 Epic、Steam 等平台收集免費遊戲、怕錯過限時贈送的玩家",
+     "use_cases": [
+      "每週自動領取 Epic Games Store 的免費遊戲",
+      "有 Amazon Prime 的人自動領取 Prime Gaming 贈品並兌換序號",
+      "在 Android 版 Firefox 打開時檢查並領取免費遊戲"
+     ],
+     "barrier": "online",
+     "barrier_note": "從 Chrome 線上應用程式商店或 Firefox 附加元件安裝，並登入各商店帳號",
+     "limitations": "只在瀏覽器開著時領取；不支援 Android 版 Chrome 和 iPhone；Prime Gaming 需要 Amazon Prime",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
-    "cache_key": "c6921dff9266c8dc8a82",
+    "cache_key": "4b3deb729b73f180dbbe",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -221,15 +263,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "可以自己架設的開源客服系統，把 Email、網站即時聊天和 WhatsApp 集中處理",
+     "features": [
+      "共用收件匣整合 Email、即時聊天與 WhatsApp",
+      "多語言知識庫，搭配 AI 助理回答問題",
+      "自動分派、SLA 管理與滿意度統計"
+     ],
+     "audience": "需要客服系統、想自己掌控資料的中小企業、電商或客服團隊",
+     "use_cases": [
+      "在官網加上即時聊天視窗，讓客服團隊回覆顧客",
+      "把客服信箱和 WhatsApp 訊息集中到同一個介面分派處理",
+      "建立常見問題知識庫，讓 AI 先回答顧客提問"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要用 Docker、Railway 或命令列架設，並準備 Postgres 和 Redis",
+     "limitations": "README 未說明",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "60eeea9c7af737ee38f6",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -283,15 +346,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "在同一個平台上管理多個 AI 代理應用，並讓它們自動改進的桌面軟體",
+     "features": [
+      "用一句話描述就能產生 AI 代理應用，可隨時修改",
+      "內建 20 多種自我改進演算法，自動調整提示與技能",
+      "可操作瀏覽器與電腦桌面程式，支援排程任務"
+     ],
+     "audience": "想用 AI 代理自動處理工作的進階使用者、AI 應用開發者與研究人員",
+     "use_cases": [
+      "用一句話建立 AI 代理應用，放進應用中心統一管理",
+      "讓 AI 代理自動操作瀏覽器或桌面程式完成網頁任務",
+      "設定排程，讓 AI 代理定時執行任務或透過 Telegram 等聊天機器人遠端操控"
+     ],
+     "barrier": "install",
+     "barrier_note": "需下載桌面 App（macOS、Windows、Linux），並自行在模型頁面設定 AI 模型",
+     "limitations": "作者表示成本比 Claude Code 低數十倍，未經證實；需自行準備 AI 模型服務，使用可能產生費用",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "8d322c4868ecd1579af8",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -351,15 +435,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "替 AI 程式工具自動挑選合適模型的代理伺服器，作者表示可省下成本",
+     "features": [
+      "每個 API 請求自動選擇合適的 AI 模型",
+      "相容 Anthropic、OpenAI、Gemini API",
+      "支援串流、工具呼叫與影像輸入"
+     ],
+     "audience": "使用 Claude Code、Codex、Cursor 等 AI 程式工具的開發者，或自建 AI 應用的團隊",
+     "use_cases": [
+      "讓 Claude Code 或 Codex CLI 透過路由器自動選用模型",
+      "在 Cursor 的 Agent 與 Ask 對話中改用路由器挑選模型",
+      "用自己的供應商金鑰自架路由器，接到自己的應用程式"
+     ],
+     "barrier": "code",
+     "barrier_note": "託管版要用 Node 18 以上執行命令列安裝程式；自架需要 Docker、Go 與 API 金鑰",
+     "limitations": "自架版 HMM 是精簡凍結版，沒有線上學習功能；本機開發環境不能用於正式部署；Cursor 無法連到 localhost",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
-    "cache_key": "ac625c785a9b810c72f5",
+    "cache_key": "1cd717a9592a1049fac1",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -416,15 +521,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "Stanford CS 329Z 課程的非官方社群學習筆記，教你打造、測試與除錯 AI agent",
+     "features": [
+      "17 份課程講義導讀與 60 多篇實務筆記",
+      "依程度提供學習路線，並附名詞解釋表",
+      "附可搭配 AI 助理使用的學習提示詞"
+     ],
+     "audience": "想認識或正在開發 AI agent 的人，以及跟著 CS 329Z 課程自學的人；懂一點 API 會更好上手",
+     "use_cases": [
+      "從零開始了解 AI agent 的運作循環",
+      "開發 agent 遇到問題時，查詢相關的實務案例，例如何時該停止",
+      "照課程順序搭配講義導讀自學 CS 329Z"
+     ],
+     "barrier": "online",
+     "barrier_note": "筆記直接在網頁上閱讀即可；若要自己執行範例 agent，就需要在電腦上執行程式",
+     "limitations": "非官方筆記，與 Stanford 無關；投影片與錄影屬原作者所有，不在本授權範圍內",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "3c45e8193931171eb754",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -480,15 +606,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "一組給 Claude Code、Codex 等 AI 助手安裝的實用 Skill 合集",
+     "features": [
+      "讓 AI 助手呼叫其他 AI 一起出方案、審程式碼",
+      "掃描整機磁碟，用三色分級建議清理項目",
+      "產出萬字研究報告，或模仿作者口吻寫長文"
+     ],
+     "audience": "已在使用 Claude Code、Codex 等 AI 編程助手的開發者與重度 AI 使用者",
+     "use_cases": [
+      "電腦硬碟快滿時，讓 AI 掃描並列出可安全刪除的檔案",
+      "研究某產品或公司，取得附出處的 PDF 調查報告",
+      "完成任務後用 /neat 讓 AI 同步更新專案文件與記憶"
+     ],
+     "barrier": "code",
+     "barrier_note": "需先安裝 Claude Code 或 Codex 等命令列 AI 工具，部分 Skill 需 Python 3.9+",
+     "limitations": "純網頁聊天框無法使用；agent-cast 非系統級隔離，作者提醒別用來審陌生程式碼；被呼叫的工具須先裝好命令列版並登入",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "a1d9c912c795205908c2",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -525,15 +672,35 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "提供 Lossless Scaling 破解版壓縮檔下載的頁面，風險高，建議不要下載",
+     "features": [
+      "提供 Windows 版壓縮檔，附解壓縮密碼",
+      "作者表示解壓縮後執行 setup 就能使用",
+      "作者表示不需要網路或管理員權限"
+     ],
+     "audience": "README 的說法是給想縮放圖片、影片的 Windows 使用者，但這是非官方的破解版來源，不建議一般人使用",
+     "use_cases": [
+      "README 說法：在 Windows 上放大或縮小圖片、影片",
+      "可能被用來散布來路不明的破解軟體"
+     ],
+     "barrier": "install",
+     "barrier_note": "要在 64 位元 Windows 下載、輸入密碼解壓縮後執行 setup",
+     "limitations": "標籤寫著 patched（破解版），密碼刻意編碼隱藏，還教你遇到 SmartScreen、防毒警告時照樣執行，很可能含有惡意程式",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "6d871c8ae668cc7e9ba2",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -574,15 +741,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "Blood 是一種強調安全的系統程式語言，目前先推出 5 個命令列小工具",
+     "features": [
+      "全程不使用 unsafe 的程式語言與編譯器",
+      "函式要宣告需要的資源和可能發生的錯誤",
+      "提供取代 grep、fd、jq 等的命令列工具"
+     ],
+     "audience": "系統程式開發者、研究程式語言的人，以及常用命令列搜尋或處理資料的工程師",
+     "use_cases": [
+      "用 bgrep、bfd 在電腦裡搜尋文字或檔案",
+      "用 bjq、bawk 處理 JSON 或文字資料",
+      "用 bdu 查看資料夾占用多少磁碟空間"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要用 Homebrew 或命令列安裝，也要會使用終端機指令",
+     "limitations": "完整編譯器與標準函式庫原始碼尚未公開；工具速度數據是作者表示，尚未經過證實",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "5bc3ba46b4f314f3a9db",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -625,15 +813,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "在自己的電腦上，用文字描述和歌詞產生完整歌曲的 AI 音樂模型",
+     "features": [
+      "一段描述就能產生最長 10 分鐘、30 種語言的歌曲",
+      "邊生成邊播放，作者表示比歌曲播放速度還快",
+      "可先寫出旋律與和弦樂譜，讓你修改或翻唱歌曲"
+     ],
+     "audience": "想在自己電腦上免費做歌的音樂愛好者、創作者，以及想把 AI 作曲接進自己軟體的開發者",
+     "use_cases": [
+      "輸入風格描述和歌詞，產生一首完整的演唱歌曲或純音樂",
+      "保留歌曲前 30 秒，重新生成後面的段落",
+      "上傳一首歌，讓模型依照樂譜做翻唱版本"
+     ],
+     "barrier": "install",
+     "barrier_note": "可下載桌面 App 安裝，需約 13 GB 硬碟空間和至少 8 GB 記憶體的 GPU",
+     "limitations": "macOS 版 App 尚未經 Apple 簽署，需在終端機執行指令才能開啟；模型權重採用另外的社群授權條款",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "934da6a3e7c1a047376a",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -699,15 +908,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "開源 Python AI 代理框架，可以在自己的電腦上離線執行",
+     "features": [
+      "建立多個 AI 代理分工合作的團隊與工作流程",
+      "把代理接到 Telegram、Slack、WhatsApp 等聊天軟體",
+      "透過 Ollama 使用本機模型，不需 API 金鑰"
+     ],
+     "audience": "想自己打造 AI 代理的開發者，以及資料不能外流的銀行、保險、醫院等受高度監管團隊",
+     "use_cases": [
+      "在公司內部電腦離線執行 AI 代理，讓資料留在本機",
+      "架設 24 小時回覆的 Telegram 或 Discord 聊天機器人",
+      "在終端機用 AI 代理讀取並修改程式碼"
+     ],
+     "barrier": "code",
+     "barrier_note": "主要靠 pip 安裝與 Python 或命令列操作；雖有桌面 App，進階功能仍需技術背景",
+     "limitations": "私有 AI 交接功能仍在搶先體驗階段；離線使用前，須先在有網路時安裝套件並下載模型",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "029c3ac837ea56b02f21",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -761,15 +991,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "在電腦上幫你讀檔案、操作瀏覽器、編輯 Office 文件，把工作做完的 AI 助理",
+     "features": [
+      "直接在 App 內即時編輯 Word、Excel、PPT",
+      "可操作瀏覽器與桌面軟體，並設定排程任務",
+      "可用手機 App 或微信、Telegram 等遠端下指令"
+     ],
+     "audience": "想把文件整理、資料分析、報告製作等電腦工作交給 AI 處理的上班族",
+     "use_cases": [
+      "用資料夾裡的 Excel 做成視覺化儀表板並摘要重點",
+      "每個工作日早上自動整理 AI 新聞並傳到聊天軟體",
+      "把資料夾裡的履歷整理成篩選表"
+     ],
+     "barrier": "install",
+     "barrier_note": "需下載安裝 macOS 或 Windows 桌面版，並登入帳號或自備 AI 模型 API key",
+     "limitations": "macOS 需 13 以上、Windows 需 x64；自行編譯的手機版預設為訪客模式，遠端連線需搭配登入後端",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "235ae1ec695655b774be",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -824,15 +1075,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "把公司各處的資料串成一張知識圖譜，讓 AI 幫你整理並回答問題",
+     "features": [
+      "連接 PostgreSQL、Slack、Notion 等多種資料來源",
+      "AI 代理自動草擬資料的本體（ontology）架構",
+      "Analyst 回答問題並附上每項說法的來源"
+     ],
+     "audience": "想整合公司分散資料、讓團隊或 AI 代理查詢的企業資料團隊與管理者",
+     "use_cases": [
+      "把客戶、訂閱、發票、客服紀錄串成一張圖並瀏覽關聯",
+      "向 Analyst 提問，取得附圖表與來源的答案",
+      "透過 Helix MCP 讓 AI 代理查詢公司的整合資料"
+     ],
+     "barrier": "online",
+     "barrier_note": "可直接使用 Helix Cloud 網頁版試用範例公司；自行架設需要 Docker",
+     "limitations": "本機版僅供單人使用、沒有登入機制，不可對外開放；需設定 AI 服務；預設會匿名回傳使用統計",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "ae73758cd29892a1d184",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -880,15 +1152,35 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "分析並移除大型語言模型「拒絕回答」機制的 Python 研究工具",
+     "features": [
+      "找出模型內部和拒絕回答有關的方向並加以移除",
+      "提供多種分析模組，研究安全機制的結構",
+      "有網頁介面，可比較方法、和處理後的模型對話"
+     ],
+     "audience": "AI 對齊與安全研究人員、紅隊測試人員，以及想完全掌控本機模型的進階使用者",
+     "use_cases": [
+      "研究語言模型的安全機制在內部是怎麼運作的",
+      "評估模型的安全訓練被修改權重後還撐不撐得住",
+      "產生沒有限制的模型，當作安全評測的對照基準"
+     ],
+     "barrier": "online",
+     "barrier_note": "可直接開 Hugging Face Space 網頁使用；進階功能需要 Python、CLI 或 Colab",
+     "limitations": "處理後的模型已移除安全防護，後果由使用者自負；不保證保留模型能力；Space 預設開啟數據回傳，能不能用要看 Hugging Face 的額度",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "eac839348d7408277a78",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -933,15 +1225,35 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "開源的電腦視覺程式庫，讓程式能處理與分析圖片和影像",
+     "features": [
+      "提供電腦視覺相關功能",
+      "支援影像處理",
+      "與深度學習相關（依主題標籤）"
+     ],
+     "audience": "開發電腦視覺、影像處理或 AI 應用的程式開發者與研究人員",
+     "use_cases": [
+      "在自己的軟體中加入影像處理功能",
+      "可能用於開發結合深度學習的影像辨識應用"
+     ],
+     "barrier": "code",
+     "barrier_note": "這是給程式使用的程式庫，需要會寫程式（例如 C++）才能使用",
+     "limitations": "README 提到 4.x 版已不再接受新修正，新開發都在 5.x；其他限制 README 未說明",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "c5d5877799bcfdbae948",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -1007,15 +1319,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "在自己電腦的 GPU、NPU 上執行 AI 模型，免費又保有隱私的本機 AI 伺服器",
+     "features": [
+      "支援聊天、寫程式、語音、圖片生成等多種模型",
+      "相容 OpenAI、Anthropic、Ollama API",
+      "內建模型管理器，可瀏覽與下載模型"
+     ],
+     "audience": "想在自己電腦上跑 AI 的使用者，特別是 AMD Ryzen AI、Radeon 電腦的使用者，以及開發者",
+     "use_cases": [
+      "在本機與 AI 聊天，不必把資料傳到雲端",
+      "把現有支援 OpenAI API 的 App 改接到本機模型",
+      "開發者把 Embeddable Lemonade 打包進自己的應用程式"
+     ],
+     "barrier": "install",
+     "barrier_note": "需在 Windows、Linux 或 macOS 安裝軟體，進階用法要用命令列或寫程式",
+     "limitations": "各功能依硬體與作業系統支援不同，部分後端為實驗性質；雲端轉送功能也屬實驗性",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "74c6f806f497fd09aca0",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 2,
+    "error": null
    }
   },
   {
@@ -1061,15 +1394,35 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "給 Windows 用的檔案總管替代品，能分割視窗瀏覽、用拼音搜尋，還能批次整理檔案",
+     "features": [
+      "多窗格瀏覽並可儲存工作區，隨時恢復",
+      "索引、拼音與全文搜尋，空白鍵快速預覽",
+      "標籤、別名、可預覽的批次重新命名與 AI 助手"
+     ],
+     "audience": "常要整理大量檔案、素材或專案資料夾的 Windows 使用者",
+     "use_cases": [
+      "比對兩個交付資料夾，找出哪些檔案不同",
+      "照片依拍攝日期批次重新命名，並可先預覽結果",
+      "用標籤把散在各處的資料集中查看"
+     ],
+     "barrier": "install",
+     "barrier_note": "下載安裝檔安裝即可，需 Windows 10/11 x64；AI 助手要自備模型服務",
+     "limitations": "7z/RAR 需另裝外掛；開啟/儲存對話框接管為實驗功能；按內容命名會把文字傳給模型；介面以簡體為主",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "b936ea79338a43844b34",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -1210,15 +1563,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "Telegram 官方 Android App 的原始碼，開發者可以拿來自己編譯或改寫通訊軟體",
+     "features": [
+      "公開 Telegram Android App 官方原始碼",
+      "可搭配 Telegram API 開發自己的用戶端",
+      "支援可重現建置（reproducible builds）"
+     ],
+     "audience": "想研究或打造 Telegram 非官方用戶端的 Android 開發者",
+     "use_cases": [
+      "自行編譯 Telegram Android App，對照官方版本",
+      "以原始碼為基礎開發自己的非官方 Telegram 用戶端",
+      "研究 Telegram App 的程式架構與 MTProto 協定實作"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要 Android Studio、NDK、SDK，還要申請 api_id 並設定 Firebase",
+     "limitations": "衍生 App 不得用 Telegram 名稱與官方標誌，須公開自己的程式碼；發布前要換掉內附的測試金鑰與設定檔",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "e105fdd22c4573e0669a",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -1266,15 +1640,34 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "給 Path of Exile 2 玩家用的離線角色配裝規劃與傷害試算工具",
+     "features": [
+      "計算技能 DPS、生命、魔力、能量護盾等攻防數值",
+      "天賦樹規劃，可即時看到每個節點對角色的影響",
+      "裝備規劃，可從遊戲貼上物品並比較升級幅度"
+     ],
+     "audience": "玩 Path of Exile 2、想事先規劃或最佳化角色配裝的玩家",
+     "use_cases": [
+      "改天賦或換裝備前，先試算對傷害與防禦的影響",
+      "匯入現有角色，檢查目前配裝的強弱",
+      "產生分享碼，把配裝分享給其他玩家"
+     ],
+     "barrier": "install",
+     "barrier_note": "從 Releases 頁面下載安裝程式或免安裝壓縮檔，在電腦上執行就能使用",
+     "limitations": "支援大部分天賦與物品詞綴，但不是全部，不支援的詞綴會以紅色顯示",
+     "based_on": [
+      "readme"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "10a3de3b311c5f81a36a",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -1315,15 +1708,35 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "讓 RTX 20～50 系列顯示卡在支援的 Windows 遊戲中開啟 DLSS 多重補幀",
+     "features": [
+      "DLSS 多重補幀最高 6 倍，部分遊戲支援動態模式",
+      "在 NVIDIA、AMD、Intel 顯示卡上執行 XeSS 多重補幀",
+      "遊戲內按 Backspace 開啟選單調整設定"
+     ],
+     "audience": "使用 RTX 顯示卡、想提高遊戲畫面流暢度的 Windows PC 玩家",
+     "use_cases": [
+      "在 RTX 30 或 40 系列顯示卡上，為已支援補幀的遊戲開啟多重補幀",
+      "搭配 OptiScaler 在 AMD 或 Intel 顯示卡上使用 XeSS 補幀",
+      "在 The Witcher 3 等遊戲中調整補幀倍數"
+     ],
+     "barrier": "install",
+     "barrier_note": "需下載 DLL、依遊戲改檔名後放進遊戲執行檔資料夾，不用寫程式",
+     "limitations": "遊戲須已內建 Streamline DLSS 補幀；有反作弊的遊戲不支援；XeMFG 獨立模式仍屬實驗性質",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "e92c146da64822b0df7b",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -1381,15 +1794,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "能在手機和電腦上玩 PSP 遊戲的免費模擬器",
+     "features": [
+      "支援 Android、Windows、Mac、Linux、iOS",
+      "不需要 BIOS 檔就能玩，也可安裝 PSP 韌體",
+      "支援連線對戰、提高畫面解析度"
+     ],
+     "audience": "想在手機或電腦上重溫 PSP 遊戲的玩家，以及想協助測試或修正錯誤的開發者",
+     "use_cases": [
+      "在手機或電腦上玩自己的 PSP 遊戲映像檔",
+      "安裝 PSP 韌體後進入 XMB 主選單，或玩 PS1 遊戲",
+      "透過 ad hoc 連線功能和朋友多人遊玩"
+     ],
+     "barrier": "online",
+     "barrier_note": "下載現成的 App 或程式即可使用，需自備遊戲檔案",
+     "limitations": "部分功能（如 sceMp4 影片、XMB）需另外安裝 PSP 韌體；遊戲相容性因遊戲而異，可參考社群回報",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "e74d24c1e3a5113ddcda",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -1437,15 +1871,35 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "讓在 QEMU 虛擬機裡執行的 macOS 也能使用電腦 GPU 加速繪圖",
+     "features": [
+      "透過主機 Vulkan 驅動提供虛擬 GPU 加速",
+      "支援 Linux、Windows、Apple silicon 主機",
+      "附 reims-ctl 工具建立與管理 macOS 虛擬機"
+     ],
+     "audience": "想在 Linux、Windows 或 Mac 上用虛擬機跑 macOS，且熟悉命令列與系統設定的進階使用者",
+     "use_cases": [
+      "在 Linux 或 Windows 電腦上以虛擬機執行有圖形加速的 macOS",
+      "在 Apple silicon Mac 上建立 arm64 macOS 虛擬機",
+      "可能用於在虛擬機中測試不同版本的 macOS"
+     ],
+     "barrier": "code",
+     "barrier_note": "需用命令列從原始碼編譯安裝，並準備 Vulkan 驅動與 KVM 或 Hypervisor 環境",
+     "limitations": "Beta 版，表現依主機與 GPU 而異；Linux 需 7.2 以上核心；Windows 不支援 GPU 影片編碼，也沒有 HDR 輸出",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "35b13c513d5aba934a4f",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -1505,15 +1959,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "用 Rust 打造的輕量資料庫管理軟體，可連線多種資料庫查詢與編輯資料",
+     "features": [
+      "支援 Postgres、MySQL、MongoDB 等多種資料庫",
+      "改資料前先顯示 SQL 指令，危險操作會先確認",
+      "可從 DBeaver、TablePlus 匯入連線設定"
+     ],
+     "audience": "需要管理或查詢資料庫的工程師、資料分析人員，想找免費又省記憶體工具的人",
+     "use_cases": [
+      "連線公司資料庫查詢、瀏覽大量資料表",
+      "把 CSV、Excel 檔拖進視窗，用 DuckDB 直接查詢",
+      "透過 SSH 或 proxy 連線到內部網路的資料庫"
+     ],
+     "barrier": "code",
+     "barrier_note": "有現成安裝檔，但實際使用需懂資料庫連線設定與 SQL 語法",
+     "limitations": "macOS 版未經公證，需解除隔離；ODBC 連線需另裝驅動程式；作者表示效能勝過 DBeaver",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "3d325c50d01c9779638f",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -1567,15 +2042,35 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "用 PHP 架設的開源個人商店系統，可以自動發送序號卡密",
+     "features": [
+      "卡密自動發貨、優惠券、限時秒殺與會員分級定價",
+      "支付外掛化，支援分站、推廣分潤與店鋪對接",
+      "應用商店可安裝外掛和模板，並支援一鍵線上升級"
+     ],
+     "audience": "想自己架設數位商品商店、會管理伺服器的站長或開發者",
+     "use_cases": [
+      "架設販售遊戲點數或軟體序號的網站，付款後自動發貨",
+      "讓會員開設分站並代售主站商品，賺取差價",
+      "透過 Hook 開發外掛，讓論壇 VIP 自動開通"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要伺服器，以及 Docker 或 PHP 8、MySQL 環境，還要設定偽靜態",
+     "limitations": "作者聲明本程式僅供學習研究，未取得合法資質時嚴禁商業使用；升級前要先備份資料庫",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "fe1ed01b5781c4c17526",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -1642,15 +2137,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "收錄 40 多種 RAG（檢索增強生成）進階技巧的 Notebook 教學集",
+     "features": [
+      "超過 42 個可執行的 Jupyter Notebook 教學",
+      "涵蓋分塊、查詢改寫、重新排序、Graph RAG 等技巧",
+      "提供 LangChain 與 LlamaIndex 實作與評估方法"
+     ],
+     "audience": "想打造或改善 RAG 系統的 AI 開發者、研究人員與學習者",
+     "use_cases": [
+      "學習如何讓 AI 根據自己的文件回答問題",
+      "用 CSV 或 JSON 資料建立問答系統",
+      "比較不同檢索技巧並評估 RAG 回答品質"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要 Python 與 Jupyter 環境，部分範例需要 OpenAI 等 API 金鑰",
+     "limitations": "README 未說明",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "5a86a4ab6f25de68adc5",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -1699,15 +2215,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "Google 官方的 Gemini API 教學範例集，用 Notebook 一步步示範各種 AI 功能",
+     "features": [
+      "入門教學：設定 API 金鑰、基本提示與多模態輸入",
+      "示範圖片、影片、語音、音樂生成與即時對話",
+      "結合多項功能的實作範例，如替書籍配插圖"
+     ],
+     "audience": "想學習用 Gemini API 開發 AI 應用的程式開發者與學習者",
+     "use_cases": [
+      "照著入門教學學會呼叫 Gemini 模型生成文字與圖片",
+      "參考範例用 Gemini 製作有聲動畫故事影片",
+      "用 Live API 實作即時語音翻譯或語音轉文字"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要 Google 帳號與 API 金鑰，並會執行 Python 和 Jupyter Notebook",
+     "limitations": "完整 API 文件需另外查看官方文件；部分模型僅限付費方案使用",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "01e047a459eb81789084",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -1755,15 +2292,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "從 Python 基礎開始，一步步學會打造具身智能機器人的中文教學庫",
+     "features": [
+      "三階段課程：從機器人基礎到 VLA、VLN 大模型",
+      "提供 MuJoCo、Isaac Sim 等可執行的模擬範例",
+      "復現 OpenVLA、SmolVLA、Pi0 等前沿專案"
+     ],
+     "audience": "有 Python 基礎、想進入 AI 機器人領域的學生、工程師、硬體愛好者與教育工作者",
+     "use_cases": [
+      "學生做課程專題、畢業專題或論文復現",
+      "在電腦上跑機器人模擬，例如機械手臂抓取或人形機器人帶球",
+      "教師可能以教材開設讀書會或訓練營"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要 Python 環境與命令列操作，部分範例需要 GPU 或機器人硬體",
+     "limitations": "建議使用 Python 3.10–3.12，若用 3.8 安裝 ruckig 會出錯；部分前沿專案官方程式碼尚未完整公開",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "77be7e00cd5d1ec15e70",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -1831,15 +2389,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "免費申請 .is-a.dev 子網域，讓開發者的個人網站有好記的網址",
+     "features": [
+      "免費提供 .is-a.dev 子網域",
+      "透過 GitHub PR 申請，審核後設定 DNS",
+      "PR 合併後幾分鐘內 DNS 紀錄就會生效"
+     ],
+     "audience": "想替個人網站或作品集取得免費好記網址的開發者",
+     "use_cases": [
+      "替放在 GitHub Pages 的個人網站設定 .is-a.dev 網址",
+      "可能用來把 Vercel 上的作品集接上自訂子網域",
+      "發現子網域遭濫用時開 issue 檢舉"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要 GitHub 帳號，會 fork、編輯設定檔、開 PR，也要懂基本 DNS 設定",
+     "limitations": "不要用 AI 產生申請內容；審核要求修改卻沒改會被拒絕；須遵守服務條款",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "020f17b5332913ab34dd",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -1898,15 +2477,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "找出外洩的 API 金鑰、密碼等憑證，並檢查它們是否仍然有效",
+     "features": [
+      "可辨識超過 800 種憑證類型",
+      "實際登入測試，確認憑證是否仍然有效",
+      "掃描 Git、S3、Docker 映像檔等多種來源"
+     ],
+     "audience": "資安人員、軟體開發者、DevOps 工程師，以及需要檢查程式碼或雲端資料有沒有外洩密碼的團隊",
+     "use_cases": [
+      "掃描 GitHub 組織或儲存庫，找出不小心提交的 API 金鑰",
+      "在 CI 流程或提交程式碼前自動檢查有沒有外洩憑證",
+      "檢查 S3、GCS 儲存空間或 Docker 映像檔裡的機密資料"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要安裝程式或 Docker，並在命令列下指令操作",
+     "limitations": "沒登入的 GitHub 掃描會受到速率限制；列舉隱藏 commit 的功能還在 alpha 階段，可能要花數小時",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "c6d83ac57be7fbaff2bb",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -1949,15 +2549,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "用指令一次幫 GitHub 專案開啟分支保護、密鑰掃描等安全功能",
+     "features": [
+      "一次啟用分支保護、Dependabot 等五項安全設定",
+      "提供互動模式、直接執行模式與模擬執行",
+      "檢查工作流程是否缺少建置來源證明"
+     ],
+     "audience": "在 GitHub 上維護開源專案、具有管理或維護權限的專案擁有者",
+     "use_cases": [
+      "替自己的開源專案快速開啟官方建議的安全功能",
+      "查看專案目前的安全設定狀態，找出缺少的項目",
+      "透過 Copilot CLI 等 AI 助理詢問並啟用缺少的安全功能"
+     ],
+     "barrier": "code",
+     "barrier_note": "需安裝並登入 GitHub CLI，在終端機輸入指令操作，且須有專案管理權限",
+     "limitations": "私人或內部專案可能需付費授權；不啟用基本密鑰掃描；作者表示無法保證完全安全",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "bde197e758ef638ccefc",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要"
+    "attempts": 1,
+    "error": null
    }
   }
  ],
@@ -2208,16 +2829,17 @@
  },
  "summary_stats": {
   "enabled": true,
-  "reason": "Claude 訂閱用量已達上限，之後的觸發會自動補寫摘要",
+  "reason": null,
   "model": "claude-opus-5-5",
-  "attempted": 30,
-  "done": 1,
-  "failed": 30,
+  "attempted": 60,
+  "done": 31,
+  "failed": 0,
   "skipped": 0,
   "cached": 1,
-  "calls": 1,
-  "input_tokens": 0,
-  "output_tokens": 0,
-  "cost_usd": 0.0
- }
+  "calls": 32,
+  "input_tokens": 180054,
+  "output_tokens": 17579,
+  "cost_usd": 1.35893
+ },
+ "summary_backfilled_at": "2026-12-13T15:38:11+08:00"
 }

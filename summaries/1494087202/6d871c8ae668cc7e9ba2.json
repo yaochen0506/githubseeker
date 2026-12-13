@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "6d871c8ae668cc7e9ba2",
+ "repo_id": 1494087202,
+ "full_name": "MeshInfiltratorGuide/Lossless-Scaling-2026",
+ "created_at": "2026-12-13T15:36:01+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "8de4daaccc972c3eac25e153465e62dffeddc2308a044f2ba532ff1a7aa4ddaa",
+ "has_readme": true,
+ "readme_chars": 3209,
+ "content": {
+  "one_liner": "提供 Lossless Scaling 破解版壓縮檔下載的頁面，風險高，建議不要下載",
+  "features": [
+   "提供 Windows 版壓縮檔，附解壓縮密碼",
+   "作者表示解壓縮後執行 setup 就能使用",
+   "作者表示不需要網路或管理員權限"
+  ],
+  "audience": "README 的說法是給想縮放圖片、影片的 Windows 使用者，但這是非官方的破解版來源，不建議一般人使用",
+  "use_cases": [
+   "README 說法：在 Windows 上放大或縮小圖片、影片",
+   "可能被用來散布來路不明的破解軟體"
+  ],
+  "barrier": "install",
+  "barrier_note": "要在 64 位元 Windows 下載、輸入密碼解壓縮後執行 setup",
+  "limitations": "標籤寫著 patched（破解版），密碼刻意編碼隱藏，還教你遇到 SmartScreen、防毒警告時照樣執行，很可能含有惡意程式",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "1cd717a9592a1049fac1",
+ "repo_id": 1222789989,
+ "full_name": "weave-os/router",
+ "created_at": "2026-12-13T15:35:41+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "e76a65e149e259652e835337563ae7f925c9413c464252935c015c62f8c6d64d",
+ "has_readme": true,
+ "readme_chars": 5714,
+ "content": {
+  "one_liner": "替 AI 程式工具自動挑選合適模型的代理伺服器，作者表示可省下成本",
+  "features": [
+   "每個 API 請求自動選擇合適的 AI 模型",
+   "相容 Anthropic、OpenAI、Gemini API",
+   "支援串流、工具呼叫與影像輸入"
+  ],
+  "audience": "使用 Claude Code、Codex、Cursor 等 AI 程式工具的開發者，或自建 AI 應用的團隊",
+  "use_cases": [
+   "讓 Claude Code 或 Codex CLI 透過路由器自動選用模型",
+   "在 Cursor 的 Agent 與 Ask 對話中改用路由器挑選模型",
+   "用自己的供應商金鑰自架路由器，接到自己的應用程式"
+  ],
+  "barrier": "code",
+  "barrier_note": "託管版要用 Node 18 以上執行命令列安裝程式；自架需要 Docker、Go 與 API 金鑰",
+  "limitations": "自架版 HMM 是精簡凍結版，沒有線上學習功能；本機開發環境不能用於正式部署；Cursor 無法連到 localhost",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

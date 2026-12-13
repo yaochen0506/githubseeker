@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "3d325c50d01c9779638f",
+ "repo_id": 1337278971,
+ "full_name": "ShayanAbbas1/dbdelve",
+ "created_at": "2026-12-13T15:37:33+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "7b89a967a66723aa2e4a7be793edf9201e27d486aa31857693edcff23ac008af",
+ "has_readme": true,
+ "readme_chars": 6936,
+ "content": {
+  "one_liner": "用 Rust 打造的輕量資料庫管理軟體，可連線多種資料庫查詢與編輯資料",
+  "features": [
+   "支援 Postgres、MySQL、MongoDB 等多種資料庫",
+   "改資料前先顯示 SQL 指令，危險操作會先確認",
+   "可從 DBeaver、TablePlus 匯入連線設定"
+  ],
+  "audience": "需要管理或查詢資料庫的工程師、資料分析人員，想找免費又省記憶體工具的人",
+  "use_cases": [
+   "連線公司資料庫查詢、瀏覽大量資料表",
+   "把 CSV、Excel 檔拖進視窗，用 DuckDB 直接查詢",
+   "透過 SSH 或 proxy 連線到內部網路的資料庫"
+  ],
+  "barrier": "code",
+  "barrier_note": "有現成安裝檔，但實際使用需懂資料庫連線設定與 SQL 語法",
+  "limitations": "macOS 版未經公證，需解除隔離；ODBC 連線需另裝驅動程式；作者表示效能勝過 DBeaver",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

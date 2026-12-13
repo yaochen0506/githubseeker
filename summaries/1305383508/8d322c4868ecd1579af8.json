@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "8d322c4868ecd1579af8",
+ "repo_id": 1305383508,
+ "full_name": "Prism-Shadow/penguin-harness",
+ "created_at": "2026-12-13T15:35:35+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "3bfad173beaac3a1e1258a1e0903e98c8f88a7b1a4e070b6c36566de56ef1275",
+ "has_readme": true,
+ "readme_chars": 6585,
+ "content": {
+  "one_liner": "在同一個平台上管理多個 AI 代理應用，並讓它們自動改進的桌面軟體",
+  "features": [
+   "用一句話描述就能產生 AI 代理應用，可隨時修改",
+   "內建 20 多種自我改進演算法，自動調整提示與技能",
+   "可操作瀏覽器與電腦桌面程式，支援排程任務"
+  ],
+  "audience": "想用 AI 代理自動處理工作的進階使用者、AI 應用開發者與研究人員",
+  "use_cases": [
+   "用一句話建立 AI 代理應用，放進應用中心統一管理",
+   "讓 AI 代理自動操作瀏覽器或桌面程式完成網頁任務",
+   "設定排程，讓 AI 代理定時執行任務或透過 Telegram 等聊天機器人遠端操控"
+  ],
+  "barrier": "install",
+  "barrier_note": "需下載桌面 App（macOS、Windows、Linux），並自行在模型頁面設定 AI 模型",
+  "limitations": "作者表示成本比 Claude Code 低數十倍，未經證實；需自行準備 AI 模型服務，使用可能產生費用",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

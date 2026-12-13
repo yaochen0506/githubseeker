@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "e105fdd22c4573e0669a",
+ "repo_id": 13862381,
+ "full_name": "TelegramMessenger/Telegram-Android",
+ "created_at": "2026-12-13T15:37:03+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "37c4de4a5363b64a3195bede70a75db2447074f75c8a9aaaf228e8a64cd10545",
+ "has_readme": true,
+ "readme_chars": 2251,
+ "content": {
+  "one_liner": "Telegram 官方 Android App 的原始碼，開發者可以拿來自己編譯或改寫通訊軟體",
+  "features": [
+   "公開 Telegram Android App 官方原始碼",
+   "可搭配 Telegram API 開發自己的用戶端",
+   "支援可重現建置（reproducible builds）"
+  ],
+  "audience": "想研究或打造 Telegram 非官方用戶端的 Android 開發者",
+  "use_cases": [
+   "自行編譯 Telegram Android App，對照官方版本",
+   "以原始碼為基礎開發自己的非官方 Telegram 用戶端",
+   "研究 Telegram App 的程式架構與 MTProto 協定實作"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Android Studio、NDK、SDK，還要申請 api_id 並設定 Firebase",
+  "limitations": "衍生 App 不得用 Telegram 名稱與官方標誌，須公開自己的程式碼；發布前要換掉內附的測試金鑰與設定檔",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

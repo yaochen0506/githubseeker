@@ -1,0 +1,32 @@
+{
+ "schema_version": "1",
+ "cache_key": "10a3de3b311c5f81a36a",
+ "repo_id": 897335799,
+ "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+ "created_at": "2026-12-13T15:37:09+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "364d6d596f05a18c6f581c6f2b76153492003785da46ac040ade3f846d574929",
+ "has_readme": true,
+ "readme_chars": 3213,
+ "content": {
+  "one_liner": "給 Path of Exile 2 玩家用的離線角色配裝規劃與傷害試算工具",
+  "features": [
+   "計算技能 DPS、生命、魔力、能量護盾等攻防數值",
+   "天賦樹規劃，可即時看到每個節點對角色的影響",
+   "裝備規劃，可從遊戲貼上物品並比較升級幅度"
+  ],
+  "audience": "玩 Path of Exile 2、想事先規劃或最佳化角色配裝的玩家",
+  "use_cases": [
+   "改天賦或換裝備前，先試算對傷害與防禦的影響",
+   "匯入現有角色，檢查目前配裝的強弱",
+   "產生分享碼，把配裝分享給其他玩家"
+  ],
+  "barrier": "install",
+  "barrier_note": "從 Releases 頁面下載安裝程式或免安裝壓縮檔，在電腦上執行就能使用",
+  "limitations": "支援大部分天賦與物品詞綴，但不是全部，不支援的詞綴會以紅色顯示",
+  "based_on": [
+   "readme"
+  ]
+ }
+}

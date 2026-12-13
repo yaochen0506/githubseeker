@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "e92c146da64822b0df7b",
+ "repo_id": 1350762381,
+ "full_name": "dashdogy/MFG-Unlocker",
+ "created_at": "2026-12-13T15:37:15+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "e5f0a2d9b6babf1857b78a12fb0e5a3af214ea847c355576f2bfbfd65ca8db3b",
+ "has_readme": true,
+ "readme_chars": 4106,
+ "content": {
+  "one_liner": "讓 RTX 20～50 系列顯示卡在支援的 Windows 遊戲中開啟 DLSS 多重補幀",
+  "features": [
+   "DLSS 多重補幀最高 6 倍，部分遊戲支援動態模式",
+   "在 NVIDIA、AMD、Intel 顯示卡上執行 XeSS 多重補幀",
+   "遊戲內按 Backspace 開啟選單調整設定"
+  ],
+  "audience": "使用 RTX 顯示卡、想提高遊戲畫面流暢度的 Windows PC 玩家",
+  "use_cases": [
+   "在 RTX 30 或 40 系列顯示卡上，為已支援補幀的遊戲開啟多重補幀",
+   "搭配 OptiScaler 在 AMD 或 Intel 顯示卡上使用 XeSS 補幀",
+   "在 The Witcher 3 等遊戲中調整補幀倍數"
+  ],
+  "barrier": "install",
+  "barrier_note": "需下載 DLL、依遊戲改檔名後放進遊戲執行檔資料夾，不用寫程式",
+  "limitations": "遊戲須已內建 Streamline DLSS 補幀；有反作弊的遊戲不支援；XeMFG 獨立模式仍屬實驗性質",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}
