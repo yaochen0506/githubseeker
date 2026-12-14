@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "61589fd291750353389d",
+ "repo_id": 1197198701,
+ "full_name": "k2-fsa/OmniVoice",
+ "created_at": "2026-12-15T01:24:54+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "2f87539027fda35ae2bd7f3ca405b90834df64596f9c4406c4a05fc206b7d67b",
+ "has_readme": true,
+ "readme_chars": 9699,
+ "content": {
+  "one_liner": "支援 600 多種語言的 AI 語音合成，能模仿指定人聲把文字念出來",
+  "features": [
+   "用 3～10 秒參考錄音複製說話者聲音",
+   "依性別、年齡、音高、口音等描述設計聲音",
+   "可插入笑聲、嘆氣等音效並修正發音"
+  ],
+  "audience": "需要多語言配音或語音合成的內容創作者、研究人員與開發者",
+  "use_cases": [
+   "用自己的短錄音生成同聲音的旁白或配音",
+   "不需錄音，描述想要的聲音特徵來產生語音",
+   "開發者大量批次把文字轉成語音檔"
+  ],
+  "barrier": "install",
+  "barrier_note": "可在 HuggingFace Space 線上試用；完整使用需安裝 Python、PyTorch，建議有 GPU",
+  "limitations": "聲音設計只用中英文訓練，其他語言可能不穩定；跨語言複製會帶口音；禁止未經授權模仿他人聲音",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

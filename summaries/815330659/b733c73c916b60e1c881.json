@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "b733c73c916b60e1c881",
+ "repo_id": 815330659,
+ "full_name": "NVIDIA/accelerated-computing-hub",
+ "created_at": "2026-12-15T01:26:11+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "f93bbd3dad6f93854af28fccb826058cb2fe0dba04760c48da293321c369fd82",
+ "has_readme": true,
+ "readme_chars": 2991,
+ "content": {
+  "one_liner": "NVIDIA 整理的 GPU 程式設計教學資源合集，包含互動式教學與指南",
+  "features": [
+   "提供 CUDA C++、CUDA Python 等互動式教學",
+   "可在 NVIDIA Brev 或 Google Colab 上執行",
+   "附 Docker Compose 設定與建議 GPU 規格"
+  ],
+  "audience": "想學習 GPU 平行運算的程式開發者、學生與科學計算研究人員",
+  "use_cases": [
+   "跟著 CUDA Python 或 CUDA C++ 教學學習 GPU 程式設計",
+   "學習用 CuPy、mpi4py 等工具加速 Python 科學計算",
+   "可能用於開設 GPU 運算課程，作為 2 小時至 2 天的教材"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會寫程式，並在雲端或本機準備 NVIDIA GPU 環境來執行 Jupyter Notebook",
+  "limitations": "各教學需要特定 GPU 型號，部分需要多張 GPU、支援 CUDA 13 的驅動程式；文字教材採 CC BY-NC-SA 4.0，不可商用",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

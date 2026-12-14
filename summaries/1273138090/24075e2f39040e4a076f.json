@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "24075e2f39040e4a076f",
+ "repo_id": 1273138090,
+ "full_name": "baidu/Unlimited-OCR",
+ "created_at": "2026-12-15T01:25:09+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "65ebf231b9345a447e04fa96b7277cb4ac59d36e36b00c2061779e3eaed3616e",
+ "has_readme": true,
+ "readme_chars": 5177,
+ "content": {
+  "one_liner": "百度推出的 OCR 模型，能一次把數百頁的長文件轉成文字",
+  "features": [
+   "一次解析多頁文件，可利用跨頁上下文",
+   "作者表示文件變長時記憶體與速度幾乎不變",
+   "支援 Transformers 與 SGLang 推論"
+  ],
+  "audience": "需要大量文件文字辨識的開發者、AI 研究人員與企業技術團隊",
+  "use_cases": [
+   "把整本書或上百頁 PDF 一次轉成文字",
+   "架設 OpenAI 相容 API 服務，批次處理文件",
+   "可能透過百度雲或線上 Demo 試用文件辨識"
+  ],
+  "barrier": "code",
+  "barrier_note": "需 Python 環境與高階 NVIDIA GPU，並用命令列架設；另有線上 Demo",
+  "limitations": "測試環境為 A800-80GB GPU，需調整記憶體參數；頁面視窗較小會影響跨頁合併",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

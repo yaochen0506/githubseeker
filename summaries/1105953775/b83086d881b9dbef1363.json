@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "b83086d881b9dbef1363",
+ "repo_id": 1105953775,
+ "full_name": "chthollyphile/folia-major",
+ "created_at": "2026-12-15T01:25:36+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "2e6cb0f66bfcc8f95a8b2e0aaa355e1d326e7a111b06070cdf0da4edd9973ac8",
+ "has_readme": true,
+ "readme_chars": 5408,
+ "content": {
+  "one_liner": "主打全螢幕華麗歌詞動畫的音樂播放器，支援本機音樂與多個線上音源",
+  "features": [
+   "多種全螢幕歌詞動畫，可自動適配視窗尺寸",
+   "播放本機音樂、Navidrome、酷狗與 QQ 音樂等",
+   "AI 依歌曲情緒產生配色主題，支援模組擴充"
+  ],
+  "audience": "重視聽歌視覺體驗、喜歡看動態歌詞的音樂愛好者，以及有自架 Navidrome 的使用者",
+  "use_cases": [
+   "在電腦上播放本機音樂，自動配對線上歌詞與封面",
+   "連接自架的 Navidrome 音樂庫，用全螢幕歌詞聆聽",
+   "部署 Web 版後加到手機主畫面，當 PWA 使用"
+  ],
+  "barrier": "install",
+  "barrier_note": "桌面版下載 Windows、macOS、Linux 安裝檔即可；Web 版需自行部署",
+  "limitations": "模組系統僅限桌面版；部分音源需登入；卡巴斯基可能攔截程式；僅供個人學習與非營利使用",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

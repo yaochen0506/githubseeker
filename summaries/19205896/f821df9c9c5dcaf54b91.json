@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "f821df9c9c5dcaf54b91",
+ "repo_id": 19205896,
+ "full_name": "restic/restic",
+ "created_at": "2026-12-15T01:25:20+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "a268395002f974672d163269fa8ac660d8bde2db7350a2998fa886370aa26b77",
+ "has_readme": true,
+ "readme_chars": 3813,
+ "content": {
+  "one_liner": "用命令列把檔案加密備份到本機或雲端，還能去除重複資料、節省空間的備份軟體",
+  "features": [
+   "支援本機、SFTP、S3、B2、Azure 等多種備份位置",
+   "備份資料會加密，重複的資料只存一份",
+   "可還原檔案，或掛載備份來瀏覽舊版本"
+  ],
+  "audience": "會使用命令列、想定期備份重要檔案的工程師、系統管理員或進階電腦使用者",
+  "use_cases": [
+   "把工作資料夾每天備份到雲端儲存空間",
+   "把電腦檔案加密備份到別台主機（透過 SSH）",
+   "資料遺失時，從過去的快照還原檔案"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要安裝 restic，並在命令列輸入指令操作；雲端備份要另外準備儲存空間帳號",
+  "limitations": "忘記備份庫密碼就再也無法取回資料；作者也提醒只把備份存在同一台電腦上不算真正的備份",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

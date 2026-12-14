@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "54b4a0030d14d7a8c990",
+ "repo_id": 1170821064,
+ "full_name": "paperclipai/paperclip",
+ "created_at": "2026-12-15T01:24:15+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "3b9882058c0142910ec85e0927f3dfc3f26eeb39acac9707179ce3e0c2349972",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "像管理公司一樣，在單一儀表板指揮多個 AI agent 團隊工作",
+  "features": [
+   "組織圖、角色與權限，分派任務給 AI agent",
+   "追蹤花費、設定預算，超過上限自動暫停",
+   "排程例行工作，並有審核與核准流程"
+  ],
+  "audience": "同時使用多個 AI agent（如 Claude Code、Codex）並想統一管理的開發者與團隊",
+  "use_cases": [
+   "同時開很多 Claude Code 視窗時，用任務單統一追蹤進度",
+   "設定排程讓 agent 定期處理客服、社群或報表工作",
+   "替各 agent 設預算，避免失控迴圈浪費 token 費用"
+  ],
+  "barrier": "code",
+  "barrier_note": "需自行架設 Node.js 伺服器並串接各 AI agent；雲端版目前僅開放候補登記",
+  "limitations": "Agent Chat、聊天與郵件連接器、Databases & Records 為實驗功能；作者表示預算停止可能因用量回報延遲",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

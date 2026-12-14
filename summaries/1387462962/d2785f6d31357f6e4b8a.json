@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "d2785f6d31357f6e4b8a",
+ "repo_id": 1387462962,
+ "full_name": "ANDRETRIPOL/OpenGhost",
+ "created_at": "2026-12-15T01:24:47+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "19707225cea89f53d5d72c8236b49bccafa7f52e3fb95119a23fa1c25a573772",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "跨平台桌面 AI 助理，能操作電腦與瀏覽器，並用圖表輔助解說",
+  "features": [
+   "自動畫出 40 多種可編輯的圖表與流程圖",
+   "內建瀏覽器，可登入你的帳號代為操作網頁",
+   "可設定排程提醒、多層記憶與任務計畫"
+  ],
+  "audience": "想用 AI 協助學習、研究、整理資料或處理電腦工作，且有 AI 服務帳號或 API 金鑰的人",
+  "use_cases": [
+   "請 AI 解釋某個概念，並附上流程圖與圖表",
+   "讓 AI 登入自己的 Reddit 帳號整理貼文瀏覽數與留言",
+   "設定「每天早上檢查」或「降價時通知」的例行任務"
+  ],
+  "barrier": "install",
+  "barrier_note": "需下載桌面 App，並登入 ChatGPT 帳號或設定 AI 服務的 API 金鑰",
+  "limitations": "目前為 beta 版；作者表示記憶仍可能遺漏重要資訊，檢查機制也無法保證結果都正確；排程只在 App 執行時運作",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

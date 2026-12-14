@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "ad5d00521fc81e6d1a9b",
+ "repo_id": 1152020820,
+ "full_name": "NuoRan/GameScrcpy",
+ "created_at": "2026-12-15T01:25:42+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "766b665703998860e34d00925d03a19eac157265597a132dc9312d6aa7392819",
+ "has_readme": true,
+ "readme_chars": 3662,
+ "content": {
+  "one_liner": "把安卓手機畫面投到 Windows，用鍵盤、滑鼠或手把玩手機遊戲",
+  "features": [
+   "低延遲投影，支援硬體解碼與聲音同步",
+   "直接在畫面上拖放元件設定鍵位",
+   "用藍圖或 TypeScript 寫連發、找圖等邏輯"
+  ],
+  "audience": "想在 Windows 電腦上用鍵盤滑鼠或手把玩手機遊戲的玩家，以及想自動化手機操作的人",
+  "use_cases": [
+   "在電腦大螢幕上用鍵盤滑鼠玩手機遊戲",
+   "多台手機同時投影，一台帶其他台同步操作",
+   "設定排程任務，用識圖自動執行重複的遊戲操作"
+  ],
+  "barrier": "install",
+  "barrier_note": "需下載安裝 Windows 軟體，並在手機開啟開發者選項與 USB 偵錯",
+  "limitations": "限 Windows 10/11 64 位元與 Android 9 以上；聲音與無線配對需 Android 11；程式尚無程式碼簽章",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

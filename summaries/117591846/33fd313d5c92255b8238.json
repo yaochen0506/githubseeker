@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "33fd313d5c92255b8238",
+ "repo_id": 117591846,
+ "full_name": "gotify/server",
+ "created_at": "2026-12-15T01:26:20+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "0fb5c93db505a5b87a221d8b0e248600c95d25aefe09f900fc5f2aeadeea6cd9",
+ "has_readme": true,
+ "readme_chars": 1118,
+ "content": {
+  "one_liner": "可以自己架設的訊息推播伺服器，即時收發通知，附網頁介面",
+  "features": [
+   "透過 REST API 發送訊息",
+   "透過 WebSocket 即時接收訊息",
+   "網頁介面、Android App 與外掛支援"
+  ],
+  "audience": "想自己架設推播通知服務、重視隱私的人，以及架站或管理伺服器的技術使用者",
+  "use_cases": [
+   "把自家伺服器或程式的通知推送到 Android 手機",
+   "用命令列工具發送訊息給自己",
+   "可能用來取代商業推播服務，把通知資料留在自己手上"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要自行架設伺服器並做設定，發送訊息要呼叫 API 或使用命令列",
+  "limitations": "README 未說明",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

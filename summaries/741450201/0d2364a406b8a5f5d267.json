@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "0d2364a406b8a5f5d267",
+ "repo_id": 741450201,
+ "full_name": "Marker-Inc-Korea/AutoRAG",
+ "created_at": "2026-12-15T01:24:34+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "d344ecc8952a0bcfab4b1fe92069cdeece53e6496063a6d286d9a9e58224ce77",
+ "has_readme": true,
+ "readme_chars": 9563,
+ "content": {
+  "one_liner": "在自己電腦上用問的方式找檔案、讀內容並附上出處的 AI 圖書館員",
+  "features": [
+   "關鍵字加語意混合搜尋，回答附原文出處",
+   "合併重複版本檔案並標示最新版",
+   "可一起搜尋 Slack、信箱、雲端硬碟等資料"
+  ],
+  "audience": "檔案多、常找不到文件的上班族與知識工作者，以及想把檔案搜尋接進 AI 工具的開發者",
+  "use_cases": [
+   "直接問「辦公室搬遷相關文件在哪」，讓它找出並幫檔案加 Finder 標籤",
+   "整理 final、v3、(1) 等重複檔案，只留最新版本",
+   "監看資料夾，自動分類整理新放進來的檔案"
+  ],
+  "barrier": "online",
+  "barrier_note": "下載官方 Dazzi 桌面 App（Mac、Windows）即可用；直接用開源引擎需命令列",
+  "limitations": "電腦至少需 8 GB RAM；Finder 標籤功能僅限 macOS；原本 Python 版 AutoRAG 改為僅維護模式",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

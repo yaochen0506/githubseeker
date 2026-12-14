@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "ecbc45d5b957d2ebcbc9",
+ "repo_id": 111583593,
+ "full_name": "Genymobile/scrcpy",
+ "created_at": "2026-12-15T01:24:21+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "59c3c768d4b96a6ac75c21726c66d33ccc31c4a8e139bdd71a3fde973ee5086e",
+ "has_readme": true,
+ "readme_chars": 4836,
+ "content": {
+  "one_liner": "把 Android 手機畫面和聲音投到電腦上，並用鍵盤滑鼠操作手機",
+  "features": [
+   "透過 USB 或 Wi-Fi 投影手機畫面與聲音",
+   "用電腦鍵盤滑鼠操控手機，雙向複製貼上",
+   "錄製畫面、鏡像相機，支援遊戲手把"
+  ],
+  "audience": "想在電腦上操作或錄製 Android 手機畫面的使用者、示範者與開發者",
+  "use_cases": [
+   "在電腦大螢幕上操作手機 App，並用鍵盤打字",
+   "把手機畫面或相機錄成 MP4 影片",
+   "在 Linux 上把手機相機當成電腦的網路攝影機"
+  ],
+  "barrier": "code",
+  "barrier_note": "需在手機開啟 USB 偵錯，多數設定要用命令列參數下指令",
+  "limitations": "需 Android 5.0 以上；聲音轉送需 Android 11+，相機需 12+；小米等機型要另開安全設定選項",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

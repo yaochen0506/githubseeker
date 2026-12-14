@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "4a66f164347606ec1cb1",
+ "repo_id": 1297700154,
+ "full_name": "pacocartones/free-llm-api-hub",
+ "created_at": "2026-12-15T01:26:05+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "654895454b053c22b5d3b75bb41479d9852b98d8ec2198419158959ffd945be1",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "整理各家 AI 模型 API 免費額度與試用點數的清單，每筆都附查證日期",
+  "features": [
+   "收錄約 95 家 LLM 與影像、語音等 API 免費方案",
+   "每筆標註查證日期與官方文件來源",
+   "提供互動查詢頁面與 JSON 格式資料"
+  ],
+  "audience": "想用免費 AI API 做專案的開發者，或想比較各家 AI 服務免費方案的人",
+  "use_cases": [
+   "找出不用綁信用卡或手機就能申請的免費 LLM API",
+   "挑選可商用、或相容 OpenAI SDK 的免費 API",
+   "比較語音轉文字、embeddings 等服務的免費額度"
+  ],
+  "barrier": "online",
+  "barrier_note": "清單和互動查詢頁面用瀏覽器就能看，但實際呼叫 API 要會寫程式",
+  "limitations": "作者表示免費條款可能隨時變動，使用前要自己到官方文件確認；標示 ⚠️ 的項目還沒經過獨立查證",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

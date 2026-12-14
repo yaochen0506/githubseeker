@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "7646b51901a02ddbb39a",
+ "repo_id": 31102092,
+ "full_name": "google/or-tools",
+ "created_at": "2026-12-15T01:25:53+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "15ad14b7b3663e70ecf2499795ae75bdb9c008fcea37981c4370db1db06a7e72",
+ "has_readme": true,
+ "readme_chars": 3770,
+ "content": {
+  "one_liner": "Google 開源的最佳化工具組，用來解排程、路線規劃等組合最佳化問題",
+  "features": [
+   "內建 CP-SAT 等限制規劃與線性規劃求解器",
+   "支援旅行推銷員與車輛路線規劃演算法",
+   "提供 Python、C#、Java 介面"
+  ],
+  "audience": "需要解決排程、配送路線、資源分配等最佳化問題的工程師與研究人員",
+  "use_cases": [
+   "規劃多台車輛的配送路線",
+   "解背包、裝箱等資源分配問題",
+   "計算圖形最短路徑或最大流量"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會用 C++、Python、C# 或 Java 寫程式來呼叫求解器",
+  "limitations": "測試環境為 64 位元 Ubuntu 18.04 以上、macOS、Windows（Visual Studio 2022）；已不再提供 Makefile",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

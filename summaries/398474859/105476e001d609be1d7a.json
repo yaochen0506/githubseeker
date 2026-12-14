@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "105476e001d609be1d7a",
+ "repo_id": 398474859,
+ "full_name": "koush/scrypted",
+ "created_at": "2026-12-15T01:26:16+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "133a0e7f23c964fd0c0c67f8994f5351bd39069a642cc4cf22bc405972b3b315",
+ "has_readme": true,
+ "readme_chars": 1325,
+ "content": {
+  "one_liner": "整合家用監視攝影機的平台，可錄影、智慧偵測並串流到智慧家庭",
+  "features": [
+   "NVR 錄影功能，並支援智慧偵測",
+   "低延遲串流到 HomeKit、Google Home、Alexa",
+   "作者表示支援大多數攝影機，可用外掛擴充"
+  ],
+  "audience": "家裡有監視攝影機、想整合到智慧家庭系統的使用者，以及想開發外掛的開發者",
+  "use_cases": [
+   "把家中攝影機畫面串流到 Apple HomeKit 觀看",
+   "用 NVR 錄下攝影機影片並進行智慧偵測",
+   "開發者用 Plugin SDK 撰寫自己的外掛"
+  ],
+  "barrier": "install",
+  "barrier_note": "需依文件在主機上安裝伺服器並設定攝影機；開發外掛則需會寫程式",
+  "limitations": "README 未說明",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}
