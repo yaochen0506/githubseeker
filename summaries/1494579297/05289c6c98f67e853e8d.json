@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "05289c6c98f67e853e8d",
+ "repo_id": 1494579297,
+ "full_name": "cayden970207/nb3-pixel-character-craft",
+ "created_at": "2026-12-14T16:01:28+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "eeb19ea7e94cb51f9b418bfb85efc8da8b793fe92fa27e6178b1a877e272bead",
+ "has_readme": true,
+ "readme_chars": 9003,
+ "content": {
+  "one_liner": "搭配 Nano Banana 3 製作 2D 遊戲像素角色動畫圖的 AI Agent 技能包",
+  "features": [
+   "12 款像素風格母版，一句提示就能改成自己的角色",
+   "CC0 授權的 8 向等距與 4 向俯視走跑待機骨架",
+   "Python 工具自動切圖、鏡像並組成 sprite sheet"
+  ],
+  "audience": "製作像素風 2D 遊戲的獨立開發者，以及會用 AI Agent 工具的遊戲美術",
+  "use_cases": [
+   "為 Godot 4、Unity 等遊戲做 4 向或 8 向角色走路動畫",
+   "幫城鎮 NPC 加上喝茶、聊天、鞠躬等日常動作",
+   "用現成母版快速試做新角色造型"
+  ],
+  "barrier": "code",
+  "barrier_note": "需在 Claude Code 等 Agent 安裝技能或用命令列跑 Python，並使用 Nano Banana 3",
+  "limitations": "需要使用 Nano Banana 3 生圖；heroic_128 尺寸不支援單次 2×4 生成，需改用 1×4 分段",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "fd727c8c71658e981d72",
+ "repo_id": 1003143578,
+ "full_name": "NirDiamant/agents-towards-production",
+ "created_at": "2026-12-14T16:03:12+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "7590f845d0f8ce3239f0a0ce835935474ac5e313692582a484a4a4bd10d48356",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "一套教你把 AI 代理（Agent）從雛型做到正式上線的實作教學合集",
+  "features": [
+   "28 篇可直接執行的 Jupyter Notebook 教學",
+   "涵蓋記憶、RAG、部署、安全、監控與評估",
+   "示範 LangGraph、MCP、Docker、FastAPI 等工具"
+  ],
+  "audience": "想打造並部署 AI 代理的 Python 開發者、AI 工程師與技術團隊",
+  "use_cases": [
+   "學習用 Docker 或 FastAPI 把 AI 代理部署成服務",
+   "替代理加入長短期記憶與安全防護機制",
+   "用 Streamlit 做出聊天機器人介面做展示"
+  ],
+  "barrier": "code",
+  "barrier_note": "可線上瀏覽閱讀，但實際執行需會 Python、命令列並安裝套件，部分需第三方 API 帳號",
+  "limitations": "部分教學由贊助廠商提供、依賴其服務；hushvert 教學因其 API 已停止服務，程式碼已無法執行",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

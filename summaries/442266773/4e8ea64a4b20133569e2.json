@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "4e8ea64a4b20133569e2",
+ "repo_id": 442266773,
+ "full_name": "vogler/free-games-claimer",
+ "created_at": "2026-12-14T16:02:21+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "6f4bbf731de9f92e6a5040d1c41b23f016d27c5a2d06370e6983d9d0dea88bc0",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "定期自動幫你在 Epic Games、Prime Gaming、GOG 領取免費遊戲",
+  "features": [
+   "自動領取 Epic、Amazon Prime Gaming、GOG 免費遊戲",
+   "支援 Docker 執行，也能直接用 Node.js 執行",
+   "可透過 Telegram、Email 等管道通知領取結果"
+  ],
+  "audience": "常領免費遊戲、懂一點命令列或 Docker 的玩家",
+  "use_cases": [
+   "每天排程執行，不錯過 Epic 每週的免費遊戲",
+   "自動領取 Prime Gaming 遊戲，並保存兌換序號與截圖",
+   "領取成功或需要重新登入時，用 Telegram 收到通知"
+  ],
+  "barrier": "code",
+  "barrier_note": "需安裝 Docker 或 Node.js，並在終端機輸入指令、自行設定排程",
+  "limitations": "用 Docker 跑 Epic 目前會遇到驗證碼；明文存放密碼與 OTP 金鑰有安全風險；Raspberry Pi 須用 64 位元系統",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

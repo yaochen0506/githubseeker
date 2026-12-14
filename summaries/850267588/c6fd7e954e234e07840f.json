@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "c6fd7e954e234e07840f",
+ "repo_id": 850267588,
+ "full_name": "78/xiaozhi-esp32",
+ "created_at": "2026-12-14T16:02:38+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "bad1467674967717293298f1f14da0f10426e83b4a5de5aa4cc26527352d7d0b",
+ "has_readme": true,
+ "readme_chars": 5706,
+ "content": {
+  "one_liner": "在 ESP32 小硬體上打造能用語音對話的 AI 聊天機器人",
+  "features": [
+   "離線語音喚醒，可自訂喚醒詞",
+   "串接 Qwen、DeepSeek 等大型模型即時語音對話",
+   "透過 MCP 控制喇叭、LED 等裝置與智慧家庭"
+  ],
+  "audience": "想自己動手做 AI 語音硬體的創客、電子愛好者與嵌入式開發者",
+  "use_cases": [
+   "用 ESP32 開發板和麵包板自製 AI 語音助理",
+   "透過語音控制智慧家庭或電腦桌面操作",
+   "可能用來製作 AI 陪伴玩具或機器狗等產品"
+  ],
+  "barrier": "install",
+  "barrier_note": "需購買支援的 ESP32 開發板並燒錄現成韌體，註冊官方帳號；自行開發要裝 ESP-IDF",
+  "limitations": "需 ESP-IDF v6.0.1 以上，不支援 5.x；韌體預設連官方伺服器；部分功能限特定開發板",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

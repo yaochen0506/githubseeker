@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "050ab417d2c7de0f8dec",
+ "repo_id": 1403446451,
+ "full_name": "horizon-rust/horizon",
+ "created_at": "2026-12-14T16:02:27+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "92aa926ce285885d7709e0546c151143908d1b9b3b9883226bd814028c7cd9a8",
+ "has_readme": true,
+ "readme_chars": 2428,
+ "content": {
+  "one_liner": "用 Rust 從頭重寫的 Minecraft 26.3，可以玩現有的世界和伺服器",
+  "features": [
+   "支援生存、創造、極限模式，舊存檔可直接開啟",
+   "支援多人連線、區域網路、邀請碼分享世界",
+   "自有模組系統、光影包，視距最遠 1,024 區塊"
+  ],
+  "audience": "擁有 Minecraft: Java Edition 的玩家，以及想架設伺服器或開發模組的人",
+  "use_cases": [
+   "用 Horizon 開啟自己原有的 Minecraft 存檔繼續遊玩",
+   "連上原版或 Horizon 伺服器，或用邀請碼和朋友一起玩",
+   "架設專用伺服器，作者表示效能高、記憶體用量低"
+  ],
+  "barrier": "install",
+  "barrier_note": "需下載安裝 Horizon，並先安裝正版 Java Edition 26.3 並啟動過一次",
+  "limitations": "必須自備正版 Minecraft: Java Edition；非 Mojang 或 Microsoft 官方產品；只能從官方來源下載",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "schema_version": "1",
+ "cache_key": "83857902f80f5aa13e98",
+ "repo_id": 1103643573,
+ "full_name": "openai/skills",
+ "created_at": "2026-12-14T16:01:44+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "372e38a375f65dbd6c96e1e1437d4b6bd773db06ebc606e715c9601f27fd81ab",
+ "has_readme": true,
+ "readme_chars": 1339,
+ "content": {
+  "one_liner": "OpenAI 為 Codex 整理的技能（Skills）目錄，目前已停止維護",
+  "features": [
+   "收錄可讓 AI 代理執行特定任務的技能資料夾",
+   "可透過 Codex 內建的 $skill-installer 安裝技能",
+   "分為系統預設、精選與實驗性技能"
+  ],
+  "audience": "使用 Codex 的開發者，以及想替 AI 代理打包重複性工作流程的團隊",
+  "use_cases": [
+   "在 Codex 中安裝精選技能，讓 AI 重複完成特定任務",
+   "參考既有技能範例，製作自己的自訂技能"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要使用 Codex，並在其中下指令安裝技能，安裝後要重新啟動 Codex",
+  "limitations": "此專案已停止維護，作者建議改用 OpenAI Plugins 專案；各技能的授權需個別查看",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "9e1a30ae3d66918a95c6",
+ "repo_id": 281229404,
+ "full_name": "Anjok07/ultimatevocalremovergui",
+ "created_at": "2026-12-14T16:02:33+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "3a14d90f286c13e7de36495086df453c514a4cec27a665d8059e36f4fceb17e5",
+ "has_readme": true,
+ "readme_chars": 8382,
+ "content": {
+  "one_liner": "用 AI 把歌曲拆成人聲、伴奏、鼓、貝斯等音軌的免費桌面軟體",
+  "features": [
+   "多種 AI 模型分離人聲、伴奏、鼓與貝斯",
+   "內建下載中心，可搜尋並下載社群模型",
+   "可試聽並混音分離結果，另有 14 種音訊工具"
+  ],
+  "audience": "想做卡拉 OK 伴奏、練唱練團，或需要分離音軌的音樂愛好者與創作者",
+  "use_cases": [
+   "去掉歌曲人聲，製作卡拉 OK 伴奏",
+   "單獨循環播放某個樂器並調整音高來練習",
+   "把音訊轉成 MIDI 或做混搭（AutoMashup）"
+  ],
+  "barrier": "install",
+  "barrier_note": "需在 64 位元 Windows 10／11 安裝，並依顯示卡選擇對應的安裝檔",
+  "limitations": "目前只有 Windows 版，Mac、Linux 尚未推出；額外模型需另外下載，佔用硬碟空間，且各模型授權不同",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

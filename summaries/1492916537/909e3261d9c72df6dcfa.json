@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "909e3261d9c72df6dcfa",
+ "repo_id": 1492916537,
+ "full_name": "petergpt/cpp-3d-styles",
+ "created_at": "2026-12-14T16:01:18+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "ca4e24b2fefca2b1ff9b4e8ae8b953f604746cf310ed0331aa250004a2711dd6",
+ "has_readme": true,
+ "readme_chars": 2955,
+ "content": {
+  "one_liner": "收錄 630 種 3D 動畫風格和 15 部較長的影片，每種風格都附上產生畫面的 C++ 程式碼",
+  "features": [
+   "630 種風格，各附 6 秒短片、風格說明與 C++ 程式碼",
+   "15 部較長影片，可以逐個鏡頭查看程式碼",
+   "提供 AI 代理用的 skill，協助製作新影片"
+  ],
+  "audience": "想用 AI 程式代理製作 3D 動畫短片的創作者，以及想研究 C++ 算圖技巧的開發者",
+  "use_cases": [
+   "瀏覽風格庫，替自己的故事挑選動畫畫面風格",
+   "複製風格說明貼給 AI 代理，請它算圖產生 MP4 影片",
+   "研究某個鏡頭的 C++ 程式碼，改寫成新的場景"
+  ],
+  "barrier": "code",
+  "barrier_note": "可以線上觀看風格；要自己算圖產生影片，需要 C++ 環境或 AI 程式代理",
+  "limitations": "離線風格庫約 1.1 GB；部分片段需要 Mac 或 Linux 才能算圖；Apple 的影片與音訊不適用 MIT 授權",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

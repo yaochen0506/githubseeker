@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "454ad6ea275eb666776e",
+ "repo_id": 421001366,
+ "full_name": "DouyinFE/semi-design",
+ "created_at": "2026-12-14T16:02:49+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "d7ab81dcf4f92d70aa6462e1b6322db6f039c4be9a514146aea959f353950861",
+ "has_readme": true,
+ "readme_chars": 3662,
+ "content": {
+  "one_liner": "給 React 開發者用的介面元件庫與設計系統，可以把 Figma 設計稿轉成程式碼",
+  "features": [
+   "提供 80 多個 React 介面元件",
+   "Figma 外掛可以把設計稿轉成程式碼",
+   "超過 3000 個 Design Tokens 可自訂主題"
+  ],
+  "audience": "用 React 做網頁的前端工程師，以及使用 Figma 的設計師",
+  "use_cases": [
+   "快速做出有一致風格的 React 網頁應用程式",
+   "設計師在 Figma 選取圖層，直接拿到對應的程式碼",
+   "替公司自訂品牌主題、深色模式與多語系介面"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會寫 React 程式並用 npm 安裝；設計稿轉程式碼的功能要用 Figma",
+  "limitations": "只支援主流瀏覽器的最新兩個版本（Edge 也支援），不支援舊版 IE",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

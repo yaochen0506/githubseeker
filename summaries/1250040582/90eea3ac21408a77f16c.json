@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "90eea3ac21408a77f16c",
+ "repo_id": 1250040582,
+ "full_name": "openbkn-ai/bkn-foundry",
+ "created_at": "2026-12-14T16:02:44+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "f185829edc8637419ea9903bcc6791953d7f53d27f4bc47802e3225cbcee34dc",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "把企業的業務知識整理成「本體」，讓 AI 代理能讀懂資料並安全執行動作的後端平台",
+  "features": [
+   "整合多來源資料，按需提供 AI 代理精簡的脈絡",
+   "權限控管、執行前驗證與稽核紀錄",
+   "用 Markdown 格式的 BKN Lang 描述業務規則"
+  ],
+  "audience": "要讓 AI 代理接上企業內部資料的 AI 應用開發者與企業 IT 團隊",
+  "use_cases": [
+   "讓 AI 代理根據公司資料回答問題、執行工作流程",
+   "追蹤 AI 代理每個動作的資料來源與規則，方便稽核",
+   "可能用於在執行高風險操作前做風險評估與攔截"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Linux 與 Kubernetes 環境，透過命令列、SDK 或 API 操作",
+  "limitations": "僅有後端，沒有網頁介面；完整安裝僅支援 Linux；部分功能需要 Professional 或 Enterprise 版",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

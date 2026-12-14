@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "3ba6eddc0f8e7a0df0e8",
+ "repo_id": 965415649,
+ "full_name": "openai/codex",
+ "created_at": "2026-12-14T16:01:39+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "03e3682ce99cee1eb529cb9480fd3f744889904572e5ca67facbdbd203168c1e",
+ "has_readme": true,
+ "readme_chars": 2069,
+ "content": {
+  "one_liner": "OpenAI 推出的程式設計 AI 助手，在你電腦的終端機裡幫你寫程式",
+  "features": [
+   "在本機終端機執行的程式設計 AI 代理",
+   "可用 ChatGPT 帳號登入或使用 API key",
+   "支援 Mac、Linux、Windows 安裝"
+  ],
+  "audience": "會使用命令列的軟體開發者，以及已訂閱 ChatGPT 付費方案的工程師",
+  "use_cases": [
+   "在終端機裡請 AI 協助撰寫或修改程式碼",
+   "搭配 ChatGPT Plus 或 Pro 方案，在自己電腦上使用 Codex",
+   "也可安裝到 VS Code 等編輯器中使用"
+  ],
+  "barrier": "code",
+  "barrier_note": "需用命令列安裝與操作，並需要 ChatGPT 帳號或 API key",
+  "limitations": "建議搭配 ChatGPT 付費方案使用；改用 API key 需要額外設定",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

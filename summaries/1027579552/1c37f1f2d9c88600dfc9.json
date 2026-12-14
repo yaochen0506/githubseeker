@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "1c37f1f2d9c88600dfc9",
+ "repo_id": 1027579552,
+ "full_name": "Wan-Video/Wan2.2",
+ "created_at": "2026-12-14T16:01:58+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "f20d80cc7f2fa510b6e1543848706ff60fcb8e63325f861483f2407a6191f51c",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "開源的 AI 影片生成模型，可以用文字、圖片或語音產生影片",
+  "features": [
+   "文字或圖片轉影片，支援 480P 與 720P",
+   "語音驅動生成影片（S2V）",
+   "角色動畫與角色替換（Animate）"
+  ],
+  "audience": "AI 研究人員、開發者，以及有高階顯示卡、想自行架設影片生成模型的創作者",
+  "use_cases": [
+   "輸入一段文字描述，產生 720P 短片",
+   "上傳一張圖片，讓畫面動起來變成影片",
+   "用一段語音搭配人物圖片，產生說話或表演的影片"
+  ],
+  "barrier": "code",
+  "barrier_note": "需用命令列安裝 Python 環境、下載模型，並準備大容量記憶體的 GPU",
+  "limitations": "14B 模型單張 GPU 需至少 80GB VRAM；5B 模型需至少 24GB（如 RTX 4090）；提示詞擴充需 API 金鑰或本地模型",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

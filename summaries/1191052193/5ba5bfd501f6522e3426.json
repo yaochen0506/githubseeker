@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "5ba5bfd501f6522e3426",
+ "repo_id": 1191052193,
+ "full_name": "PurpleDoubleD/locally-uncensored",
+ "created_at": "2026-12-14T16:00:42+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "b539d8ae4b13f239e38381e404ba0a09f399995e675e25fd08d78d399e9d3373",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "在自己電腦上跑 AI 的桌面軟體，聊天、生成圖片影片、寫程式助理都在同一個 App",
+  "features": [
+   "本機 AI 聊天，可問圖片、讀文件、語音對話",
+   "透過 ComfyUI 生成圖片、影片與音樂",
+   "寫程式助理與可呼叫工具的 Agent 模式"
+  ],
+  "audience": "想在自己電腦上使用 AI、重視隱私，又不想碰命令列或 Docker 的一般使用者與開發者",
+  "use_cases": [
+   "在不連網路的情況下，用本機模型聊天或詢問自己的文件",
+   "用自己的顯示卡生成圖片、影片，或訓練自訂角色",
+   "讓寫程式助理修改專案程式碼，套用前先看差異"
+  ],
+  "barrier": "install",
+  "barrier_note": "下載安裝檔即可，首次啟動有精靈協助安裝 AI 引擎；生成圖片需 6～8 GB VRAM 顯示卡",
+  "limitations": "Windows 安裝檔尚未簽章會跳出警告；macOS 僅支援 Apple Silicon 且為 Beta；語音與電腦操控仍為 Beta",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

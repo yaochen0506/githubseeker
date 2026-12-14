@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "31d7c9fc3b60664fdca9",
+ "repo_id": 1408730569,
+ "full_name": "ghorbelhamdi/buddy-android",
+ "created_at": "2026-12-14T16:01:06+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "7444580530f9f4f2731d25325aa327ce934c062912c52956fff3681c958110df",
+ "has_readme": true,
+ "readme_chars": 10199,
+ "content": {
+  "one_liner": "Android 浮動聊天泡泡，讓 Claude Code 等 AI 代理幫你看螢幕、點按、打字操作手機",
+  "features": [
+   "讀取畫面並自動點按、輸入，操作各種 App",
+   "傳送、購買、刪除前會先詢問你是否同意",
+   "支援語音、通知自動回覆、背景執行與多代理協作"
+  ],
+  "audience": "有 Claude、ChatGPT、Google 等帳號，想讓 AI 代勞手機操作的 Android 使用者",
+  "use_cases": [
+   "用一句話請 AI 回覆訊息，例如告訴朋友自己會晚到",
+   "請 AI 把商品加入 Amazon 購物車或控制智慧家電",
+   "請它一步步示範如何開啟深色模式等手機設定"
+  ],
+  "barrier": "install",
+  "barrier_note": "需 64 位元 Android 11 以上，安裝 APK、開啟無障礙服務並登入 AI 帳號",
+  "limitations": "仍屬早期版本有不完善處；不支援 iPhone；提示注入是主要風險；手機本機模型不適合長任務",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}
