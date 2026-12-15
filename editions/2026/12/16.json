@@ -1,0 +1,2399 @@
+{
+ "schema_version": "1",
+ "score_version": "d2",
+ "edition_id": "2026-12-16",
+ "business_date": "2026-12-16",
+ "generated_at": "2026-12-16T00:08:57+08:00",
+ "run_id": "20261216T000452-49584128509.1",
+ "status": "normal",
+ "coverage": {
+  "sources_ok": [
+   "all-daily",
+   "all-weekly",
+   "python-daily",
+   "python-weekly",
+   "typescript-daily",
+   "typescript-weekly",
+   "zh-daily",
+   "zh-weekly",
+   "javascript-daily",
+   "javascript-weekly",
+   "go-daily",
+   "go-weekly",
+   "rust-daily",
+   "rust-weekly",
+   "jupyter-daily",
+   "jupyter-weekly",
+   "cpp-daily",
+   "cpp-weekly",
+   "java-daily",
+   "java-weekly",
+   "new-30d",
+   "new-7d"
+  ],
+  "sources_failed": []
+ },
+ "picks": [
+  {
+   "slot": "main",
+   "position": 1,
+   "category": "security-network",
+   "repo_id": 997390194,
+   "full_name": "BitterSecurity/Decepticon",
+   "html_url": "https://github.com/BitterSecurity/Decepticon",
+   "description": "Autonomous Hacking Agent for Red Team",
+   "language": "Python",
+   "topics": [
+    "agent",
+    "ai",
+    "ai-penetration-testing",
+    "autonomous-exploit-testing",
+    "cybersecurity",
+    "generative-ai",
+    "hacking",
+    "langchain",
+    "langgraph",
+    "llm",
+    "pentest",
+    "pentesting"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2025-06-06T12:55:02Z",
+   "pushed_at": "2026-12-15T16:05:45Z",
+   "stars": 15215,
+   "forks": 2745,
+   "metric_method": "observed",
+   "growth_per_day": 1874.61,
+   "score": 100.0,
+   "score_breakdown": {
+    "s_abs": 1.0,
+    "s_rel": 1.0
+   },
+   "trending_hits": [
+    {
+     "source_id": "all-daily",
+     "rank": 1,
+     "period": "daily",
+     "period_stars": 1689
+    },
+    {
+     "source_id": "all-weekly",
+     "rank": 2,
+     "period": "weekly",
+     "period_stars": 4770
+    },
+    {
+     "source_id": "python-daily",
+     "rank": 1,
+     "period": "daily",
+     "period_stars": 1689
+    },
+    {
+     "source_id": "python-weekly",
+     "rank": 1,
+     "period": "weekly",
+     "period_stars": 4770
+    }
+   ],
+   "observed": {
+    "delta": 1776,
+    "hours": 22.7,
+    "base_at": "2026-12-15T01:21:53+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 23 小時增加 +1,776 星",
+    "也在全站日榜第 1 名、Python 日榜第 1 名、Python 週榜第 1 名 等 4 個榜單",
+    "再次推薦：每天成長是上次入選（2026-12-08）的 2.6 倍，之後已增加 6,509 星"
+   ],
+   "notes": [],
+   "repeat_of": "2026-12-08",
+   "repeat_reason": "再次推薦：每天成長是上次入選（2026-12-08）的 2.6 倍，之後已增加 6,509 星",
+   "summary": {
+    "status": "failed",
+    "content": null,
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "275fcef2de708e77c374",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 2,
+    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+   }
+  },
+  {
+   "slot": "main",
+   "position": 2,
+   "category": "fun-creative",
+   "repo_id": 1403446451,
+   "full_name": "horizon-rust/horizon",
+   "html_url": "https://github.com/horizon-rust/horizon",
+   "description": "Minecraft 26.3 rewritten in Rust.",
+   "language": "Rust",
+   "topics": [
+    "game-engine",
+    "gamedev",
+    "linux",
+    "minecraft",
+    "minecraft-java",
+    "reimplementation",
+    "rust",
+    "voxel",
+    "vulkan",
+    "wgpu"
+   ],
+   "license_spdx": "NOASSERTION",
+   "created_at": "2026-10-03T17:08:48Z",
+   "pushed_at": "2026-12-15T16:03:30Z",
+   "stars": 13661,
+   "forks": 2539,
+   "metric_method": "observed",
+   "growth_per_day": 1121.95,
+   "score": 97.4,
+   "score_breakdown": {
+    "s_abs": 1.0,
+    "s_rel": 0.8948
+   },
+   "trending_hits": [
+    {
+     "source_id": "all-daily",
+     "rank": 4,
+     "period": "daily",
+     "period_stars": 1215
+    },
+    {
+     "source_id": "rust-daily",
+     "rank": 1,
+     "period": "daily",
+     "period_stars": 1215
+    }
+   ],
+   "observed": {
+    "delta": 1063,
+    "hours": 22.7,
+    "base_at": "2026-12-15T01:21:49+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 23 小時增加 +1,063 星",
+    "也在 Rust 日榜第 1 名、全站日榜第 4 名",
+    "再次推薦：每天成長是上次入選（2026-12-15）的 4.5 倍，之後已增加 1,063 星"
+   ],
+   "notes": [
+    "授權類型無法自動判別，使用前請到專案頁確認"
+   ],
+   "repeat_of": "2026-12-15",
+   "repeat_reason": "再次推薦：每天成長是上次入選（2026-12-15）的 4.5 倍，之後已增加 1,063 星",
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "用 Rust 從頭重寫的 Minecraft 26.3，可以玩現有的世界和伺服器",
+     "features": [
+      "支援生存、創造、極限模式，舊存檔可直接開啟",
+      "支援多人連線、區域網路、邀請碼分享世界",
+      "自有模組系統、光影包，視距最遠 1,024 區塊"
+     ],
+     "audience": "擁有 Minecraft: Java Edition 的玩家，以及想架設伺服器或開發模組的人",
+     "use_cases": [
+      "用 Horizon 開啟自己原有的 Minecraft 存檔繼續遊玩",
+      "連上原版或 Horizon 伺服器，或用邀請碼和朋友一起玩",
+      "架設專用伺服器，作者表示效能高、記憶體用量低"
+     ],
+     "barrier": "install",
+     "barrier_note": "需下載安裝 Horizon，並先安裝正版 Java Edition 26.3 並啟動過一次",
+     "limitations": "必須自備正版 Minecraft: Java Edition；非 Mojang 或 Microsoft 官方產品；只能從官方來源下載",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "050ab417d2c7de0f8dec",
+    "has_readme": true,
+    "from_cache": true,
+    "attempts": 0,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 3,
+   "category": null,
+   "repo_id": 1409045630,
+   "full_name": "danieldaeschle/rusty-teams",
+   "html_url": "https://github.com/danieldaeschle/rusty-teams",
+   "description": "A fast, native Microsoft Teams chat client.",
+   "language": "Rust",
+   "topics": [
+    "artcraft",
+    "gpui",
+    "ms-teams",
+    "rust"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2026-10-07T16:00:48Z",
+   "pushed_at": "2026-12-15T15:37:04Z",
+   "stars": 1610,
+   "forks": 192,
+   "metric_method": "trending_daily",
+   "growth_per_day": 616.0,
+   "score": 94.7,
+   "score_breakdown": {
+    "s_abs": 0.93,
+    "s_rel": 1.0
+   },
+   "trending_hits": [
+    {
+     "source_id": "all-daily",
+     "rank": 10,
+     "period": "daily",
+     "period_stars": 616
+    },
+    {
+     "source_id": "rust-daily",
+     "rank": 2,
+     "period": "daily",
+     "period_stars": 616
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +616 星（全站日榜第 10 名）",
+    "也在 Rust 日榜第 2 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "failed",
+    "content": null,
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "95d337bc7f843df0261c",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 2,
+    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+   }
+  },
+  {
+   "slot": "main",
+   "position": 4,
+   "category": "ai-agents",
+   "repo_id": 1140229822,
+   "full_name": "cursor/plugins",
+   "html_url": "https://github.com/cursor/plugins",
+   "description": "Cursor plugin specification and official plugins",
+   "language": "TypeScript",
+   "topics": [],
+   "license_spdx": null,
+   "created_at": "2026-01-23T01:57:42Z",
+   "pushed_at": "2026-12-15T07:57:14Z",
+   "stars": 25207,
+   "forks": 2924,
+   "metric_method": "observed",
+   "growth_per_day": 597.95,
+   "score": 75.5,
+   "score_breakdown": {
+    "s_abs": 0.9257,
+    "s_rel": 0.243
+   },
+   "trending_hits": [
+    {
+     "source_id": "typescript-daily",
+     "rank": 5,
+     "period": "daily",
+     "period_stars": 780
+    },
+    {
+     "source_id": "typescript-weekly",
+     "rank": 7,
+     "period": "weekly",
+     "period_stars": 2698
+    }
+   ],
+   "observed": {
+    "delta": 566,
+    "hours": 22.7,
+    "base_at": "2026-12-15T01:23:19+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 23 小時增加 +566 星",
+    "也在 TypeScript 日榜第 5 名、TypeScript 週榜第 7 名",
+    "再次推薦：每天成長是上次入選（2026-11-19）的 2.0 倍，之後已增加 8,018 星"
+   ],
+   "notes": [
+    "未標示授權：使用、修改或轉載前，請先確認作者是否允許"
+   ],
+   "repeat_of": "2026-11-19",
+   "repeat_reason": "再次推薦：每天成長是上次入選（2026-11-19）的 2.0 倍，之後已增加 8,018 星",
+   "summary": {
+    "status": "failed",
+    "content": null,
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "6f08e239236a7fd40ddc",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 2,
+    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+   }
+  },
+  {
+   "slot": "main",
+   "position": 5,
+   "category": "fun-creative",
+   "repo_id": 1206390571,
+   "full_name": "debpalash/VoiceStudio",
+   "html_url": "https://github.com/debpalash/VoiceStudio",
+   "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+   "language": "Python",
+   "topics": [
+    "ai",
+    "audiobook",
+    "cuda",
+    "dubbing",
+    "elevenlabs-alternative",
+    "huggingface",
+    "local-first",
+    "mlx",
+    "omnivoice-studio",
+    "speech-to-text",
+    "text-to-speech",
+    "transcription",
+    "translate",
+    "tts",
+    "voice-ai",
+    "voice-cloning",
+    "voice-generation",
+    "voicestudio",
+    "workflow"
+   ],
+   "license_spdx": "AGPL-3.0",
+   "created_at": "2026-04-09T21:40:26Z",
+   "pushed_at": "2026-12-14T17:46:50Z",
+   "stars": 128358,
+   "forks": 14442,
+   "metric_method": "trending_daily",
+   "growth_per_day": 826.0,
+   "score": 74.5,
+   "score_breakdown": {
+    "s_abs": 0.9724,
+    "s_rel": 0.0648
+   },
+   "trending_hits": [
+    {
+     "source_id": "python-daily",
+     "rank": 7,
+     "period": "daily",
+     "period_stars": 826
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +826 星（Python 日榜第 7 名）"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "failed",
+    "content": null,
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "08fe3e0e560bee851cb1",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 2,
+    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+   }
+  },
+  {
+   "slot": "main",
+   "position": 6,
+   "category": null,
+   "repo_id": 1352937826,
+   "full_name": "razeencheng/iosbackup",
+   "html_url": "https://github.com/razeencheng/iosbackup",
+   "description": "A self-hosted iPhone/iPad backup tool for NAS/Linux, with USB/Wi-Fi support, scheduled backups, encryption, and notifications. 丨 自托管的 iPhone/iPad 备份工具，通过 USB 或 Wi-Fi 备份到 NAS/Linux，支持定时备份、加密和通知。",
+   "language": "Go",
+   "topics": [
+    "backup",
+    "ios",
+    "nas",
+    "security",
+    "synology",
+    "wifi"
+   ],
+   "license_spdx": "AGPL-3.0",
+   "created_at": "2026-08-31T23:13:41Z",
+   "pushed_at": "2026-12-15T15:32:43Z",
+   "stars": 562,
+   "forks": 58,
+   "metric_method": "trending_daily",
+   "growth_per_day": 67.0,
+   "score": 70.8,
+   "score_breakdown": {
+    "s_abs": 0.6107,
+    "s_rel": 1.0
+   },
+   "trending_hits": [
+    {
+     "source_id": "go-daily",
+     "rank": 7,
+     "period": "daily",
+     "period_stars": 67
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +67 星（Go 日榜第 7 名）"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "failed",
+    "content": null,
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "b8d6c36935d4a6da007e",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 2,
+    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+   }
+  },
+  {
+   "slot": "main",
+   "position": 7,
+   "category": "ai-agents",
+   "repo_id": 1219087723,
+   "full_name": "future-agi/future-agi",
+   "html_url": "https://github.com/future-agi/future-agi",
+   "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+   "language": "Python",
+   "topics": [
+    "agent-evaluation",
+    "ai-agents",
+    "ai-evals",
+    "ai-gateway",
+    "ai-observability",
+    "evals",
+    "evaluation-framework",
+    "guardrails",
+    "hallucination-detection",
+    "llm-evaluation",
+    "llm-observability",
+    "llm-tracing",
+    "llmops",
+    "model-evaluation",
+    "observability",
+    "opentelemetry",
+    "rag-evaluation",
+    "simulation",
+    "telemetry",
+    "tracing"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2026-04-23T14:11:31Z",
+   "pushed_at": "2026-12-15T16:06:15Z",
+   "stars": 2814,
+   "forks": 760,
+   "metric_method": "observed",
+   "growth_per_day": 142.49,
+   "score": 67.2,
+   "score_breakdown": {
+    "s_abs": 0.7188,
+    "s_rel": 0.5334
+   },
+   "trending_hits": [
+    {
+     "source_id": "python-weekly",
+     "rank": 13,
+     "period": "weekly",
+     "period_stars": 324
+    }
+   ],
+   "observed": {
+    "delta": 135,
+    "hours": 22.7,
+    "base_at": "2026-12-15T01:22:02+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 23 小時增加 +135 星",
+    "也在 Python 週榜第 13 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "failed",
+    "content": null,
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "1605205ff63f710c8567",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 2,
+    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+   }
+  },
+  {
+   "slot": "discovery",
+   "position": 1,
+   "category": null,
+   "repo_id": 1497050842,
+   "full_name": "walidboulanouar/freefall",
+   "html_url": "https://github.com/walidboulanouar/freefall",
+   "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "language": "Python",
+   "topics": [
+    "ai-agent",
+    "claude",
+    "computer-use",
+    "gemini",
+    "llm",
+    "macos",
+    "mcp",
+    "open-source",
+    "openai",
+    "swift",
+    "swiftui",
+    "voice-assistant"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2026-12-15T00:03:35Z",
+   "pushed_at": "2026-12-15T13:58:24Z",
+   "stars": 3665,
+   "forks": 637,
+   "metric_method": "lifetime_avg",
+   "growth_per_day": 3665.0,
+   "score": null,
+   "score_breakdown": null,
+   "trending_hits": [],
+   "observed": null,
+   "reasons": [
+    "建立 1 天，已有 3,665 星，建立以來平均每天 +3,665 星"
+   ],
+   "notes": [
+    "建立僅 1 天的新專案，功能與安全性還沒經過時間考驗"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "failed",
+    "content": null,
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "5d414c6cf7b52976f4ea",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 2,
+    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+   }
+  },
+  {
+   "slot": "discovery",
+   "position": 2,
+   "category": "dev-tools",
+   "repo_id": 1471593203,
+   "full_name": "rokartur/rscode",
+   "html_url": "https://github.com/rokartur/rscode",
+   "description": "Visual Studio Code, rebuilt in Rust",
+   "language": "Rust",
+   "topics": [],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2026-11-25T10:08:13Z",
+   "pushed_at": "2026-12-15T16:04:09Z",
+   "stars": 10380,
+   "forks": 584,
+   "metric_method": "observed",
+   "growth_per_day": 2950.16,
+   "score": null,
+   "score_breakdown": null,
+   "trending_hits": [],
+   "observed": {
+    "delta": 2795,
+    "hours": 22.7,
+    "base_at": "2026-12-15T01:23:13+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 23 小時增加 +2,795 星",
+    "建立 21 天，還沒上 GitHub Trending"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "failed",
+    "content": null,
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "0c66204a82124e027295",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 2,
+    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+   }
+  },
+  {
+   "slot": "discovery",
+   "position": 3,
+   "category": null,
+   "repo_id": 1497081023,
+   "full_name": "IdentityCop/car-negotiation-skill",
+   "html_url": "https://github.com/IdentityCop/car-negotiation-skill",
+   "description": null,
+   "language": null,
+   "topics": [],
+   "license_spdx": "MIT",
+   "created_at": "2026-12-15T00:43:49Z",
+   "pushed_at": "2026-12-15T00:58:34Z",
+   "stars": 381,
+   "forks": 66,
+   "metric_method": "lifetime_avg",
+   "growth_per_day": 381.0,
+   "score": null,
+   "score_breakdown": null,
+   "trending_hits": [],
+   "observed": null,
+   "reasons": [
+    "建立 1 天，已有 381 星，建立以來平均每天 +381 星"
+   ],
+   "notes": [
+    "建立僅 1 天的新專案，功能與安全性還沒經過時間考驗"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "failed",
+    "content": null,
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "e170857ca2c90888f118",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 2,
+    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+   }
+  },
+  {
+   "slot": "category",
+   "position": 1,
+   "category": "ai-agents",
+   "repo_id": 1172963839,
+   "full_name": "openai/plugins",
+   "html_url": "https://github.com/openai/plugins",
+   "description": "OpenAI Plugins",
+   "language": "JavaScript",
+   "topics": [],
+   "license_spdx": null,
+   "created_at": "2026-03-04T21:52:32Z",
+   "pushed_at": "2026-12-14T22:05:03Z",
+   "stars": 8978,
+   "forks": 1179,
+   "metric_method": "observed",
+   "growth_per_day": 212.23,
+   "score": 64.3,
+   "score_breakdown": {
+    "s_abs": 0.7762,
+    "s_rel": 0.2421
+   },
+   "trending_hits": [
+    {
+     "source_id": "all-daily",
+     "rank": 11,
+     "period": "daily",
+     "period_stars": 62
+    },
+    {
+     "source_id": "javascript-daily",
+     "rank": 2,
+     "period": "daily",
+     "period_stars": 62
+    }
+   ],
+   "observed": {
+    "delta": 201,
+    "hours": 22.7,
+    "base_at": "2026-12-15T01:22:22+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 23 小時增加 +201 星",
+    "也在 JavaScript 日榜第 2 名、全站日榜第 11 名"
+   ],
+   "notes": [
+    "未標示授權：使用、修改或轉載前，請先確認作者是否允許"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "failed",
+    "content": null,
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "25192417a07ed1dd6a72",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 2,
+    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+   }
+  },
+  {
+   "slot": "category",
+   "position": 2,
+   "category": "ai-agents",
+   "repo_id": 1416442720,
+   "full_name": "microsoft/TokenEconomizer",
+   "html_url": "https://github.com/microsoft/TokenEconomizer",
+   "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
+   "language": "Python",
+   "topics": [
+    "agentic-ai",
+    "agentic-coding",
+    "ai-coding",
+    "ai-coding-assistant",
+    "anthropic",
+    "artificial-intelligence",
+    "claude-code",
+    "codex",
+    "coding-agent",
+    "coding-agents",
+    "cost-optimization",
+    "cost-reduction",
+    "developer-tools",
+    "github-copilot",
+    "llm",
+    "open-source",
+    "openai",
+    "productivity",
+    "token-optimization"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2026-10-13T04:16:50Z",
+   "pushed_at": "2026-12-01T06:30:32Z",
+   "stars": 9257,
+   "forks": 677,
+   "metric_method": "observed",
+   "growth_per_day": 136.03,
+   "score": 57.1,
+   "score_breakdown": {
+    "s_abs": 0.7122,
+    "s_rel": 0.1491
+   },
+   "trending_hits": [],
+   "observed": {
+    "delta": 129,
+    "hours": 22.8,
+    "base_at": "2026-12-15T01:22:01+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 23 小時增加 +129 星",
+    "今天不在 GitHub Trending 榜上，但持續成長"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "failed",
+    "content": null,
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "a5c2ce65545d94ef6d7d",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 2,
+    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+   }
+  },
+  {
+   "slot": "category",
+   "position": 3,
+   "category": "ai-agents",
+   "repo_id": 1118601518,
+   "full_name": "Wei-Shaw/sub2api",
+   "html_url": "https://github.com/Wei-Shaw/sub2api",
+   "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
+   "language": "Go",
+   "topics": [
+    "2api",
+    "antigravity2api",
+    "cc2api",
+    "claude",
+    "claude-code",
+    "codex",
+    "crs",
+    "crs2",
+    "gemini"
+   ],
+   "license_spdx": "LGPL-3.0",
+   "created_at": "2025-12-18T02:26:18Z",
+   "pushed_at": "2026-12-15T11:28:33Z",
+   "stars": 47512,
+   "forks": 10351,
+   "metric_method": "observed",
+   "growth_per_day": 82.38,
+   "score": 48.5,
+   "score_breakdown": {
+    "s_abs": 0.6403,
+    "s_rel": 0.0174
+   },
+   "trending_hits": [
+    {
+     "source_id": "go-daily",
+     "rank": 13,
+     "period": "daily",
+     "period_stars": 79
+    }
+   ],
+   "observed": {
+    "delta": 78,
+    "hours": 22.7,
+    "base_at": "2026-12-15T01:23:20+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 23 小時增加 +78 星",
+    "也在 Go 日榜第 13 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "failed",
+    "content": null,
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "b921ce42a8a8a2bbb0cc",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 2,
+    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+   }
+  },
+  {
+   "slot": "category",
+   "position": 1,
+   "category": "ai-models",
+   "repo_id": 615869301,
+   "full_name": "mudler/LocalAI",
+   "html_url": "https://github.com/mudler/LocalAI",
+   "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
+   "language": "Go",
+   "topics": [
+    "agents",
+    "ai",
+    "api",
+    "audio-generation",
+    "decentralized",
+    "distributed",
+    "image-generation",
+    "libp2p",
+    "llama",
+    "llm",
+    "mcp",
+    "musicgen",
+    "object-detection",
+    "rerank",
+    "stable-diffusion",
+    "text-generation",
+    "tts"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2023-03-18T22:58:02Z",
+   "pushed_at": "2026-12-15T15:12:45Z",
+   "stars": 50895,
+   "forks": 4702,
+   "metric_method": "observed",
+   "growth_per_day": 22.15,
+   "score": 34.2,
+   "score_breakdown": {
+    "s_abs": 0.4548,
+    "s_rel": 0.0044
+   },
+   "trending_hits": [],
+   "observed": {
+    "delta": 21,
+    "hours": 22.8,
+    "base_at": "2026-12-15T01:22:28+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 23 小時增加 +21 星",
+    "今天不在 GitHub Trending 榜上，但持續成長"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "failed",
+    "content": null,
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "86a74d87ce9013c4c064",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 2,
+    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+   }
+  },
+  {
+   "slot": "category",
+   "position": 2,
+   "category": "ai-models",
+   "repo_id": 1394787558,
+   "full_name": "nyosegawa/speech.cpp",
+   "html_url": "https://github.com/nyosegawa/speech.cpp",
+   "description": "Speech synthesis, speech recognition and voice activity detection for voice conversation, in C++ on ggml: Qwen3-TTS, Irodori-TTS, Qwen3-ASR, ReazonSpeech, parakeet and Silero VAD on Metal, Vulkan and the CPU, with an OpenAI-compatible server and live transcription.",
+   "language": "C++",
+   "topics": [
+    "asr",
+    "cpp",
+    "ggml",
+    "gguf",
+    "irodori-tts",
+    "metal",
+    "parakeet",
+    "qwen3-asr",
+    "qwen3-tts",
+    "reazonspeech",
+    "silero-vad",
+    "speech-recognition",
+    "speech-synthesis",
+    "text-to-speech",
+    "tts",
+    "voice-activity-detection",
+    "vulkan"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2026-09-29T09:05:52Z",
+   "pushed_at": "2026-12-14T09:46:17Z",
+   "stars": 777,
+   "forks": 70,
+   "metric_method": "observed",
+   "growth_per_day": 13.72,
+   "score": 33.7,
+   "score_breakdown": {
+    "s_abs": 0.3893,
+    "s_rel": 0.1798
+   },
+   "trending_hits": [
+    {
+     "source_id": "cpp-weekly",
+     "rank": 11,
+     "period": "weekly",
+     "period_stars": 119
+    }
+   ],
+   "observed": {
+    "delta": 13,
+    "hours": 22.7,
+    "base_at": "2026-12-15T01:22:52+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 23 小時增加 +13 星",
+    "也在 C++ 週榜第 11 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "failed",
+    "content": null,
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "b4679c35b789f6ae6ec2",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 2,
+    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+   }
+  },
+  {
+   "slot": "category",
+   "position": 3,
+   "category": "ai-models",
+   "repo_id": 820758892,
+   "full_name": "ikawrakow/ik_llama.cpp",
+   "html_url": "https://github.com/ikawrakow/ik_llama.cpp",
+   "description": "llama.cpp fork with additional SOTA quants and improved performance",
+   "language": "C++",
+   "topics": [],
+   "license_spdx": "MIT",
+   "created_at": "2024-06-27T06:01:47Z",
+   "pushed_at": "2026-12-15T15:09:15Z",
+   "stars": 3591,
+   "forks": 563,
+   "metric_method": "observed",
+   "growth_per_day": 17.95,
+   "score": 33.2,
+   "score_breakdown": {
+    "s_abs": 0.4258,
+    "s_rel": 0.0502
+   },
+   "trending_hits": [
+    {
+     "source_id": "cpp-weekly",
+     "rank": 10,
+     "period": "weekly",
+     "period_stars": 100
+    }
+   ],
+   "observed": {
+    "delta": 17,
+    "hours": 22.7,
+    "base_at": "2026-12-15T01:23:22+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 23 小時增加 +17 星",
+    "也在 C++ 週榜第 10 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "failed",
+    "content": null,
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "511bd7ddc90b940eb044",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 2,
+    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+   }
+  },
+  {
+   "slot": "category",
+   "position": 1,
+   "category": "everyday-tools",
+   "repo_id": 931888694,
+   "full_name": "cjpais/Handy",
+   "html_url": "https://github.com/cjpais/Handy",
+   "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
+   "language": "Rust",
+   "topics": [
+    "accessibility",
+    "cross-platform",
+    "speech-to-text",
+    "tauri-v2"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2025-02-13T02:42:29Z",
+   "pushed_at": "2026-12-09T21:32:26Z",
+   "stars": 42683,
+   "forks": 4078,
+   "metric_method": "trending_daily",
+   "growth_per_day": 162.0,
+   "score": 56.2,
+   "score_breakdown": {
+    "s_abs": 0.7373,
+    "s_rel": 0.0381
+   },
+   "trending_hits": [
+    {
+     "source_id": "rust-daily",
+     "rank": 6,
+     "period": "daily",
+     "period_stars": 162
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +162 星（Rust 日榜第 6 名）"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "failed",
+    "content": null,
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "a6309b87f8ae8256aedf",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 2,
+    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+   }
+  },
+  {
+   "slot": "category",
+   "position": 2,
+   "category": "everyday-tools",
+   "repo_id": 19082715,
+   "full_name": "microg/GmsCore",
+   "html_url": "https://github.com/microg/GmsCore",
+   "description": "Free implementation of Play Services",
+   "language": "Java",
+   "topics": [
+    "android",
+    "auth",
+    "cloud-messaging",
+    "firebase",
+    "geolocation",
+    "google",
+    "google-cloud-messaging",
+    "java",
+    "kotlin",
+    "kotlin-android",
+    "maps",
+    "microg",
+    "mobile",
+    "push-notifications"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2014-04-23T19:28:47Z",
+   "pushed_at": "2026-12-02T07:50:54Z",
+   "stars": 15762,
+   "forks": 3456,
+   "metric_method": "observed",
+   "growth_per_day": 19.0,
+   "score": 32.8,
+   "score_breakdown": {
+    "s_abs": 0.4336,
+    "s_rel": 0.0121
+   },
+   "trending_hits": [
+    {
+     "source_id": "java-weekly",
+     "rank": 7,
+     "period": "weekly",
+     "period_stars": 120
+    }
+   ],
+   "observed": {
+    "delta": 18,
+    "hours": 22.7,
+    "base_at": "2026-12-15T01:22:59+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 23 小時增加 +18 星",
+    "也在 Java 週榜第 7 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "failed",
+    "content": null,
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "e9f1ee0ee79881f6bf99",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 2,
+    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+   }
+  },
+  {
+   "slot": "category",
+   "position": 3,
+   "category": "everyday-tools",
+   "repo_id": 542386106,
+   "full_name": "HIllya51/LunaTranslator",
+   "html_url": "https://github.com/HIllya51/LunaTranslator",
+   "description": "视觉小说翻译器 / Visual Novel Translator",
+   "language": "C++",
+   "topics": [
+    "galgame",
+    "ocr",
+    "reverse-engineering",
+    "translator",
+    "visual-novel"
+   ],
+   "license_spdx": "GPL-3.0",
+   "created_at": "2022-09-28T03:10:53Z",
+   "pushed_at": "2026-12-13T11:32:59Z",
+   "stars": 14669,
+   "forks": 1226,
+   "metric_method": "observed",
+   "growth_per_day": 17.94,
+   "score": 32.2,
+   "score_breakdown": {
+    "s_abs": 0.4258,
+    "s_rel": 0.0122
+   },
+   "trending_hits": [
+    {
+     "source_id": "zh-weekly",
+     "rank": 19,
+     "period": "weekly",
+     "period_stars": 146
+    }
+   ],
+   "observed": {
+    "delta": 17,
+    "hours": 22.7,
+    "base_at": "2026-12-15T01:22:21+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 23 小時增加 +17 星",
+    "也在中文專案週榜第 19 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "即時擷取視覺小說（galgame）遊戲文字並翻譯的軟體",
+     "features": [
+      "用 HOOK 擷取遊戲文字，也支援模擬器遊戲",
+      "內建 OCR，可辨識畫面上任意文字",
+      "支援大型語言模型、離線翻譯等多種翻譯引擎"
+     ],
+     "audience": "想玩日文等外語視覺小說的玩家，以及想透過遊戲學日文的人",
+     "use_cases": [
+      "玩未中文化的日文視覺小說時，即時看到翻譯",
+      "玩 NS、PSP 等模擬器遊戲時讀取並翻譯文字",
+      "搭配假名注音與 Anki 學習日文單字"
+     ],
+     "barrier": "install",
+     "barrier_note": "需下載軟體並設定擷取方式與翻譯引擎，語音辨識需 Windows 10/11",
+     "limitations": "內嵌翻譯僅部分遊戲支援；Windows 語音辨識限 Windows 10 與 11",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "a418e8b2ca8b0e1f226f",
+    "has_readme": true,
+    "from_cache": true,
+    "attempts": 0,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 1,
+   "category": "fun-creative",
+   "repo_id": 20976138,
+   "full_name": "official-stockfish/Stockfish",
+   "html_url": "https://github.com/official-stockfish/Stockfish",
+   "description": "A free and strong UCI chess engine",
+   "language": "C++",
+   "topics": [
+    "chess",
+    "chess-engine",
+    "cpp",
+    "stockfish",
+    "uci"
+   ],
+   "license_spdx": "GPL-3.0",
+   "created_at": "2014-06-18T19:59:53Z",
+   "pushed_at": "2026-12-13T19:56:47Z",
+   "stars": 17787,
+   "forks": 3257,
+   "metric_method": "observed",
+   "growth_per_day": 17.93,
+   "score": 32.2,
+   "score_breakdown": {
+    "s_abs": 0.4256,
+    "s_rel": 0.0101
+   },
+   "trending_hits": [
+    {
+     "source_id": "cpp-weekly",
+     "rank": 15,
+     "period": "weekly",
+     "period_stars": 124
+    }
+   ],
+   "observed": {
+    "delta": 24,
+    "hours": 32.1,
+    "base_at": "2026-12-14T15:59:28+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 32 小時增加 +24 星，換算每天約 +18 星",
+    "也在 C++ 週榜第 15 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "failed",
+    "content": null,
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "1256bb886a9452d6863d",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 2,
+    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+   }
+  },
+  {
+   "slot": "category",
+   "position": 2,
+   "category": "fun-creative",
+   "repo_id": 1319295444,
+   "full_name": "millida/launcher",
+   "html_url": "https://github.com/millida/launcher",
+   "description": "Minecraft launcher for Windows, macOS and Linux: Modrinth and CurseForge mods, Forge/Fabric/Quilt/NeoForge, automatic Java, skins, friends. Open source, Tauri 2 + React.",
+   "language": "TypeScript",
+   "topics": [
+    "curseforge",
+    "desktop-app",
+    "fabric",
+    "forge",
+    "launcher",
+    "minecraft",
+    "minecraft-launcher",
+    "modpacks",
+    "modrinth",
+    "neoforge",
+    "open-source",
+    "quilt",
+    "react",
+    "rust",
+    "tauri"
+   ],
+   "license_spdx": "GPL-3.0",
+   "created_at": "2026-08-01T12:57:16Z",
+   "pushed_at": "2026-12-15T14:32:51Z",
+   "stars": 1164,
+   "forks": 41,
+   "metric_method": "observed",
+   "growth_per_day": 13.71,
+   "score": 32.2,
+   "score_breakdown": {
+    "s_abs": 0.3891,
+    "s_rel": 0.1192
+   },
+   "trending_hits": [],
+   "observed": {
+    "delta": 13,
+    "hours": 22.8,
+    "base_at": "2026-12-15T01:22:08+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 23 小時增加 +13 星",
+    "今天不在 GitHub Trending 榜上，但持續成長"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "failed",
+    "content": null,
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "2693b63ef96bd47b9103",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 2,
+    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+   }
+  },
+  {
+   "slot": "category",
+   "position": 3,
+   "category": "fun-creative",
+   "repo_id": 235070415,
+   "full_name": "AaronFeng753/Waifu2x-Extension-GUI",
+   "html_url": "https://github.com/AaronFeng753/Waifu2x-Extension-GUI",
+   "description": "Video, Image and GIF upscale/enlarge(Super-Resolution) and Video frame interpolation. Achieved with Waifu2x,  Real-ESRGAN, Real-CUGAN, RTX Video Super Resolution VSR, SRMD, RealSR, Anime4K, RIFE, IFRNet, CAIN, DAIN,  and ACNet.",
+   "language": "C++",
+   "topics": [
+    "anime",
+    "anime4k",
+    "esrgan",
+    "frame-interpolation",
+    "image-enlarger",
+    "ncnn",
+    "noise-reduction",
+    "rtx-video-super-resolution",
+    "rtx-vsr",
+    "super-resolution",
+    "upscaling",
+    "video",
+    "video-enlarger",
+    "video-frame-interpolation",
+    "video-interpolation",
+    "video-processing",
+    "video-super-resolution",
+    "vulkan",
+    "waifu2x",
+    "waifu2x-ncnn-vulkan"
+   ],
+   "license_spdx": "NOASSERTION",
+   "created_at": "2020-01-20T10:01:28Z",
+   "pushed_at": "2026-12-13T05:36:53Z",
+   "stars": 17367,
+   "forks": 1067,
+   "metric_method": "observed",
+   "growth_per_day": 10.55,
+   "score": 26.7,
+   "score_breakdown": {
+    "s_abs": 0.3541,
+    "s_rel": 0.0061
+   },
+   "trending_hits": [],
+   "observed": {
+    "delta": 10,
+    "hours": 22.7,
+    "base_at": "2026-12-15T01:22:50+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 23 小時增加 +10 星",
+    "今天不在 GitHub Trending 榜上，但持續成長"
+   ],
+   "notes": [
+    "授權類型無法自動判別，使用前請到專案頁確認"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "failed",
+    "content": null,
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "d65641b45c92d2dd19a7",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 2,
+    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+   }
+  },
+  {
+   "slot": "category",
+   "position": 1,
+   "category": "dev-tools",
+   "repo_id": 157846876,
+   "full_name": "motiondivision/motion",
+   "html_url": "https://github.com/motiondivision/motion",
+   "description": "A modern animation library for React and JavaScript",
+   "language": "TypeScript",
+   "topics": [
+    "animation",
+    "animation-js",
+    "motion",
+    "react",
+    "reactanimations",
+    "spring"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2018-11-16T09:48:38Z",
+   "pushed_at": "2026-12-15T11:20:14Z",
+   "stars": 36630,
+   "forks": 1735,
+   "metric_method": "trending_daily",
+   "growth_per_day": 157.0,
+   "score": 56.0,
+   "score_breakdown": {
+    "s_abs": 0.7328,
+    "s_rel": 0.043
+   },
+   "trending_hits": [
+    {
+     "source_id": "typescript-daily",
+     "rank": 7,
+     "period": "daily",
+     "period_stars": 157
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +157 星（TypeScript 日榜第 7 名）",
+    "再次推薦：每天成長是上次入選（2026-11-16）的 2.1 倍，之後已增加 1,398 星"
+   ],
+   "notes": [],
+   "repeat_of": "2026-11-16",
+   "repeat_reason": "再次推薦：每天成長是上次入選（2026-11-16）的 2.1 倍，之後已增加 1,398 星",
+   "summary": {
+    "status": "failed",
+    "content": null,
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "aa982d167685137f9e81",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 0,
+    "error": "超過預算（呼叫次數或時間上限）"
+   }
+  },
+  {
+   "slot": "category",
+   "position": 2,
+   "category": "dev-tools",
+   "repo_id": 724712,
+   "full_name": "rust-lang/rust",
+   "html_url": "https://github.com/rust-lang/rust",
+   "description": "Empowering everyone to build reliable and efficient software.",
+   "language": "Rust",
+   "topics": [
+    "compiler",
+    "language",
+    "rust"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2010-06-16T20:39:03Z",
+   "pushed_at": "2026-12-15T15:43:48Z",
+   "stars": 121502,
+   "forks": 16532,
+   "metric_method": "trending_daily",
+   "growth_per_day": 67.0,
+   "score": 45.9,
+   "score_breakdown": {
+    "s_abs": 0.6107,
+    "s_rel": 0.0055
+   },
+   "trending_hits": [
+    {
+     "source_id": "rust-daily",
+     "rank": 8,
+     "period": "daily",
+     "period_stars": 67
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +67 星（Rust 日榜第 8 名）"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "Rust 程式語言的官方原始碼，包含編譯器、標準函式庫和文件",
+     "features": [
+      "包含 Rust 編譯器、標準函式庫與說明文件",
+      "作者表示型別系統與所有權模型可確保記憶體安全",
+      "搭配 Cargo、rustfmt、Clippy 等開發工具"
+     ],
+     "audience": "軟體工程師、想學 Rust 的程式設計者，以及想參與 Rust 編譯器開發的貢獻者",
+     "use_cases": [
+      "開發重視效能與記憶體效率的關鍵服務",
+      "撰寫嵌入式裝置程式或與其他程式語言整合",
+      "研究編譯器架構並貢獻程式碼給 Rust 專案"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要會寫程式並使用命令列安裝 Rust 工具鏈",
+     "limitations": "README 不建議從原始碼安裝；使用 Rust 與 Cargo 名稱或標誌需遵守商標政策",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "94eb662876d944f7afef",
+    "has_readme": true,
+    "from_cache": true,
+    "attempts": 0,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 3,
+   "category": "dev-tools",
+   "repo_id": 234231371,
+   "full_name": "gofiber/fiber",
+   "html_url": "https://github.com/gofiber/fiber",
+   "description": "⚡️ Express inspired web framework written in Go",
+   "language": "Go",
+   "topics": [
+    "express",
+    "expressjs",
+    "fast",
+    "fiber",
+    "flexible",
+    "framework",
+    "friendly",
+    "go",
+    "golang",
+    "hacktoberfest",
+    "hacktoberfest2020",
+    "nodejs",
+    "performance",
+    "rest-api",
+    "web"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2020-01-16T03:59:20Z",
+   "pushed_at": "2026-12-15T15:57:24Z",
+   "stars": 40437,
+   "forks": 2276,
+   "metric_method": "trending_daily",
+   "growth_per_day": 28.0,
+   "score": 36.7,
+   "score_breakdown": {
+    "s_abs": 0.4874,
+    "s_rel": 0.0069
+   },
+   "trending_hits": [
+    {
+     "source_id": "go-daily",
+     "rank": 2,
+     "period": "daily",
+     "period_stars": 28
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +28 星（Go 日榜第 2 名）"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "failed",
+    "content": null,
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "7d23036f050195f1f9e4",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 0,
+    "error": "超過預算（呼叫次數或時間上限）"
+   }
+  },
+  {
+   "slot": "category",
+   "position": 1,
+   "category": "learning",
+   "repo_id": 468576060,
+   "full_name": "openai/openai-cookbook",
+   "html_url": "https://github.com/openai/openai-cookbook",
+   "description": "Examples and guides for using the OpenAI API",
+   "language": "Jupyter Notebook",
+   "topics": [
+    "chatgpt",
+    "gpt-4",
+    "openai",
+    "openai-api"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2022-03-11T02:08:53Z",
+   "pushed_at": "2026-12-15T05:56:19Z",
+   "stars": 78322,
+   "forks": 13267,
+   "metric_method": "observed",
+   "growth_per_day": 317.51,
+   "score": 63.6,
+   "score_breakdown": {
+    "s_abs": 0.8343,
+    "s_rel": 0.0407
+   },
+   "trending_hits": [
+    {
+     "source_id": "jupyter-daily",
+     "rank": 1,
+     "period": "daily",
+     "period_stars": 410
+    },
+    {
+     "source_id": "jupyter-weekly",
+     "rank": 3,
+     "period": "weekly",
+     "period_stars": 417
+    }
+   ],
+   "observed": {
+    "delta": 301,
+    "hours": 22.8,
+    "base_at": "2026-12-15T01:21:51+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 23 小時增加 +301 星",
+    "也在 Jupyter Notebook 日榜第 1 名、Jupyter Notebook 週榜第 3 名",
+    "再次推薦：每天成長是上次入選（2026-11-27）的 11.7 倍，之後已增加 791 星"
+   ],
+   "notes": [],
+   "repeat_of": "2026-11-27",
+   "repeat_reason": "再次推薦：每天成長是上次入選（2026-11-27）的 11.7 倍，之後已增加 791 星",
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "OpenAI 官方整理的範例程式碼和教學，示範怎麼用 OpenAI API 完成常見任務",
+     "features": [
+      "提供完成常見任務的範例程式碼與指南",
+      "多數範例用 Python 寫成，以 Jupyter Notebook 呈現",
+      "概念也能套用到其他程式語言"
+     ],
+     "audience": "想用 OpenAI API 開發應用的程式開發者，或正在學習串接 GPT 模型的人",
+     "use_cases": [
+      "參考範例，學會用 OpenAI API 完成常見任務",
+      "開發 ChatGPT 或 GPT-4 相關應用時可能拿來當起點"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要 OpenAI 帳號和 API 金鑰，還要會設定環境變數、執行 Python 程式",
+     "limitations": "執行範例前要先把 API 金鑰設定成 OPENAI_API_KEY 環境變數，或寫進 .env 檔",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "08a6a58a63872fd29d36",
+    "has_readme": true,
+    "from_cache": true,
+    "attempts": 0,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 2,
+   "category": "learning",
+   "repo_id": 781022269,
+   "full_name": "anthropics/prompt-eng-interactive-tutorial",
+   "html_url": "https://github.com/anthropics/prompt-eng-interactive-tutorial",
+   "description": "Anthropic's Interactive Prompt Engineering Tutorial",
+   "language": "Jupyter Notebook",
+   "topics": [],
+   "license_spdx": null,
+   "created_at": "2024-04-02T15:52:00Z",
+   "pushed_at": "2026-12-15T05:06:36Z",
+   "stars": 40712,
+   "forks": 4575,
+   "metric_method": "observed",
+   "growth_per_day": 41.16,
+   "score": 40.9,
+   "score_breakdown": {
+    "s_abs": 0.5416,
+    "s_rel": 0.0101
+   },
+   "trending_hits": [
+    {
+     "source_id": "jupyter-weekly",
+     "rank": 4,
+     "period": "weekly",
+     "period_stars": 382
+    }
+   ],
+   "observed": {
+    "delta": 39,
+    "hours": 22.7,
+    "base_at": "2026-12-15T01:22:42+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 23 小時增加 +39 星",
+    "也在 Jupyter Notebook 週榜第 4 名"
+   ],
+   "notes": [
+    "未標示授權：使用、修改或轉載前，請先確認作者是否允許"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "failed",
+    "content": null,
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "2157be1492a10b4b5c12",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 0,
+    "error": "超過預算（呼叫次數或時間上限）"
+   }
+  },
+  {
+   "slot": "category",
+   "position": 3,
+   "category": "learning",
+   "repo_id": 243838973,
+   "full_name": "fastai/fastbook",
+   "html_url": "https://github.com/fastai/fastbook",
+   "description": "The fastai book, published as Jupyter Notebooks",
+   "language": "Jupyter Notebook",
+   "topics": [
+    "book",
+    "data-science",
+    "deep-learning",
+    "fastai",
+    "machine-learning",
+    "notebooks",
+    "python"
+   ],
+   "license_spdx": "NOASSERTION",
+   "created_at": "2020-02-28T19:26:47Z",
+   "pushed_at": "2026-10-12T20:57:26Z",
+   "stars": 25564,
+   "forks": 9487,
+   "metric_method": "trending_daily",
+   "growth_per_day": 5.0,
+   "score": 19.5,
+   "score_breakdown": {
+    "s_abs": 0.2593,
+    "s_rel": 0.002
+   },
+   "trending_hits": [
+    {
+     "source_id": "jupyter-daily",
+     "rank": 3,
+     "period": "daily",
+     "period_stars": 5
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +5 星（Jupyter Notebook 日榜第 3 名）"
+   ],
+   "notes": [
+    "授權類型無法自動判別，使用前請到專案頁確認"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "failed",
+    "content": null,
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "277cfd30c23ddffc6066",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 0,
+    "error": "超過預算（呼叫次數或時間上限）"
+   }
+  },
+  {
+   "slot": "category",
+   "position": 1,
+   "category": "security-network",
+   "repo_id": 1226971975,
+   "full_name": "beenuar/AiSOC",
+   "html_url": "https://github.com/beenuar/AiSOC",
+   "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
+   "language": "Python",
+   "topics": [
+    "agentic-ai",
+    "ai-security",
+    "alert-triage",
+    "blue-team",
+    "cybersecurity",
+    "detection-engineering",
+    "incident-response",
+    "langgraph",
+    "llm-agents",
+    "mcp",
+    "mitre-attack",
+    "model-context-protocol",
+    "purple-team",
+    "security-operations",
+    "self-hosted",
+    "siem",
+    "soar",
+    "soc",
+    "threat-detection",
+    "threat-intelligence"
+   ],
+   "license_spdx": "AGPL-3.0",
+   "created_at": "2026-05-02T03:30:19Z",
+   "pushed_at": "2026-12-15T15:57:20Z",
+   "stars": 8992,
+   "forks": 991,
+   "metric_method": "trending_daily",
+   "growth_per_day": 175.0,
+   "score": 61.1,
+   "score_breakdown": {
+    "s_abs": 0.7484,
+    "s_rel": 0.1985
+   },
+   "trending_hits": [
+    {
+     "source_id": "python-daily",
+     "rank": 13,
+     "period": "daily",
+     "period_stars": 175
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +175 星（Python 日榜第 13 名）"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "failed",
+    "content": null,
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "e725fba12b56f0670f87",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 0,
+    "error": "超過預算（呼叫次數或時間上限）"
+   }
+  },
+  {
+   "slot": "category",
+   "position": 2,
+   "category": "security-network",
+   "repo_id": 529623205,
+   "full_name": "fmz200/wool_scripts",
+   "html_url": "https://github.com/fmz200/wool_scripts",
+   "description": "收集一些Loon、Surge、QuantumultX、ShadowRocket、Egern的配置与去广告规则。",
+   "language": "Vim Snippet",
+   "topics": [],
+   "license_spdx": "GPL-3.0",
+   "created_at": "2022-08-27T15:27:05Z",
+   "pushed_at": "2026-12-12T15:41:43Z",
+   "stars": 6199,
+   "forks": 352,
+   "metric_method": "observed",
+   "growth_per_day": 45.39,
+   "score": 43.5,
+   "score_breakdown": {
+    "s_abs": 0.5554,
+    "s_rel": 0.0738
+   },
+   "trending_hits": [
+    {
+     "source_id": "zh-daily",
+     "rank": 4,
+     "period": "daily",
+     "period_stars": 55
+    }
+   ],
+   "observed": {
+    "delta": 43,
+    "hours": 22.7,
+    "base_at": "2026-12-15T01:22:14+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 23 小時增加 +43 星",
+    "也在中文專案日榜第 4 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "failed",
+    "content": null,
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "2fae8c6d547a1cbf77a0",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 0,
+    "error": "超過預算（呼叫次數或時間上限）"
+   }
+  },
+  {
+   "slot": "category",
+   "position": 3,
+   "category": "security-network",
+   "repo_id": 841141075,
+   "full_name": "pocket-id/pocket-id",
+   "html_url": "https://github.com/pocket-id/pocket-id",
+   "description": "The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.",
+   "language": "Go",
+   "topics": [
+    "authentication",
+    "authorization",
+    "idp",
+    "oauth2",
+    "oidc",
+    "passkeys",
+    "security",
+    "self-hosted"
+   ],
+   "license_spdx": "BSD-2-Clause",
+   "created_at": "2024-08-11T18:57:32Z",
+   "pushed_at": "2026-12-14T20:55:19Z",
+   "stars": 10959,
+   "forks": 382,
+   "metric_method": "observed",
+   "growth_per_day": 25.33,
+   "score": 36.1,
+   "score_breakdown": {
+    "s_abs": 0.4734,
+    "s_rel": 0.0232
+   },
+   "trending_hits": [
+    {
+     "source_id": "go-weekly",
+     "rank": 7,
+     "period": "weekly",
+     "period_stars": 314
+    }
+   ],
+   "observed": {
+    "delta": 24,
+    "hours": 22.7,
+    "base_at": "2026-12-15T01:22:35+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 23 小時增加 +24 星",
+    "也在 Go 週榜第 7 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "failed",
+    "content": null,
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "9e8f7f71b8458f730ca3",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 0,
+    "error": "超過預算（呼叫次數或時間上限）"
+   }
+  }
+ ],
+ "cooldown_excluded": [
+  507775,
+  1181927,
+  5736080,
+  6486826,
+  6838921,
+  7613257,
+  15634981,
+  19205896,
+  21540759,
+  26038648,
+  26337322,
+  31102092,
+  44662669,
+  44804216,
+  48576134,
+  50613991,
+  58028038,
+  60246359,
+  67768325,
+  75104123,
+  104337773,
+  109343098,
+  111583593,
+  117591846,
+  126178683,
+  129717717,
+  138552196,
+  140516736,
+  141734943,
+  152870372,
+  157402758,
+  158256479,
+  173228436,
+  176982014,
+  180687624,
+  182502850,
+  216773481,
+  243950408,
+  258469100,
+  263556058,
+  281229404,
+  283211901,
+  301216792,
+  311525798,
+  334110599,
+  334448316,
+  343965132,
+  390549311,
+  395341383,
+  398474859,
+  402945349,
+  418718534,
+  419661684,
+  432476753,
+  435427730,
+  438803890,
+  455229168,
+  466390618,
+  489384246,
+  505576546,
+  512334495,
+  521655652,
+  527600676,
+  533087958,
+  552877440,
+  558188628,
+  566931318,
+  575321313,
+  575865240,
+  591945410,
+  600544354,
+  633933122,
+  636693030,
+  652712035,
+  655806940,
+  658928958,
+  669879380,
+  678973052,
+  720999514,
+  725205304,
+  741450201,
+  763852517,
+  771670025,
+  774497032,
+  777814395,
+  793375104,
+  799527113,
+  814684486,
+  815330659,
+  819733173,
+  850490697,
+  876064934,
+  888092115,
+  889784913,
+  897268988,
+  900320441,
+  903700733,
+  913030762,
+  933197458,
+  958098700,
+  958531089,
+  965415649,
+  981057369,
+  984341155,
+  987670088,
+  995029641,
+  1003143578,
+  1004647857,
+  1024554267,
+  1032419366,
+  1065059442,
+  1069235905,
+  1073224795,
+  1081230042,
+  1086419061,
+  1091890109,
+  1092104931,
+  1103012935,
+  1103643573,
+  1104583075,
+  1105953775,
+  1126407668,
+  1130564872,
+  1133883850,
+  1135212071,
+  1136590548,
+  1141782198,
+  1144520675,
+  1148788086,
+  1152020820,
+  1157171418,
+  1158588224,
+  1158722119,
+  1164477708,
+  1170821064,
+  1171949255,
+  1177402105,
+  1178737655,
+  1179264259,
+  1179388779,
+  1181982220,
+  1183888342,
+  1191052193,
+  1197198701,
+  1202599845,
+  1211139949,
+  1212503250,
+  1212568469,
+  1215569807,
+  1217040185,
+  1222789989,
+  1233418417,
+  1236183038,
+  1238047523,
+  1238120057,
+  1256070689,
+  1266797999,
+  1267145484,
+  1273138090,
+  1273427276,
+  1289817225,
+  1297700154,
+  1304957651,
+  1306128367,
+  1310427454,
+  1310791404,
+  1312779182,
+  1315384578,
+  1316755412,
+  1318187016,
+  1320312899,
+  1338239416,
+  1355349898,
+  1376380844,
+  1382019778,
+  1385946301,
+  1387462962,
+  1389416650,
+  1391691935,
+  1403307052,
+  1407944554,
+  1407951147,
+  1407972121,
+  1407997858,
+  1408277479,
+  1408730569,
+  1410961834,
+  1415551131,
+  1418204810,
+  1419211419,
+  1459971684,
+  1474889702,
+  1480450111,
+  1486665636,
+  1488329923,
+  1488390077,
+  1488556006,
+  1489850156,
+  1490501084,
+  1491482026,
+  1491626650,
+  1492916537
+ ],
+ "suspicious_excluded": [
+  1461163610,
+  1471422729,
+  1473500322,
+  1481116531,
+  1485412935,
+  1486230957,
+  1489890511,
+  1491559010,
+  1492178819,
+  1493371032
+ ],
+ "suspicious_details": [
+  {
+   "repo_id": 1481116531,
+   "full_name": "wrong-nebula/sculta",
+   "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "stars": 27782,
+   "created_at": "2026-12-02T18:09:07Z",
+   "growth_per_day": 2090.9,
+   "trending_floor": 62,
+   "times_seen": 5
+  },
+  {
+   "repo_id": 1486230957,
+   "full_name": "skuza-oss/vodka",
+   "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+   "stars": 10976,
+   "created_at": "2026-12-06T21:12:44Z",
+   "growth_per_day": 1566.3,
+   "trending_floor": 62,
+   "times_seen": 4
+  },
+  {
+   "repo_id": 1473500322,
+   "full_name": "gary23w/f-ck_data_brokers",
+   "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+   "stars": 8698,
+   "created_at": "2026-11-26T17:53:07Z",
+   "growth_per_day": 1397.5,
+   "trending_floor": 62,
+   "times_seen": 3
+  },
+  {
+   "repo_id": 1489890511,
+   "full_name": "tiann/iDroid",
+   "description": "Open an app. You're in iOS.",
+   "stars": 13748,
+   "created_at": "2026-12-09T12:52:57Z",
+   "growth_per_day": 1027.0,
+   "trending_floor": 62,
+   "times_seen": 5
+  },
+  {
+   "repo_id": 1461163610,
+   "full_name": "microsoft/FreeHand",
+   "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+   "stars": 12159,
+   "created_at": "2026-11-17T09:07:41Z",
+   "growth_per_day": 487.6,
+   "trending_floor": 62,
+   "times_seen": 5
+  },
+  {
+   "repo_id": 1471422729,
+   "full_name": "alesha-pro/llm.asm",
+   "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+   "stars": 8468,
+   "created_at": "2026-11-25T07:28:51Z",
+   "growth_per_day": 464.4,
+   "trending_floor": 62,
+   "times_seen": 5
+  },
+  {
+   "repo_id": 1485412935,
+   "full_name": "HKUDS/Game-Anything",
+   "description": "Game-Anything: Play Games. Learn Anything",
+   "stars": 7670,
+   "created_at": "2026-12-06T05:12:35Z",
+   "growth_per_day": 373.6,
+   "trending_floor": 62,
+   "times_seen": 5
+  },
+  {
+   "repo_id": 1491559010,
+   "full_name": "51bodila/all-uncensored-ai",
+   "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+   "stars": 6924,
+   "created_at": "2026-12-10T16:25:28Z",
+   "growth_per_day": 347.3,
+   "trending_floor": 62,
+   "times_seen": 4
+  },
+  {
+   "repo_id": 1492178819,
+   "full_name": "ACE-Music/ACE-Music-V1-Flash",
+   "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+   "stars": 2613,
+   "created_at": "2026-12-11T04:21:45Z",
+   "growth_per_day": 294.5,
+   "trending_floor": 62,
+   "times_seen": 3
+  },
+  {
+   "repo_id": 1493371032,
+   "full_name": "anomalyco/blood",
+   "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+   "stars": 2003,
+   "created_at": "2026-12-12T01:26:58Z",
+   "growth_per_day": 234.3,
+   "trending_floor": 62,
+   "times_seen": 3
+  }
+ ],
+ "content_excluded": [
+  240159577,
+  311241324,
+  571581970,
+  1220643858,
+  1303692775,
+  1413906275
+ ],
+ "candidate_counts": {
+  "main": 126,
+  "discovery": 3
+ },
+ "classification_stats": {
+  "enabled": true,
+  "reason": null,
+  "known": 1482,
+  "classified": 0,
+  "calls": 1,
+  "failed_calls": 1
+ },
+ "summary_stats": {
+  "enabled": true,
+  "reason": null,
+  "model": "claude-opus-5-5",
+  "attempted": 27,
+  "done": 4,
+  "failed": 27,
+  "skipped": 0,
+  "cached": 4,
+  "calls": 40,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_usd": 0.0
+ }
+}
