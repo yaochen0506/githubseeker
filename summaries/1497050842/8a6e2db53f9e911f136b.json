@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "8a6e2db53f9e911f136b",
+ "repo_id": 1497050842,
+ "full_name": "walidboulanouar/freefall",
+ "created_at": "2026-12-16T16:37:31+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "586d2276b467eaf5c966937d3eff5db86065ffa2ec1e3abfe9f7be9dc7d2f3ee",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "macOS 上的語音加螢幕 AI 助理，用說的就能幫你操作電腦",
+  "features": [
+   "支援 OpenAI、Claude、Gemini 或本機模型",
+   "按住快捷鍵說話，邊聽邊動手點擊、打字",
+   "送出、刪除、付款前會先詢問確認"
+  ],
+  "audience": "使用 Mac、想用語音操作電腦的人，以及想串接 AI 代理的開發者",
+  "use_cases": [
+   "用語音下指令，例如捲動頁面、切換分頁、開啟 Safari",
+   "先用試跑模式看 AI 打算點哪裡，確認後再實際執行",
+   "讓 Claude Code、Cursor 等其他 AI 工具透過 MCP 操作螢幕"
+  ],
+  "barrier": "install",
+  "barrier_note": "需 macOS 14 以上，安裝 App 並授權螢幕錄製等權限，通常要準備 AI 模型 API 金鑰",
+  "limitations": "App 尚未經 Apple 簽署，第一次開啟要手動允許；Windows、Linux 仍是預覽版；Live 模式也是預覽功能",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

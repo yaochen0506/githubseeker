@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "25192417a07ed1dd6a72",
+ "repo_id": 1172963839,
+ "full_name": "openai/plugins",
+ "created_at": "2026-12-16T16:37:48+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "06fa1f3c9b8e1d6a6ac1799c16eacd73ca0a76fa3ebe51725f5b7c84159b21d3",
+ "has_readme": true,
+ "readme_chars": 1277,
+ "content": {
+  "one_liner": "OpenAI 整理的 Codex 外掛範例集，示範如何替 Codex 擴充功能",
+  "features": [
+   "收錄 Figma、Notion、Google Slides 等外掛範例",
+   "包含開發 iOS、macOS、網頁與 Expo App 的外掛",
+   "提供外掛市集設定檔與標準外掛結構"
+  ],
+  "audience": "使用 Codex 的開發者，以及想自己製作 Codex 外掛的人",
+  "use_cases": [
+   "參考範例，替 Codex 製作自己的外掛",
+   "讓 Codex 搭配 Figma 處理設計與程式碼對應",
+   "透過 Notion 外掛協助規劃、研究與會議紀錄"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要使用 Codex，並看得懂外掛設定檔與程式結構",
+  "limitations": "README 未說明；但提到使用 API key 登入的使用者有另一個獨立的外掛市集",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

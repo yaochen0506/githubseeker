@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "0797d9315c81bff8eaf6",
+ "repo_id": 234231371,
+ "full_name": "gofiber/fiber",
+ "created_at": "2026-12-16T16:39:02+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "dedbbf9f4ca2beb1574ca6e3238771f511801eeda4422b784dd316cd3d5ce8f0",
+ "has_readme": true,
+ "readme_chars": 11568,
+ "content": {
+  "one_liner": "用 Go 語言快速架設網站後端與 API 的開發框架，寫法參考 Express",
+  "features": [
+   "路由、靜態檔案、範本引擎等網站基本功能",
+   "內建 CORS、限流、快取、驗證等多種中介軟體",
+   "支援 WebSocket 與 Server-Sent Events"
+  ],
+  "audience": "會寫 Go 的後端工程師，特別是從 Node.js Express 轉到 Go 的開發者",
+  "use_cases": [
+   "開發 REST API 給網站或 App 使用",
+   "架設提供靜態檔案與網頁範本的網站伺服器",
+   "把現有 Fiber v2 專案用 CLI 遷移到 v3"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要安裝 Go 1.26 以上，並會用 Go 寫程式與命令列",
+  "limitations": "使用 unsafe，可能不相容最新 Go 版本；請求內容值會被重複使用，不能在處理函式外保留",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

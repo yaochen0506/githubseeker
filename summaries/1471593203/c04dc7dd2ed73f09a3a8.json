@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "c04dc7dd2ed73f09a3a8",
+ "repo_id": 1471593203,
+ "full_name": "rokartur/rscode",
+ "created_at": "2026-12-16T16:37:37+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "101ec609450f9ba30d7013240dbca3eba10e05b987833df4cc6d874c58f540d9",
+ "has_readme": true,
+ "readme_chars": 8189,
+ "content": {
+  "one_liner": "用 Rust 重新打造的 VS Code 程式碼編輯器，外觀和操作與原版相同",
+  "features": [
+   "以 Rust 原生程式重寫 VS Code 介面與編輯器",
+   "可直接使用原版 VS Code 擴充功能，來源為 Open VSX",
+   "支援 macOS、Linux、Windows 與繁體中文等語言"
+  ],
+  "audience": "習慣 VS Code、想試用原生版本或不想要 AI 功能與遙測的程式開發者",
+  "use_cases": [
+   "用熟悉的 VS Code 操作和擴充功能來寫程式",
+   "想用不含遙測與 Microsoft 服務的編輯器",
+   "可能用來比較它與 VS Code、Zed 的效能差異"
+  ],
+  "barrier": "install",
+  "barrier_note": "需要下載安裝程式並安裝在電腦上；Linux 版可能要另外安裝相依套件",
+  "limitations": "不含 AI 功能、遙測及遠端功能；仍有 31 個部分未完全對應原版；Windows 版未簽署；Linux 版仍屬預覽",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

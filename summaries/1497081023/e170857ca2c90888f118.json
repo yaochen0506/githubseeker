@@ -1,0 +1,32 @@
+{
+ "schema_version": "1",
+ "cache_key": "e170857ca2c90888f118",
+ "repo_id": 1497081023,
+ "full_name": "IdentityCop/car-negotiation-skill",
+ "created_at": "2026-12-16T16:37:43+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "01a5817cd809761c6a0ca0077f48328d2c2930d351495a548289537922dac771",
+ "has_readme": true,
+ "readme_chars": 2611,
+ "content": {
+  "one_liner": "讓 Claude 幫你用 Email 同時向多家車商比價、談買車價格的 Skill",
+  "features": [
+   "查原廠優惠並解碼 VIN，找出庫存久的車",
+   "同時寄信給 8～15 家車商並輪流比價",
+   "記錄各家落地價報價，簽約前再核對一次"
+  ],
+  "audience": "準備買車、不擅長殺價，想避免在車商現場被話術影響的消費者",
+  "use_cases": [
+   "買新車前，讓 Claude 先研究原廠優惠與附近庫存",
+   "用 Email 同時向多家車商要書面落地價並互相比價",
+   "簽約前讓 Claude 核對合約內容是否與報價一致"
+  ],
+  "barrier": "install",
+  "barrier_note": "需要 Claude 帳號，下載 Skill 檔後在 Claude 設定中上傳即可使用",
+  "limitations": "原廠優惠依地區每月變動，作者提醒要到原廠區域優惠頁面確認最新數字；內容以美國郵遞區號等情境為主",
+  "based_on": [
+   "readme"
+  ]
+ }
+}

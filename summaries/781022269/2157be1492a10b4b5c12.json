@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "2157be1492a10b4b5c12",
+ "repo_id": 781022269,
+ "full_name": "anthropics/prompt-eng-interactive-tutorial",
+ "created_at": "2026-12-16T16:39:07+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "ab66f4586da65187afd05eb10ffb6624c34345018c6cc76897797e1be59a837a",
+ "has_readme": true,
+ "readme_chars": 2414,
+ "content": {
+  "one_liner": "Anthropic 官方的互動式教學，一步步教你怎麼寫出好的 Claude 提示詞",
+  "features": [
+   "9 個章節由淺入深，每章都有練習題",
+   "每課附 Example Playground，可改提示詞看結果",
+   "提供解答，附錄介紹串接提示與工具使用"
+  ],
+  "audience": "想學會更有效使用 Claude 等 AI 的人，從初學者到想處理複雜任務的使用者",
+  "use_cases": [
+   "學習提示詞的基本結構與如何清楚下指令",
+   "練習減少 AI 產生幻覺（編造內容）的技巧",
+   "參考法律、金融、程式等產業的複雜提示詞寫法"
+  ],
+  "barrier": "code",
+  "barrier_note": "需執行 Jupyter Notebook 並呼叫 Claude API；另有 Google Sheets 版本較容易上手",
+  "limitations": "教學使用 Claude 3 Haiku 模型，建議依章節順序學習；作者推薦使用較友善的 Google Sheets 版本",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

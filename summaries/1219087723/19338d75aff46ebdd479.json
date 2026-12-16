@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "19338d75aff46ebdd479",
+ "repo_id": 1219087723,
+ "full_name": "future-agi/future-agi",
+ "created_at": "2026-12-16T16:37:25+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "b62fcaa6c0f7ed9bd4a22a23ede682c3f0be77cf0cafe59ced489b24e7400da2",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "開源平台，用來追蹤、評估、模擬測試並改進 AI 代理與 LLM 應用",
+  "features": [
+   "追蹤 AI 代理每一步的輸入輸出、成本與延遲",
+   "內建 130 多種評估，可檢查幻覺、個資等問題",
+   "模擬真實使用者對話，並提供 API 閘道與防護"
+  ],
+  "audience": "開發與維運 AI 聊天機器人、AI 代理或 LLM 應用的工程師與團隊",
+  "use_cases": [
+   "上線前用模擬使用者以文字或語音測試客服 AI 代理",
+   "監控正式環境的 AI 回答品質，分數過低時發 Slack 通知",
+   "透過單一 API 呼叫多家模型，並設定預算與個資過濾"
+  ],
+  "barrier": "code",
+  "barrier_note": "需安裝 SDK 並修改程式；自架需 Docker，至少 2 vCPU 與 4 GB 記憶體",
+  "limitations": "自架首次安裝約需下載 800 MB，資料庫初始化約 10～20 分鐘；部分功能標有星號",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

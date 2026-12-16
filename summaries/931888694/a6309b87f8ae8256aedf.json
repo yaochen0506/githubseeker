@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "a6309b87f8ae8256aedf",
+ "repo_id": 931888694,
+ "full_name": "cjpais/Handy",
+ "created_at": "2026-12-16T16:38:31+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "588709b44f776c0d49480e6ab4f7c8ecfeb9862200acc474dd76cfbd286a3dab",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "免費開源的離線語音轉文字軟體，按快速鍵說話就能把文字貼到任何輸入框",
+  "features": [
+   "按快速鍵錄音，辨識結果自動貼到正在用的 App",
+   "完全在本機處理，作者表示聲音不會上傳雲端",
+   "可選 Whisper 或 Parakeet V3 語音模型"
+  ],
+  "audience": "想用說話代替打字、重視隱私的 Windows、macOS、Linux 使用者，以及需要輔助工具的人",
+  "use_cases": [
+   "寫信或聊天時用說的輸入文字，不必打字",
+   "在不想把錄音傳到雲端的情況下做語音聽寫",
+   "可能作為打字不便者的輔助輸入工具"
+  ],
+  "barrier": "install",
+  "barrier_note": "下載安裝檔後需授權麥克風與輔助使用權限；Linux 可能要另外安裝輸入工具",
+  "limitations": "macOS 的 fn 快速鍵只能用 Apple 鍵盤；Windows 無法貼到以系統管理員身分執行的程式；Linux 的 Wayland 支援有限",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

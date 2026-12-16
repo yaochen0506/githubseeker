@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "86a74d87ce9013c4c064",
+ "repo_id": 615869301,
+ "full_name": "mudler/LocalAI",
+ "created_at": "2026-12-16T16:38:14+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "349933f587809650996cecbb573b0ef585935f1050264e68b159508df7967eb4",
+ "has_readme": true,
+ "readme_chars": 10167,
+ "content": {
+  "one_liner": "在自己的電腦或伺服器上跑開源 AI 模型，可以聊天，也能產生圖片、語音和影片",
+  "features": [
+   "一套 API 支援文字、語音、圖片、影片與音樂模型",
+   "相容 OpenAI 與 Anthropic API 格式",
+   "不用 GPU 也能跑，資料都留在自己的機器上"
+  ],
+  "audience": "重視隱私、想在自己設備上使用 AI 的個人、團隊與開發者",
+  "use_cases": [
+   "在筆電上離線跟開源模型聊天，對話與檔案不外流",
+   "團隊架設內部 AI 助理，設定使用者、角色與額度",
+   "用文字產生圖片、語音或音效"
+  ],
+  "barrier": "install",
+  "barrier_note": "macOS、Linux 可裝桌面 App；其他方式要用安裝腳本或 Docker，模型需另外下載",
+  "limitations": "Windows 桌面 App 仍屬實驗性；沒有 GPU 速度較慢；團隊功能目前只在開發版；模型檔案可能好幾 GB",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

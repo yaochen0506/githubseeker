@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "08fe3e0e560bee851cb1",
+ "repo_id": 1206390571,
+ "full_name": "debpalash/VoiceStudio",
+ "created_at": "2026-12-16T16:37:14+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "95db97700f2838f2f210a9bedbefa0f8e40d10f3700f67ebd10cc3f5d9110089",
+ "has_readme": true,
+ "readme_chars": 10114,
+ "content": {
+  "one_liner": "在自己電腦或手機上跑的 AI 語音工具，可複製聲音、配音影片與轉錄",
+  "features": [
+   "用一段乾淨錄音複製聲音，或用文字描述來設計新聲音",
+   "翻譯影片並配音，語音時間對齊原片",
+   "聽寫、轉錄、製作有聲書，支援 646 種語言"
+  ],
+  "audience": "想在本機製作配音、有聲書或逐字稿，又不想把資料上傳雲端的創作者與一般使用者",
+  "use_cases": [
+   "把外語影片翻譯並配上對應語言的語音",
+   "把故事或書籍文字轉成有聲書",
+   "用浮動聽寫小工具把說話內容轉成文字"
+  ],
+  "barrier": "install",
+  "barrier_note": "需安裝 App 並下載模型，支援電腦與手機；沒有 GPU 也能用但較慢",
+  "limitations": "預設 OmniVoice 模型限非商業使用；複製聲音須取得本人同意；Intel Mac 與手機版功能有限或仍屬預覽",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

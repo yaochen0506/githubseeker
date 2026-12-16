@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "2693b63ef96bd47b9103",
+ "repo_id": 1319295444,
+ "full_name": "millida/launcher",
+ "created_at": "2026-12-16T16:38:46+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "5060be093a4c5343f1e04a4cc46231d243c3f733924c9dfa6d90b5014d9a9a93",
+ "has_readme": true,
+ "readme_chars": 3706,
+ "content": {
+  "one_liner": "開源的 Minecraft 啟動器，可一鍵安裝模組、模組包並自動下載 Java",
+  "features": [
+   "支援 Modrinth、CurseForge 模組與模組包",
+   "支援 Forge、Fabric、Quilt、NeoForge",
+   "自動下載 Java，另有造型、好友功能"
+  ],
+  "audience": "在 Windows、macOS 或 Linux 上玩 Minecraft、想方便管理模組的玩家",
+  "use_cases": [
+   "為不同模組包建立各自的遊戲實例來切換遊玩",
+   "不用自己裝 Java，直接下載並啟動模組版 Minecraft",
+   "更換角色造型、和好友連線遊玩"
+  ],
+  "barrier": "online",
+  "barrier_note": "下載安裝檔即可使用；macOS 若顯示「已損毀」需在終端機執行一行指令",
+  "limitations": "預設有使用統計，可在設定關閉；好友、造型、CurseForge 等功能依賴官方伺服器；非 Minecraft 官方產品",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

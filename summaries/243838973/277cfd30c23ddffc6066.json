@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "277cfd30c23ddffc6066",
+ "repo_id": 243838973,
+ "full_name": "fastai/fastbook",
+ "created_at": "2026-12-16T16:39:13+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "07979f4deaf1a514cdd46b20a802351e1dd9b939ed6c35646f91ea4962280522",
+ "has_readme": true,
+ "readme_chars": 2879,
+ "content": {
+  "one_liner": "fastai 深度學習教科書，以 Jupyter Notebook 形式免費公開",
+  "features": [
+   "涵蓋深度學習、fastai 與 PyTorch 入門",
+   "共 20 章，從影像、表格資料到 NLP",
+   "每章都能直接在 Google Colab 開啟練習"
+  ],
+  "audience": "想學深度學習、機器學習的學生與自學者，需要願意學 Python",
+  "use_cases": [
+   "跟著線上課程（MOOC）逐章學習深度學習",
+   "在瀏覽器用 Colab 執行範例程式碼練習",
+   "作為已出版紙本書的配套練習教材"
+  ],
+  "barrier": "code",
+  "barrier_note": "可用 Google Colab 在瀏覽器開啟，但內容需要執行與理解 Python 程式碼",
+  "limitations": "程式碼採 GPL v3；文字內容禁止轉載、改格式及商業或廣播使用，只能私人複製",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "b921ce42a8a8a2bbb0cc",
+ "repo_id": 1118601518,
+ "full_name": "Wei-Shaw/sub2api",
+ "created_at": "2026-12-16T16:38:07+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "40dc708b6ae4af768eae90debde8fab4d88a1feccc7e692d2949f30189a931e4",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "把 Claude、OpenAI、Gemini、Grok 的訂阅額度集中起來，變成統一 API 分享使用的中轉服務",
+  "features": [
+   "統一接入 Claude、OpenAI、Gemini、Grok 訂閱",
+   "支援多人共享訂閱，分攤費用",
+   "可搭配 Claude Code、Codex 等原生工具使用"
+  ],
+  "audience": "想自己架設 AI API 中轉服務、跟別人共享 AI 訂閱的開發者或技術團隊",
+  "use_cases": [
+   "幾個人合買 AI 訂閱，透過同一個服務分攤額度與費用",
+   "讓 Claude Code、Codex 等工具透過統一的 API 連線使用",
+   "可能用於學習研究 AI API 閘道的運作方式"
+  ],
+  "barrier": "code",
+  "barrier_note": "要自己架設伺服器服務，也要具備 AI 服務帳號；README 摘錄裡沒有寫安裝步驟",
+  "limitations": "可能違反 Anthropic 等服務商的使用條款，帳號被停用等風險由使用者自負；僅供學習研究，未授權商業使用",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "e725fba12b56f0670f87",
+ "repo_id": 1226971975,
+ "full_name": "beenuar/AiSOC",
+ "created_at": "2026-12-16T16:39:19+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "c76cce76ac5aa960e6870284fce6479c6bed8d6b9e011df001b3433411385264",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "可以自己架設的開源 AI 資安監控中心，自動分析告警並協助調查",
+  "features": [
+   "整合各資安工具資料，用規則偵測並歸併成事件",
+   "AI 代理調查事件，每個步驟都記錄可供稽核",
+   "提出回應建議，經人工核准後才執行"
+  ],
+  "audience": "企業資安團隊、SOC 分析師、資安工程師與藍隊人員",
+  "use_cases": [
+   "串接 Splunk、Sentinel、CrowdStrike 等來源，集中分析告警",
+   "用本機 AI 模型自動分級告警，並產出調查證據",
+   "將既有 Splunk SPL、KQL 偵測規則轉換後沿用"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Docker Compose、8 GB 記憶體、20 GB 硬碟空間，並用命令列安裝",
+  "limitations": "內建本機模型不是頂尖模型；作者表示未測試過雲端模型供應商，部分移植的規則只能部分轉換",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

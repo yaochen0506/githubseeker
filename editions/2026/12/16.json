@@ -109,15 +109,36 @@
    "repeat_of": "2026-12-08",
    "repeat_reason": "再次推薦：每天成長是上次入選（2026-12-08）的 2.6 倍，之後已增加 6,509 星",
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "自動執行紅隊滲透測試的 AI 代理工具",
+     "features": [
+      "由多個 AI 代理依攻擊階段分工，自動執行偵查到攻擊的流程",
+      "所有指令在隔離的 Kali Linux 沙箱中執行",
+      "支援多家 LLM 供應商，可設定主要與備援模型"
+     ],
+     "audience": "授權進行紅隊演練的資安專業人員與滲透測試人員",
+     "use_cases": [
+      "對已取得授權的系統進行自動化紅隊攻擊演練",
+      "可能用於研究 AI 在資安攻防上的應用",
+      "透過 CLI 或網頁工作區觀察代理的操作過程"
+     ],
+     "barrier": "code",
+     "barrier_note": "需安裝 Docker 與 Docker Compose，並透過命令列操作，還需 LLM 帳號",
+     "limitations": "作者強調未經系統擁有者書面授權不得使用，未授權存取屬違法行為，使用者須自負責任。部分功能仍在開發中",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "275fcef2de708e77c374",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 2,
-    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -265,15 +286,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "用 Rust 寫的非官方 Microsoft Teams 桌面軟體，登入就能聊天和開會",
+     "features": [
+      "聊天、頻道貼文、離線全文搜尋與排程傳送",
+      "一對一與群組通話、會議、螢幕分享、即時字幕",
+      "整合 Outlook 與 Google 日曆，可選用 MCP 代理"
+     ],
+     "audience": "公司使用 Microsoft Teams、想要另一款桌面軟體的上班族，包含 Linux 使用者",
+     "use_cases": [
+      "在 Linux 或 macOS 上用公司帳號登入 Teams 聊天與開會",
+      "把 Outlook 日曆和 Google 日曆合併檢視",
+      "讓 Claude Code 等 AI 代理讀取允許的聊天並建議回覆"
+     ],
+     "barrier": "install",
+     "barrier_note": "需下載對應平台安裝檔並用公司帳號登入；macOS 需 Apple Silicon 與 14 版以上",
+     "limitations": "非官方、與 Microsoft 無關；使用 Teams 網頁版 API，隨時可能變動；Linux 通話需 glib",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "95d337bc7f843df0261c",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 2,
-    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -328,15 +370,35 @@
    "repeat_of": "2026-11-19",
    "repeat_reason": "再次推薦：每天成長是上次入選（2026-11-19）的 2.0 倍，之後已增加 8,018 星",
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "Cursor 官方外掛集合，讓 AI 編輯器串接 Gmail、GitHub 等各種工具",
+     "features": [
+      "定義 Cursor 外掛的規格與 plugin.json 設定檔",
+      "串接 Google、Salesforce、Zoom 等服務",
+      "提供程式碼審查、平行代理等開發流程工具"
+     ],
+     "audience": "使用 Cursor 編輯器的開發者，以及想讓 AI 協助處理信件、行銷、財務等工作的使用者",
+     "use_cases": [
+      "在 Cursor 中讓 AI 搜尋並草擬 Gmail 信件、安排行事曆",
+      "請 AI 審查 PR、做安全性與正確性檢查",
+      "查詢 Google Analytics 報表或 CRM 客戶資料"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要 Cursor 編輯器，多數外掛還需要對應服務的帳號；開發外掛需會 TypeScript",
+     "limitations": "README 未說明",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "6f08e239236a7fd40ddc",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 2,
-    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -397,15 +459,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "在自己電腦或手機上跑的 AI 語音工具，可複製聲音、配音影片與轉錄",
+     "features": [
+      "用一段乾淨錄音複製聲音，或用文字描述來設計新聲音",
+      "翻譯影片並配音，語音時間對齊原片",
+      "聽寫、轉錄、製作有聲書，支援 646 種語言"
+     ],
+     "audience": "想在本機製作配音、有聲書或逐字稿，又不想把資料上傳雲端的創作者與一般使用者",
+     "use_cases": [
+      "把外語影片翻譯並配上對應語言的語音",
+      "把故事或書籍文字轉成有聲書",
+      "用浮動聽寫小工具把說話內容轉成文字"
+     ],
+     "barrier": "install",
+     "barrier_note": "需安裝 App 並下載模型，支援電腦與手機；沒有 GPU 也能用但較慢",
+     "limitations": "預設 OmniVoice 模型限非商業使用；複製聲音須取得本人同意；Intel Mac 與手機版功能有限或仍屬預覽",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "08fe3e0e560bee851cb1",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 2,
-    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -453,15 +536,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "把 iPhone／iPad 透過 USB 或 Wi-Fi 自動備份到自家 NAS 或 Linux 主機",
+     "features": [
+      "支援 USB 與 Wi-Fi 備份，可設定排程自動執行",
+      "可開關備份加密，並能在網頁上查看備份紀錄",
+      "可設定 Telegram、Email、Bark 等通知"
+     ],
+     "audience": "家裡有 NAS（如 Synology）或 Linux 主機，想自己保存手機備份、不想靠雲端的人",
+     "use_cases": [
+      "回到家連上 Wi-Fi 後，iPhone 自動備份到 NAS",
+      "在 Synology NAS 上手動安裝套件，定期備份家人的 iPad",
+      "備份完成或失敗時收到 Telegram 或 Email 通知"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要 Docker 與命令列操作；Synology DSM 7.2 以上可用套件手動安裝",
+     "limitations": "容器需要特權模式，只適合在信任的主機與網路上執行，不要直接對外公開；還原、刪除等功能仍屬實驗性",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "b8d6c36935d4a6da007e",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 2,
-    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -528,15 +632,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "開源平台，用來追蹤、評估、模擬測試並改進 AI 代理與 LLM 應用",
+     "features": [
+      "追蹤 AI 代理每一步的輸入輸出、成本與延遲",
+      "內建 130 多種評估，可檢查幻覺、個資等問題",
+      "模擬真實使用者對話，並提供 API 閘道與防護"
+     ],
+     "audience": "開發與維運 AI 聊天機器人、AI 代理或 LLM 應用的工程師與團隊",
+     "use_cases": [
+      "上線前用模擬使用者以文字或語音測試客服 AI 代理",
+      "監控正式環境的 AI 回答品質，分數過低時發 Slack 通知",
+      "透過單一 API 呼叫多家模型，並設定預算與個資過濾"
+     ],
+     "barrier": "code",
+     "barrier_note": "需安裝 SDK 並修改程式；自架需 Docker，至少 2 vCPU 與 4 GB 記憶體",
+     "limitations": "自架首次安裝約需下載 800 MB，資料庫初始化約 10～20 分鐘；部分功能標有星號",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
-    "cache_key": "1605205ff63f710c8567",
+    "cache_key": "19338d75aff46ebdd479",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 2,
-    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -582,15 +707,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "macOS 上的語音加螢幕 AI 助理，用說的就能幫你操作電腦",
+     "features": [
+      "支援 OpenAI、Claude、Gemini 或本機模型",
+      "按住快捷鍵說話，邊聽邊動手點擊、打字",
+      "送出、刪除、付款前會先詢問確認"
+     ],
+     "audience": "使用 Mac、想用語音操作電腦的人，以及想串接 AI 代理的開發者",
+     "use_cases": [
+      "用語音下指令，例如捲動頁面、切換分頁、開啟 Safari",
+      "先用試跑模式看 AI 打算點哪裡，確認後再實際執行",
+      "讓 Claude Code、Cursor 等其他 AI 工具透過 MCP 操作螢幕"
+     ],
+     "barrier": "install",
+     "barrier_note": "需 macOS 14 以上，安裝 App 並授權螢幕錄製等權限，通常要準備 AI 模型 API 金鑰",
+     "limitations": "App 尚未經 Apple 簽署，第一次開啟要手動允許；Windows、Linux 仍是預覽版；Live 模式也是預覽功能",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
-    "cache_key": "5d414c6cf7b52976f4ea",
+    "cache_key": "8a6e2db53f9e911f136b",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 2,
-    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -626,15 +772,35 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "用 Rust 重新打造的 VS Code 程式碼編輯器，外觀和操作與原版相同",
+     "features": [
+      "以 Rust 原生程式重寫 VS Code 介面與編輯器",
+      "可直接使用原版 VS Code 擴充功能，來源為 Open VSX",
+      "支援 macOS、Linux、Windows 與繁體中文等語言"
+     ],
+     "audience": "習慣 VS Code、想試用原生版本或不想要 AI 功能與遙測的程式開發者",
+     "use_cases": [
+      "用熟悉的 VS Code 操作和擴充功能來寫程式",
+      "想用不含遙測與 Microsoft 服務的編輯器",
+      "可能用來比較它與 VS Code、Zed 的效能差異"
+     ],
+     "barrier": "install",
+     "barrier_note": "需要下載安裝程式並安裝在電腦上；Linux 版可能要另外安裝相依套件",
+     "limitations": "不含 AI 功能、遙測及遠端功能；仍有 31 個部分未完全對應原版；Windows 版未簽署；Linux 版仍屬預覽",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
-    "cache_key": "0c66204a82124e027295",
+    "cache_key": "c04dc7dd2ed73f09a3a8",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 2,
-    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -667,15 +833,34 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "讓 Claude 幫你用 Email 同時向多家車商比價、談買車價格的 Skill",
+     "features": [
+      "查原廠優惠並解碼 VIN，找出庫存久的車",
+      "同時寄信給 8～15 家車商並輪流比價",
+      "記錄各家落地價報價，簽約前再核對一次"
+     ],
+     "audience": "準備買車、不擅長殺價，想避免在車商現場被話術影響的消費者",
+     "use_cases": [
+      "買新車前，讓 Claude 先研究原廠優惠與附近庫存",
+      "用 Email 同時向多家車商要書面落地價並互相比價",
+      "簽約前讓 Claude 核對合約內容是否與報價一致"
+     ],
+     "barrier": "install",
+     "barrier_note": "需要 Claude 帳號，下載 Skill 檔後在 Claude 設定中上傳即可使用",
+     "limitations": "原廠優惠依地區每月變動，作者提醒要到原廠區域優惠頁面確認最新數字；內容以美國郵遞區號等情境為主",
+     "based_on": [
+      "readme"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "e170857ca2c90888f118",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 2,
-    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -729,15 +914,35 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "OpenAI 整理的 Codex 外掛範例集，示範如何替 Codex 擴充功能",
+     "features": [
+      "收錄 Figma、Notion、Google Slides 等外掛範例",
+      "包含開發 iOS、macOS、網頁與 Expo App 的外掛",
+      "提供外掛市集設定檔與標準外掛結構"
+     ],
+     "audience": "使用 Codex 的開發者，以及想自己製作 Codex 外掛的人",
+     "use_cases": [
+      "參考範例，替 Codex 製作自己的外掛",
+      "讓 Codex 搭配 Figma 處理設計與程式碼對應",
+      "透過 Notion 外掛協助規劃、研究與會議紀錄"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要使用 Codex，並看得懂外掛設定檔與程式結構",
+     "limitations": "README 未說明；但提到使用 API key 登入的使用者有另一個獨立的外掛市集",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "25192417a07ed1dd6a72",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 2,
-    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -796,15 +1001,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "讓 AI 寫程式助理從過去的工作紀錄學習，減少重複浪費、降低使用費用的外掛",
+     "features": [
+      "記住專案的建置步驟與可用指令，不必每次重新摸索",
+      "自動停止載入長期沒用到的工具，減少每次傳送的內容",
+      "偵測 AI 卡在重複失敗時提醒它換個方法"
+     ],
+     "audience": "常用 Claude Code、Codex、Copilot CLI 等 AI 寫程式工具，想省錢的開發者",
+     "use_cases": [
+      "在同一個程式專案反覆使用 AI 助理時，降低每次對話的花費",
+      "減少 AI 助理在已知錯誤上反覆嘗試、白白消耗額度",
+      "作者表示在 SWE-Bench 測試中平均成本降低約 18～31%"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要 Python 3.10 以上，並用命令列下載安裝到支援的 AI 寫程式工具中",
+     "limitations": "僅支援特定版本的 AI 工具；Cursor、opencode 等為實驗性支援，部分功能不可用，Cursor 不支援 Windows",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "a5c2ce65545d94ef6d7d",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 2,
-    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -860,15 +1086,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "把 Claude、OpenAI、Gemini、Grok 的訂阅額度集中起來，變成統一 API 分享使用的中轉服務",
+     "features": [
+      "統一接入 Claude、OpenAI、Gemini、Grok 訂閱",
+      "支援多人共享訂閱，分攤費用",
+      "可搭配 Claude Code、Codex 等原生工具使用"
+     ],
+     "audience": "想自己架設 AI API 中轉服務、跟別人共享 AI 訂閱的開發者或技術團隊",
+     "use_cases": [
+      "幾個人合買 AI 訂閱，透過同一個服務分攤額度與費用",
+      "讓 Claude Code、Codex 等工具透過統一的 API 連線使用",
+      "可能用於學習研究 AI API 閘道的運作方式"
+     ],
+     "barrier": "code",
+     "barrier_note": "要自己架設伺服器服務，也要具備 AI 服務帳號；README 摘錄裡沒有寫安裝步驟",
+     "limitations": "可能違反 Anthropic 等服務商的使用條款，帳號被停用等風險由使用者自負；僅供學習研究，未授權商業使用",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "b921ce42a8a8a2bbb0cc",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 2,
-    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -925,15 +1172,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "在自己的電腦或伺服器上跑開源 AI 模型，可以聊天，也能產生圖片、語音和影片",
+     "features": [
+      "一套 API 支援文字、語音、圖片、影片與音樂模型",
+      "相容 OpenAI 與 Anthropic API 格式",
+      "不用 GPU 也能跑，資料都留在自己的機器上"
+     ],
+     "audience": "重視隱私、想在自己設備上使用 AI 的個人、團隊與開發者",
+     "use_cases": [
+      "在筆電上離線跟開源模型聊天，對話與檔案不外流",
+      "團隊架設內部 AI 助理，設定使用者、角色與額度",
+      "用文字產生圖片、語音或音效"
+     ],
+     "barrier": "install",
+     "barrier_note": "macOS、Linux 可裝桌面 App；其他方式要用安裝腳本或 Docker，模型需另外下載",
+     "limitations": "Windows 桌面 App 仍屬實驗性；沒有 GPU 速度較慢；團隊功能目前只在開發版；模型檔案可能好幾 GB",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "86a74d87ce9013c4c064",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 2,
-    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -997,15 +1265,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "在自己電腦上跑語音合成、語音辨識與語音對話的工具",
+     "features": [
+      "文字轉語音，支援多種語言與日語模型",
+      "錄音檔與麥克風即時轉文字、辨識說話者",
+      "提供相容 OpenAI 音訊 API 的本機伺服器"
+     ],
+     "audience": "想在本機處理語音的開發者，以及需要語音轉文字或語音合成的進階使用者",
+     "use_cases": [
+      "把會議或訪談錄音轉成文字，並標出誰在說話",
+      "將文字念成語音檔，或模仿某段錄音的聲音說日語",
+      "讓原本串接 OpenAI 的程式改用本機語音模型"
+     ],
+     "barrier": "code",
+     "barrier_note": "需用命令列安裝並執行 speech 指令，雖有網頁介面仍要先從終端機啟動",
+     "limitations": "部分模型檔很大（可達 80 GB）；伺服器無驗證機制；部分模型限制商業使用或聲音複製",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "b4679c35b789f6ae6ec2",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 2,
-    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -1051,15 +1340,35 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "在自己電腦上跑大型語言模型的 llama.cpp 分支版，主打更快、更省空間",
+     "features": [
+      "新增多種模型壓縮（量化）格式",
+      "作者表示 CPU 與 CUDA 推論效能較好",
+      "支援多 GPU 平行運算與網頁聊天介面"
+     ],
+     "audience": "想在自己的電腦或伺服器上執行 AI 語言模型、熟悉命令列的技術愛好者與開發者",
+     "use_cases": [
+      "在本機啟動伺服器，用瀏覽器和 AI 模型聊天",
+      "透過 API 把本機模型接到自己的程式",
+      "用 CPU 加 GPU 混合執行大型 MoE 模型"
+     ],
+     "barrier": "code",
+     "barrier_note": "需自行編譯或用 Docker，下指令啟動；GPU 版需 Nvidia 驅動與 CUDA",
+     "limitations": "只完整支援 CPU（AVX2／ARM_NEON 以上）與 CUDA；含 f16 的 Unsloth _XL 模型可能無法使用",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "511bd7ddc90b940eb044",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 2,
-    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -1105,15 +1414,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "免費開源的離線語音轉文字軟體，按快速鍵說話就能把文字貼到任何輸入框",
+     "features": [
+      "按快速鍵錄音，辨識結果自動貼到正在用的 App",
+      "完全在本機處理，作者表示聲音不會上傳雲端",
+      "可選 Whisper 或 Parakeet V3 語音模型"
+     ],
+     "audience": "想用說話代替打字、重視隱私的 Windows、macOS、Linux 使用者，以及需要輔助工具的人",
+     "use_cases": [
+      "寫信或聊天時用說的輸入文字，不必打字",
+      "在不想把錄音傳到雲端的情況下做語音聽寫",
+      "可能作為打字不便者的輔助輸入工具"
+     ],
+     "barrier": "install",
+     "barrier_note": "下載安裝檔後需授權麥克風與輔助使用權限；Linux 可能要另外安裝輸入工具",
+     "limitations": "macOS 的 fn 快速鍵只能用 Apple 鍵盤；Windows 無法貼到以系統管理員身分執行的程式；Linux 的 Wayland 支援有限",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "a6309b87f8ae8256aedf",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 2,
-    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -1174,15 +1504,35 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "讓需要 Google Play 服務的 App 也能在沒有 Play 服務的手機上執行的開源框架",
+     "features": [
+      "自由開源地重新實作 Google Play Services",
+      "從主題標籤看，涵蓋推播通知、帳號驗證、定位、地圖等功能",
+      "開放社群協助翻譯"
+     ],
+     "audience": "使用沒有 Google Play 服務的 Android 系統、又想執行一般 App 的使用者與開發者",
+     "use_cases": [
+      "在沒有 Play 服務的 Android 系統上執行依賴 Play 服務的 App",
+      "可能用來在不安裝 Google 官方服務的情況下接收 App 推播通知"
+     ],
+     "barrier": "code",
+     "barrier_note": "下載與安裝說明放在 wiki，README 沒寫細節；通常要對 Android 系統有一定了解",
+     "limitations": "README 未說明",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "e9f1ee0ee79881f6bf99",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 2,
-    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -1315,15 +1665,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "免費的西洋棋引擎，能分析棋局並算出最佳的下一步",
+     "features": [
+      "分析西洋棋局面並計算最佳走法",
+      "使用 NNUE 神經網路評估局面",
+      "支援 UCI 協定，可搭配各種棋盤介面"
+     ],
+     "audience": "想分析棋局的西洋棋玩家、西洋棋軟體開發者，以及想參與引擎開發的程式設計師",
+     "use_cases": [
+      "搭配棋盤介面軟體，分析自己的對局找出更好的走法",
+      "開發者把它整合進自己的西洋棋軟體",
+      "捐出電腦運算資源，協助 Fishtest 測試引擎"
+     ],
+     "barrier": "install",
+     "barrier_note": "本身沒有圖形介面，需另外安裝棋盤介面軟體並設定；自行編譯需會用命令列",
+     "limitations": "不含圖形介面，需另外搭配 GUI；以 GPL v3 授權，散布時必須附上授權條款與原始碼",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "1256bb886a9452d6863d",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 2,
-    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -1378,15 +1749,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "開源的 Minecraft 啟動器，可一鍵安裝模組、模組包並自動下載 Java",
+     "features": [
+      "支援 Modrinth、CurseForge 模組與模組包",
+      "支援 Forge、Fabric、Quilt、NeoForge",
+      "自動下載 Java，另有造型、好友功能"
+     ],
+     "audience": "在 Windows、macOS 或 Linux 上玩 Minecraft、想方便管理模組的玩家",
+     "use_cases": [
+      "為不同模組包建立各自的遊戲實例來切換遊玩",
+      "不用自己裝 Java，直接下載並啟動模組版 Minecraft",
+      "更換角色造型、和好友連線遊玩"
+     ],
+     "barrier": "online",
+     "barrier_note": "下載安裝檔即可使用；macOS 若顯示「已損毀」需在終端機執行一行指令",
+     "limitations": "預設有使用統計，可在設定關閉；好友、造型、CurseForge 等功能依賴官方伺服器；非 Minecraft 官方產品",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "2693b63ef96bd47b9103",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 2,
-    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -1448,15 +1840,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "用 AI 把圖片、GIF 和影片放大變清晰，還能幫影片補幀變流暢的 Windows 軟體",
+     "features": [
+      "支援圖片、GIF、APNG、WebP 與影片放大降噪",
+      "AI 影片補幀，讓畫面更流暢",
+      "內建多種引擎與一鍵設定預設，支援多 GPU"
+     ],
+     "audience": "想讓動畫圖片、老照片或低解析度影片變清晰的 Windows 使用者",
+     "use_cases": [
+      "把低解析度的 2D 動畫圖片放大 4 倍並降噪",
+      "放大 GIF 動圖並最佳化檔案",
+      "將影片放大後再用 AI 補幀提升流暢度"
+     ],
+     "barrier": "install",
+     "barrier_note": "下載 Windows x64 免安裝版解壓縮即可使用，需有 Intel/AMD/Nvidia GPU",
+     "limitations": "免費版僅限個人使用，商業用途須購買 Premium 版；現成版本僅提供 Windows x64",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "d65641b45c92d2dd19a7",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 2,
-    "error": "success：Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -1505,15 +1918,36 @@
    "repeat_of": "2026-11-16",
    "repeat_reason": "再次推薦：每天成長是上次入選（2026-11-16）的 2.1 倍，之後已增加 1,398 星",
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "讓網頁開發者用 React、JavaScript 或 Vue 做出流暢動畫的開源函式庫",
+     "features": [
+      "支援 React、JavaScript 與 Vue 三種平台",
+      "內建手勢、彈簧效果、版面轉場、捲動動畫",
+      "作者表示可達 120fps、使用 GPU 加速"
+     ],
+     "audience": "製作網站或網頁應用程式、想加入動畫效果的前端工程師",
+     "use_cases": [
+      "在 React 網站中加入按鈕、選單等互動動畫",
+      "製作隨頁面捲動而變化的視覺效果",
+      "讓 AI 程式助手透過 MCP 查詢 Motion 文件來寫動畫"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要會寫 JavaScript 或 TypeScript，並在前端專案中安裝套件",
+     "limitations": "原 Framer Motion 已改名為 Motion，需改用新的匯入路徑；部分範例、進階 API 屬付費的 Motion+",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "aa982d167685137f9e81",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "超過預算（呼叫次數或時間上限）"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -1644,15 +2078,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "用 Go 語言快速架設網站後端與 API 的開發框架，寫法參考 Express",
+     "features": [
+      "路由、靜態檔案、範本引擎等網站基本功能",
+      "內建 CORS、限流、快取、驗證等多種中介軟體",
+      "支援 WebSocket 與 Server-Sent Events"
+     ],
+     "audience": "會寫 Go 的後端工程師，特別是從 Node.js Express 轉到 Go 的開發者",
+     "use_cases": [
+      "開發 REST API 給網站或 App 使用",
+      "架設提供靜態檔案與網頁範本的網站伺服器",
+      "把現有 Fiber v2 專案用 CLI 遷移到 v3"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要安裝 Go 1.26 以上，並會用 Go 寫程式與命令列",
+     "limitations": "使用 unsafe，可能不相容最新 Go 版本；請求內容值會被重複使用，不能在處理函式外保留",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
-    "cache_key": "7d23036f050195f1f9e4",
+    "cache_key": "0797d9315c81bff8eaf6",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "超過預算（呼叫次數或時間上限）"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -1786,15 +2241,35 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "Anthropic 官方的互動式教學，一步步教你怎麼寫出好的 Claude 提示詞",
+     "features": [
+      "9 個章節由淺入深，每章都有練習題",
+      "每課附 Example Playground，可改提示詞看結果",
+      "提供解答，附錄介紹串接提示與工具使用"
+     ],
+     "audience": "想學會更有效使用 Claude 等 AI 的人，從初學者到想處理複雜任務的使用者",
+     "use_cases": [
+      "學習提示詞的基本結構與如何清楚下指令",
+      "練習減少 AI 產生幻覺（編造內容）的技巧",
+      "參考法律、金融、程式等產業的複雜提示詞寫法"
+     ],
+     "barrier": "code",
+     "barrier_note": "需執行 Jupyter Notebook 並呼叫 Claude API；另有 Google Sheets 版本較容易上手",
+     "limitations": "教學使用 Claude 3 Haiku 模型，建議依章節順序學習；作者推薦使用較友善的 Google Sheets 版本",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "2157be1492a10b4b5c12",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "超過預算（呼叫次數或時間上限）"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -1845,15 +2320,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "fastai 深度學習教科書，以 Jupyter Notebook 形式免費公開",
+     "features": [
+      "涵蓋深度學習、fastai 與 PyTorch 入門",
+      "共 20 章，從影像、表格資料到 NLP",
+      "每章都能直接在 Google Colab 開啟練習"
+     ],
+     "audience": "想學深度學習、機器學習的學生與自學者，需要願意學 Python",
+     "use_cases": [
+      "跟著線上課程（MOOC）逐章學習深度學習",
+      "在瀏覽器用 Colab 執行範例程式碼練習",
+      "作為已出版紙本書的配套練習教材"
+     ],
+     "barrier": "code",
+     "barrier_note": "可用 Google Colab 在瀏覽器開啟，但內容需要執行與理解 Python 程式碼",
+     "limitations": "程式碼採 GPL v3；文字內容禁止轉載、改格式及商業或廣播使用，只能私人複製",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "277cfd30c23ddffc6066",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "超過預算（呼叫次數或時間上限）"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -1915,15 +2411,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "可以自己架設的開源 AI 資安監控中心，自動分析告警並協助調查",
+     "features": [
+      "整合各資安工具資料，用規則偵測並歸併成事件",
+      "AI 代理調查事件，每個步驟都記錄可供稽核",
+      "提出回應建議，經人工核准後才執行"
+     ],
+     "audience": "企業資安團隊、SOC 分析師、資安工程師與藍隊人員",
+     "use_cases": [
+      "串接 Splunk、Sentinel、CrowdStrike 等來源，集中分析告警",
+      "用本機 AI 模型自動分級告警，並產出調查證據",
+      "將既有 Splunk SPL、KQL 偵測規則轉換後沿用"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要 Docker Compose、8 GB 記憶體、20 GB 硬碟空間，並用命令列安裝",
+     "limitations": "內建本機模型不是頂尖模型；作者表示未測試過雲端模型供應商，部分移植的規則只能部分轉換",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "e725fba12b56f0670f87",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "超過預算（呼叫次數或時間上限）"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -1969,15 +2486,35 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "收集 iPhone 代理 App（Loon、Surge 等）用的去廣告規則與設定檔",
+     "features": [
+      "去廣告規則與重寫，作者表示支援約 538 款 App",
+      "提供 Loon、QuantumultX 的懶人設定檔",
+      "AI 服務分流、封鎖 Apple 系統更新等規則"
+     ],
+     "audience": "在 iPhone 上使用 Loon、Surge、QuantumultX 等代理 App 的使用者",
+     "use_cases": [
+      "在 Loon 或 QuantumultX 匯入規則，擋掉 App 和小程式的廣告",
+      "設定規則封鎖 iOS 系統更新提示",
+      "把 AI 服務的連線導向指定的代理節點"
+     ],
+     "barrier": "install",
+     "barrier_note": "需要購買並設定 Loon、QuantumultX 等 iOS App，還要了解 MITM 憑證和規則匯入",
+     "limitations": "部分規則可能已經失效；抖音、多數銀行等 App 無法完全去廣告；懶人設定檔會覆蓋原有設定；使用後果由使用者自行承擔",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "2fae8c6d547a1cbf77a0",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "超過預算（呼叫次數或時間上限）"
+    "attempts": 1,
+    "error": null
    }
   },
   {
@@ -2032,15 +2569,36 @@
    "repeat_of": null,
    "repeat_reason": null,
    "summary": {
-    "status": "failed",
-    "content": null,
+    "status": "done",
+    "content": {
+     "one_liner": "可以自己架設的登入服務，讓使用者用通行金鑰登入各種應用程式，不需要密碼",
+     "features": [
+      "支援 OpenID Connect 與 OAuth 2.0 登入",
+      "只用通行金鑰（passkey）登入，不需要密碼",
+      "可用 Yubikey 等實體金鑰登入"
+     ],
+     "audience": "自己架設多個服務、想統一登入又覺得 Keycloak 太複雜的人",
+     "use_cases": [
+      "用一把 Yubikey 登入自己架設的所有服務",
+      "替自架的應用程式加上統一的免密碼登入",
+      "可能用來取代較複雜的 Keycloak 等登入系統"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要自己架設伺服器，官方推薦用 Docker 安裝",
+     "limitations": "只支援通行金鑰登入，不能用密碼；作者表示主要適合簡單的使用情境",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
     "model": "claude-opus-5-5",
     "prompt_version": "c1",
     "cache_key": "9e8f7f71b8458f730ca3",
     "has_readme": true,
     "from_cache": false,
-    "attempts": 0,
-    "error": "超過預算（呼叫次數或時間上限）"
+    "attempts": 1,
+    "error": null
    }
   }
  ],
@@ -2386,14 +2944,15 @@
   "enabled": true,
   "reason": null,
   "model": "claude-opus-5-5",
-  "attempted": 27,
-  "done": 4,
-  "failed": 27,
+  "attempted": 54,
+  "done": 31,
+  "failed": 0,
   "skipped": 0,
   "cached": 4,
-  "calls": 40,
-  "input_tokens": 0,
-  "output_tokens": 0,
-  "cost_usd": 0.0
- }
+  "calls": 67,
+  "input_tokens": 172923,
+  "output_tokens": 17290,
+  "cost_usd": 1.238814
+ },
+ "summary_backfilled_at": "2026-12-16T16:39:36+08:00"
 }
