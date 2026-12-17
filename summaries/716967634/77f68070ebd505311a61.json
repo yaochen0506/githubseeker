@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "77f68070ebd505311a61",
+ "repo_id": 716967634,
+ "full_name": "garethgeorge/backrest",
+ "created_at": "2026-12-17T08:13:30+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "730174c6a3bcbfc276bf0daee28c55536622294681c146adad7b2d9927448698",
+ "has_readme": true,
+ "readme_chars": 9083,
+ "content": {
+  "one_liner": "替備份工具 restic 加上網頁操作介面，讓你用瀏覽器設定、排程和還原備份",
+  "features": [
+   "用網頁建立備份庫、瀏覽快照並還原檔案",
+   "用 Cron 排程自動備份與清理、檢查等維護",
+   "支援 S3、B2、SFTP、rclone 等多種儲存空間"
+  ],
+  "audience": "想定期備份電腦或 NAS 資料、又不想記 restic 指令的使用者與家用伺服器玩家",
+  "use_cases": [
+   "在 NAS 上架設，從其他電腦用瀏覽器管理備份",
+   "排程把電腦檔案自動備份到雲端儲存空間",
+   "備份完成或失敗時，發通知到 Discord 或 Slack"
+  ],
+  "barrier": "install",
+  "barrier_note": "Windows 有安裝程式；Linux、macOS 需用命令列安裝腳本或 Docker，之後用瀏覽器操作",
+  "limitations": "預設只能從本機連線，遠端存取需另外設定；macOS 可能需授予完整磁碟取用權限；rustic 支援為實驗功能；介面翻譯不保證準確",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

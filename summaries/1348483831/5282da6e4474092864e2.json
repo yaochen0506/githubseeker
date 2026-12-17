@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "5282da6e4474092864e2",
+ "repo_id": 1348483831,
+ "full_name": "crmne/spotifast",
+ "created_at": "2026-12-17T08:12:20+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "a1552b6458b3cea8488513610e29b66cb48101554c802b52773335ee22bafd8e",
+ "has_readme": true,
+ "readme_chars": 8824,
+ "content": {
+  "one_liner": "用 Rust 寫成的輕量 Spotify 桌面軟體，支援 Linux、macOS、Windows",
+  "features": [
+   "瀏覽音樂庫、搜尋、播放本機音樂檔和看歌詞",
+   "支援 Spotify Connect，可遙控其他裝置播放",
+   "Winamp 風格迷你播放器與 MilkDrop 視覺效果"
+  ],
+  "audience": "有 Spotify Premium、想用更輕巧的桌面播放器的使用者，以及喜歡 Winamp 懷舊介面的人",
+  "use_cases": [
+   "在電腦上用不靠瀏覽器引擎的軟體聽 Spotify",
+   "從電腦遙控 Google Cast 或 Sonos 喇叭播放音樂",
+   "搭配 Winamp 面板和音樂視覺效果聽歌"
+  ],
+  "barrier": "install",
+  "barrier_note": "需要安裝軟體，並到 Spotify 開發者後台建立應用程式取得 Client ID",
+  "limitations": "播放需要 Spotify Premium，免費帳號只能瀏覽和搜尋；Windows ARM 版沒有 MilkDrop；非 Spotify 官方專案",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

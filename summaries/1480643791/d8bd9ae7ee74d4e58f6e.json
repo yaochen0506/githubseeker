@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "d8bd9ae7ee74d4e58f6e",
+ "repo_id": 1480643791,
+ "full_name": "LewisOrton/tailremote",
+ "created_at": "2026-12-17T08:11:04+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "5b4f9ed90f32944d1c46b62535328beede4c4d0619dea82877d7b865e1819d08",
+ "has_readme": true,
+ "readme_chars": 9767,
+ "content": {
+  "one_liner": "很小的遠端桌面主程式，透過 Tailscale 或區域網路，用瀏覽器就能遠端操控電腦",
+  "features": [
+   "主程式約 0.5 MB，支援 macOS、Windows、Omarchy",
+   "用任何瀏覽器或掃 QR code 連線，不用裝看端 App",
+   "支援虛擬螢幕、遠端解鎖與檔案拖放傳輸"
+  ],
+  "audience": "已在使用 Tailscale 或自建 VPN、想遠端操控自己電腦的進階使用者",
+  "use_cases": [
+   "用手機或 iPad 的瀏覽器遠端操作家裡的 Mac 或 Windows 電腦",
+   "操控沒有接螢幕的 Mac，透過虛擬螢幕使用桌面",
+   "在遠端電腦與手邊裝置之間拖放傳送檔案"
+  ],
+  "barrier": "install",
+  "barrier_note": "需在被控電腦安裝主程式並設定 Tailscale HTTPS 憑證或區域網路模式；Linux 版需用命令列",
+  "limitations": "需 Tailscale 或 LAN/VPN，不適合臨時幫不懂技術的人遠端支援；不支援 HDR、4:4:4 與遊戲手把串流",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

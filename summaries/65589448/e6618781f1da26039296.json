@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "e6618781f1da26039296",
+ "repo_id": 65589448,
+ "full_name": "vpinball/vpinball",
+ "created_at": "2026-12-17T08:12:38+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "6cd9f0377008955b959b6720a085b72fbba0d5383b994e448dc56a4ac1f6e43c",
+ "has_readme": true,
+ "readme_chars": 2748,
+ "content": {
+  "one_liner": "開源的彈珠台模擬器與編輯器，可以在電腦、手機或 VR 上玩虛擬彈珠台",
+  "features": [
+   "模擬彈珠台物理效果，支援多種繪圖技術",
+   "內建編輯器，可重建或自行設計彈珠台",
+   "內建選單介面，可瀏覽並啟動各種彈珠台"
+  ],
+  "audience": "彈珠台愛好者、想自製虛擬彈珠機台的玩家，以及想設計彈珠台的創作者",
+  "use_cases": [
+   "在電腦、平板或手機上玩重建的經典彈珠台",
+   "搭配專用控制器打造家用虛擬彈珠台機台",
+   "用 VR 頭戴裝置體驗彈珠台"
+  ],
+  "barrier": "install",
+  "barrier_note": "需下載安裝程式並另外取得彈珠台檔案；iOS 與 Android 版可從應用程式商店免費下載",
+  "limitations": "舊版 DirectX 9 與 OpenGL 版本已不建議使用；Windows arm64 版仍屬實驗性質；HDR 僅支援 BGFX (D3D11/12) 版",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

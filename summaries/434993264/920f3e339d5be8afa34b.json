@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "920f3e339d5be8afa34b",
+ "repo_id": 434993264,
+ "full_name": "zalexdev/strykerapp",
+ "created_at": "2026-12-17T08:13:18+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "44a9ba72cd5c29121be518dfce257c9a99e69d95e8db6028b898be8d850e39aa",
+ "has_readme": true,
+ "readme_chars": 6377,
+ "content": {
+  "one_liner": "把多種網路與無線安全測試工具整合在 Android App",
+  "features": [
+   "整合 Nmap、Metasploit、Nuclei 等工具並附內建終端機",
+   "掃描 Wi-Fi、擷取 handshake 與 WPS 相關測試",
+   "支援 USB HID 注入與 USB gadget 設定"
+  ],
+  "audience": "在已取得授權下進行資安測試、研究或學習的人",
+  "use_cases": [
+   "對自己擁有的區域網路做主機探索與連接埠掃描",
+   "在授權範圍內測試 Wi-Fi 的安全性",
+   "可能用於資安教學與研究練習"
+  ],
+  "barrier": "code",
+  "barrier_note": "需 root 過的 Android 裝置，部分功能需外接 USB Wi-Fi 介面卡",
+  "limitations": "作者表示僅限經授權的測試、教育與研究，使用者須自行遵守法律並取得同意，作者不負濫用責任。",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

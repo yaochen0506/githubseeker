@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "c3dd6b021e7768266ea8",
+ "repo_id": 1100776768,
+ "full_name": "anthropics/claude-plugins-official",
+ "created_at": "2026-12-17T08:11:41+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "0ad585affb165c5793795b6ce557905585be104e44ca674020b7dff000f51b16",
+ "has_readme": true,
+ "readme_chars": 3676,
+ "content": {
+  "one_liner": "Anthropic 官方維護的 Claude Code 外掛集合，可直接在 Claude Code 裡安裝",
+  "features": [
+   "收錄 Anthropic 自家開發的 Claude Code 外掛",
+   "用 /plugin 指令直接安裝或瀏覽外掛",
+   "包含 Discord、Telegram 等頻道外掛"
+  ],
+  "audience": "使用 Claude Code 的開發者，以及想開發 Claude Code 外掛的人",
+  "use_cases": [
+   "在 Claude Code 中安裝官方外掛來擴充功能",
+   "參考範例外掛的結構，開發自己的外掛",
+   "可能用頻道外掛把 Claude Code 接到 Discord 或 Telegram"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要先安裝 Claude Code，並在命令列輸入外掛安裝指令",
+  "limitations": "只收錄 Anthropic 自家外掛，第三方外掛改由官方網站提交；PR 不再受理；安裝前要自行確認外掛可信",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

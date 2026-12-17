@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "8134c4eb0481dc13f627",
+ "repo_id": 1140828898,
+ "full_name": "anthropics/knowledge-work-plugins",
+ "created_at": "2026-12-17T08:10:58+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "ea2187b092baed705c59addf16d40aae39fd029dc0a5fb107aa928496ee8c731",
+ "has_readme": true,
+ "readme_chars": 5597,
+ "content": {
+  "one_liner": "Anthropic 官方外掛集，讓 Claude 化身業務、法務、財務等職務的專業助手",
+  "features": [
+   "提供 11 個職務外掛，涵蓋業務、客服、行銷、法務等",
+   "可串接 Slack、Notion、Jira 等常用工具",
+   "提供斜線指令，例如通話前準備、撰寫 SQL 查詢"
+  ],
+  "audience": "使用 Claude Cowork 或 Claude Code 的上班族、知識工作者與企業團隊",
+  "use_cases": [
+   "業務人員研究潛在客戶、準備通話並草擬開發信",
+   "法務人員審閱合約、初步分類 NDA",
+   "團隊修改外掛設定，可能用來加入公司術語與流程"
+  ],
+  "barrier": "install",
+  "barrier_note": "需要 Claude 帳號，並在 Cowork 中安裝外掛；自訂外掛要編輯 markdown 與 JSON 檔案",
+  "limitations": "只收錄 Anthropic 自家外掛，不是所有 Claude 外掛的清單；這個儲存庫不會積極處理 Pull Request",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

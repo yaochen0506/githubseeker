@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "18cb8e3639727be9e901",
+ "repo_id": 334567245,
+ "full_name": "alirezadir/AIMLInterviews",
+ "created_at": "2026-12-17T08:13:05+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "59eed503a034d20ec50378760956615c038d9b8b7dc82ccf1a19b4d165ea6a0e",
+ "has_readme": true,
+ "readme_chars": 3080,
+ "content": {
+  "one_liner": "準備 AI 與機器學習職位技術面試的完整指南，涵蓋程式、系統設計與行為面試",
+  "features": [
+   "分五章整理程式題、ML 知識、系統設計與行為面試",
+   "涵蓋生成式 AI、Agentic AI 等新主題與學習資源",
+   "提供 MCP Server，讓 AI 助理變成面試教練"
+  ],
+  "audience": "想應徵大型科技公司 AI／ML 工程師、應用科學家、技術主管等職位的求職者",
+  "use_cases": [
+   "準備 FAANG 等大型科技公司的 ML 技術面試",
+   "複習生成式 AI 與 Agentic AI 系統設計概念",
+   "搭配 AI 助理練習題目、取得提示與答案回饋"
+  ],
+  "barrier": "code",
+  "barrier_note": "閱讀指南不需安裝，但內容需程式與 ML 背景；MCP 教練需下載專案並設定",
+  "limitations": "各公司面試結構不一，新創較客製化；主要針對 ML 工程與應用科學職位，資料科學等職位僅部分適用",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

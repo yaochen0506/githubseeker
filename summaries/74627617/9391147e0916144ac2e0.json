@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "9391147e0916144ac2e0",
+ "repo_id": 74627617,
+ "full_name": "commaai/openpilot",
+ "created_at": "2026-12-17T08:10:41+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "422c1b4af9960846e55b3f88745bd5d9e849c2766f545958e7497258c7a0a81e",
+ "has_readme": true,
+ "readme_chars": 5140,
+ "content": {
+  "one_liner": "開源的機器人作業系統，目前用來升級 325 款以上車型的駕駛輔助功能",
+  "features": [
+   "升級支援車款原有的駕駛輔助系統",
+   "提供正式版、測試版等多種預先建置的版本",
+   "預設上傳行車資料，可自行關閉"
+  ],
+  "audience": "擁有支援車款、願意購買專用硬體的車主，以及想參與開發的工程師",
+  "use_cases": [
+   "在支援車款上安裝 comma four，強化駕駛輔助功能",
+   "開發者參與程式碼貢獻或領取 bounty 獎金",
+   "研究人員可能用於駕駛輔助相關研究"
+  ],
+  "barrier": "install",
+  "barrier_note": "需購買 comma four 裝置與車用線組，並安裝到支援車款上",
+  "limitations": "作者表示這是僅供研究用的 alpha 版軟體，不是產品、沒有保固；使用者須自行遵守法規，預設會上傳行車資料",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "4afd6a4d212a45e5a960",
+ "repo_id": 279067598,
+ "full_name": "MAZHARMIK/Interview_DS_Algo",
+ "created_at": "2026-12-17T08:12:59+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "46b0be7b2413ca484e15103d3badb2bf60ec5ada4f3ff624da5708d7dcfd8637",
+ "has_readme": true,
+ "readme_chars": 1813,
+ "content": {
+  "one_liner": "依主題整理的程式面試考題 C++ 解答合集，標註哪些公司考過",
+  "features": [
+   "依樹、DP、圖等主題與子主題分類解答",
+   "每題附題目連結與出題公司標籤、出現頻率",
+   "部分題目附作者的 Hinglish 影片講解"
+  ],
+  "audience": "準備軟體工程師程式面試、想練習資料結構與演算法的求職者或學生",
+  "use_cases": [
+   "準備科技公司面試時，依主題刷題並對照 C++ 解答",
+   "查詢特定公司考過哪些題目，針對性練習",
+   "看不懂解法時搭配作者影片講解學習"
+  ],
+  "barrier": "code",
+  "barrier_note": "內容是 C++ 程式碼解答，需要具備基本寫程式能力才看得懂",
+  "limitations": "影片講解使用 Hinglish（印地語夾英語）；README 未標示授權",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "5775bbfc0a374310908b",
+ "repo_id": 1497571407,
+ "full_name": "lymvista/DeskDive",
+ "created_at": "2026-12-17T08:11:16+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "bb82ad778d9360338ff5637f86db15479e3a94d40a8549f4d4a8a61ed00d3d82",
+ "has_readme": true,
+ "readme_chars": 11587,
+ "content": {
+  "one_liner": "讓你自選的 AI 模型看螢幕、動滑鼠鍵盤，替你操作電腦的開源工具",
+  "features": [
+   "支援 DeepSeek、Gemini Live、Ollama 等多種模型",
+   "內建 MCP 伺服器，可接 Claude Code 等工具",
+   "移動滑鼠即可接手，危險操作需本機確認"
+  ],
+  "audience": "想讓 AI 代為操作桌面的開發者，以及使用 Claude Code、Codex 等 AI 程式工具的人",
+  "use_cases": [
+   "用語音或文字指令，讓 AI 在瀏覽器或繪圖網頁上點擊操作",
+   "讓 Claude Code、Cursor 等程式助理透過 MCP 控制桌面",
+   "用本機 Ollama 模型做桌面自動化，可能不需付費雲端服務"
+  ],
+  "barrier": "code",
+  "barrier_note": "需用命令列安裝與設定，並自備模型 API 金鑰或本機模型",
+  "limitations": "主要在 Linux X11 測試；Wayland 支援仍在開發，原生 Wayland 尚不能操作滑鼠鍵盤。效能數據為作者在 RTX 4090 上自測",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

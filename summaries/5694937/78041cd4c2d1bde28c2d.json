@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "78041cd4c2d1bde28c2d",
+ "repo_id": 5694937,
+ "full_name": "jonobr1/two.js",
+ "created_at": "2026-12-17T08:12:49+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "abf1e47d9fd42d6e8e318c5a417792f9faa5de90882c7c603cc4af392013788e",
+ "has_readme": true,
+ "readme_chars": 3430,
+ "content": {
+  "one_liner": "在網頁上畫 2D 圖形和動畫的 JavaScript 函式庫",
+  "features": [
+   "同一套 API 可用 SVG、Canvas、WebGL 繪圖",
+   "可匯入 SVG 圖檔並自動清理不安全內容",
+   "可在伺服器端搭配 Node Canvas 輸出畫面"
+  ],
+  "audience": "想在網頁上做 2D 繪圖、動畫或互動視覺效果的前端開發者與創意程式設計者",
+  "use_cases": [
+   "在網頁上做出旋轉方塊之類的 2D 動畫",
+   "在 React 或 Angular 專案中加入向量圖形",
+   "在伺服器上產生並儲存動畫影格"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會寫 HTML 與 JavaScript，自訂建置還需安裝 Node.js",
+  "limitations": "尚未支援完整的 tree shaking；伺服器端執行需另外安裝 Node Canvas；two.interpret() 不會清理 SVG 內容",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

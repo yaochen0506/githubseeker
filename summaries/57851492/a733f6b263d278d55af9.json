@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "a733f6b263d278d55af9",
+ "repo_id": 57851492,
+ "full_name": "Zylann/godot_voxel",
+ "created_at": "2026-12-17T08:12:25+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "5b81d8e394d0e1deef85873b7c6c5c7f5dae9fd5c82da0126b3e9f00378f664f",
+ "has_readme": true,
+ "readme_chars": 1513,
+ "content": {
+  "one_liner": "替 Godot 遊戲引擎加入可即時挖掘、建造的立體方塊或平滑地形",
+  "features": [
+   "可在遊戲中即時編輯的 3D 地形，支援洞穴與懸崖",
+   "支援 Minecraft 風格方塊地形與平滑地形",
+   "無限地形分區載入，並可自動擺放植物與岩石"
+  ],
+  "audience": "使用 Godot Engine 4 開發 3D 遊戲、需要可破壞或無限地形的遊戲開發者",
+  "use_cases": [
+   "製作類似 Minecraft 的方塊建造遊戲",
+   "製作玩家可挖隧道、改變地貌的 3D 遊戲",
+   "用自訂產生器生成無限延伸的遊戲世界"
+  ],
+  "barrier": "code",
+  "barrier_note": "需會使用 Godot Engine 4 開發遊戲，並安裝這個 C++ 模組",
+  "limitations": "多人連線同步、平滑地形貼圖、方塊地形的細節層次與 GDExtension 支援仍在開發中",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

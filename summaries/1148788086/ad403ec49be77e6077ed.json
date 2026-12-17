@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "ad403ec49be77e6077ed",
+ "repo_id": 1148788086,
+ "full_name": "mattpocock/skills",
+ "created_at": "2026-12-17T08:10:30+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "01f8c6e0bb550cf8a552ab48abcf094de43ad1e5e8fde9424e81d9baeb135180",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "給 AI 寫程式助理用的一組技能指令，幫工程師用更紮實的方式開發軟體",
+  "features": [
+   "/grill-me 讓 AI 反覆追問，先釐清需求",
+   "/tdd、/diagnosing-bugs 協助測試與除錯",
+   "建立專案共用詞彙表與架構改善報告"
+  ],
+  "audience": "使用 Claude Code、Codex、GitHub Copilot 等 AI 程式助理的軟體工程師",
+  "use_cases": [
+   "動手改程式前，讓 AI 先詳細訪問你想做什麼",
+   "把討論內容整理成規格書與工作票，發到 issue tracker",
+   "定期掃描程式碼，找出可以改善架構的地方"
+  ],
+  "barrier": "code",
+  "barrier_note": "需用命令列安裝到 Claude Code、Codex 等 AI 程式助理，並具備開發經驗",
+  "limitations": "外掛與 skills.sh 安裝方式擇一，兩者都裝會重複；架構改善技能只會找出問題，不會幫你整理好老舊程式碼",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

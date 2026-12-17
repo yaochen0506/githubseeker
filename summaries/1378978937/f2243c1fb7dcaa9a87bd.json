@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "f2243c1fb7dcaa9a87bd",
+ "repo_id": 1378978937,
+ "full_name": "sqfcyily/deva",
+ "created_at": "2026-12-17T08:11:29+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "174f6d0a669eaa84689f11f6f0230c172c7f16c1ce533dc031cac91a3e76f523",
+ "has_readme": true,
+ "readme_chars": 10387,
+ "content": {
+  "one_liner": "以對話操作的本機桌面 AI Agent，交代目標就能自動完成",
+  "features": [
+   "多角色對話，主角色可按需加入成員分工並行處理",
+   "內建瀏覽器、工作區、子智能體與定時任務等工具",
+   "支援技能、MCP 服務，資料全部保存在本機"
+  ],
+  "audience": "想用對話方式指揮 AI 完成寫程式、寫作、資料整理等工作的桌面使用者",
+  "use_cases": [
+   "交代目標後讓 AI 自行調研、動手並交付成果",
+   "掛載本地資料夾，讓 AI 讀寫檔案與執行命令",
+   "設定定時任務，無人值守自動執行並通知"
+  ],
+  "barrier": "install",
+  "barrier_note": "需下載安裝桌面軟體並填入模型 API 密鑰，安裝包未經正式簽署",
+  "limitations": "作者表示不設授權彈框，檔案讀寫與命令執行不受限，建議在版本控制下使用",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

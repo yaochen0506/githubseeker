@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "b480df556285ce3f3980",
+ "repo_id": 709588939,
+ "full_name": "ashishps1/awesome-leetcode-resources",
+ "created_at": "2026-12-17T08:12:54+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "dc140742c2157a45c04e21a8374e44f4e9921f12c81d181e1dc4e5cf2c8f17f4",
+ "has_readme": true,
+ "readme_chars": 2176,
+ "content": {
+  "one_liner": "整理學習資料結構、演算法與準備程式面試資源的清單",
+  "features": [
+   "依主題整理資料結構與演算法基礎概念文章",
+   "歸納 LeetCode 常見解題模式與範本",
+   "收錄精選題單、YouTube 影片、課程與書籍"
+  ],
+  "audience": "想學資料結構與演算法、準備軟體工程師程式面試的學生與求職者",
+  "use_cases": [
+   "準備程式面試時，照 Blind 75 等精選題單刷 LeetCode",
+   "從零開始依主題學習陣列、樹、圖等基礎概念",
+   "透過視覺化動畫與影片理解演算法運作"
+  ],
+  "barrier": "online",
+  "barrier_note": "直接在網頁上瀏覽資源清單即可，但內容本身需要具備程式基礎",
+  "limitations": "README 未說明",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}
