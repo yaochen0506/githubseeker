@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "e65ea7efa2e846b78cba",
+ "repo_id": 1393935935,
+ "full_name": "Leonxlnx/cinetic",
+ "created_at": "2026-12-18T06:10:57+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "490b7acd71f7b5f78f942bb732879bcfb8b2853df4563fa5f11098deb85a7d86",
+ "has_readme": true,
+ "readme_chars": 4612,
+ "content": {
+  "one_liner": "讓 AI 程式助理用程式碼製作產品發表影片與動態設計的技能包",
+  "features": [
+   "協助 AI 助理撰寫腳本、製作動畫並配合音樂剪輯",
+   "內建八種合成特效範例與字體動態排版工具",
+   "產出影片同時附上可修改的原始程式碼"
+  ],
+  "audience": "使用 Claude Code 或 Codex 等 AI 程式助理、想製作產品宣傳影片的開發者與團隊",
+  "use_cases": [
+   "為新產品或新功能製作 20～60 秒的發表影片",
+   "製作無聲也看得懂的科普解說動畫，例如日蝕原理",
+   "修改程式碼中的一個參數來調整影片配色或文字"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 AI 程式助理、命令列操作，本機算圖需 Python 3.10 以上與 FFmpeg",
+  "limitations": "音效庫的錄音各有授權條款，需自行確認並在影片中標註；預設輸出 1920×1080、60 fps",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

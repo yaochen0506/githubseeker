@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "70c36841a154021a7b4b",
+ "repo_id": 21938243,
+ "full_name": "rust-unofficial/awesome-rust",
+ "created_at": "2026-12-18T06:13:43+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "9544cac74636806e1abbbd382651d92d79c5507742f59631eed2190d0c4c49ed",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "整理 Rust 程式語言相關應用程式、開發工具、函式庫與學習資源的精選清單",
+  "features": [
+   "依分類整理 Rust 寫成的應用程式，如終端機、VPN、編輯器",
+   "收錄建置、除錯、測試等開發工具",
+   "涵蓋 AI、資料庫、GUI 等多種領域的函式庫"
+  ],
+  "audience": "Rust 開發者、想學 Rust 的人，以及想找 Rust 寫成的實用軟體的使用者",
+  "use_cases": [
+   "尋找特定領域可用的 Rust 函式庫或開發工具",
+   "瀏覽用 Rust 開發的桌面軟體，例如 SSH 用戶端或終端機",
+   "可能作為學習 Rust 時的資源入口"
+  ],
+  "barrier": "online",
+  "barrier_note": "清單本身打開網頁就能瀏覽，但清單裡的工具大多需要安裝，有些還得會寫程式",
+  "limitations": "README 未說明",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

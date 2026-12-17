@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "aa572abca7bc82100364",
+ "repo_id": 1423412935,
+ "full_name": "LTSharpe/OblivionRemasteredPerformanceFix",
+ "created_at": "2026-12-18T06:13:03+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "976e4efc615c1fce00cdf0792e69e0f88e6620c0df1c0717d2a391064f76ec97",
+ "has_readme": true,
+ "readme_chars": 4698,
+ "content": {
+  "one_liner": "讓《Oblivion Remastered》在畫質不變的情況下跑得更順、更少卡頓的免費模組",
+  "features": [
+   "從遊戲程式碼層面提升城鎮與人群場景的 FPS",
+   "修正 40 多項當機、凍結與音效畫面問題",
+   "支援 AMD FSR 4 補幀與 PS4 手把藍牙連線"
+  ],
+  "audience": "玩《Oblivion Remastered》、覺得城鎮或移動時卡頓的 PC 玩家",
+  "use_cases": [
+   "在 Steam 或 Game Pass 版遊戲中安裝，減少旅行時的卡頓",
+   "用附帶的跑分工具比較裝模組前後的效能差異",
+   "在 Steam Deck 或 Mac（CrossOver）上改善遊戲流暢度"
+  ],
+  "barrier": "install",
+  "barrier_note": "需下載 zip 解壓到遊戲資料夾，Linux 版還要設定啟動參數",
+  "limitations": "作者表示效能提升幅度依電腦而異；遊戲更新後不相符的修正會自動停用；部分防毒軟體可能誤報",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

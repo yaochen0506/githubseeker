@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "f10dd56d3afb29c14e36",
+ "repo_id": 1309751899,
+ "full_name": "truefoundry/trueforge",
+ "created_at": "2026-12-18T06:11:20+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "be322a707ee8d1341f7f9e0d788c290e3809ca74ed2d4a948f4249da927e7599",
+ "has_readme": true,
+ "readme_chars": 4491,
+ "content": {
+  "one_liner": "開源的 AI 代理執行平台，讓大型語言模型變成能實際做事的代理",
+  "features": [
+   "支援 OpenAI、Anthropic、Gemini 等多家模型",
+   "可接 MCP 工具、Skills 與隔離沙盒執行程式碼",
+   "提供聊天介面、HTTP API 與 TypeScript SDK"
+  ],
+  "audience": "想建置與部署 AI 代理的開發者與工程團隊",
+  "use_cases": [
+   "在自己電腦上用本機模式試做並測試 AI 代理",
+   "團隊用 Docker Compose 或 Helm 部署共用的代理服務",
+   "設定排程，讓存好的代理定期自動執行任務"
+  ],
+  "barrier": "code",
+  "barrier_note": "需用命令列以 npx 啟動，並準備模型 API 金鑰；團隊部署需 Postgres 與 Redis",
+  "limitations": "本機模式預設沒有登入機制，只適合在自己電腦使用；沙盒目前只支援 Daytona。效能比較為作者表示",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

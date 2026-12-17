@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "d35b195b0758f817eba3",
+ "repo_id": 15111821,
+ "full_name": "grafana/grafana",
+ "created_at": "2026-12-18T06:13:54+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "a321465cfc0d623020397c0115c549806ffb447ac70a479ea40d97f270268b6a",
+ "has_readme": true,
+ "readme_chars": 2194,
+ "content": {
+  "one_liner": "把各種來源的監控數據、日誌做成圖表儀表板，並可設定警報的開源平台",
+  "features": [
+   "彈性圖表與可重複使用的動態儀表板",
+   "探索指標與日誌，並排比較不同時段",
+   "視覺化設定警報，通知 Slack 等系統"
+  ],
+  "audience": "需要監控系統或服務狀態的維運人員、工程師，以及想把資料做成圖表的資料分析團隊",
+  "use_cases": [
+   "把 Prometheus、MySQL 等資料來源的指標做成團隊共用儀表板",
+   "重要指標異常時自動發送通知到 Slack 或 PagerDuty",
+   "從指標切換到日誌，搜尋或即時查看日誌內容"
+  ],
+  "barrier": "install",
+  "barrier_note": "需自行安裝架設，並連接 Prometheus、資料庫等資料來源；可先在官方示範網站試玩",
+  "limitations": "採用 AGPL-3.0-only 授權，部分 Apache-2.0 例外需另外查看授權說明文件",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

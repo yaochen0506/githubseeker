@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "7d3523594cb49f390334",
+ "repo_id": 26066727,
+ "full_name": "mermaid-js/mermaid",
+ "created_at": "2026-12-18T06:13:21+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "f0b7480d8d07645b551a97249d7dccd6951f037465261a78f095beae3f3fce4a",
+ "has_readme": true,
+ "readme_chars": 7774,
+ "content": {
+  "one_liner": "用類似 Markdown 的簡單文字，自動畫出流程圖、時序圖等各種圖表",
+  "features": [
+   "支援流程圖、甘特圖、圓餅圖、心智圖等 20 多種圖表",
+   "寫文字就能產生圖表，不必拖拉排版",
+   "可在 GitHub 的 Markdown 中直接顯示圖表"
+  ],
+  "audience": "需要畫流程圖或寫文件的工程師、專案管理者，以及想用 Live Editor 快速畫圖的一般人",
+  "use_cases": [
+   "在技術文件或 GitHub 說明中加入流程圖、時序圖",
+   "用甘特圖或時間軸規劃專案進度",
+   "用心智圖整理想法，可能也適合做簡報示意圖"
+  ],
+  "barrier": "online",
+  "barrier_note": "開啟官方 Live Editor 網頁即可畫圖，但需學習簡單的圖表文字語法；整合進網站則需寫程式",
+  "limitations": "v13 為重寫版本，程式碼結構大幅變動；作者表示難保證過濾惡意程式碼無漏洞，沙盒模式會限制部分互動功能",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

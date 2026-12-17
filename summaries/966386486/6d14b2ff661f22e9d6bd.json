@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "6d14b2ff661f22e9d6bd",
+ "repo_id": 966386486,
+ "full_name": "google-ai-edge/LiteRT-LM",
+ "created_at": "2026-12-18T06:12:22+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "87412ef7788078f56b524c62ace4e3804c0f28858cfedc5f423f08e878f5b57c",
+ "has_readme": true,
+ "readme_chars": 6044,
+ "content": {
+  "one_liner": "Google 開源的框架，讓大型語言模型直接在手機、電腦等裝置上執行",
+  "features": [
+   "支援 Android、iOS、網頁、桌機與 Raspberry Pi",
+   "可用 GPU、NPU 加速，支援圖像與語音輸入",
+   "支援 Gemma、Llama、Qwen 等模型與工具呼叫"
+  ],
+  "audience": "想在裝置上離線執行 AI 模型的 App 開發者與工程師",
+  "use_cases": [
+   "在 Android 或 iOS App 中加入不需連網的 AI 對話功能",
+   "在筆電上用命令列執行 Gemma 4 或 Qwen 4 等模型",
+   "在 Google AI Edge Gallery App 中直接試用模型"
+  ],
+  "barrier": "code",
+  "barrier_note": "需使用命令列或 Python、Kotlin、C++ 等 API；只想體驗可下載 Gallery App",
+  "limitations": "0.20.0 是最後支援 Python 3.10 的版本，之後需要 Python 3.11 以上；Swift 與 JavaScript API 仍是早期預覽版",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "662919a0e71ae730b802",
+ "repo_id": 721767116,
+ "full_name": "clash-verge-rev/clash-verge-rev",
+ "created_at": "2026-12-18T06:11:26+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "450e6e4488b8fc260f7f275ac17bec4443d141992bf54fe0e07b08a47f04a1dc",
+ "has_readme": true,
+ "readme_chars": 3760,
+ "content": {
+  "one_liner": "一款以 Tauri 打造的 Clash Meta 圖形介面代理軟體，支援三大電腦平台",
+  "features": [
+   "內建 Clash.Meta (mihomo) 核心，可切換版本",
+   "支援系統代理與 TUN 虛擬網卡模式",
+   "視覺化節點、規則編輯與 WebDav 備份同步"
+  ],
+  "audience": "需要在 Windows、macOS 或 Linux 上管理 Clash 代理設定的使用者",
+  "use_cases": [
+   "在電腦上匯入並管理 Clash 設定檔，切換代理節點",
+   "用 TUN 模式讓整台電腦的網路流量走代理",
+   "透過 WebDav 在多台電腦間備份與同步設定"
+  ],
+  "barrier": "install",
+  "barrier_note": "需從發布頁面下載對應系統的安裝檔，並自備代理設定檔或節點",
+  "limitations": "支援 Windows (x64/x86)、Linux (x64/arm64)、macOS 11+；AutoBuild 版可能有缺陷。作者表示不收集使用者資料",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

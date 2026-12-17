@@ -1,0 +1,2725 @@
+{
+ "schema_version": "1",
+ "score_version": "d2",
+ "edition_id": "2026-12-18",
+ "business_date": "2026-12-18",
+ "generated_at": "2026-12-18T06:10:51+08:00",
+ "run_id": "20261218T060729-50169232368.1",
+ "status": "normal",
+ "coverage": {
+  "sources_ok": [
+   "all-daily",
+   "all-weekly",
+   "python-daily",
+   "python-weekly",
+   "typescript-daily",
+   "typescript-weekly",
+   "zh-daily",
+   "zh-weekly",
+   "javascript-daily",
+   "javascript-weekly",
+   "go-daily",
+   "go-weekly",
+   "rust-daily",
+   "rust-weekly",
+   "jupyter-daily",
+   "jupyter-weekly",
+   "cpp-daily",
+   "cpp-weekly",
+   "java-daily",
+   "java-weekly",
+   "new-30d",
+   "new-7d"
+  ],
+  "sources_failed": []
+ },
+ "picks": [
+  {
+   "slot": "main",
+   "position": 1,
+   "category": "ai-agents",
+   "repo_id": 1393935935,
+   "full_name": "Leonxlnx/cinetic",
+   "html_url": "https://github.com/Leonxlnx/cinetic",
+   "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "language": "TypeScript",
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "launch-video",
+    "motion-design",
+    "remotion"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2026-09-28T22:57:22Z",
+   "pushed_at": "2026-12-16T16:54:37Z",
+   "stars": 2955,
+   "forks": 212,
+   "metric_method": "trending_daily",
+   "growth_per_day": 670.0,
+   "score": 95.7,
+   "score_breakdown": {
+    "s_abs": 0.9421,
+    "s_rel": 1.0
+   },
+   "trending_hits": [
+    {
+     "source_id": "typescript-daily",
+     "rank": 5,
+     "period": "daily",
+     "period_stars": 670
+    },
+    {
+     "source_id": "typescript-weekly",
+     "rank": 8,
+     "period": "weekly",
+     "period_stars": 829
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +670 星（TypeScript 日榜第 5 名）",
+    "也在 TypeScript 週榜第 8 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "讓 AI 程式助理用程式碼製作產品發表影片與動態設計的技能包",
+     "features": [
+      "協助 AI 助理撰寫腳本、製作動畫並配合音樂剪輯",
+      "內建八種合成特效範例與字體動態排版工具",
+      "產出影片同時附上可修改的原始程式碼"
+     ],
+     "audience": "使用 Claude Code 或 Codex 等 AI 程式助理、想製作產品宣傳影片的開發者與團隊",
+     "use_cases": [
+      "為新產品或新功能製作 20～60 秒的發表影片",
+      "製作無聲也看得懂的科普解說動畫，例如日蝕原理",
+      "修改程式碼中的一個參數來調整影片配色或文字"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要 AI 程式助理、命令列操作，本機算圖需 Python 3.10 以上與 FFmpeg",
+     "limitations": "音效庫的錄音各有授權條款，需自行確認並在影片中標註；預設輸出 1920×1080、60 fps",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "e65ea7efa2e846b78cba",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 2,
+   "category": "everyday-tools",
+   "repo_id": 1420521458,
+   "full_name": "FortoGraphy/prism-download-manager",
+   "html_url": "https://github.com/FortoGraphy/prism-download-manager",
+   "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
+   "language": "Rust",
+   "topics": [
+    "bittorrent",
+    "browser-extension",
+    "cross-platform",
+    "download-accelerator",
+    "download-manager",
+    "downloader",
+    "huggingface",
+    "idm-alternative",
+    "internet-download-manager",
+    "linux",
+    "macos",
+    "open-source",
+    "rust",
+    "tauri",
+    "tauri-app",
+    "torrent-client",
+    "video-downloader",
+    "windows",
+    "youtube-downloader",
+    "yt-dlp"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2026-10-15T10:11:39Z",
+   "pushed_at": "2026-12-17T16:18:16Z",
+   "stars": 5401,
+   "forks": 302,
+   "metric_method": "trending_daily",
+   "growth_per_day": 319.0,
+   "score": 78.3,
+   "score_breakdown": {
+    "s_abs": 0.8349,
+    "s_rel": 0.6277
+   },
+   "trending_hits": [
+    {
+     "source_id": "rust-daily",
+     "rank": 8,
+     "period": "daily",
+     "period_stars": 319
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +319 星（Rust 日榜第 8 名）"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "免費開源的下載管理軟體，可多線路加速下載，也能抓影片、MP3 和 BT 種子",
+     "features": [
+      "一個檔案最多拆成 32 條連線同時下載",
+      "支援 YouTube 等網站下載 MP4 或 MP3",
+      "斷電或當機後可從中斷處繼續下載"
+     ],
+     "audience": "常下載大檔案、影片或音樂的 Windows、macOS、Linux 使用者，以及想找 IDM 替代品的人",
+     "use_cases": [
+      "在瀏覽器點下載連結，自動交給 Prism 加速下載",
+      "把有權下載的影片存成 MP4，或只存 MP3 音檔",
+      "排程在夜間下載，完成後自動關機"
+     ],
+     "barrier": "install",
+     "barrier_note": "下載安裝檔並另外安裝瀏覽器擴充功能；安裝檔未簽章，首次開啟要手動允許",
+     "limitations": "安裝檔未經數位簽章，系統可能警告不安全；Linux 的 Flatpak 版瀏覽器無法整合；與其他下載軟體並用時要停用其擴充功能",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "1a8cf3321b20d7f8f022",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 3,
+   "category": "ai-agents",
+   "repo_id": 1209966933,
+   "full_name": "morluto/rea",
+   "html_url": "https://github.com/morluto/rea",
+   "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+   "language": "TypeScript",
+   "topics": [
+    "agent-skills",
+    "ai",
+    "android",
+    "claude-code",
+    "cli",
+    "cpp",
+    "dsh-plugin",
+    "html",
+    "java",
+    "javascript",
+    "linux",
+    "mcp",
+    "nodejs",
+    "python",
+    "rea",
+    "react",
+    "rust",
+    "security",
+    "touhou",
+    "typescript"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2026-04-14T00:51:32Z",
+   "pushed_at": "2026-12-17T17:20:44Z",
+   "stars": 502860,
+   "forks": 120393,
+   "metric_method": "trending_daily",
+   "growth_per_day": 1245.0,
+   "score": 75.6,
+   "score_breakdown": {
+    "s_abs": 1.0,
+    "s_rel": 0.0248
+   },
+   "trending_hits": [
+    {
+     "source_id": "typescript-daily",
+     "rank": 4,
+     "period": "daily",
+     "period_stars": 1245
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +1,245 星（TypeScript 日榜第 4 名）"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "讓 AI 程式助理拆解 App、遊戲或網站，弄懂某個功能怎麼運作的逆向工程工具",
+     "features": [
+      "透過 MCP 讓 AI agent 檢視沒有原始碼的程式",
+      "支援原生程式、Electron、.NET、Android 等",
+      "提供命令列工具，結果附上證據與未知之處"
+     ],
+     "audience": "會使用 Claude Code 等 AI 程式助理的開發者、資安研究人員與 CTF 參賽者",
+     "use_cases": [
+      "研究別的 App 某個功能怎麼做，再做出自己專案的版本",
+      "解 CTF 題目，例如找出旗標檢查程式的判斷規則",
+      "分析老遊戲的機制，例如音效或彈幕的計算方式"
+     ],
+     "barrier": "code",
+     "barrier_note": "需安裝 Node.js、用命令列執行設定，並搭配支援 MCP 的 AI agent",
+     "limitations": "僅限合法研究或有權分析的軟體；IDA、Hopper 等商業工具需自行合法取得授權",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "16140baff94bb3a9f68a",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 4,
+   "category": "ai-agents",
+   "repo_id": 1151113612,
+   "full_name": "google-gemini/gemini-skills",
+   "html_url": "https://github.com/google-gemini/gemini-skills",
+   "description": "Skills for the Gemini API, SDK and model/agent interactions",
+   "language": "Python",
+   "topics": [
+    "gemini",
+    "gemini-api",
+    "skills"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2026-02-06T04:17:28Z",
+   "pushed_at": "2026-12-17T10:10:29Z",
+   "stars": 5900,
+   "forks": 639,
+   "metric_method": "observed",
+   "growth_per_day": 244.83,
+   "score": 70.6,
+   "score_breakdown": {
+    "s_abs": 0.7968,
+    "s_rel": 0.4329
+   },
+   "trending_hits": [
+    {
+     "source_id": "all-daily",
+     "rank": 4,
+     "period": "daily",
+     "period_stars": 242
+    },
+    {
+     "source_id": "python-daily",
+     "rank": 1,
+     "period": "daily",
+     "period_stars": 242
+    },
+    {
+     "source_id": "python-weekly",
+     "rank": 15,
+     "period": "weekly",
+     "period_stars": 355
+    }
+   ],
+   "observed": {
+    "delta": 551,
+    "hours": 54.0,
+    "base_at": "2026-12-16T00:07:54+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 54 小時增加 +551 星，換算每天約 +245 星",
+    "也在 Python 日榜第 1 名、全站日榜第 4 名、Python 週榜第 15 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "一組給 AI 寫程式助手用的 Gemini API 知識包，幫助它寫出正確的程式碼",
+     "features": [
+      "提供 Gemini API 與 SDK 的最新用法與最佳實務",
+      "涵蓋文字、圖片、音樂、語音、影片等生成功能",
+      "支援 Claude Code、Cursor、Codex 等工具安裝"
+     ],
+     "audience": "使用 AI 寫程式助手、想開發 Gemini API 應用的開發者",
+     "use_cases": [
+      "讓 AI 助手寫出符合最新規範的 Gemini API 程式碼",
+      "開發即時語音或影音串流的 Gemini 應用",
+      "用 Gemini embeddings 建立 RAG 檢索系統"
+     ],
+     "barrier": "code",
+     "barrier_note": "需透過命令列或編輯器安裝到 AI 寫程式工具，並具備程式開發能力",
+     "limitations": "非 Google 官方支援產品；作者表示可將 AI 寫出正確程式碼的比例提升到 87%～96%，但這是作者自行評估的結果",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "173c1d0fd66556fe772e",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 5,
+   "category": "ai-agents",
+   "repo_id": 1309751899,
+   "full_name": "truefoundry/trueforge",
+   "html_url": "https://github.com/truefoundry/trueforge",
+   "description": "The open-source agent harness - the runtime layer that turns an LLM into a working agent.",
+   "language": "TypeScript",
+   "topics": [
+    "agent",
+    "agentic-ai",
+    "agents",
+    "engineering-team",
+    "harness",
+    "harness-engineering"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2026-07-23T09:16:13Z",
+   "pushed_at": "2026-12-17T20:04:38Z",
+   "stars": 7232,
+   "forks": 622,
+   "metric_method": "trending_daily",
+   "growth_per_day": 263.0,
+   "score": 70.0,
+   "score_breakdown": {
+    "s_abs": 0.8071,
+    "s_rel": 0.3774
+   },
+   "trending_hits": [
+    {
+     "source_id": "typescript-daily",
+     "rank": 15,
+     "period": "daily",
+     "period_stars": 263
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +263 星（TypeScript 日榜第 15 名）"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "開源的 AI 代理執行平台，讓大型語言模型變成能實際做事的代理",
+     "features": [
+      "支援 OpenAI、Anthropic、Gemini 等多家模型",
+      "可接 MCP 工具、Skills 與隔離沙盒執行程式碼",
+      "提供聊天介面、HTTP API 與 TypeScript SDK"
+     ],
+     "audience": "想建置與部署 AI 代理的開發者與工程團隊",
+     "use_cases": [
+      "在自己電腦上用本機模式試做並測試 AI 代理",
+      "團隊用 Docker Compose 或 Helm 部署共用的代理服務",
+      "設定排程，讓存好的代理定期自動執行任務"
+     ],
+     "barrier": "code",
+     "barrier_note": "需用命令列以 npx 啟動，並準備模型 API 金鑰；團隊部署需 Postgres 與 Redis",
+     "limitations": "本機模式預設沒有登入機制，只適合在自己電腦使用；沙盒目前只支援 Daytona。效能比較為作者表示",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "f10dd56d3afb29c14e36",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 6,
+   "category": "security-network",
+   "repo_id": 721767116,
+   "full_name": "clash-verge-rev/clash-verge-rev",
+   "html_url": "https://github.com/clash-verge-rev/clash-verge-rev",
+   "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
+   "language": "TypeScript",
+   "topics": [
+    "clash",
+    "clash-meta",
+    "clash-verge",
+    "linux",
+    "mac",
+    "mihomo",
+    "tauri-app",
+    "windows"
+   ],
+   "license_spdx": "GPL-3.0",
+   "created_at": "2023-11-21T18:24:03Z",
+   "pushed_at": "2026-12-17T14:40:40Z",
+   "stars": 165437,
+   "forks": 11836,
+   "metric_method": "trending_daily",
+   "growth_per_day": 339.0,
+   "score": 63.8,
+   "score_breakdown": {
+    "s_abs": 0.8437,
+    "s_rel": 0.0205
+   },
+   "trending_hits": [
+    {
+     "source_id": "typescript-daily",
+     "rank": 1,
+     "period": "daily",
+     "period_stars": 339
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +339 星（TypeScript 日榜第 1 名）"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "一款以 Tauri 打造的 Clash Meta 圖形介面代理軟體，支援三大電腦平台",
+     "features": [
+      "內建 Clash.Meta (mihomo) 核心，可切換版本",
+      "支援系統代理與 TUN 虛擬網卡模式",
+      "視覺化節點、規則編輯與 WebDav 備份同步"
+     ],
+     "audience": "需要在 Windows、macOS 或 Linux 上管理 Clash 代理設定的使用者",
+     "use_cases": [
+      "在電腦上匯入並管理 Clash 設定檔，切換代理節點",
+      "用 TUN 模式讓整台電腦的網路流量走代理",
+      "透過 WebDav 在多台電腦間備份與同步設定"
+     ],
+     "barrier": "install",
+     "barrier_note": "需從發布頁面下載對應系統的安裝檔，並自備代理設定檔或節點",
+     "limitations": "支援 Windows (x64/x86)、Linux (x64/arm64)、macOS 11+；AutoBuild 版可能有缺陷。作者表示不收集使用者資料",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "662919a0e71ae730b802",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "main",
+   "position": 7,
+   "category": "everyday-tools",
+   "repo_id": 1006104934,
+   "full_name": "CodeWithCJ/SparkyFitness",
+   "html_url": "https://github.com/CodeWithCJ/SparkyFitness",
+   "description": "SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together.",
+   "language": "TypeScript",
+   "topics": [
+    "ai",
+    "artificial-intelligence",
+    "fitness",
+    "fitness-app",
+    "fitness-tracker",
+    "health",
+    "health-coaching",
+    "healthcheck",
+    "self-hosted",
+    "selfhosted"
+   ],
+   "license_spdx": "NOASSERTION",
+   "created_at": "2025-06-21T14:00:39Z",
+   "pushed_at": "2026-12-17T21:47:36Z",
+   "stars": 7417,
+   "forks": 544,
+   "metric_method": "trending_daily",
+   "growth_per_day": 157.0,
+   "score": 60.4,
+   "score_breakdown": {
+    "s_abs": 0.7328,
+    "s_rel": 0.2163
+   },
+   "trending_hits": [
+    {
+     "source_id": "typescript-daily",
+     "rank": 8,
+     "period": "daily",
+     "period_stars": 157
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +157 星（TypeScript 日榜第 8 名）"
+   ],
+   "notes": [
+    "授權類型無法自動判別，使用前請到專案頁確認"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "可以自己架設的健康紀錄平台，全家一起記錄飲食、運動、喝水和身體數據",
+     "features": [
+      "記錄營養、運動、睡眠、斷食、心情與身體測量",
+      "同步 Apple Health、Garmin、Fitbit 等穿戴裝置",
+      "選用的 AI 聊天記錄，可上傳食物照片"
+     ],
+     "audience": "重視隱私、想把健康資料留在自己手上，並想讓全家一起記錄健康的人",
+     "use_cases": [
+      "全家人用各自的帳號記錄飲食與運動，並依權限互相查看",
+      "把智慧手錶的步數、睡眠、體重資料匯集到同一處看長期報表",
+      "拍下餐點照片，讓 AI 協助記錄這一餐"
+     ],
+     "barrier": "code",
+     "barrier_note": "自架需要用 Docker Compose 架設伺服器；也有展示網站可以先試用，或透過第三方雲端服務架設",
+     "limitations": "仍在積極開發，版本之間可能有不相容的變更；AI 與家庭共享功能屬 Beta；商業使用需要取得授權",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "5e3605134067db54690c",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "discovery",
+   "position": 1,
+   "category": "ai-agents",
+   "repo_id": 1499319429,
+   "full_name": "SirilLM/siri-llm",
+   "html_url": "https://github.com/SirilLM/siri-llm",
+   "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+   "language": "JavaScript",
+   "topics": [],
+   "license_spdx": "MIT",
+   "created_at": "2026-12-16T14:01:50Z",
+   "pushed_at": "2026-12-17T21:09:09Z",
+   "stars": 1466,
+   "forks": 179,
+   "metric_method": "lifetime_avg",
+   "growth_per_day": 733.0,
+   "score": null,
+   "score_breakdown": null,
+   "trending_hits": [],
+   "observed": null,
+   "reasons": [
+    "建立 2 天，已有 1,466 星，建立以來平均每天 +733 星"
+   ],
+   "notes": [
+    "建立僅 2 天的新專案，功能與安全性還沒經過時間考驗"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "把 iPhone 上 Siri 的問答和畫圖改成用你自己選的 AI 大模型",
+     "features": [
+      "支援 Grok、Claude、GPT、Gemini、DeepSeek 等模型",
+      "可開啟聯網搜尋，回答附來源卡片",
+      "可接管寫作工具與視覺智能，各項可單獨開關"
+     ],
+     "audience": "會用 Surge、Loon 等 iOS 代理工具，且有 AI 模型金鑰的使用者",
+     "use_cases": [
+      "讓 Siri 用 Claude 或 GPT 回答一般問題",
+      "用 Gemini、ChatGPT 或 Grok 依照片改圖",
+      "讓 iOS 寫作工具的「撰寫」改用自己的模型"
+     ],
+     "barrier": "install",
+     "barrier_note": "需安裝 Surge 等代理 App、開啟 MITM 並信任憑證，還要準備模型 API 金鑰",
+     "limitations": "僅供學習交流；Quantumult X 執行與 Stash 未經真機驗證；Stash 需 5.0 以上，Shadowrocket 需 2.2.78 以上",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "6361289847651e3a5c5d",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "discovery",
+   "position": 2,
+   "category": "fun-creative",
+   "repo_id": 1498030094,
+   "full_name": "azakhary/humanoit",
+   "html_url": "https://github.com/azakhary/humanoit",
+   "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+   "language": "JavaScript",
+   "topics": [],
+   "license_spdx": "MIT",
+   "created_at": "2026-12-15T16:09:30Z",
+   "pushed_at": "2026-12-17T22:02:15Z",
+   "stars": 1554,
+   "forks": 213,
+   "metric_method": "lifetime_avg",
+   "growth_per_day": 518.0,
+   "score": null,
+   "score_breakdown": null,
+   "trending_hits": [],
+   "observed": null,
+   "reasons": [
+    "建立 3 天，已有 1,554 星，建立以來平均每天 +518 星"
+   ],
+   "notes": [
+    "建立僅 3 天的新專案，功能與安全性還沒經過時間考驗"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "在瀏覽器裡捏臉塑身、整理頭髮、設計衣服並做動畫的開源 3D 角色編輯器",
+     "features": [
+      "身體與臉部塑形，可調整比例與表情",
+      "逐束梳理、修剪與染色的頭髮造型工具",
+      "畫 2D 版型縫合衣服並模擬布料垂墜"
+     ],
+     "audience": "想製作 3D 人物角色的 3D 美術、遊戲或動畫創作者與愛好者",
+     "use_cases": [
+      "為角色設計臉型、髮型與服裝，並調整比例後檢查合身度",
+      "匯出 GLB、OBJ 模型或 PNG 圖片，可能用於遊戲或動畫製作",
+      "匯出身體量測數據 CSV 檔"
+     ],
+     "barrier": "code",
+     "barrier_note": "需安裝 Node.js 22.12 以上並用命令列啟動，使用桌機版 Chrome 或 Edge",
+     "limitations": "必須執行 Humanoit Companion；首次設定約下載 186 MB；第三方素材有各自的授權條款，分享前要先確認",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "7b6fcd5aff8c6d3d16e4",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 1,
+   "category": "ai-agents",
+   "repo_id": 937970237,
+   "full_name": "yikart/AiToEarn",
+   "html_url": "https://github.com/yikart/AiToEarn",
+   "description": "Let's use AI to Earn!",
+   "language": "TypeScript",
+   "topics": [
+    "agent-skills",
+    "auto-publish",
+    "codex-skills",
+    "douyin",
+    "douyin-api",
+    "dsh-plugin",
+    "electron-app",
+    "electron-react",
+    "kuaishou",
+    "kwai",
+    "mcp",
+    "mcp-server",
+    "published",
+    "shipinhao",
+    "tool",
+    "xiaohongshu"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2025-02-24T08:03:24Z",
+   "pushed_at": "2026-12-14T09:12:44Z",
+   "stars": 29881,
+   "forks": 5097,
+   "metric_method": "trending_daily",
+   "growth_per_day": 215.0,
+   "score": 60.2,
+   "score_breakdown": {
+    "s_abs": 0.778,
+    "s_rel": 0.0725
+   },
+   "trending_hits": [
+    {
+     "source_id": "typescript-daily",
+     "rank": 3,
+     "period": "daily",
+     "period_stars": 215
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +215 星（TypeScript 日榜第 3 名）"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "用 AI Agent 幫創作者製作內容、一鍵發布到多個社群平台並接案變現",
+     "features": [
+      "一鍵發布到抖音、小紅書、YouTube 等 14+ 平台",
+      "AI 自動生成影片與圖文，可批次產出",
+      "瀏覽器外掛自動按讚、AI 回覆留言"
+     ],
+     "audience": "一人公司、自媒體創作者、品牌與企業行銷人員，以及想推廣的實體店家",
+     "use_cases": [
+      "用日曆排程，把同一支影片同時發到多個社群平台",
+      "告訴 AI 主題，自動寫文案、配圖並發布",
+      "接商家推廣任務，依成交、互動或播放量結算收入"
+     ],
+     "barrier": "online",
+     "barrier_note": "註冊後打開網頁版就能用；串接 AI 助手需 API Key，自架需 Docker",
+     "limitations": "中國版與國際版需分別授權，API Key 與環境不符會出錯；不接受外部 Pull Request",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "d4e97071fa6133b4da3f",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 2,
+   "category": "ai-agents",
+   "repo_id": 1211925923,
+   "full_name": "cloudflare/cloudflare-os",
+   "html_url": "https://github.com/cloudflare/cloudflare-os",
+   "description": "Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems.",
+   "language": "TypeScript",
+   "topics": [],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2026-04-15T22:22:53Z",
+   "pushed_at": "2026-12-17T22:07:25Z",
+   "stars": 12085,
+   "forks": 1519,
+   "metric_method": "trending_daily",
+   "growth_per_day": 58.0,
+   "score": 45.5,
+   "score_breakdown": {
+    "s_abs": 0.5902,
+    "s_rel": 0.0482
+   },
+   "trending_hits": [
+    {
+     "source_id": "typescript-daily",
+     "rank": 14,
+     "period": "daily",
+     "period_stars": 58
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +58 星（TypeScript 日榜第 14 名）"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "讓公司員工用 AI 代理人做事、做小型 App 的工作平台",
+     "features": [
+      "內建公司知識的 AI 代理人聊天介面",
+      "請 AI 打造在沙盒中執行的個人小 App",
+      "Gatekeepers 安全機制，可事後批次核准動作"
+     ],
+     "audience": "想替自家公司架設 AI 工作環境的工程或 IT 團隊，以及之後使用它的一般員工",
+     "use_cases": [
+      "請 AI 替即將到來的客戶會議製作簡報",
+      "請 AI 做一個協作白板或小遊戲並分享給同事",
+      "連接 Google 文件或 GitHub 後請 AI 修錯字或做議題儀表板"
+     ],
+     "barrier": "code",
+     "barrier_note": "需安裝 pnpm 並用命令列在本機執行，或部署到自己的 Cloudflare 帳號",
+     "limitations": "仍在大量開發中，屬「搶先體驗」版本，作者表示還有許多不完善之處；本機執行方式不適合正式環境",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "9834b8d02ba987fc8414",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 3,
+   "category": "ai-agents",
+   "repo_id": 1342175101,
+   "full_name": "openai/community-plugins",
+   "html_url": "https://github.com/openai/community-plugins",
+   "description": null,
+   "language": "JavaScript",
+   "topics": [],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2026-08-21T19:54:17Z",
+   "pushed_at": "2026-12-17T19:06:40Z",
+   "stars": 67,
+   "forks": 37,
+   "metric_method": "trending_daily",
+   "growth_per_day": 13.0,
+   "score": 44.9,
+   "score_breakdown": {
+    "s_abs": 0.382,
+    "s_rel": 0.65
+   },
+   "trending_hits": [
+    {
+     "source_id": "javascript-daily",
+     "rank": 2,
+     "period": "daily",
+     "period_stars": 13
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +13 星（JavaScript 日榜第 2 名）"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "OpenAI 維護的 Codex 外掛市集，收錄可在安裝前先檢視內容的公開外掛",
+     "features": [
+      "提供 Grafana、CAD、PCB 等多種 Codex 外掛",
+      "每個外掛附設定說明、測試與授權資訊",
+      "可只下載需要的外掛，不必抓整個目錄"
+     ],
+     "audience": "使用 Codex 的開發者、企業團隊，以及機械、電子工程相關人員",
+     "use_cases": [
+      "在 Codex 中以唯讀方式查看 Grafana 監控資料",
+      "把 React Native 的 App 功能逐步移植成 SwiftUI",
+      "檢查零件與電路板是否裝得上，並追蹤修改影響"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要 Codex 與 Node.js 22.19 以上，部分外掛需相關軟體授權",
+     "limitations": "僅盡力提供支援、無服務等級協議；部分外掛需正式授權與獨立驗證，使用前應自行審查程式碼",
+     "based_on": [
+      "readme"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "7b696a36ea11f9ae36e7",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 1,
+   "category": "ai-models",
+   "repo_id": 966386486,
+   "full_name": "google-ai-edge/LiteRT-LM",
+   "html_url": "https://github.com/google-ai-edge/LiteRT-LM",
+   "description": "LiteRT-LM is Google's production-ready, high-performance, open-source inference framework for deploying Large Language Models on edge devices.",
+   "language": "C++",
+   "topics": [
+    "edge-ai",
+    "on-device-ai",
+    "on-device-llm"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2025-04-14T21:00:20Z",
+   "pushed_at": "2026-12-17T21:48:33Z",
+   "stars": 7127,
+   "forks": 834,
+   "metric_method": "trending_daily",
+   "growth_per_day": 32.0,
+   "score": 39.1,
+   "score_breakdown": {
+    "s_abs": 0.5061,
+    "s_rel": 0.0451
+   },
+   "trending_hits": [
+    {
+     "source_id": "cpp-daily",
+     "rank": 4,
+     "period": "daily",
+     "period_stars": 32
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +32 星（C++ 日榜第 4 名）"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "Google 開源的框架，讓大型語言模型直接在手機、電腦等裝置上執行",
+     "features": [
+      "支援 Android、iOS、網頁、桌機與 Raspberry Pi",
+      "可用 GPU、NPU 加速，支援圖像與語音輸入",
+      "支援 Gemma、Llama、Qwen 等模型與工具呼叫"
+     ],
+     "audience": "想在裝置上離線執行 AI 模型的 App 開發者與工程師",
+     "use_cases": [
+      "在 Android 或 iOS App 中加入不需連網的 AI 對話功能",
+      "在筆電上用命令列執行 Gemma 4 或 Qwen 4 等模型",
+      "在 Google AI Edge Gallery App 中直接試用模型"
+     ],
+     "barrier": "code",
+     "barrier_note": "需使用命令列或 Python、Kotlin、C++ 等 API；只想體驗可下載 Gallery App",
+     "limitations": "0.20.0 是最後支援 Python 3.10 的版本，之後需要 Python 3.11 以上；Swift 與 JavaScript API 仍是早期預覽版",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "6d14b2ff661f22e9d6bd",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 2,
+   "category": "ai-models",
+   "repo_id": 1278235302,
+   "full_name": "0xShug0/audio.cpp",
+   "html_url": "https://github.com/0xShug0/audio.cpp",
+   "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
+   "language": "C++",
+   "topics": [
+    "ai",
+    "amd-gpu",
+    "apple-silicon",
+    "asr",
+    "audio",
+    "cpp",
+    "edge-ai",
+    "ggml",
+    "minimax-music3",
+    "music-generation",
+    "speech-analysis",
+    "speech-to-speech",
+    "speech-to-text",
+    "text-to-speech",
+    "tts",
+    "voice-ai",
+    "voice-cloning",
+    "voice-conversion",
+    "vulkan",
+    "yue2"
+   ],
+   "license_spdx": "NOASSERTION",
+   "created_at": "2026-06-23T15:40:46Z",
+   "pushed_at": "2026-12-17T16:48:59Z",
+   "stars": 4874,
+   "forks": 641,
+   "metric_method": "trending_weekly_avg",
+   "growth_per_day": 23.0,
+   "score": 35.7,
+   "score_breakdown": {
+    "s_abs": 0.46,
+    "s_rel": 0.0474
+   },
+   "trending_hits": [
+    {
+     "source_id": "cpp-weekly",
+     "rank": 11,
+     "period": "weekly",
+     "period_stars": 161
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示本週 +161 星（C++ 週榜第 11 名），平均每天約 +23 星"
+   ],
+   "notes": [
+    "授權類型無法自動判別，使用前請到專案頁確認"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "用 C++ 寫成的音訊 AI 引擎，在自己電腦上跑語音合成、辨識、音樂生成等模型",
+     "features": [
+      "支援 171 個音訊模型家族，涵蓋 TTS、ASR、音樂生成",
+      "內建 WebUI，可生成與複製聲音、比較模型",
+      "支援 NVIDIA、AMD、Apple Silicon 與 CPU"
+     ],
+     "audience": "想在本機執行語音或音樂 AI 模型的開發者、研究者與技術愛好者",
+     "use_cases": [
+      "把文字轉成語音，或複製特定人的聲音來配音",
+      "將錄音轉成字幕並匯出 SRT/VTT 檔",
+      "生成音樂，或把歌曲分離成人聲與樂器音軌"
+     ],
+     "barrier": "code",
+     "barrier_note": "需透過命令列或伺服器 API 操作並下載模型，適合熟悉電腦設定的人",
+     "limitations": "部分功能如 HIP 核心、ANE 引擎屬實驗性質；作者表示的效能數據依硬體與模型而異",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "ead07e62cba5720f23b5",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 3,
+   "category": "ai-models",
+   "repo_id": 1045247072,
+   "full_name": "vllm-project/semantic-router",
+   "html_url": "https://github.com/vllm-project/semantic-router",
+   "description": "An open, programmable decision layer for models and compute.",
+   "language": "Go",
+   "topics": [
+    "ai-gateway",
+    "guardrails",
+    "inference",
+    "kubernetes",
+    "llm",
+    "llmrouter",
+    "mixture-of-models",
+    "pytorch",
+    "semantic-router",
+    "transformer",
+    "vllm"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2025-08-26T21:49:50Z",
+   "pushed_at": "2026-12-17T15:10:56Z",
+   "stars": 6748,
+   "forks": 1247,
+   "metric_method": "observed",
+   "growth_per_day": 22.89,
+   "score": 35.3,
+   "score_breakdown": {
+    "s_abs": 0.4593,
+    "s_rel": 0.034
+   },
+   "trending_hits": [],
+   "observed": {
+    "delta": 21,
+    "hours": 22.0,
+    "base_at": "2026-12-17T08:08:47+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +21 星",
+    "今天不在 GitHub Trending 榜上，但持續成長"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "讓 AI 代理透過同一個 API 使用多個模型，並依規則自動挑選或組合模型",
+     "features": [
+      "依政策為每次呼叫選擇或組合模型",
+      "可在本機、私有與雲端後端之間挑選運算資源",
+      "可設定品質、延遲與成本的優先順序"
+     ],
+     "audience": "需要管理多個大型語言模型服務的開發者、AI 平台工程師與企業技術團隊",
+     "use_cases": [
+      "用 vllm-sr connect 讓程式碼代理工具連到同一個模型閘道",
+      "依任務自動把請求分派給合適的模型以平衡成本與品質",
+      "限制模型呼叫只在核准的地點（邊緣、私有或雲端）執行"
+     ],
+     "barrier": "code",
+     "barrier_note": "需透過 pip、uv 等方式安裝並設定模型後端，需要命令列操作；另有線上 System Duo 可試用",
+     "limitations": "從 v0.4 升級者須先依照 v0.5 遷移指南操作；其他限制 README 未說明",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "b2ffa4205cdf27d21ed0",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 1,
+   "category": "everyday-tools",
+   "repo_id": 1398086162,
+   "full_name": "storytold/pdfcraft",
+   "html_url": "https://github.com/storytold/pdfcraft",
+   "description": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
+   "language": "Rust",
+   "topics": [
+    "document-processing",
+    "documents",
+    "pdf",
+    "pdf-generation",
+    "pdf-processing",
+    "pdf-tools",
+    "pdf-viewer",
+    "rust"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2026-09-30T13:39:37Z",
+   "pushed_at": "2026-12-17T22:07:19Z",
+   "stars": 23772,
+   "forks": 8115,
+   "metric_method": "trending_daily",
+   "growth_per_day": 199.0,
+   "score": 59.6,
+   "score_breakdown": {
+    "s_abs": 0.7669,
+    "s_rel": 0.0844
+   },
+   "trending_hits": [
+    {
+     "source_id": "rust-daily",
+     "rank": 4,
+     "period": "daily",
+     "period_stars": 199
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +199 星（Rust 日榜第 4 名）"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "用 Rust 從頭打造的開源 PDF 閱讀與編輯軟體",
+     "features": [
+      "閱讀、搜尋 PDF，支援多國文字與直排日文",
+      "重新排列、合併、分割頁面，可多步復原",
+      "掃描文件 OCR 文字辨識與密碼保護文件"
+     ],
+     "audience": "常需要閱讀、整理 PDF 的一般使用者，以及想用命令列或 AI 代理處理 PDF 的開發者",
+     "use_cases": [
+      "把多份 PDF 合併成一份，或把一份 PDF 拆成多個檔案",
+      "將掃描的文件轉成可搜尋的文字，並逐字校對",
+      "讓 Claude 等 AI 代理透過 MCP 自動處理 PDF"
+     ],
+     "barrier": "install",
+     "barrier_note": "需下載安裝 macOS、Windows、Linux 或 FreeBSD 版，也有網頁版；不用帳號",
+     "limitations": "部分工具仍在開發中，會標示預計推出的版本；網頁版無法使用重新開啟、在檔案總管中顯示等功能",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "e4bc08c8bd3a615f4a79",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 2,
+   "category": "everyday-tools",
+   "repo_id": 1130564872,
+   "full_name": "koala73/worldmonitor",
+   "html_url": "https://github.com/koala73/worldmonitor",
+   "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+   "language": "TypeScript",
+   "topics": [
+    "agent",
+    "ai",
+    "dashboard",
+    "gemini-cli-extension",
+    "geopolitics",
+    "mcp",
+    "mcp-server",
+    "monitoring",
+    "news",
+    "opensource",
+    "osint",
+    "palantir",
+    "situation"
+   ],
+   "license_spdx": "AGPL-3.0",
+   "created_at": "2026-01-08T17:26:06Z",
+   "pushed_at": "2026-12-17T19:16:06Z",
+   "stars": 95400,
+   "forks": 14614,
+   "metric_method": "observed",
+   "growth_per_day": 199.55,
+   "score": 58.1,
+   "score_breakdown": {
+    "s_abs": 0.7673,
+    "s_rel": 0.021
+   },
+   "trending_hits": [
+    {
+     "source_id": "all-weekly",
+     "rank": 6,
+     "period": "weekly",
+     "period_stars": 3507
+    },
+    {
+     "source_id": "typescript-weekly",
+     "rank": 2,
+     "period": "weekly",
+     "period_stars": 3507
+    }
+   ],
+   "observed": {
+    "delta": 183,
+    "hours": 22.0,
+    "base_at": "2026-12-17T08:08:08+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +183 星",
+    "也在 TypeScript 週榜第 2 名、全站週榜第 6 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "把全球新聞、衝突、航運、市場等即時資訊整合在一張地圖上的儀表板",
+     "features": [
+      "整合全球新聞與 OSINT 資訊，由 AI 整理成摘要",
+      "3D 地球與平面地圖顯示衝突、航空、海運等圖層",
+      "國家不穩定指數與股市、原物料、加密貨幣看板"
+     ],
+     "audience": "關心國際情勢、地緣政治、航運或金融市場動態的一般讀者、研究者與分析人員",
+     "use_cases": [
+      "打開免費網頁版，在地圖上掌握全球衝突與新聞動態",
+      "觀察航運要道、市場行情與各國風險變化",
+      "設定重大事件提醒，透過 email 或推播接收通知"
+     ],
+     "barrier": "online",
+     "barrier_note": "網頁版免費、不用註冊即可使用；也有桌面 App，自架則需 Docker",
+     "limitations": "免費版沒有 AI 對話功能，部分圖層與進階功能需付費訂閱；REST API 需另購方案",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "42313c1ac3ac58e82323",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 3,
+   "category": "everyday-tools",
+   "repo_id": 1412869635,
+   "full_name": "degenview/degenview",
+   "html_url": "https://github.com/degenview/degenview",
+   "description": "Open-source TradingView alternative with Pine script support",
+   "language": "Rust",
+   "topics": [
+    "charts",
+    "crypto",
+    "pine-script",
+    "pinescript",
+    "stock",
+    "trading",
+    "tradingview"
+   ],
+   "license_spdx": "GPL-3.0",
+   "created_at": "2026-10-10T06:52:49Z",
+   "pushed_at": "2026-12-17T19:01:12Z",
+   "stars": 466,
+   "forks": 125,
+   "metric_method": "trending_daily",
+   "growth_per_day": 26.0,
+   "score": 50.6,
+   "score_breakdown": {
+    "s_abs": 0.4771,
+    "s_rel": 0.5909
+   },
+   "trending_hits": [
+    {
+     "source_id": "rust-daily",
+     "rank": 2,
+     "period": "daily",
+     "period_stars": 26
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +26 星（Rust 日榜第 2 名）"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "免費開源的看盤軟體，可以取代 TradingView，還能在自己電腦上跑 Pine Script",
+     "features": [
+      "支援加密貨幣、美股、外匯、預測市場等多種行情",
+      "18 種圖表、80 多種畫圖工具與到價提醒",
+      "在本機執行 Pine Script v6，可用 AI 協助撰寫"
+     ],
+     "audience": "看盤做技術分析的投資人、加密貨幣交易者，以及想自己寫 Pine Script 指標的人",
+     "use_cases": [
+      "不用註冊帳號，免費看加密貨幣與美股走勢圖",
+      "用模擬交易練習下單，並記錄投資組合損益",
+      "價格突破設定的價位時，收到桌面通知或 webhook"
+     ],
+     "barrier": "install",
+     "barrier_note": "需下載安裝 macOS、Windows 或 Linux 版；部分資料來源與 AI 功能需自備 API 金鑰",
+     "limitations": "Windows 安裝檔尚未簽章，SmartScreen 可能會跳出警告；Linux 需要 glibc 2.35 以上；部分報價有延遲或只是參考價",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "4706e178b4f0872faece",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 1,
+   "category": "fun-creative",
+   "repo_id": 1416666910,
+   "full_name": "jaisurya-dev-art/rigby2d",
+   "html_url": "https://github.com/jaisurya-dev-art/rigby2d",
+   "description": "Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with meshes, IK and physics, lip-sync from audio, render video, export JSON/.skel. JavaScript, Rust, Godot, Unity and more runtimes. Built-in MCP server for AI assistants. Docs: rigby2d.com/docs",
+   "language": "JavaScript",
+   "topics": [
+    "2d-animation",
+    "ai",
+    "animation",
+    "animation-editor",
+    "cocos-creator",
+    "defold",
+    "film",
+    "game-development",
+    "game-runtime",
+    "gdextension",
+    "godot-engine",
+    "javascript",
+    "lip-sync",
+    "mcp",
+    "psd",
+    "rigging",
+    "rust",
+    "skeletal-animation",
+    "unity-runtime",
+    "unity2d"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2026-10-13T07:54:59Z",
+   "pushed_at": "2026-12-17T12:58:47Z",
+   "stars": 607,
+   "forks": 75,
+   "metric_method": "trending_daily",
+   "growth_per_day": 19.0,
+   "score": 40.6,
+   "score_breakdown": {
+    "s_abs": 0.4336,
+    "s_rel": 0.3231
+   },
+   "trending_hits": [
+    {
+     "source_id": "javascript-daily",
+     "rank": 7,
+     "period": "daily",
+     "period_stars": 19
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +19 星（JavaScript 日榜第 7 名）"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "免費開源的 2D 骨架動畫編輯器，可做遊戲角色動畫和影片",
+     "features": [
+      "AutoRig 把分層 PSD 一步轉成可編輯的骨架",
+      "支援網格、IK、物理與錄音對嘴動畫",
+      "可輸出 MP4 影片，或匯出給 Godot、Unity 等引擎"
+     ],
+     "audience": "2D 動畫師、插畫家、獨立遊戲開發者，以及想從 Spine 或 DragonBones 轉換工具的人",
+     "use_cases": [
+      "把分層 PSD 角色圖綁上骨架，做出會動的遊戲角色",
+      "依照配音錄音做角色對嘴動畫，再輸出成影片",
+      "把動畫匯出到 Godot、Unity、Ren'Py 等遊戲引擎播放"
+     ],
+     "barrier": "online",
+     "barrier_note": "可以直接在瀏覽器開啟編輯器，也有 Windows、macOS、Linux 安裝檔，不用帳號",
+     "limitations": "不會用 AI 生成圖或動畫；MCP 伺服器要另外安裝；作者表示不保證與其他編輯器檔案完全相容",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "de71dee0190c4480faf1",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 2,
+   "category": "fun-creative",
+   "repo_id": 1423412935,
+   "full_name": "LTSharpe/OblivionRemasteredPerformanceFix",
+   "html_url": "https://github.com/LTSharpe/OblivionRemasteredPerformanceFix",
+   "description": "Engine-level performance fix for Oblivion Remastered (UE5): higher fps in towns, far fewer travel hitches, same image. Source, benchmark and docs.",
+   "language": "C++",
+   "topics": [
+    "game-mod",
+    "mod",
+    "oblivion-remastered",
+    "performance",
+    "unreal-engine-5"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2026-10-17T14:28:10Z",
+   "pushed_at": "2026-12-12T10:43:51Z",
+   "stars": 691,
+   "forks": 30,
+   "metric_method": "trending_daily",
+   "growth_per_day": 18.0,
+   "score": 38.7,
+   "score_breakdown": {
+    "s_abs": 0.4262,
+    "s_rel": 0.2675
+   },
+   "trending_hits": [
+    {
+     "source_id": "cpp-daily",
+     "rank": 10,
+     "period": "daily",
+     "period_stars": 18
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +18 星（C++ 日榜第 10 名）"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "讓《Oblivion Remastered》在畫質不變的情況下跑得更順、更少卡頓的免費模組",
+     "features": [
+      "從遊戲程式碼層面提升城鎮與人群場景的 FPS",
+      "修正 40 多項當機、凍結與音效畫面問題",
+      "支援 AMD FSR 4 補幀與 PS4 手把藍牙連線"
+     ],
+     "audience": "玩《Oblivion Remastered》、覺得城鎮或移動時卡頓的 PC 玩家",
+     "use_cases": [
+      "在 Steam 或 Game Pass 版遊戲中安裝，減少旅行時的卡頓",
+      "用附帶的跑分工具比較裝模組前後的效能差異",
+      "在 Steam Deck 或 Mac（CrossOver）上改善遊戲流暢度"
+     ],
+     "barrier": "install",
+     "barrier_note": "需下載 zip 解壓到遊戲資料夾，Linux 版還要設定啟動參數",
+     "limitations": "作者表示效能提升幅度依電腦而異；遊戲更新後不相符的修正會自動停用；部分防毒軟體可能誤報",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "aa572abca7bc82100364",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 3,
+   "category": "fun-creative",
+   "repo_id": 117948953,
+   "full_name": "Atmosphere-NX/Atmosphere",
+   "html_url": "https://github.com/Atmosphere-NX/Atmosphere",
+   "description": "Atmosphère is a work-in-progress customized firmware for the Nintendo Switch.",
+   "language": "C++",
+   "topics": [],
+   "license_spdx": "GPL-2.0",
+   "created_at": "2018-01-18T07:36:33Z",
+   "pushed_at": "2026-12-13T20:03:52Z",
+   "stars": 20588,
+   "forks": 1545,
+   "metric_method": "observed",
+   "growth_per_day": 9.81,
+   "score": 26.0,
+   "score_breakdown": {
+    "s_abs": 0.3446,
+    "s_rel": 0.0048
+   },
+   "trending_hits": [
+    {
+     "source_id": "cpp-weekly",
+     "rank": 13,
+     "period": "weekly",
+     "period_stars": 77
+    }
+   ],
+   "observed": {
+    "delta": 9,
+    "hours": 22.0,
+    "base_at": "2026-12-17T08:09:09+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +9 星",
+    "也在 C++ 週榜第 13 名"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "替 Nintendo Switch 主機打造的自訂韌體，目前仍在開發中",
+     "features": [
+      "Fusée 開機載入器，負責載入並修補系統元件",
+      "Thermosphère 支援 EmuNAND，可備份並使用虛擬 NAND",
+      "自訂系統模組與系統層級修補，可增加新功能"
+     ],
+     "audience": "熟悉 Switch 改機、系統底層或韌體開發的玩家與開發者",
+     "use_cases": [
+      "在 Switch 上執行自訂韌體，加入原廠系統沒有的功能",
+      "用 EmuNAND 備份系統，並在虛擬的系統映像上執行",
+      "可能用於研究 Switch 的 Horizon OS 系統"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要具備 Switch 主機與改機、韌體相關知識，README 沒有提供安裝說明",
+     "limitations": "作者表示專案仍在開發中；README 未說明支援的機型與安裝步驟",
+     "based_on": [
+      "description",
+      "readme"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "8509bec37bbd229aab91",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 1,
+   "category": "dev-tools",
+   "repo_id": 814708478,
+   "full_name": "unitycatalog/unitycatalog",
+   "html_url": "https://github.com/unitycatalog/unitycatalog",
+   "description": "Open, Multi-modal Catalog for Data & AI",
+   "language": "Java",
+   "topics": [
+    "apache-iceberg",
+    "apache-spark",
+    "catalog-managed-tables",
+    "delta-lake",
+    "iceberg-rest-catalog",
+    "unity-catalog"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2024-06-13T14:39:25Z",
+   "pushed_at": "2026-12-17T21:20:45Z",
+   "stars": 3761,
+   "forks": 733,
+   "metric_method": "trending_daily",
+   "growth_per_day": 109.0,
+   "score": 58.5,
+   "score_breakdown": {
+    "s_abs": 0.6804,
+    "s_rel": 0.2985
+   },
+   "trending_hits": [
+    {
+     "source_id": "java-daily",
+     "rank": 14,
+     "period": "daily",
+     "period_stars": 109
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +109 星（Java 日榜第 14 名）"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "開源的資料與 AI 目錄平台，統一管理表格、檔案、模型與權限",
+     "features": [
+      "用單一介面管理與稽核資料、AI 模型及 MCP",
+      "支援 Delta Lake、Iceberg、Parquet 等多種格式",
+      "提供 CLI、網頁 UI 與 OpenAPI 介面"
+     ],
+     "audience": "資料工程師、平台維運人員，以及需要集中管理資料與 AI 資產權限的企業團隊",
+     "use_cases": [
+      "架設目錄伺服器，集中管理 catalog、schema 與資料表",
+      "透過 DuckDB 等運算引擎連線查詢目錄中的 Delta 資料表",
+      "透過內建 MCP 端點讓 AI agent 查詢業務定義（原型功能）"
+     ],
+     "barrier": "code",
+     "barrier_note": "需安裝 JDK 17 以上並用命令列編譯執行，或使用 Docker 啟動",
+     "limitations": "API 仍在演進中，不應視為穩定；Unity Ontology 目前僅為原型，預計 1.0 版推出",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "6c0288683cee07518dd1",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 2,
+   "category": "dev-tools",
+   "repo_id": 26066727,
+   "full_name": "mermaid-js/mermaid",
+   "html_url": "https://github.com/mermaid-js/mermaid",
+   "description": "Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown",
+   "language": "TypeScript",
+   "topics": [
+    "diagrams",
+    "diagrams-as-code",
+    "documentation",
+    "flowchart",
+    "javascript",
+    "mindmap",
+    "typescript",
+    "uml-diagrams"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2014-11-01T23:52:32Z",
+   "pushed_at": "2026-12-17T15:20:20Z",
+   "stars": 91560,
+   "forks": 9631,
+   "metric_method": "trending_daily",
+   "growth_per_day": 52.0,
+   "score": 43.2,
+   "score_breakdown": {
+    "s_abs": 0.5747,
+    "s_rel": 0.0057
+   },
+   "trending_hits": [
+    {
+     "source_id": "typescript-daily",
+     "rank": 2,
+     "period": "daily",
+     "period_stars": 52
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +52 星（TypeScript 日榜第 2 名）"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "用類似 Markdown 的簡單文字，自動畫出流程圖、時序圖等各種圖表",
+     "features": [
+      "支援流程圖、甘特圖、圓餅圖、心智圖等 20 多種圖表",
+      "寫文字就能產生圖表，不必拖拉排版",
+      "可在 GitHub 的 Markdown 中直接顯示圖表"
+     ],
+     "audience": "需要畫流程圖或寫文件的工程師、專案管理者，以及想用 Live Editor 快速畫圖的一般人",
+     "use_cases": [
+      "在技術文件或 GitHub 說明中加入流程圖、時序圖",
+      "用甘特圖或時間軸規劃專案進度",
+      "用心智圖整理想法，可能也適合做簡報示意圖"
+     ],
+     "barrier": "online",
+     "barrier_note": "開啟官方 Live Editor 網頁即可畫圖，但需學習簡單的圖表文字語法；整合進網站則需寫程式",
+     "limitations": "v13 為重寫版本，程式碼結構大幅變動；作者表示難保證過濾惡意程式碼無漏洞，沙盒模式會限制部分互動功能",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "7d3523594cb49f390334",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 3,
+   "category": "dev-tools",
+   "repo_id": 70107786,
+   "full_name": "vercel/next.js",
+   "html_url": "https://github.com/vercel/next.js",
+   "description": "The React Framework",
+   "language": "JavaScript",
+   "topics": [
+    "blog",
+    "browser",
+    "compiler",
+    "components",
+    "hybrid",
+    "nextjs",
+    "node",
+    "react",
+    "server-rendering",
+    "ssg",
+    "static",
+    "static-site-generator",
+    "universal",
+    "vercel"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2016-10-05T23:32:51Z",
+   "pushed_at": "2026-12-17T22:08:24Z",
+   "stars": 144071,
+   "forks": 32180,
+   "metric_method": "trending_daily",
+   "growth_per_day": 33.0,
+   "score": 38.3,
+   "score_breakdown": {
+    "s_abs": 0.5104,
+    "s_rel": 0.0023
+   },
+   "trending_hits": [
+    {
+     "source_id": "javascript-daily",
+     "rank": 10,
+     "period": "daily",
+     "period_stars": 33
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +33 星（JavaScript 日榜第 10 名）"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "以 React 為基礎的網站開發框架，用來打造完整的網頁應用程式",
+     "features": [
+      "延伸最新 React 功能開發全端網頁應用",
+      "整合 Rust 打造的 JavaScript 建置工具",
+      "支援伺服器端渲染與靜態網站產生"
+     ],
+     "audience": "會寫 JavaScript 與 React 的網頁開發者，以及想建置網站的開發團隊",
+     "use_cases": [
+      "開發同時包含前端與後端的全端網頁應用程式",
+      "可能用來架設部落格或靜態網站",
+      "開發者可能用來打造公司或產品的官方網站"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要會寫 JavaScript 與 React，並在電腦上安裝 Node.js 開發環境",
+     "limitations": "README 未說明使用限制；發現安全漏洞時應私下通報，不要公開發 issue",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "62fab5a2f125ee8e7d35",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 1,
+   "category": "learning",
+   "repo_id": 85031442,
+   "full_name": "poteto/hiring-without-whiteboards",
+   "html_url": "https://github.com/poteto/hiring-without-whiteboards",
+   "description": "⭐️  Companies that don't have a broken hiring process",
+   "language": "JavaScript",
+   "topics": [
+    "airtable",
+    "hiring",
+    "hiring-without-whiteboards",
+    "interview",
+    "jobs",
+    "tech",
+    "whiteboard"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2017-03-15T05:09:01Z",
+   "pushed_at": "2026-11-30T15:57:12Z",
+   "stars": 54365,
+   "forks": 4035,
+   "metric_method": "trending_daily",
+   "growth_per_day": 91.0,
+   "score": 49.5,
+   "score_breakdown": {
+    "s_abs": 0.6545,
+    "s_rel": 0.0168
+   },
+   "trending_hits": [
+    {
+     "source_id": "javascript-daily",
+     "rank": 4,
+     "period": "daily",
+     "period_stars": 91
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +91 星（JavaScript 日榜第 4 名）"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "整理出不考白板題、改用貼近實際工作方式面試的公司名單",
+     "features": [
+      "列出公司名稱、所在地點與是否支援遠端",
+      "簡述各公司的面試流程，例如回家作業、結對程式設計",
+      "開放大家投稿新增或移除不符合的公司"
+     ],
+     "audience": "正在找工作的軟體工程師，以及想改善面試流程的招募人員或主管",
+     "use_cases": [
+      "求職時找出不考演算法刁鑽題目的科技公司",
+      "事先了解目標公司的面試步驟，好好準備",
+      "招募人員可能參考別家公司的做法，調整自己的面試設計"
+     ],
+     "barrier": "online",
+     "barrier_note": "直接在網頁上瀏覽名單就能用；想投稿新增公司則要會用 GitHub 提交 PR",
+     "limitations": "名單由大家投稿整理，面試流程可能已經改變；如果實際經驗和描述不一樣，可以提交 PR 請求移除",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "4dbca654a8e3718c24e5",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 2,
+   "category": "learning",
+   "repo_id": 22790488,
+   "full_name": "iluwatar/java-design-patterns",
+   "html_url": "https://github.com/iluwatar/java-design-patterns",
+   "description": "Design patterns implemented in Java",
+   "language": "Java",
+   "topics": [
+    "awesome-list",
+    "design-patterns",
+    "hacktoberfest",
+    "java",
+    "principles",
+    "snippets",
+    "snippets-collection",
+    "snippets-library"
+   ],
+   "license_spdx": "NOASSERTION",
+   "created_at": "2014-08-09T16:45:18Z",
+   "pushed_at": "2026-10-08T12:44:21Z",
+   "stars": 94977,
+   "forks": 27279,
+   "metric_method": "trending_daily",
+   "growth_per_day": 55.0,
+   "score": 43.8,
+   "score_breakdown": {
+    "s_abs": 0.5826,
+    "s_rel": 0.0058
+   },
+   "trending_hits": [
+    {
+     "source_id": "java-daily",
+     "rank": 3,
+     "period": "daily",
+     "period_stars": 55
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +55 星（Java 日榜第 3 名）"
+   ],
+   "notes": [
+    "授權類型無法自動判別，使用前請到專案頁確認"
+   ],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "用 Java 程式碼示範各種軟體設計模式的開源教學範例集",
+     "features": [
+      "收錄大量設計模式的 Java 實作範例與註解",
+      "可依名稱、標籤或分類瀏覽各種模式",
+      "提供多種語言版本說明，包含繁體中文"
+     ],
+     "audience": "學習 Java 或軟體設計的程式設計師、軟體架構師與資訊相關科系學生",
+     "use_cases": [
+      "學習 Gang of Four 等經典設計模式的寫法",
+      "設計系統時查找適合的模式與參考程式碼",
+      "可能用於準備程式設計面試或課堂教材"
+     ],
+     "barrier": "code",
+     "barrier_note": "內容是 Java 程式碼教學，需要具備基本程式設計與 Java 知識才看得懂",
+     "limitations": "作者建議先熟悉 KISS、YAGNI 等設計原則，並提醒只在真正需要擴充時才使用設計模式",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "700423ecd077c0216836",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 3,
+   "category": "learning",
+   "repo_id": 21938243,
+   "full_name": "rust-unofficial/awesome-rust",
+   "html_url": "https://github.com/rust-unofficial/awesome-rust",
+   "description": "A curated list of Rust code and resources.",
+   "language": "Rust",
+   "topics": [
+    "awesome",
+    "rust"
+   ],
+   "license_spdx": "CC0-1.0",
+   "created_at": "2014-07-17T10:45:10Z",
+   "pushed_at": "2026-12-15T09:06:23Z",
+   "stars": 61573,
+   "forks": 3966,
+   "metric_method": "trending_daily",
+   "growth_per_day": 47.0,
+   "score": 42.2,
+   "score_breakdown": {
+    "s_abs": 0.5603,
+    "s_rel": 0.0076
+   },
+   "trending_hits": [
+    {
+     "source_id": "rust-daily",
+     "rank": 10,
+     "period": "daily",
+     "period_stars": 47
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +47 星（Rust 日榜第 10 名）"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "整理 Rust 程式語言相關應用程式、開發工具、函式庫與學習資源的精選清單",
+     "features": [
+      "依分類整理 Rust 寫成的應用程式，如終端機、VPN、編輯器",
+      "收錄建置、除錯、測試等開發工具",
+      "涵蓋 AI、資料庫、GUI 等多種領域的函式庫"
+     ],
+     "audience": "Rust 開發者、想學 Rust 的人，以及想找 Rust 寫成的實用軟體的使用者",
+     "use_cases": [
+      "尋找特定領域可用的 Rust 函式庫或開發工具",
+      "瀏覽用 Rust 開發的桌面軟體，例如 SSH 用戶端或終端機",
+      "可能作為學習 Rust 時的資源入口"
+     ],
+     "barrier": "online",
+     "barrier_note": "清單本身打開網頁就能瀏覽，但清單裡的工具大多需要安裝，有些還得會寫程式",
+     "limitations": "README 未說明",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "70c36841a154021a7b4b",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 1,
+   "category": "security-network",
+   "repo_id": 969211164,
+   "full_name": "komari-monitor/komari",
+   "html_url": "https://github.com/komari-monitor/komari",
+   "description": "A simple server monitor tool.",
+   "language": "Go",
+   "topics": [
+    "monitoring",
+    "monitoring-tool",
+    "remote-control"
+   ],
+   "license_spdx": "MIT",
+   "created_at": "2025-04-19T16:34:16Z",
+   "pushed_at": "2026-12-17T07:43:46Z",
+   "stars": 7714,
+   "forks": 860,
+   "metric_method": "trending_daily",
+   "growth_per_day": 41.0,
+   "score": 41.9,
+   "score_breakdown": {
+    "s_abs": 0.541,
+    "s_rel": 0.0534
+   },
+   "trending_hits": [
+    {
+     "source_id": "go-daily",
+     "rank": 3,
+     "period": "daily",
+     "period_stars": 41
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +41 星（Go 日榜第 3 名）"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "自己架設的輕量伺服器監控工具，用網頁即時查看主機狀態",
+     "features": [
+      "每秒更新的即時監控資料",
+      "網頁儀表板、歷史圖表與網頁終端機",
+      "支援自訂主題與外掛"
+     ],
+     "audience": "管理自己伺服器或 VPS、想自行掌握監控資料的站長與系統管理者",
+     "use_cases": [
+      "同時監看多台伺服器的效能狀況",
+      "透過歷史圖表回頭查看主機過去的使用情形",
+      "從網頁終端機遠端操作自己管理的主機"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要自備伺服器，用 Docker、執行檔或原始碼部署，並在主機上安裝 agent",
+     "limitations": "README 警告只能部署在自己擁有或有權管理的系統上，使用後果由使用者自行負責",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "c740f541137772f38b7f",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 2,
+   "category": "security-network",
+   "repo_id": 15111821,
+   "full_name": "grafana/grafana",
+   "html_url": "https://github.com/grafana/grafana",
+   "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
+   "language": "Go",
+   "topics": [
+    "alerting",
+    "analytics",
+    "business-intelligence",
+    "dashboard",
+    "data-visualization",
+    "elasticsearch",
+    "go",
+    "grafana",
+    "hacktoberfest",
+    "influxdb",
+    "metrics",
+    "monitoring",
+    "mysql",
+    "postgres",
+    "prometheus"
+   ],
+   "license_spdx": "AGPL-3.0",
+   "created_at": "2013-12-11T15:59:56Z",
+   "pushed_at": "2026-12-17T22:00:00Z",
+   "stars": 78595,
+   "forks": 15096,
+   "metric_method": "observed",
+   "growth_per_day": 25.06,
+   "score": 35.5,
+   "score_breakdown": {
+    "s_abs": 0.4719,
+    "s_rel": 0.0032
+   },
+   "trending_hits": [],
+   "observed": {
+    "delta": 23,
+    "hours": 22.0,
+    "base_at": "2026-12-17T08:08:36+08:00"
+   },
+   "reasons": [
+    "實際觀測：過去 22 小時增加 +23 星",
+    "今天不在 GitHub Trending 榜上，但持續成長"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "把各種來源的監控數據、日誌做成圖表儀表板，並可設定警報的開源平台",
+     "features": [
+      "彈性圖表與可重複使用的動態儀表板",
+      "探索指標與日誌，並排比較不同時段",
+      "視覺化設定警報，通知 Slack 等系統"
+     ],
+     "audience": "需要監控系統或服務狀態的維運人員、工程師，以及想把資料做成圖表的資料分析團隊",
+     "use_cases": [
+      "把 Prometheus、MySQL 等資料來源的指標做成團隊共用儀表板",
+      "重要指標異常時自動發送通知到 Slack 或 PagerDuty",
+      "從指標切換到日誌，搜尋或即時查看日誌內容"
+     ],
+     "barrier": "install",
+     "barrier_note": "需自行安裝架設，並連接 Prometheus、資料庫等資料來源；可先在官方示範網站試玩",
+     "limitations": "採用 AGPL-3.0-only 授權，部分 Apache-2.0 例外需另外查看授權說明文件",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "d35b195b0758f817eba3",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  },
+  {
+   "slot": "category",
+   "position": 3,
+   "category": "security-network",
+   "repo_id": 21827146,
+   "full_name": "seaweedfs/seaweedfs",
+   "html_url": "https://github.com/seaweedfs/seaweedfs",
+   "description": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
+   "language": "Go",
+   "topics": [
+    "blob-storage",
+    "cloud-drive",
+    "distributed-file-system",
+    "distributed-storage",
+    "erasure-coding",
+    "fuse",
+    "hadoop-hdfs",
+    "hdfs",
+    "kubernetes",
+    "lance",
+    "lancedb",
+    "object-storage",
+    "posix",
+    "s3",
+    "s3-storage",
+    "seaweedfs",
+    "tiered-file-system",
+    "vector-search"
+   ],
+   "license_spdx": "Apache-2.0",
+   "created_at": "2014-07-14T16:41:37Z",
+   "pushed_at": "2026-12-17T22:04:47Z",
+   "stars": 36640,
+   "forks": 3178,
+   "metric_method": "trending_daily",
+   "growth_per_day": 25.0,
+   "score": 35.5,
+   "score_breakdown": {
+    "s_abs": 0.4716,
+    "s_rel": 0.0068
+   },
+   "trending_hits": [
+    {
+     "source_id": "go-daily",
+     "rank": 6,
+     "period": "daily",
+     "period_stars": 25
+    }
+   ],
+   "observed": null,
+   "reasons": [
+    "GitHub Trending 顯示今日 +25 星（Go 日榜第 6 名）"
+   ],
+   "notes": [],
+   "repeat_of": null,
+   "repeat_reason": null,
+   "summary": {
+    "status": "done",
+    "content": {
+     "one_liner": "可以存放數十億個檔案的分散式儲存系統，支援 S3 物件儲存與檔案系統",
+     "features": [
+      "相容 S3 API，可直接使用 AWS SDK 與 CLI",
+      "內建 Iceberg 資料表目錄與向量搜尋功能",
+      "加一台 volume server 就能擴充容量"
+     ],
+     "audience": "需要自建大量檔案儲存或資料湖的系統管理員、後端工程師與資料工程師",
+     "use_cases": [
+      "在自己的伺服器架設相容 S3 的物件儲存服務",
+      "建立資料湖，讓 Spark、Trino 等工具查詢 Iceberg 資料表",
+      "儲存向量資料，用於語意搜尋或 RAG 應用"
+     ],
+     "barrier": "code",
+     "barrier_note": "需要用命令列執行程式，或用 Docker、Kubernetes 部署並設定",
+     "limitations": "weed mini 未設定驗證時，管理介面與 WebDAV 會對外開放，應在信任的網路使用；開發版不建議用於正式環境",
+     "based_on": [
+      "description",
+      "readme",
+      "topics"
+     ]
+    },
+    "model": "claude-opus-5-5",
+    "prompt_version": "c1",
+    "cache_key": "874229b49aec330231aa",
+    "has_readme": true,
+    "from_cache": false,
+    "attempts": 1,
+    "error": null
+   }
+  }
+ ],
+ "cooldown_excluded": [
+  507775,
+  5694937,
+  6486826,
+  6838921,
+  11125589,
+  13862381,
+  15045751,
+  15634981,
+  19082715,
+  19745004,
+  26038648,
+  39840932,
+  40081991,
+  44804216,
+  48418599,
+  53809090,
+  57851492,
+  58028038,
+  60246359,
+  67768325,
+  74627617,
+  99412308,
+  102578345,
+  109343098,
+  119190187,
+  138754790,
+  151619717,
+  152870372,
+  158256479,
+  180687624,
+  182502850,
+  234231371,
+  243950408,
+  263556058,
+  299354207,
+  301216792,
+  313549939,
+  340547520,
+  343965132,
+  344190478,
+  390549311,
+  395341383,
+  398474859,
+  410808715,
+  418718534,
+  419661684,
+  432476753,
+  434993264,
+  466390618,
+  468576060,
+  497607901,
+  505576546,
+  522158088,
+  527600676,
+  529623205,
+  533087958,
+  542386106,
+  558188628,
+  566931318,
+  575321313,
+  591945410,
+  599547518,
+  636693030,
+  655806940,
+  656264456,
+  658928958,
+  669879380,
+  678973052,
+  716967634,
+  720209383,
+  720853375,
+  725205304,
+  741450201,
+  771670025,
+  774497032,
+  777814395,
+  781022269,
+  793375104,
+  793784055,
+  793852040,
+  799527113,
+  814684486,
+  815330659,
+  820758892,
+  828268839,
+  839037098,
+  841141075,
+  850490697,
+  867433720,
+  900320441,
+  903700733,
+  913030762,
+  924058625,
+  933197458,
+  952632217,
+  958098700,
+  965415649,
+  974445592,
+  981057369,
+  987670088,
+  997390194,
+  997737944,
+  1003143578,
+  1024554267,
+  1025856648,
+  1027579552,
+  1065059442,
+  1069235905,
+  1073224795,
+  1086419061,
+  1087192965,
+  1091890109,
+  1103012935,
+  1103643573,
+  1104583075,
+  1118601518,
+  1126407668,
+  1140828898,
+  1148788086,
+  1156137396,
+  1158588224,
+  1158722119,
+  1164477708,
+  1171949255,
+  1172963839,
+  1177402105,
+  1178737655,
+  1179264259,
+  1179388779,
+  1183888342,
+  1191052193,
+  1202599845,
+  1211139949,
+  1212503250,
+  1212568469,
+  1219087723,
+  1222789989,
+  1224172037,
+  1226971975,
+  1233418417,
+  1256070689,
+  1266797999,
+  1267145484,
+  1273427276,
+  1274703665,
+  1277667808,
+  1289817225,
+  1304957651,
+  1312779182,
+  1316755412,
+  1318187016,
+  1320312899,
+  1346870728,
+  1355349898,
+  1376380844,
+  1378978937,
+  1383717729,
+  1383809012,
+  1385946301,
+  1389416650,
+  1391691935,
+  1403446451,
+  1407972121,
+  1407997858,
+  1408277479,
+  1408730569,
+  1409045630,
+  1410961834,
+  1411113692,
+  1414867785,
+  1415551131,
+  1418204810,
+  1419211419,
+  1461163610,
+  1471422729,
+  1473500322,
+  1474889702,
+  1480450111,
+  1480643791,
+  1485412935,
+  1488329923,
+  1488390077,
+  1488556006,
+  1489850156,
+  1490501084,
+  1491482026,
+  1491559010,
+  1492916537,
+  1493371032,
+  1496974666,
+  1497050842,
+  1497571407,
+  1498578373
+ ],
+ "suspicious_excluded": [
+  1471593203,
+  1481116531,
+  1486230957,
+  1489890511,
+  1492178819
+ ],
+ "suspicious_details": [
+  {
+   "repo_id": 1481116531,
+   "full_name": "wrong-nebula/sculta",
+   "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "stars": 31208,
+   "created_at": "2026-12-02T18:09:07Z",
+   "growth_per_day": 1400.1,
+   "trending_floor": 242,
+   "times_seen": 5
+  },
+  {
+   "repo_id": 1471593203,
+   "full_name": "rokartur/rscode",
+   "description": "Visual Studio Code, rebuilt in Rust",
+   "stars": 12656,
+   "created_at": "2026-11-25T10:08:13Z",
+   "growth_per_day": 934.5,
+   "trending_floor": 242,
+   "times_seen": 3
+  },
+  {
+   "repo_id": 1492178819,
+   "full_name": "ACE-Music/ACE-Music-V1-Flash",
+   "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+   "stars": 3742,
+   "created_at": "2026-12-11T04:21:45Z",
+   "growth_per_day": 878.9,
+   "trending_floor": 242,
+   "times_seen": 5
+  },
+  {
+   "repo_id": 1486230957,
+   "full_name": "skuza-oss/vodka",
+   "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+   "stars": 13226,
+   "created_at": "2026-12-06T21:12:44Z",
+   "growth_per_day": 849.4,
+   "trending_floor": 242,
+   "times_seen": 5
+  },
+  {
+   "repo_id": 1489890511,
+   "full_name": "tiann/iDroid",
+   "description": "Open an app. You're in iOS.",
+   "stars": 15440,
+   "created_at": "2026-12-09T12:52:57Z",
+   "growth_per_day": 758.9,
+   "trending_floor": 242,
+   "times_seen": 5
+  }
+ ],
+ "content_excluded": [
+  311241324,
+  1303692775,
+  1413906275
+ ],
+ "candidate_counts": {
+  "main": 156,
+  "discovery": 2
+ },
+ "classification_stats": {
+  "enabled": true,
+  "reason": null,
+  "known": 1551,
+  "classified": 47,
+  "calls": 1,
+  "failed_calls": 0
+ },
+ "summary_stats": {
+  "enabled": true,
+  "reason": null,
+  "model": "claude-opus-5-5",
+  "attempted": 30,
+  "done": 30,
+  "failed": 0,
+  "skipped": 0,
+  "cached": 0,
+  "calls": 30,
+  "input_tokens": 172505,
+  "output_tokens": 18360,
+  "cost_usd": 1.263389
+ }
+}

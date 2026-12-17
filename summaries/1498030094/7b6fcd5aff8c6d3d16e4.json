@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "7b6fcd5aff8c6d3d16e4",
+ "repo_id": 1498030094,
+ "full_name": "azakhary/humanoit",
+ "created_at": "2026-12-18T06:11:53+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "aa06801fcfe12ea0dde3d4f990792285a890598790ab350f4e38efe2c0c2ab50",
+ "has_readme": true,
+ "readme_chars": 4852,
+ "content": {
+  "one_liner": "在瀏覽器裡捏臉塑身、整理頭髮、設計衣服並做動畫的開源 3D 角色編輯器",
+  "features": [
+   "身體與臉部塑形，可調整比例與表情",
+   "逐束梳理、修剪與染色的頭髮造型工具",
+   "畫 2D 版型縫合衣服並模擬布料垂墜"
+  ],
+  "audience": "想製作 3D 人物角色的 3D 美術、遊戲或動畫創作者與愛好者",
+  "use_cases": [
+   "為角色設計臉型、髮型與服裝，並調整比例後檢查合身度",
+   "匯出 GLB、OBJ 模型或 PNG 圖片，可能用於遊戲或動畫製作",
+   "匯出身體量測數據 CSV 檔"
+  ],
+  "barrier": "code",
+  "barrier_note": "需安裝 Node.js 22.12 以上並用命令列啟動，使用桌機版 Chrome 或 Edge",
+  "limitations": "必須執行 Humanoit Companion；首次設定約下載 186 MB；第三方素材有各自的授權條款，分享前要先確認",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

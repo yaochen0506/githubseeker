@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "8509bec37bbd229aab91",
+ "repo_id": 117948953,
+ "full_name": "Atmosphere-NX/Atmosphere",
+ "created_at": "2026-12-18T06:13:09+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "c92bd8992a475d19ea0e4ccbd7d9f657fc777ad7d26fe1b81ea4cf06fca3bf07",
+ "has_readme": true,
+ "readme_chars": 2510,
+ "content": {
+  "one_liner": "替 Nintendo Switch 主機打造的自訂韌體，目前仍在開發中",
+  "features": [
+   "Fusée 開機載入器，負責載入並修補系統元件",
+   "Thermosphère 支援 EmuNAND，可備份並使用虛擬 NAND",
+   "自訂系統模組與系統層級修補，可增加新功能"
+  ],
+  "audience": "熟悉 Switch 改機、系統底層或韌體開發的玩家與開發者",
+  "use_cases": [
+   "在 Switch 上執行自訂韌體，加入原廠系統沒有的功能",
+   "用 EmuNAND 備份系統，並在虛擬的系統映像上執行",
+   "可能用於研究 Switch 的 Horizon OS 系統"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要具備 Switch 主機與改機、韌體相關知識，README 沒有提供安裝說明",
+  "limitations": "作者表示專案仍在開發中；README 未說明支援的機型與安裝步驟",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

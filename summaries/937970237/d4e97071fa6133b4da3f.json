@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "d4e97071fa6133b4da3f",
+ "repo_id": 937970237,
+ "full_name": "yikart/AiToEarn",
+ "created_at": "2026-12-18T06:11:59+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "40e0ba36caa41a0106b924e1fac06f1bcbbc20e06e7569fbabb7cddf7a65b8d4",
+ "has_readme": true,
+ "readme_chars": 5129,
+ "content": {
+  "one_liner": "用 AI Agent 幫創作者製作內容、一鍵發布到多個社群平台並接案變現",
+  "features": [
+   "一鍵發布到抖音、小紅書、YouTube 等 14+ 平台",
+   "AI 自動生成影片與圖文，可批次產出",
+   "瀏覽器外掛自動按讚、AI 回覆留言"
+  ],
+  "audience": "一人公司、自媒體創作者、品牌與企業行銷人員，以及想推廣的實體店家",
+  "use_cases": [
+   "用日曆排程，把同一支影片同時發到多個社群平台",
+   "告訴 AI 主題，自動寫文案、配圖並發布",
+   "接商家推廣任務，依成交、互動或播放量結算收入"
+  ],
+  "barrier": "online",
+  "barrier_note": "註冊後打開網頁版就能用；串接 AI 助手需 API Key，自架需 Docker",
+  "limitations": "中國版與國際版需分別授權，API Key 與環境不符會出錯；不接受外部 Pull Request",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

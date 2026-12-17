@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "de71dee0190c4480faf1",
+ "repo_id": 1416666910,
+ "full_name": "jaisurya-dev-art/rigby2d",
+ "created_at": "2026-12-18T06:12:57+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "f4e550d08c5144bf1387aa1a65e07a442fbee89bc8709aaa65943f7e717952c6",
+ "has_readme": true,
+ "readme_chars": 10318,
+ "content": {
+  "one_liner": "免費開源的 2D 骨架動畫編輯器，可做遊戲角色動畫和影片",
+  "features": [
+   "AutoRig 把分層 PSD 一步轉成可編輯的骨架",
+   "支援網格、IK、物理與錄音對嘴動畫",
+   "可輸出 MP4 影片，或匯出給 Godot、Unity 等引擎"
+  ],
+  "audience": "2D 動畫師、插畫家、獨立遊戲開發者，以及想從 Spine 或 DragonBones 轉換工具的人",
+  "use_cases": [
+   "把分層 PSD 角色圖綁上骨架，做出會動的遊戲角色",
+   "依照配音錄音做角色對嘴動畫，再輸出成影片",
+   "把動畫匯出到 Godot、Unity、Ren'Py 等遊戲引擎播放"
+  ],
+  "barrier": "online",
+  "barrier_note": "可以直接在瀏覽器開啟編輯器，也有 Windows、macOS、Linux 安裝檔，不用帳號",
+  "limitations": "不會用 AI 生成圖或動畫；MCP 伺服器要另外安裝；作者表示不保證與其他編輯器檔案完全相容",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

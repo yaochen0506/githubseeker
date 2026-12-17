@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "e4bc08c8bd3a615f4a79",
+ "repo_id": 1398086162,
+ "full_name": "storytold/pdfcraft",
+ "created_at": "2026-12-18T06:12:39+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "b049e232fe4f5ed98d39fcebc9111f45ced81d872b208ad1e1cae8add4467554",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "用 Rust 從頭打造的開源 PDF 閱讀與編輯軟體",
+  "features": [
+   "閱讀、搜尋 PDF，支援多國文字與直排日文",
+   "重新排列、合併、分割頁面，可多步復原",
+   "掃描文件 OCR 文字辨識與密碼保護文件"
+  ],
+  "audience": "常需要閱讀、整理 PDF 的一般使用者，以及想用命令列或 AI 代理處理 PDF 的開發者",
+  "use_cases": [
+   "把多份 PDF 合併成一份，或把一份 PDF 拆成多個檔案",
+   "將掃描的文件轉成可搜尋的文字，並逐字校對",
+   "讓 Claude 等 AI 代理透過 MCP 自動處理 PDF"
+  ],
+  "barrier": "install",
+  "barrier_note": "需下載安裝 macOS、Windows、Linux 或 FreeBSD 版，也有網頁版；不用帳號",
+  "limitations": "部分工具仍在開發中，會標示預計推出的版本；網頁版無法使用重新開啟、在檔案總管中顯示等功能",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

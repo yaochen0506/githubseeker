@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "4706e178b4f0872faece",
+ "repo_id": 1412869635,
+ "full_name": "degenview/degenview",
+ "created_at": "2026-12-18T06:12:51+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "d24c52775063b9f8de3c1abf07abfdb665120a412f48c750a44cbfad12199d4f",
+ "has_readme": true,
+ "readme_chars": 6518,
+ "content": {
+  "one_liner": "免費開源的看盤軟體，可以取代 TradingView，還能在自己電腦上跑 Pine Script",
+  "features": [
+   "支援加密貨幣、美股、外匯、預測市場等多種行情",
+   "18 種圖表、80 多種畫圖工具與到價提醒",
+   "在本機執行 Pine Script v6，可用 AI 協助撰寫"
+  ],
+  "audience": "看盤做技術分析的投資人、加密貨幣交易者，以及想自己寫 Pine Script 指標的人",
+  "use_cases": [
+   "不用註冊帳號，免費看加密貨幣與美股走勢圖",
+   "用模擬交易練習下單，並記錄投資組合損益",
+   "價格突破設定的價位時，收到桌面通知或 webhook"
+  ],
+  "barrier": "install",
+  "barrier_note": "需下載安裝 macOS、Windows 或 Linux 版；部分資料來源與 AI 功能需自備 API 金鑰",
+  "limitations": "Windows 安裝檔尚未簽章，SmartScreen 可能會跳出警告；Linux 需要 glibc 2.35 以上；部分報價有延遲或只是參考價",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

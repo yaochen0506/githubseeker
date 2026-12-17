@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "ead07e62cba5720f23b5",
+ "repo_id": 1278235302,
+ "full_name": "0xShug0/audio.cpp",
+ "created_at": "2026-12-18T06:12:28+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "29087405205f202c6fc5d1deb23e7e610dced0efce404d548da1d0b8e88f2ef5",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "用 C++ 寫成的音訊 AI 引擎，在自己電腦上跑語音合成、辨識、音樂生成等模型",
+  "features": [
+   "支援 171 個音訊模型家族，涵蓋 TTS、ASR、音樂生成",
+   "內建 WebUI，可生成與複製聲音、比較模型",
+   "支援 NVIDIA、AMD、Apple Silicon 與 CPU"
+  ],
+  "audience": "想在本機執行語音或音樂 AI 模型的開發者、研究者與技術愛好者",
+  "use_cases": [
+   "把文字轉成語音，或複製特定人的聲音來配音",
+   "將錄音轉成字幕並匯出 SRT/VTT 檔",
+   "生成音樂，或把歌曲分離成人聲與樂器音軌"
+  ],
+  "barrier": "code",
+  "barrier_note": "需透過命令列或伺服器 API 操作並下載模型，適合熟悉電腦設定的人",
+  "limitations": "部分功能如 HIP 核心、ANE 引擎屬實驗性質；作者表示的效能數據依硬體與模型而異",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

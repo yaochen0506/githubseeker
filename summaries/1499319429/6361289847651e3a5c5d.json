@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "6361289847651e3a5c5d",
+ "repo_id": 1499319429,
+ "full_name": "SirilLM/siri-llm",
+ "created_at": "2026-12-18T06:11:43+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "68b5a738c91144e44fa1e4970c7d9a87a76d6bc090bea5c7e427080aeade45a6",
+ "has_readme": true,
+ "readme_chars": 2039,
+ "content": {
+  "one_liner": "把 iPhone 上 Siri 的問答和畫圖改成用你自己選的 AI 大模型",
+  "features": [
+   "支援 Grok、Claude、GPT、Gemini、DeepSeek 等模型",
+   "可開啟聯網搜尋，回答附來源卡片",
+   "可接管寫作工具與視覺智能，各項可單獨開關"
+  ],
+  "audience": "會用 Surge、Loon 等 iOS 代理工具，且有 AI 模型金鑰的使用者",
+  "use_cases": [
+   "讓 Siri 用 Claude 或 GPT 回答一般問題",
+   "用 Gemini、ChatGPT 或 Grok 依照片改圖",
+   "讓 iOS 寫作工具的「撰寫」改用自己的模型"
+  ],
+  "barrier": "install",
+  "barrier_note": "需安裝 Surge 等代理 App、開啟 MITM 並信任憑證，還要準備模型 API 金鑰",
+  "limitations": "僅供學習交流；Quantumult X 執行與 Stash 未經真機驗證；Stash 需 5.0 以上，Shadowrocket 需 2.2.78 以上",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

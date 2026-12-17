@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "62fab5a2f125ee8e7d35",
+ "repo_id": 70107786,
+ "full_name": "vercel/next.js",
+ "created_at": "2026-12-18T06:13:26+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "72e4b38d296533bc9f63a0df01fd4e0d2b3f6cb4c7c1f697d16e25a7e1a7d730",
+ "has_readme": true,
+ "readme_chars": 1579,
+ "content": {
+  "one_liner": "以 React 為基礎的網站開發框架，用來打造完整的網頁應用程式",
+  "features": [
+   "延伸最新 React 功能開發全端網頁應用",
+   "整合 Rust 打造的 JavaScript 建置工具",
+   "支援伺服器端渲染與靜態網站產生"
+  ],
+  "audience": "會寫 JavaScript 與 React 的網頁開發者，以及想建置網站的開發團隊",
+  "use_cases": [
+   "開發同時包含前端與後端的全端網頁應用程式",
+   "可能用來架設部落格或靜態網站",
+   "開發者可能用來打造公司或產品的官方網站"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會寫 JavaScript 與 React，並在電腦上安裝 Node.js 開發環境",
+  "limitations": "README 未說明使用限制；發現安全漏洞時應私下通報，不要公開發 issue",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

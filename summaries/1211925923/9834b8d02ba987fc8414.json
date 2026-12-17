@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "9834b8d02ba987fc8414",
+ "repo_id": 1211925923,
+ "full_name": "cloudflare/cloudflare-os",
+ "created_at": "2026-12-18T06:12:05+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "65370d72da8f942a0475bfbef5b0977c65233764bd117b860049cdd131b421cb",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "讓公司員工用 AI 代理人做事、做小型 App 的工作平台",
+  "features": [
+   "內建公司知識的 AI 代理人聊天介面",
+   "請 AI 打造在沙盒中執行的個人小 App",
+   "Gatekeepers 安全機制，可事後批次核准動作"
+  ],
+  "audience": "想替自家公司架設 AI 工作環境的工程或 IT 團隊，以及之後使用它的一般員工",
+  "use_cases": [
+   "請 AI 替即將到來的客戶會議製作簡報",
+   "請 AI 做一個協作白板或小遊戲並分享給同事",
+   "連接 Google 文件或 GitHub 後請 AI 修錯字或做議題儀表板"
+  ],
+  "barrier": "code",
+  "barrier_note": "需安裝 pnpm 並用命令列在本機執行，或部署到自己的 Cloudflare 帳號",
+  "limitations": "仍在大量開發中，屬「搶先體驗」版本，作者表示還有許多不完善之處；本機執行方式不適合正式環境",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}
