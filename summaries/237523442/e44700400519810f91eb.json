@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "e44700400519810f91eb",
+ "repo_id": 237523442,
+ "full_name": "tailscale/tailscale",
+ "created_at": "2026-12-19T06:06:40+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "842401d763f55e2c384c760a737a41551e244c4049fc9e756bf96d10fb8b096b",
+ "has_readme": true,
+ "readme_chars": 1917,
+ "content": {
+  "one_liner": "用 WireGuard 讓你的多台裝置輕鬆組成私人網路的工具",
+  "features": [
+   "tailscaled 背景程式與 tailscale 命令列工具",
+   "支援 Linux、Windows、macOS 等系統",
+   "iOS、Android App 也使用此程式碼"
+  ],
+  "audience": "想讓自己的電腦、手機、NAS 互相安全連線的個人、IT 管理者與開發者",
+  "use_cases": [
+   "把家中與公司的電腦串成同一個私人網路",
+   "可能用於從外地安全連回 Synology 或 QNAP NAS",
+   "開發者自行編譯或打包 Tailscale 給 Linux 發行版"
+  ],
+  "barrier": "install",
+  "barrier_note": "一般人可安裝官方提供的套件或 App；自行編譯需最新版 Go",
+  "limitations": "FreeBSD、OpenBSD 支援程度不一；不含手機 GUI 程式碼，部分平台的 GUI 外殼並未開源",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

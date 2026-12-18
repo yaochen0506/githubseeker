@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "e5e0c424417fbc9397de",
+ "repo_id": 1406501173,
+ "full_name": "piotrmocko/mzd-v74-tweaks",
+ "created_at": "2026-12-19T06:06:03+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "2d07fa5518148494fa3cb642ab870ff4d1ce5c8e9f60e6d5fbd5fe131ca6aa32",
+ "has_readme": true,
+ "readme_chars": 5029,
+ "content": {
+  "one_liner": "用 USB 隨身碟自訂 Mazda 車機 MZD Connect 介面與功能的免費安裝工具",
+  "features": [
+   "更換主題色、桌布、圖示排列與開機畫面",
+   "將 Android Auto、CarPlay 導航顯示在 HUD",
+   "安裝前備份 /jci 系統檔，可隨時還原"
+  ],
+  "audience": "車機為 MZD Connect 第一代、韌體 74.00.324 的 Mazda 車主，想自訂車機的人",
+  "use_cases": [
+   "把車機紅色主題換成藍、綠等其他顏色",
+   "讓 Android Auto 或 CarPlay 的轉向箭頭與路名顯示在 HUD",
+   "停車時在車機上玩俄羅斯方塊、貪食蛇等小遊戲"
+  ],
+  "barrier": "install",
+  "barrier_note": "需下載檔案解壓到 FAT32 隨身碟，插入車上操作，不用寫程式",
+  "limitations": "僅支援韌體 74.00.324，舊版不相容；需先移除 MZD-AIO 修改；改裝風險自負，限非商業使用",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

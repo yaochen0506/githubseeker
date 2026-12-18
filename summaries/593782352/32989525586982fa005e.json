@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "32989525586982fa005e",
+ "repo_id": 593782352,
+ "full_name": "NVIDIA/physicsnemo",
+ "created_at": "2026-12-19T06:05:13+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "8f278da1f6d79ee66b39cd885fbd42a03c248b60e86f9ba2aa6cf7f9d45d9ebf",
+ "has_readme": true,
+ "readme_chars": 11774,
+ "content": {
+  "one_liner": "NVIDIA 推出的開源 PyTorch 框架，用來訓練和部署結合物理的 AI 模型",
+  "features": [
+   "提供流體、氣象、結構等多種現成物理 AI 模型",
+   "附完整訓練範例，可依自己的資料修改",
+   "支援把單一高解析度資料拆到多張 GPU 運算"
+  ],
+  "audience": "做科學運算、工程模擬或氣象研究的研究人員與 AI 工程師",
+  "use_cases": [
+   "訓練車輛外部空氣動力學的模擬替代模型",
+   "建立全球或區域天氣預報 AI 模型",
+   "預測資料中心的氣流與溫度分布"
+  ],
+  "barrier": "code",
+  "barrier_note": "需會 Python 與 PyTorch，並透過命令列安裝，建議搭配 NVIDIA GPU",
+  "limitations": "experimental 模組的 API 可能隨版本變動；CUDA 12 版本僅支援 Linux；下載的外部資料需自行確認授權",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

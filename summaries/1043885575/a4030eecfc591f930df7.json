@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "a4030eecfc591f930df7",
+ "repo_id": 1043885575,
+ "full_name": "HiveForensics-AI/knolo-core",
+ "created_at": "2026-12-19T06:04:18+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "ad824f5a24815b0e7b751870032f16004881c02dd92df9c945f8127c28413392",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "讓 AI 代理人把知識打包成可攜、可驗證的檔案，彼此分享與查核",
+  "features": [
+   "把知識庫打包成可攜的 Knowledge Image 檔",
+   "用摘要值（digest）鎖定版本並驗證完整性",
+   "透過 MCP 在本機掛載，查詢會產生收據"
+  ],
+  "audience": "開發 AI 代理人、RAG 或知識庫系統，重視資料來源可追溯的工程師",
+  "use_cases": [
+   "一個 AI 代理人打包知識，另一個代理人在自己電腦掛載使用",
+   "查詢後保留收據，事後核對當時用了哪些資料",
+   "將舊版 V4 知識包驗證後轉換成 V5 格式"
+  ],
+  "barrier": "code",
+  "barrier_note": "需透過 npm 套件與命令列工具操作，並需具備開發 AI 應用的能力",
+  "limitations": "不呼叫模型也不執行代理人；驗證只代表資料完整，不代表答案正確；Domain Packs 仍需人工審查",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

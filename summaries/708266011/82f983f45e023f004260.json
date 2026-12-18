@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "82f983f45e023f004260",
+ "repo_id": 708266011,
+ "full_name": "Automattic/harper",
+ "created_at": "2026-12-19T06:05:41+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "804c24143cf21f946a93c3b3e95ac6be3a93debed27d2291d7083d7289aa83dc",
+ "has_readme": true,
+ "readme_chars": 2024,
+ "content": {
+  "one_liner": "離線執行、重視隱私的英文文法檢查工具，速度快且開源",
+  "features": [
+   "在本機檢查英文文法，不把文字傳到伺服器",
+   "可整合 VS Code、Neovim、Obsidian 等編輯器",
+   "體積小，可透過 WebAssembly 在網頁載入"
+  ],
+  "audience": "需要寫英文、在意隱私的寫作者，以及想在編輯器或網頁加入文法檢查的開發者",
+  "use_cases": [
+   "在 Obsidian 寫英文筆記時即時檢查文法",
+   "在 VS Code 等編輯器撰寫英文文件時找出錯誤",
+   "開發者用 harper.js 在自己的網頁加入文法檢查"
+  ],
+  "barrier": "install",
+  "barrier_note": "需在 Obsidian 或程式碼編輯器安裝外掛並設定；整合進網頁則需寫程式",
+  "limitations": "目前只支援英文。作者表示檢查只需幾毫秒、記憶體用量不到 LanguageTool 的 1/50",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "d28376b66af3e74ca684",
+ "repo_id": 1187916096,
+ "full_name": "getopenpost/openpost",
+ "created_at": "2026-12-19T06:05:30+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "3f7f55e059da5cdcac8ea4c1a64b0a49645e802c44583a700ca07fa863a31017",
+ "has_readme": true,
+ "readme_chars": 3988,
+ "content": {
+  "one_liner": "在同一個地方撰寫、排程、追蹤多個社群平台貼文的開源工具",
+  "features": [
+   "一次撰寫貼文，依各平台調整並預覽後排程",
+   "內建在瀏覽器執行的圖片與影片編輯器",
+   "回覆留言私訊、成效分析與短網址追蹤"
+  ],
+  "audience": "經營多個社群帳號的小編、創作者、行銷人員，以及管理多個品牌或客戶的團隊",
+  "use_cases": [
+   "把同一則公告改寫成 Bluesky 串文與 LinkedIn 短文並排程發布",
+   "幫不同客戶建立各自的工作區，設定權限與審核流程",
+   "用 RSS 或 GitHub 版本更新自動產生貼文草稿"
+  ],
+  "barrier": "online",
+  "barrier_note": "可用官方代管版或 Android App；代管版試用需信用卡，未開放時需候補。自架需 Docker",
+  "limitations": "各平台支援功能不同；WhatsApp Business 僅支援回覆；代管版可能需排候補名單",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

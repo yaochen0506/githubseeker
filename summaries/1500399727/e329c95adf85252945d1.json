@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "e329c95adf85252945d1",
+ "repo_id": 1500399727,
+ "full_name": "jonathanmuller/NoModem",
+ "created_at": "2026-12-19T06:04:30+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "72967ad691bf57917c464d9152e047591941f30f8783ad8bc50a4569292490b6",
+ "has_readme": true,
+ "readme_chars": 11655,
+ "content": {
+  "one_liner": "讓約 5 美元的 ESP32-S3 晶片不用數據機和 SIM 卡也能連上 4G LTE 網路",
+  "features": [
+   "把 Wi-Fi 無線電改成軟體無線電來收發 LTE 訊號",
+   "用 SoftSIM 設定檔取代實體 SIM 卡上網",
+   "只接收不發射的基地台掃描器與訊號強度表"
+  ],
+  "audience": "熟悉 ESP32 開發、無線通訊或 LTE 的工程師、研究人員與硬體玩家",
+  "use_cases": [
+   "用開發板掃描附近 LTE 基地台的頻段、業者與訊號",
+   "在合法的屏蔽實驗室裡讓開發板連上 LTE，使用 UDP、TCP 傳資料",
+   "調整天線位置時當成即時訊號強度表"
+  ],
+  "barrier": "code",
+  "barrier_note": "掃描器可以用瀏覽器燒錄，但連網需要 ESP-IDF、命令列、SoftSIM 和實驗室環境",
+  "limitations": "發射只能在合法實驗室進行；連線約 1 分鐘就會中斷再重連；封包很小；每次編譯只支援一個基地台",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

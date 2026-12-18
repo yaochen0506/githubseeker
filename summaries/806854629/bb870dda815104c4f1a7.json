@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "bb870dda815104c4f1a7",
+ "repo_id": 806854629,
+ "full_name": "datawhalechina/happy-llm",
+ "created_at": "2026-12-19T06:06:34+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "c357e01639281493d8985a83750a3a5527f935740888b36ff05f7ca85a9b836c",
+ "has_readme": true,
+ "readme_chars": 4250,
+ "content": {
+  "one_liner": "由 Datawhale 推出的免費中文教學，帶你從零理解並動手打造大型語言模型",
+  "features": [
+   "從 NLP 基礎到 Transformer 架構逐章講解",
+   "用 PyTorch 動手實作 LLaMA2 並完成預訓練與微調",
+   "介紹 RAG、Agent 與 Agentic RL 等應用"
+  ],
+  "audience": "大學生、研究人員與 LLM 愛好者，建議具備 Python 程式經驗與深度學習基礎",
+  "use_cases": [
+   "系統性自學大型語言模型的原理與訓練流程",
+   "跟著章節程式碼親手訓練一個小型 LLM",
+   "下載 PDF 或 PPT 講義作為課程教材"
+  ],
+  "barrier": "code",
+  "barrier_note": "可線上閱讀或下載 PDF，但要重現程式碼需會 Python 並自行架設環境",
+  "limitations": "各章依賴不同，建議分別建立 Python 環境以避免版本衝突；採非商業性使用授權；PDF 含浮水印",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

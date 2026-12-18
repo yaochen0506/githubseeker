@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "2611041b553f7d01e8f6",
+ "repo_id": 1162099055,
+ "full_name": "Leonxlnx/taste-skill",
+ "created_at": "2026-12-19T06:03:55+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "e3beea7c7c03d7404575784a18d2a29ef9ebfa6f6a332fdacfccdca1dc6e833a",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "讓 AI 寫程式助理做出有設計感網站的技能包，不再產出千篇一律的頁面",
+  "features": [
+   "依需求與素材挑選版面並撰寫網頁文案",
+   "分析圖片、字型、影片並建議裁切與配色",
+   "用瀏覽器實際檢查完成的網頁"
+  ],
+  "audience": "使用 Claude Code、Codex、Cursor 等 AI 助理製作網站的開發者與設計工作者",
+  "use_cases": [
+   "提供活動海報，請 AI 做一個方便用手機報名的活動網站",
+   "為工作室製作可排程、處理衝突的管理儀表板",
+   "單獨用 Taste Copywriting 撰寫網頁文案與導覽文字"
+  ],
+  "barrier": "code",
+  "barrier_note": "需搭配 AI 寫程式助理，並用命令列安裝；工具需要 Node 22+ 與 Chrome 系瀏覽器",
+  "limitations": "瀏覽器檢查會執行頁面程式並可能載入網路資源，只能檢查可信任的專案；含私人資訊的截圖要保密",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

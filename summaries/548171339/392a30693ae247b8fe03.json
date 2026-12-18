@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "392a30693ae247b8fe03",
+ "repo_id": 548171339,
+ "full_name": "timschneeb/awesome-shizuku",
+ "created_at": "2026-12-19T06:06:29+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "d756a7a3a18ddaa08eba47a05ca6e4561eb8f870132e3a64f0941c9a56deedda",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "整理各種透過 Shizuku 免 root 取得進階權限的 Android App 清單",
+  "features": [
+   "依分類整理 Shizuku 相關 App，如音訊、自動化、AI 代理",
+   "標示各 App 授權，閉源 App 另外列出",
+   "另有開源 App 商店 ShizuStore 可瀏覽安裝"
+  ],
+  "audience": "想在未 root 的 Android 手機上做進階調整或自動化的使用者",
+  "use_cases": [
+   "尋找免 root 的系統等化器或各 App 獨立音量控制工具",
+   "挑選可在手機上操作 App 的 AI 代理程式",
+   "找到仍有維護的 Shizuku 分支版本來取代官方版"
+  ],
+  "barrier": "install",
+  "barrier_note": "瀏覽清單不需技術，但使用 Shizuku 需在 Android 手機上透過 ADB 等方式啟用",
+  "limitations": "清單註明官方 Shizuku 已超過一年未更新，在 Android 17 無法正常運作；改裝分支版前需先解除安裝原版",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

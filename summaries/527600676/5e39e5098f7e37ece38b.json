@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "5e39e5098f7e37ece38b",
+ "repo_id": 527600676,
+ "full_name": "maotoumao/MusicFree",
+ "created_at": "2026-12-19T06:05:58+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "b04a4f606ac7f93d34261ce3c00f555499040e840097f337243c12179b34125e",
+ "has_readme": true,
+ "readme_chars": 2693,
+ "content": {
+  "one_liner": "免費、無廣告的音樂播放器，靠安裝插件擴充線上搜尋與播放功能",
+  "features": [
+   "透過插件搜尋、播放音樂與匯入歌單",
+   "播放本機音樂與有聲書，支援歌詞顯示",
+   "自訂主題、等化器、定時關閉與 WebDAV 備份"
+  ],
+  "audience": "使用 Android 或 HarmonyOS 手機、平板、車機，想要無廣告播放器的人",
+  "use_cases": [
+   "在手機上播放與整理本機音樂、m4b 有聲書",
+   "安裝插件後線上搜尋歌曲並匯入歌單",
+   "在車機橫屏上聽音樂並顯示歌詞"
+  ],
+  "barrier": "install",
+  "barrier_note": "需從發布頁下載安裝 App，並自行安裝插件才有線上音源",
+  "limitations": "本身不含任何音源；第三方插件安全性需自行判斷；更新頻率不定；應用市場同名 App 非官方",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "ecd8cee157ffbbe82780",
+ "repo_id": 23096959,
+ "full_name": "golang/go",
+ "created_at": "2026-12-19T06:06:13+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "85a9b58a0f620e6b460cf8e53013199fd19aaf00784abd0c0400424ac9af1b1d",
+ "has_readme": true,
+ "readme_chars": 1098,
+ "content": {
+  "one_liner": "Go 程式語言的官方原始碼，用來開發簡單、可靠又有效率的軟體",
+  "features": [
+   "開源的 Go 程式語言與工具",
+   "提供官方預先編譯好的安裝版本",
+   "沒有現成版本的系統可從原始碼安裝"
+  ],
+  "audience": "想學習或使用 Go 開發軟體的程式設計師，以及想參與 Go 語言開發的貢獻者",
+  "use_cases": [
+   "用 Go 撰寫並編譯自己的軟體",
+   "在沒有官方安裝檔的作業系統上從原始碼安裝 Go",
+   "回報 Go 的錯誤或提出改進提案"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要安裝 Go，並會寫程式、使用命令列",
+  "limitations": "問題追蹤區只收錯誤回報和提案，使用上的問題要到其他管道詢問",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "f63730d971f909fb2463",
+ "repo_id": 1073224795,
+ "full_name": "obra/superpowers",
+ "created_at": "2026-12-19T06:03:49+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "f9aed846e045a96beb9594d3ef2fae8980692695b5730bfe0a3e974868414b7c",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "讓 AI 寫程式助手按照「先問需求、再規劃、再測試」流程開發的技能套件",
+  "features": [
+   "動手前先提問釐清需求，產出設計文件",
+   "把工作拆成小任務，交給子代理逐一執行並審查",
+   "強制先寫測試的 TDD 流程與程式碼審查"
+  ],
+  "audience": "使用 Claude Code、Codex、Cursor、Gemini CLI 等 AI 寫程式工具的軟體開發者",
+  "use_cases": [
+   "開發新功能前，讓 AI 先問清楚需求並寫出設計與實作計畫",
+   "核准計畫後，讓 AI 代理自主依計畫實作並測試數小時",
+   "工作階段出問題時，請 AI 分析對話紀錄找出原因"
+  ],
+  "barrier": "code",
+  "barrier_note": "需已使用 AI 寫程式工具，並透過其外掛市集或命令列安裝",
+  "limitations": "每種工具需分別安裝；Hermes 長對話可能失效需重開；視覺輔助功能預設會從官方網站載入 logo 並帶版本資訊",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

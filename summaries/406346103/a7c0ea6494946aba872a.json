@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "a7c0ea6494946aba872a",
+ "repo_id": 406346103,
+ "full_name": "Project-HAMi/HAMi",
+ "created_at": "2026-12-19T06:05:24+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "60e68fc5986d9213ae0d2ff271ea98174020de148493e9564e4832af4f22e3ac",
+ "has_readme": true,
+ "readme_chars": 1812,
+ "content": {
+  "one_liner": "讓多個 Kubernetes 工作共用 GPU 等 AI 加速卡的虛擬化與排程工具",
+  "features": [
+   "把昂貴的 GPU 切分給多個工作共用",
+   "隔離各工作使用的顯示記憶體與運算資源",
+   "支援 NVIDIA、Ascend 等多家廠商晶片"
+  ],
+  "audience": "管理 Kubernetes 叢集、負責 AI 基礎設施的平台團隊與維運工程師",
+  "use_cases": [
+   "讓多個 AI 模型服務共用同一張 GPU，提高使用率",
+   "在混合多家廠商加速卡的叢集中統一排程工作",
+   "搭配 Grafana 儀表板監控 GPU 分配與使用量"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要具備 Kubernetes 叢集與 GPU 硬體，並熟悉命令列部署與設定",
+  "limitations": "README 未說明具體限制，使用前需確認「前置需求」與支援裝置文件",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

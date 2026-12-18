@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "af4239d5c4625d24605a",
+ "repo_id": 152870372,
+ "full_name": "ruanyf/weekly",
+ "created_at": "2026-12-19T06:06:23+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "1de3a6d55efcb8663c29cf802d791251d2cbe96724fa32dc51a02d9c72846166",
+ "has_readme": true,
+ "readme_chars": 10182,
+ "content": {
+  "one_liner": "每週五發布的中文科技週刊，整理每週值得分享的科技內容",
+  "features": [
+   "每週整理科技文章、軟體與資源",
+   "每期附一篇專題短評，如 AI、職涯、產業",
+   "討論區有免費的「誰在招人」工程師徵才帖"
+  ],
+  "audience": "對科技趨勢、AI、軟體產業與職涯有興趣的讀者，看得懂簡體中文即可",
+  "use_cases": [
+   "每週閱讀，掌握 AI 與科技產業動態",
+   "透過 issue 投稿文章、軟體或資源",
+   "在「誰在招人」發布或尋找工作、實習機會"
+  ],
+  "barrier": "online",
+  "barrier_note": "直接在網頁上閱讀即可；投稿需要 GitHub 帳號",
+  "limitations": "內容為簡體中文；README 未說明其他限制",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

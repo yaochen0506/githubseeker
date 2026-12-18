@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "180fc16a4ee87975fa7b",
+ "repo_id": 795775446,
+ "full_name": "harry7557558/spirula-studio",
+ "created_at": "2026-12-19T06:05:19+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "11999e0a81678b16e75bcd0ffe3a91c2fb2f3d69690921fc5acd38021ff5bd05",
+ "has_readme": true,
+ "readme_chars": 5480,
+ "content": {
+  "one_liner": "把照片或影片轉成 3D Gaussian Splatting 模型與立體網格的單一軟體",
+  "features": [
+   "透過 Vulkan 支援 NVIDIA、AMD、Intel、Apple GPU",
+   "內建 SfM、AI 遮罩與影片擷取畫格",
+   "原生支援魚眼與 360° 相機素材"
+  ],
+  "audience": "想用照片或影片製作 3D 場景的創作者、3D 重建與電腦視覺研究者",
+  "use_cases": [
+   "用手機或相機拍攝的影片重建 3D 場景",
+   "把 360° 相機拍到的素材直接訓練成 3D 模型",
+   "從 splat 模型產生有貼圖的網格，可能用於 3D 製作"
+  ],
+  "barrier": "install",
+  "barrier_note": "可下載 Windows、Linux、macOS 現成版本解壓開啟圖形介面，需要有 GPU 的電腦",
+  "limitations": "GPU 影片解碼選項涉及 AVC/HEVC 專利；部分第三方模型權重預設不下載，要自行準備；專案主要由一人維護",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

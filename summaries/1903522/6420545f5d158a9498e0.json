@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "6420545f5d158a9498e0",
+ "repo_id": 1903522,
+ "full_name": "php/php-src",
+ "created_at": "2026-12-19T06:06:18+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "172308733df2b77bd92a298fa4518f9718b57b461dfdc5dc14a6db05181a6734",
+ "has_readme": true,
+ "readme_chars": 3820,
+ "content": {
+  "one_liner": "PHP 程式語言的官方原始碼，也就是執行 PHP 程式的直譯器",
+  "features": [
+   "執行 PHP 程式，特別適合用來做網站",
+   "內建多種擴充功能，也能另外安裝擴充套件",
+   "附有大量測試，可在編譯後驗證功能"
+  ],
+  "audience": "PHP 網站開發者、想自行編譯 PHP 的系統管理員，以及想參與 PHP 開發的程式設計師",
+  "use_cases": [
+   "在電腦或伺服器上安裝 PHP，用來執行部落格或網站程式",
+   "從原始碼自行編譯客製化的 PHP 版本",
+   "修正 PHP 的錯誤或提出新功能，貢獻給官方專案"
+  ],
+  "barrier": "code",
+  "barrier_note": "可下載現成執行檔，但要使用 PHP 仍需會寫程式；自行編譯則需要命令列與編譯工具",
+  "limitations": "從原始碼編譯需要先安裝 autoconf、bison、re2c 等工具；執行 make install 可能需要系統管理員權限",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

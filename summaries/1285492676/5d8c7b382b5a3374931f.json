@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "5d8c7b382b5a3374931f",
+ "repo_id": 1285492676,
+ "full_name": "mbillow/localthings",
+ "created_at": "2026-12-19T06:05:53+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "8d559a71f644ff8fd4737f0704332873c8dc085b29260bef1f9a18119950a219",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "讓 Home Assistant 透過家中區網直接控制 Samsung 家電，不需雲端帳號",
+  "features": [
+   "支援洗衣機、冰箱、冷氣、烤箱等多種 Samsung 家電",
+   "多數家電只要輸入 IP 位址就能自動辨識型號",
+   "設定完成後不需網路，資料不傳給 Samsung"
+  ],
+  "audience": "使用 Home Assistant 打造智慧家庭、家中有 Samsung 連網家電的使用者",
+  "use_cases": [
+   "在 Home Assistant 查看洗衣機、烘衣機剩餘時間與完成時間",
+   "不經雲端，直接在區網內開關或調整冷氣溫度",
+   "可能用於結合其他自動化，例如家電運轉完成時通知"
+  ],
+  "barrier": "install",
+  "barrier_note": "需已架設 Home Assistant，透過 HACS 安裝；部分家電需額外匯入憑證",
+  "limitations": "家電需維持在 SmartThings 註冊；部分機型需額外憑證或 token；電視需 OCF 憑證，多數人尚無法取得",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

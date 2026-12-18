@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "f086c169fb5c8a4edd33",
+ "repo_id": 671269505,
+ "full_name": "BerriAI/litellm",
+ "created_at": "2026-12-19T06:05:08+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "7998195added70184c9dd47f9eecd79d872094d5a589c916a2c794d32e7b0677",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "用同一套 OpenAI 格式呼叫 100 多種 AI 模型的開源 AI 閘道",
+  "features": [
+   "統一介面串接 OpenAI、Anthropic 等 100+ 模型",
+   "虛擬金鑰、費用追蹤、防護機制與負載平衡",
+   "支援 MCP 工具、A2A 代理與自動選擇模型"
+  ],
+  "audience": "需要串接多家 AI 模型的開發者，以及想集中管理團隊 AI 使用與費用的企業 IT 人員",
+  "use_cases": [
+   "在程式中換用不同廠商的模型，不必改寫程式碼",
+   "架設公司內部 AI 閘道，用虛擬金鑰控管各團隊用量與花費",
+   "讓 Claude Code、Codex 等代理工具改用任意模型執行"
+  ],
+  "barrier": "code",
+  "barrier_note": "需會用 Python 與命令列，並自備各 AI 廠商的 API 金鑰",
+  "limitations": "litellm 與 litellm-core 不能裝在同一環境；自行建置 core 需 Git、uv 與 Rust 工具鏈。作者表示延遲約 8ms",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}
