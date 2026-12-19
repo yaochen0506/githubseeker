@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "7f6235dc04dd4d7679d0",
+ "repo_id": 1198306812,
+ "full_name": "HKUDS/Vibe-Trading",
+ "created_at": "2026-12-20T05:25:27+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "fd8ff21f89b5dd4156961479e2a5302a6dec885d12755f2b290f6127c0066784",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "用 AI 代理人幫你做投資研究、策略回測和模擬交易的工具",
+  "features": [
+   "用對話請 AI 做市場研究與策略回測",
+   "模擬帳戶與影子帳戶，不會真的向券商下單",
+   "多代理人研究團隊 Desk，支援 MCP 與 API"
+  ],
+  "audience": "對量化交易有興趣、會用 Python 或命令列的投資人、研究者與開發者",
+  "use_cases": [
+   "把自己的交易日誌轉成策略，回測並和實際交易比較",
+   "設定持股權重警示，回測時加入滑價看報酬變化",
+   "回測完成後透過 Telegram、Discord 或 email 收到通知"
+  ],
+  "barrier": "code",
+  "barrier_note": "需用 pip 安裝並以命令列操作，且要設定 AI 模型、資料來源與券商",
+  "limitations": "自動研究和摘要可能產生模型費用；Desk 多代理人功能仍是預覽版，尚未通過發布檢查",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

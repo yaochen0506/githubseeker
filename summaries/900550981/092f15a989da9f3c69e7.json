@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "092f15a989da9f3c69e7",
+ "repo_id": 900550981,
+ "full_name": "fastrepl/anarlog",
+ "created_at": "2026-12-20T05:24:58+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "f552753bb782c7afaf615528946e5bb73d9ad258778d0117f26b91d428ebb7a2",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "不用讓機器人進會議，在自己電腦上錄音、轉文字並整理會議筆記的 AI 筆記本",
+  "features": [
+   "直接擷取裝置音訊，會議中不會出現機器人",
+   "筆記存在本機 SQLite，可匯出 Markdown",
+   "可用本機模型或自己的 API key 做摘要"
+  ],
+  "audience": "常開線上會議、重視隱私，想把會議紀錄留在自己電腦上的上班族與團隊",
+  "use_cases": [
+   "開線上會議時自動轉文字並產生 AI 摘要",
+   "用 Ollama 等本機模型處理敏感會議內容",
+   "透過 MCP 讓 AI 助理搜尋過去的會議紀錄"
+  ],
+  "barrier": "online",
+  "barrier_note": "下載桌面 App 就能用，不需要帳號；macOS 需 15 以上，Windows、Linux 版還在 Beta",
+  "limitations": "即時本機轉錄只支援 Apple Silicon Mac；沒有 SOC 2 等認證；雲端服務設在美國；Windows、Linux 版仍是 Beta",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

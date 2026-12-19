@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "b14073b98f49ac2c03ad",
+ "repo_id": 149026292,
+ "full_name": "cube-js/cube",
+ "created_at": "2026-12-20T05:26:53+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "5d8ae18847c1e669be3cfb5af1ad884a5ba1225480f3a56bd8a894e6a726507b",
+ "has_readme": true,
+ "readme_chars": 4834,
+ "content": {
+  "one_liner": "開源的「語意層」，把指標與商業邏輯統一定義，再透過 API 提供給 BI、應用程式和 AI",
+  "features": [
+   "用程式碼一次定義指標、維度、關聯與存取規則",
+   "提供 SQL、REST、GraphQL API 給下游工具使用",
+   "支援 Snowflake、BigQuery、Postgres 等資料來源"
+  ],
+  "audience": "資料工程師、後端開發者，以及要打造自家分析功能或 AI 代理的技術團隊",
+  "use_cases": [
+   "在自家產品中嵌入客製化的數據分析功能",
+   "讓 AI 代理透過統一定義的指標查詢公司資料",
+   "讓多個 BI 工具共用同一套指標，不必各自重做"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要用 Docker 自行架設，並以程式碼定義資料模型；本身不附使用者介面",
+  "limitations": "沒有內建 UI；開發模式會關閉驗證，絕不可對外公開或用於正式環境",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

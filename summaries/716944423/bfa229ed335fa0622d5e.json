@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "bfa229ed335fa0622d5e",
+ "repo_id": 716944423,
+ "full_name": "Anil-matcha/open-skydive",
+ "created_at": "2026-12-20T05:25:33+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "b4e80cbeaf84caddc43af9bc868c55b684be3c0b53f58cb130230ff02fef9507",
+ "has_readme": true,
+ "readme_chars": 8059,
+ "content": {
+  "one_liner": "開放原始碼的語音加螢幕 AI 助理，用說的就能讓 Mac 幫你操作電腦",
+  "features": [
+   "看螢幕、聽語音，自動操作滑鼠和鍵盤",
+   "支援多家 AI 模型、本機模型或 ChatGPT／Claude 訂閱",
+   "提供試跑、背景、實際操作與導覽等模式"
+  ],
+  "audience": "想用語音或文字指揮電腦完成操作的 Mac 使用者，以及研究桌面自動化的開發者",
+  "use_cases": [
+   "按住快捷鍵說「打開 Safari」，讓電腦自動執行",
+   "用導覽模式讓 AI 在螢幕上指出要點哪裡",
+   "開發者透過 MCP 讓其他 AI 工具操控桌面"
+  ],
+  "barrier": "install",
+  "barrier_note": "需下載 macOS App 並授予螢幕錄製等權限，還要準備 AI 模型帳號、API 金鑰或本機模型",
+  "limitations": "限 macOS 14 以上、Apple silicon；App 尚未公證，第一次開啟需手動允許；螢幕畫面會傳給所選的模型服務",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

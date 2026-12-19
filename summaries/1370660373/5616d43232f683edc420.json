@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "5616d43232f683edc420",
+ "repo_id": 1370660373,
+ "full_name": "HuskerMinion/techo5",
+ "created_at": "2026-12-20T05:26:22+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "27601915796956e4ab003ae201502365e01454bea55663188f6a0816b86ab0ba",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "把 Amazon Echo Show 等智慧螢幕改刷成不連 Amazon 雲端的 Home Assistant 語音裝置",
+  "features": [
+   "以 Alpine Linux 取代 Fire OS 與 Alexa",
+   "裝置端喚醒詞、觸控螢幕介面與 SSH",
+   "A/B 雙分區無線更新（OTA）"
+  ],
+  "audience": "使用 Home Assistant、手邊有舊 Echo 裝置且重視隱私的智慧家庭玩家",
+  "use_cases": [
+   "把 Echo Show 5 改成本地端 Home Assistant 語音助理",
+   "在螢幕上控制家電、看時鐘、天氣與相片輪播",
+   "用 TECHO5 Panel App 把 Android 平板變成控制面板"
+  ],
+  "barrier": "code",
+  "barrier_note": "多數 Echo 須先用公開解鎖方式破解再刷韌體，需命令列操作與 Home Assistant",
+  "limitations": "僅支援有公開解鎖的機型，部分機型只在單台測試；Skylight Calendar 沒有麥克風，無法語音喚醒",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

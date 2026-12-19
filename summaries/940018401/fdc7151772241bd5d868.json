@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "fdc7151772241bd5d868",
+ "repo_id": 940018401,
+ "full_name": "deepseek-ai/3FS",
+ "created_at": "2026-12-20T05:25:45+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "310b9b98740de9d842326ee0f0bccee1aa2670fcf517ef0378b84ad633faed1a",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "DeepSeek 開源的高效能分散式檔案系統，專為 AI 訓練與推論打造",
+  "features": [
+   "整合大量 SSD 與 RDMA 網路，提供共享儲存層",
+   "支援 FUSE 等檔案介面，不必學新的儲存 API",
+   "新增糾刪碼（EC）與專用 KVCache 用戶端"
+  ],
+  "audience": "需要建置大規模 AI 訓練或推論儲存叢集的工程師與機房維運團隊",
+  "use_cases": [
+   "大型模型訓練時，多台機器高速平行寫入檢查點（checkpoint）",
+   "訓練時讓各運算節點隨機讀取訓練資料",
+   "LLM 推論服務用來存放大量 KVCache，取代較貴的記憶體快取"
+  ],
+  "barrier": "code",
+  "barrier_note": "需從原始碼編譯並部署叢集，需 Linux、命令列、FoundationDB，最好有 RDMA 網路",
+  "limitations": "完整編譯約需 32 GiB 記憶體與 60 GiB 硬碟；CPU 需支援特定指令集；部分測試需 RDMA、io_uring 等環境",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

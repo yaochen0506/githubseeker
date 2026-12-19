@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "0619f9090759f21680a0",
+ "repo_id": 1502548912,
+ "full_name": "Bndrwe/bob",
+ "created_at": "2026-12-20T05:25:22+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "895fca15e80f9203bd6a54f6d2e700a171558fffd1479b6d94576246f4837999",
+ "has_readme": true,
+ "readme_chars": 10051,
+ "content": {
+  "one_liner": "讓 AI 助理用文字指令建立 3D 模型、打光並算繪成圖片或影片的引擎",
+  "features": [
+   "建模並自動檢查模型是否封閉、有無破洞",
+   "CPU 路徑追蹤算繪，支援金屬、玻璃等材質",
+   "輸出 PNG、GIF、影片及 GLB、STL、OBJ"
+  ],
+  "audience": "使用 Claude Code、Cursor 等 AI 助理的開發者、3D 列印與 3D 設計愛好者",
+  "use_cases": [
+   "用白話描述，請 AI 產生產品示意圖，例如桌上的咖啡杯",
+   "產生可 3D 列印的 STL 零件，例如水管壁掛支架",
+   "製作物體環繞旋轉的循環 GIF 動畫"
+  ],
+  "barrier": "code",
+  "barrier_note": "需透過命令列或 AI 程式助理安裝；Mac、Windows 要透過 Docker 或 WSL 執行",
+  "limitations": "只用 CPU 算繪，不支援 GPU；原生只支援 Linux；尚未支援部分 Sculta 功能；降噪功能較陽春",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

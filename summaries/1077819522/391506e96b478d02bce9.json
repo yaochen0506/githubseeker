@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "391506e96b478d02bce9",
+ "repo_id": 1077819522,
+ "full_name": "pascalorg/editor",
+ "created_at": "2026-12-20T05:26:28+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "d90379054efc42fd98a39dc3e52e055c5b7ec487e6d04e1ef873615b9fe0dd7b",
+ "has_readme": true,
+ "readme_chars": 10546,
+ "content": {
+  "one_liner": "開源的 3D 建築編輯軟體，可在瀏覽器建模，也能讓 AI 助理協助編輯",
+  "features": [
+   "建立與編輯牆、樓板、屋頂、房間、家具等 3D 建築模型",
+   "匯入 3D 掃描當參考圖層，對照建出可編輯建築元素",
+   "透過 MCP 讓 Claude Code、Cursor 等 AI 讀取與修改場景"
+  ],
+  "audience": "建築、工程、營造與設施管理從業人員，以及想用 AI 助理做建築建模的開發者",
+  "use_cases": [
+   "把現場 3D 掃描匯入，描繪成可編輯的建築模型（scan-to-BIM）",
+   "讓 AI 助理協助產生平面圖或修改建築場景",
+   "匯入 IFC 檔案，轉成可在 Pascal 中編輯的模型"
+  ],
+  "barrier": "code",
+  "barrier_note": "本機使用需安裝 Node.js 並用命令列執行 CLI，自架則需 Docker 容器",
+  "limitations": "每個本機服務建議只連一個 AI 客戶端；內附 3D 模型與材質等素材不適用 MIT 授權；託管功能部分需付費點數",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

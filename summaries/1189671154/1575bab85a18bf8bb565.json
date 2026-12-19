@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "1575bab85a18bf8bb565",
+ "repo_id": 1189671154,
+ "full_name": "google/GNM",
+ "created_at": "2026-12-20T05:24:40+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "1ed693d7519fb42ca4ed59d9c7b2124ba97e71ec606d50223ee35f5d95f9babb",
+ "has_readme": true,
+ "readme_chars": 4644,
+ "content": {
+  "one_liner": "Google 推出的開源 3D 人體參數模型，目前先釋出頭部模型與從照片、影片重建頭部的工具",
+  "features": [
+   "GNM Head：可分別調整長相、表情與頭部姿勢的 3D 頭部模型",
+   "模型內含眼球、牙齒、舌頭等可控制的內部構造",
+   "GNM Prediction：把一般照片或單鏡頭影片轉成 3D 頭部模型"
+  ],
+  "audience": "電腦視覺、電腦圖學、生成式 AI 的研究人員與開發者，以及製作數位人的團隊",
+  "use_cases": [
+   "從一張照片或一段影片重建人物的 3D 頭部與表情",
+   "在研究或產品中用參數產生、控制 3D 人臉與表情",
+   "可能用於製作數位人或虛擬化身"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Python 3.12 以上、LLVM 與 ffmpeg 等環境，並以程式呼叫使用",
+  "limitations": "目前只釋出頭部模型與預測工具，其他模型還在規劃中；Windows、macOS 需另外設定 LLVM",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

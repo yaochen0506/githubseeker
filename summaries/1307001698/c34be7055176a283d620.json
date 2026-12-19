@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "c34be7055176a283d620",
+ "repo_id": 1307001698,
+ "full_name": "FlashML-org/FreeToken",
+ "created_at": "2026-12-20T05:25:58+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "fd903cb534f4d80ea41c79214fcf3f97ee44bf072ed03ff1d8363e0a8dfe0850",
+ "has_readme": true,
+ "readme_chars": 2562,
+ "content": {
+  "one_liner": "讓你在自己的電腦上跑超大型 MoE AI 模型的推論引擎",
+  "features": [
+   "整合 GPU、CPU 與記憶體，在一般電腦執行大型 MoE 模型",
+   "支援 DeepSeek、Qwen、GLM 等模型與多種量化格式",
+   "提供相容 Anthropic／OpenAI 的 API 給程式助手串接"
+  ],
+  "audience": "擁有 NVIDIA 顯示卡、想在本機執行大型開源 AI 模型的玩家、開發者與研究人員",
+  "use_cases": [
+   "用桌面 App 在自己的遊戲電腦上和大型 AI 模型聊天",
+   "讓 Claude Code、Codex 等程式助手改連本機模型",
+   "研究人員在消費級硬體上測試 MoE 模型推論"
+  ],
+  "barrier": "install",
+  "barrier_note": "有 Windows／Linux 桌面 App 可安裝；需 NVIDIA RTX 30/40/50 系列顯示卡",
+  "limitations": "原生支援僅列 NVIDIA RTX 30、40、50 系列；作者表示的速度與效能未經證實；舊版 FTW 檔可能需修復",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

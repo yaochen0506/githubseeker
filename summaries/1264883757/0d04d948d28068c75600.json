@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "0d04d948d28068c75600",
+ "repo_id": 1264883757,
+ "full_name": "peetzweg/opendisplay",
+ "created_at": "2026-12-20T05:26:16+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "eb2294c368dc0bac51b58fc27c3149eb950c8d8e059ce02281fb581f699721e0",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "把 iPhone、iPad、Android 或舊電腦變成 Mac 或 Linux 的第二螢幕",
+  "features": [
+   "真正的延伸螢幕，不只是鏡像，也支援鏡像模式",
+   "可用 USB 線或 WiFi 連線，支援 Retina 畫質",
+   "觸控點按與雙指捲動，可直立或橫向使用"
+  ],
+  "audience": "手邊有閒置手機、平板或舊 Mac，想免費多一個螢幕的 Mac 或 Linux 使用者",
+  "use_cases": [
+   "把 iPhone 或 iPad 當成 MacBook 的外接延伸螢幕",
+   "讓舊 Mac 透過 WiFi 或線材成為另一台 Mac 的螢幕",
+   "用 iPad 當觸控螢幕操作 Mac 視窗"
+  ],
+  "barrier": "install",
+  "barrier_note": "需在電腦與裝置各安裝 App；傳送端 Mac 需 macOS 14 以上，不需帳號",
+  "limitations": "USB 需支援資料傳輸的線材；無音訊；WiFi 需開本機網路權限；共用鍵鼠僅限直連線材",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

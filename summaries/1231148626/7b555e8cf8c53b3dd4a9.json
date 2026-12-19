@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "7b555e8cf8c53b3dd4a9",
+ "repo_id": 1231148626,
+ "full_name": "antirez/ds4",
+ "created_at": "2026-12-20T05:25:51+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "54fbdaf7b39b5945e5eafac971289b4dd3e76bb466c100ec24dbec157e6e7a5f",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "在自己的 Mac 或 GPU 電腦上執行 DeepSeek 等大型語言模型的推論引擎",
+  "features": [
+   "支援 Metal、CUDA、ROCm 本機執行大型模型",
+   "SSD 串流讓記憶體不足的機器也能跑",
+   "內建 HTTP 伺服器、對話介面與寫程式代理"
+  ],
+  "audience": "擁有高記憶體 Mac、DGX Spark 或 Strix Halo 等硬體，想在本機跑 AI 模型的技術使用者",
+  "use_cases": [
+   "在 MacBook 上離線執行 DeepSeek V4 Flash 進行多輪對話",
+   "用多張 CUDA 顯示卡架設多人共用的 LLM 伺服器",
+   "搭配 Claude Code 等工具，以本機模型輔助寫程式"
+  ],
+  "barrier": "code",
+  "barrier_note": "需用命令列編譯並下載大型模型檔，建議 Mac 有 64～96 GB 以上記憶體",
+  "limitations": "目前為 beta 品質、變動快；只能用專案自製的 GGUF；模型可能被移除；含圖片的對話尚無法儲存",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

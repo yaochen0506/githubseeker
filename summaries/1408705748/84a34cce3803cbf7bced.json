@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "84a34cce3803cbf7bced",
+ "repo_id": 1408705748,
+ "full_name": "yashoncode/meetube",
+ "created_at": "2026-12-20T05:26:04+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "f8c35706bd74dc552ca34d74478d4fd2e9e485b2ae6eff3cc23dd36796ea7fbf",
+ "has_readme": true,
+ "readme_chars": 10483,
+ "content": {
+  "one_liner": "結合 YouTube 與 YouTube Music 的 Android 第三方 App，無廣告、可背景播放",
+  "features": [
+   "去除廣告，並用 SponsorBlock 跳過業配片段",
+   "背景播放、同步歌詞，影片最高可下載 4K",
+   "支援 Android 手機、電視與 Android Auto"
+  ],
+  "audience": "想要無廣告、可背景播放 YouTube 影片與音樂的 Android 使用者",
+  "use_cases": [
+   "鎖定螢幕時繼續播放 YouTube 音樂或影片",
+   "下載影片或歌曲，沒有網路時離線觀看與收聽",
+   "開車時透過 Android Auto 聽音樂、看歌詞"
+  ],
+  "barrier": "install",
+  "barrier_note": "需從 Releases 下載 APK 自行安裝，需 Android 7.0 以上",
+  "limitations": "非 YouTube 或 Google 官方產品，使用風險自負；音樂功能 MeeTune 仍在 beta 階段",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

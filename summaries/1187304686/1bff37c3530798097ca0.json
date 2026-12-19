@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "1bff37c3530798097ca0",
+ "repo_id": 1187304686,
+ "full_name": "westpoint-io/mimik",
+ "created_at": "2026-12-20T05:24:52+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "ec30557683f35e45102bd607e2887823f8dcc45eb0549a905d8ec7cb215d194a",
+ "has_readme": true,
+ "readme_chars": 11549,
+ "content": {
+  "one_liner": "錄下你的點擊操作，自動做成附標註截圖的逐步教學",
+  "features": [
+   "自動擷取每個步驟並標示點擊位置的截圖",
+   "可匯出影片、GIF、PDF、Word、Markdown 等格式",
+   "智慧模糊遮蔽 email、電話等敏感資料"
+  ],
+  "audience": "需要撰寫操作說明、產品教學或帶新同事上手的上班族與團隊",
+  "use_cases": [
+   "替公司內部系統製作操作步驟說明",
+   "製作產品使用教學並匯出成影片或 PDF",
+   "用 Guide Me 功能在網頁上一步步帶新同事操作"
+  ],
+  "barrier": "online",
+  "barrier_note": "從瀏覽器擴充功能商店安裝或下載桌面版即可；AI 功能需自備 API 金鑰",
+  "limitations": "macOS 版尚未推出；智慧模糊無法處理 iframe、圖片內文字等；智慧模糊與 Guide Me 僅限擴充功能",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

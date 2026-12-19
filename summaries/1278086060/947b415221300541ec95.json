@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "947b415221300541ec95",
+ "repo_id": 1278086060,
+ "full_name": "helloyanis/age-verification-bypass",
+ "created_at": "2026-12-20T05:25:10+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "761f173fc8518b6d721f18dd90313a5aaa32c59ad0b12e751bd41929dcec8cb2",
+ "has_readme": true,
+ "readme_chars": 4898,
+ "content": {
+  "one_liner": "Firefox 擴充功能，可略過部分網站的線上年齡驗證",
+  "features": [
+   "改寫驗證彈出視窗，自動回報驗證成功",
+   "移除網頁上的年齡驗證彈窗與圖片模糊",
+   "支援 Bluesky、Reddit、X 等多個網站"
+  ],
+  "audience": "使用 Firefox 或 Firefox 系瀏覽器、不想上傳身分證件做年齡驗證的使用者",
+  "use_cases": [
+   "瀏覽 Bluesky 等網站時略過年齡驗證彈窗",
+   "在 AliExpress、Reddit 移除成人內容遮罩與模糊",
+   "避免為了年齡驗證把證件資料交給網站"
+  ],
+  "barrier": "install",
+  "barrier_note": "已下架官方商店，需從 GitHub 下載 .xpi 檔手動安裝到 Firefox",
+  "limitations": "只支援 Firefox 系瀏覽器，不支援 Chrome；部分網站只能部分略過或可能失效；需授權存取所有網站",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

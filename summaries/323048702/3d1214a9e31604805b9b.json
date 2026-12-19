@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "3d1214a9e31604805b9b",
+ "repo_id": 323048702,
+ "full_name": "openbq-org/OpenBB",
+ "created_at": "2026-12-20T05:26:10+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "2941ed65cae090f712ae8eadd5330288c7f5d6ec5dcd8519b942a6bcf3ac1645",
+ "has_readme": true,
+ "readme_chars": 5063,
+ "content": {
+  "one_liner": "把各種金融資料來源整合起來，讓 Python、Excel、AI 代理都能取用的開源平台",
+  "features": [
+   "整合付費授權、自有與公開金融資料來源",
+   "透過 Python、REST API、MCP 伺服器提供資料",
+   "可接上 OpenBB Workspace 做視覺化分析"
+  ],
+  "audience": "資料工程師、量化分析師、金融分析師，以及想讓 AI 代理取得金融資料的開發者",
+  "use_cases": [
+   "量化分析師在 Python 環境中查詢股票、選擇權、總經等資料",
+   "架設本機 API 伺服器，連接 OpenBB Workspace 給分析師使用",
+   "透過 MCP 伺服器讓 AI 代理取得金融資料"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Python 3.11～3.14 環境，用 pip 安裝並以命令列操作",
+  "limitations": "README 提醒資料不一定準確，作者不為交易損失負責；金融交易有高風險",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "06964d269536c49cee55",
+ "repo_id": 976921297,
+ "full_name": "asgeirtj/system_prompts_leaks",
+ "created_at": "2026-12-20T05:27:18+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "6f7b25b1a2a3660970732e7a69687859f57df0c57585362a1fca8656c87699eb",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "收集 ChatGPT、Claude、Gemini 等熱門 AI 聊天機器人外洩的隱藏系統提示詞",
+  "features": [
+   "整理 Claude、ChatGPT、Gemini 等 30 多種 AI 產品",
+   "保存不同模型與版本的提示詞，並標註擷取日期",
+   "作者表示每天更新，也收錄已停用的產品"
+  ],
+  "audience": "對 AI 運作方式好奇的人、提示詞工程愛好者、研究人員與記者",
+  "use_cases": [
+   "查看 ChatGPT 或 Claude 背後被設定了哪些隱藏規則",
+   "比較不同 AI 產品或版本的系統提示詞有哪些差異",
+   "可能用來當作學習撰寫提示詞的參考範例"
+  ],
+  "barrier": "online",
+  "barrier_note": "內容是文字檔，在 GitHub 網頁上直接瀏覽就能閱讀，不需要安裝任何東西",
+  "limitations": "內容屬於外洩資料，不是官方發布的版本；作者表示如果結果不同，歡迎回報或修正",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}
