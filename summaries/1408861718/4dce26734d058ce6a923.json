@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "4dce26734d058ce6a923",
+ "repo_id": 1408861718,
+ "full_name": "aston314/hongguo-tv-releases",
+ "created_at": "2026-12-21T05:43:24+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "5a1a13e2e484964277aa168c8d25f038397ed0f9723cf442b00cb06596d4f1ef",
+ "has_readme": true,
+ "readme_chars": 1683,
+ "content": {
+  "one_liner": "讓你在電視和電腦上看「紅果短劇」的 App，這裡提供各平台的安裝檔",
+  "features": [
+   "提供 Android TV、webOS、桌機與 Linux 安裝檔",
+   "可以用手機掃碼，把劇名傳到電視上找劇",
+   "桌面版支援小視窗播放，也能自動適應橫豎畫面"
+  ],
+  "audience": "想在電視或電腦大螢幕上看紅果短劇的觀眾",
+  "use_cases": [
+   "在 Android TV 上安裝 APK，用電視看短劇",
+   "在 Windows 或 Mac 電腦上用小視窗邊工作邊看短劇",
+   "用手機掃碼，把想看的劇名傳到同一個網路裡的電視上"
+  ],
+  "barrier": "install",
+  "barrier_note": "要自己下載安裝檔，手動裝到電視或電腦上；webOS 版還要開啟開發者模式",
+  "limitations": "webOS 和 Linux 版還在測試階段；Windows 版需要 WebView2；作者不保證支援所有舊型電視",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

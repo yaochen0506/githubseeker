@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "383a1395b4d66d57db6d",
+ "repo_id": 58028038,
+ "full_name": "521xueweihan/HelloGitHub",
+ "created_at": "2026-12-21T05:42:08+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "80f4ac74786e6bf71c8cd9bb28398791a4979e7a0b8d490e09fe03fea632aaea",
+ "has_readme": true,
+ "readme_chars": 988,
+ "content": {
+  "one_liner": "每月整理一期月刊，介紹 GitHub 上有趣、適合新手的開源專案",
+  "features": [
+   "每月 28 號發布月刊，目前已累積超過百期",
+   "收錄有趣專案、開源書籍、實戰與企業級專案",
+   "提供中文、英文、日文版本"
+  ],
+  "audience": "想認識開源專案的入門者、程式學習者，以及想找有趣工具的一般讀者",
+  "use_cases": [
+   "每月閱讀月刊，發現新的有趣開源專案",
+   "尋找適合練習的入門或實戰專案",
+   "推薦或自薦自己的專案給月刊收錄"
+  ],
+  "barrier": "online",
+  "barrier_note": "直接在網頁上閱讀月刊就可以，不用安裝任何軟體",
+  "limitations": "內容以簡體中文為主；採用署名-非商業性使用-禁止演繹 4.0 授權，不可商用或改作",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "a990faa397614e0f8df3",
+ "repo_id": 357728969,
+ "full_name": "oven-sh/bun",
+ "created_at": "2026-12-21T05:43:46+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "505b3484802918b0aa68e42126438529b4c7d6dce626a7c5a27595f9af8818a0",
+ "has_readme": true,
+ "readme_chars": 10821,
+ "content": {
+  "one_liner": "把 JavaScript 執行環境、打包、測試與套件管理整合成單一工具",
+  "features": [
+   "可直接取代 Node.js 的 JavaScript 執行環境",
+   "內建套件管理、測試工具與打包工具",
+   "支援 TypeScript、JSX 與 SQLite 等內建 API"
+  ],
+  "audience": "開發 JavaScript 或 TypeScript 應用程式的工程師，特別是目前使用 Node.js 的開發者",
+  "use_cases": [
+   "用 bun install 取代 npm 安裝專案套件",
+   "用 bun test 執行測試，或從 Jest 遷移過來",
+   "架設 HTTP 或 WebSocket 伺服器並部署到雲端平台"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要使用命令列安裝，並會寫 JavaScript 或 TypeScript 程式",
+  "limitations": "支援 Linux、macOS、Windows；Linux 核心最低需要 5.1，強烈建議 5.6 以上；x64 電腦的 CPU 有最低需求",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

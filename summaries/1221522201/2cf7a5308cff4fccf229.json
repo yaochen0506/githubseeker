@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "2cf7a5308cff4fccf229",
+ "repo_id": 1221522201,
+ "full_name": "dnshe/DNSHE-FreeDomains",
+ "created_at": "2026-12-21T05:44:03+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "6de820c47e12c2ddee4a62985ae3d5393cacfd0dd735b35171d77325c18a7bbc",
+ "has_readme": true,
+ "readme_chars": 5730,
+ "content": {
+  "one_liner": "免費申請子網域並管理 DNS 設定的平台，基本服務不用付費",
+  "features": [
+   "免費註冊子網域，到期前 180 天內可免費續約",
+   "支援 A、CNAME、MX、TXT 等多種 DNS 紀錄",
+   "提供管理後台與 REST API 自動化管理"
+  ],
+  "audience": "想要免費網址的開發者、學生、開源專案作者與個人創作者",
+  "use_cases": [
+   "替個人部落格或作品集網站設定免費網址",
+   "替 API 服務、測試環境或聊天機器人取得網域",
+   "在 CI/CD 部署流程中用 API 自動管理 DNS 紀錄"
+  ],
+  "barrier": "install",
+  "barrier_note": "在網頁後台註冊帳號就能申請，但需要懂 DNS 設定並搭配自己的網站主機",
+  "limitations": "預設效期 1 年，須記得續約；違規可能被停用或刪除；禁止轉售與濫用",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

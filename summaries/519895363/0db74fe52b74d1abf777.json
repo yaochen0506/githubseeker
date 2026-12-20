@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "0db74fe52b74d1abf777",
+ "repo_id": 519895363,
+ "full_name": "GyulyVGC/sniffnet",
+ "created_at": "2026-12-21T05:44:14+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "a1605885f295a5489f104e77d9e2970844ac6afb24410d49744507dd86067126",
+ "has_readme": true,
+ "readme_chars": 4212,
+ "content": {
+  "one_liner": "有圖形介面的網路流量監控軟體，即時查看電腦連線狀況",
+  "features": [
+   "即時流量圖表與統計，可依條件篩選",
+   "查出連線對象的地理位置、網域與使用的程式",
+   "匯入 IP 黑名單並設定網路事件通知"
+  ],
+  "audience": "想了解自家電腦網路使用狀況的一般使用者、資安愛好者與網管人員",
+  "use_cases": [
+   "查看哪些程式正在大量使用網路頻寬",
+   "用 IP 黑名單標示可能有危險的連線",
+   "匯出 PCAP 檔案保存或分析網路封包紀錄"
+  ],
+  "barrier": "install",
+  "barrier_note": "支援 Windows、macOS、Linux 安裝檔，但需另外安裝系統相依套件",
+  "limitations": "需安裝作業系統對應的相依套件；舊硬體或顯示卡驅動過舊時介面可能顯示異常",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

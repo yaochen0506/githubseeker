@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "a66e0725fcb260176a92",
+ "repo_id": 1368167244,
+ "full_name": "DayuanJiang/PecoFence",
+ "created_at": "2026-12-21T05:43:06+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "1f3bf3c00f13272f20fbc53599c3b565581e7d4c3b9ac89b295ad991d085e3b7",
+ "has_readme": true,
+ "readme_chars": 9344,
+ "content": {
+  "one_liner": "免費開源的 Windows 桌面整理工具，用半透明面板把桌面檔案分類收好",
+  "features": [
+   "玻璃風格分類面板，支援分頁切換與即時資料夾",
+   "自訂規則自動把新檔案歸到對應面板",
+   "快捷鍵搜尋檔案，並可從外掛商店加裝便條、時鐘等工具"
+  ],
+  "audience": "桌面圖示雜亂、想整理檔案的 Windows 10／11 使用者，也適合會用 AI 程式助理的人",
+  "use_cases": [
+   "把桌面上的 PDF 集中到「文件」面板，之後新的 PDF 自動放進去",
+   "用分頁切換不同專案的檔案群組",
+   "建立顯示最近 7 天下載檔案的智慧面板"
+  ],
+  "barrier": "online",
+  "barrier_note": "可從 Microsoft Store 下載，也有免安裝 ZIP 版；Windows 10 可能需另裝 WebView2",
+  "limitations": "僅支援 Windows 10 1809 以上或 Windows 11 22H2 以上；ZIP 版未簽章可能跳出 SmartScreen；預設傳送使用統計，可關閉",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

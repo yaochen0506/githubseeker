@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "7e9e3482e22b9dfbe283",
+ "repo_id": 1101881427,
+ "full_name": "shadijhade/glint",
+ "created_at": "2026-12-21T05:41:47+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "5ecb35bb99bdf6fc33b44c83e566028e57356c07b75cfde272ef2f07dd2bdcc8",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "Windows 用的快速檔案總管，能顯示資料夾大小，也能即時搜尋檔案",
+  "features": [
+   "每個資料夾都顯示大小，並提供磁碟用量圖",
+   "打字就能即時搜尋檔名，也能搜尋檔案內容",
+   "Time Machine 可查看資料夾歷史並還原"
+  ],
+  "audience": "常整理大量檔案、想找出硬碟空間被什麼占用的 Windows 10／11 使用者",
+  "use_cases": [
+   "找出哪些資料夾占用最多硬碟空間",
+   "在所有磁碟中快速找出特定檔案，或搜尋 PDF、Office 文件的內容",
+   "一次批次重新命名數百個檔案，需要時再用 Ctrl+Z 復原"
+  ],
+  "barrier": "online",
+  "barrier_note": "可從 Microsoft Store 或安裝程式直接安裝，需要 64 位元 Windows 10／11，不需要帳號",
+  "limitations": "安裝程式尚未取得程式碼簽章，可能跳出警告；Store 版無法設成預設檔案總管；即時搜尋只支援 NTFS 磁碟",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

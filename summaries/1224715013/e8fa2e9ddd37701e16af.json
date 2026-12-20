@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "e8fa2e9ddd37701e16af",
+ "repo_id": 1224715013,
+ "full_name": "google-gemini/gemini-api-cli",
+ "created_at": "2026-12-21T05:43:41+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "0152a09fac8022b049e024e7874c5c9d3820605c5cbc61ad631759ff3c413ad7",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "讓 AI 程式助理透過命令列呼叫 Gemini API 的實驗性工具",
+  "features": [
+   "產生圖片、語音、音樂與影片並存成檔案",
+   "分析 PDF、影音檔，並把錄音轉成逐字稿或字幕",
+   "在背景啟動 Gemini 代理處理研究等長時間任務"
+  ],
+  "audience": "使用 Claude Code、Codex 等 AI 程式助理的開發者，以及寫腳本或 CI 的工程師",
+  "use_cases": [
+   "AI 程式助理開發 App 時，自動產生主視覺圖片或旁白",
+   "把錄音或影片轉成 SRT 字幕或文字稿",
+   "交給 Deep Research 代理在背景做多步驟研究"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要使用命令列安裝與設定，並準備 Gemini API key",
+  "limitations": "屬實驗性工具；預設模型及圖片、影片、音樂功能需要付費 API key；上傳檔案只保留 48 小時；不接受 pull request",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

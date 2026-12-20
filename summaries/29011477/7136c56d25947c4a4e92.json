@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "7136c56d25947c4a4e92",
+ "repo_id": 29011477,
+ "full_name": "konvajs/konva",
+ "created_at": "2026-12-21T05:43:51+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "e59e44681afc77824fcea0e1c521d9fdc95b6bfdb8d46d294afec1a1e9add9b4",
+ "has_readme": true,
+ "readme_chars": 4674,
+ "content": {
+  "one_liner": "讓開發者在網頁上做出可互動圖形、設計編輯器與白板的 JavaScript 框架",
+  "features": [
+   "每個圖形都能拖曳、變形、做動畫與匯出",
+   "支援 React、Vue、Svelte、Angular 整合",
+   "可在 Node.js 伺服器端或 Web Worker 繪圖"
+  ],
+  "audience": "想在網站或網頁應用程式中加入互動繪圖功能的前端工程師",
+  "use_cases": [
+   "開發線上設計編輯器或圖片裁切工具",
+   "製作多人可用的白板或自由繪圖功能",
+   "繪製流程圖、地圖或在圖片上加註記"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會寫 JavaScript 或 TypeScript，並用 npm 或 CDN 載入到自己的專案",
+  "limitations": "需支援 ES2018 的現代瀏覽器；Node.js 需另裝繪圖後端套件，DOM 事件只能在瀏覽器使用",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

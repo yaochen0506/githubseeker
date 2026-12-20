@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "f5d01a0f7a31ea3661a0",
+ "repo_id": 1128204614,
+ "full_name": "1jehuang/jcode",
+ "created_at": "2026-12-21T05:42:24+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "1d7825ba2db58a6f805be7c2c0ded840833e55138d2ec32e73314c20a1efce6a",
+ "has_readme": true,
+ "readme_chars": 4930,
+ "content": {
+  "one_liner": "用 Rust 寫成的終端機 AI 寫程式助理，可同時跑多個 agent 協作",
+  "features": [
+   "多個 agent 共用背景程序並行執行，可互傳訊息",
+   "agent 可自行產生團隊分工，檔案變動會通知彼此",
+   "支援 Claude、OpenAI 等多家模型與影片輸入"
+  ],
+  "audience": "熟悉命令列、想用多個 AI agent 同時開發程式的軟體工程師",
+  "use_cases": [
+   "在同一個專案裡同時開多個 AI agent 分工修改程式碼",
+   "把影片丟進終端機，請 AI 說明畫面變化",
+   "讓 agent 進入 self dev 模式修改 jcode 自己的原始碼"
+  ],
+  "barrier": "code",
+  "barrier_note": "需在終端機安裝與操作，並登入 Claude、ChatGPT 帳號或提供 OpenAI API key",
+  "limitations": "用 ChatGPT/Codex 登入時，影片只能取得畫面、沒有聲音；Windows 需用 PowerShell 安裝。作者表示記憶體與速度優於同類工具",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

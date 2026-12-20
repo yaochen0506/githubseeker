@@ -1,0 +1,29 @@
+{
+ "schema_version": "1",
+ "cache_key": "8cf47176c41f693c09d2",
+ "repo_id": 1504282385,
+ "full_name": "LEXUGE/robotic",
+ "created_at": "2026-12-21T05:42:12+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "cecb7e97c123e9f519e68cd0acab313cc8b68a3f1db4e24227572330ac8a580f",
+ "has_readme": true,
+ "readme_chars": 7,
+ "content": {
+  "one_liner": "封鎖已知屬於 Anthropic 來源網路的連線",
+  "features": [
+   "依專案描述，可封鎖已知的 Anthropic 來源網路",
+   "其他功能 README 未說明"
+  ],
+  "audience": "可能是想阻擋特定來源網路連線的網站或伺服器管理者",
+  "use_cases": [
+   "可能用來阻擋來自 Anthropic 網路的連線或爬取"
+  ],
+  "barrier": "code",
+  "barrier_note": "README 未說明使用方式，推測需要網路或伺服器設定能力",
+  "limitations": "README 內容已移除，未說明功能、用法或限制",
+  "based_on": [
+   "description"
+  ]
+ }
+}

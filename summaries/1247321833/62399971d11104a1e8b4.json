@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "62399971d11104a1e8b4",
+ "repo_id": 1247321833,
+ "full_name": "openhackai/OpenHack",
+ "created_at": "2026-12-21T05:41:42+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "af1f7ba85e571c46be6a0c92213a38b640ce3f4e72a83d62f973f70351581e4a",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "在自己電腦上執行的 AI 資安掃描工具，可檢查程式碼並對網站做滲透測試",
+  "features": [
+   "用 AI 審查原始碼漏洞，並附上可自行驗證的概念證明",
+   "在 Docker 沙箱中對執行中的網站做滲透測試",
+   "瀏覽器儀表板管理掃描結果、漏洞與花費"
+  ],
+  "audience": "軟體開發者、資安人員，以及需要檢查自家程式或網站安全性的技術團隊",
+  "use_cases": [
+   "掃描自己專案的原始碼，找出可能的安全漏洞",
+   "對已取得授權的網站進行滲透測試並驗證漏洞",
+   "把確認的漏洞交給 AI 程式助手協助修正"
+  ],
+  "barrier": "code",
+  "barrier_note": "需用命令列安裝，並準備 AI 服務 API key 或訂閱；滲透測試另需 Docker",
+  "limitations": "僅能測試已獲授權的系統；目前只支援 macOS 與 Linux；滲透測試不支援 Codex、Claude Code 訂閱",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}
