@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "ff72e1c1f43407452465",
+ "repo_id": 1505450793,
+ "full_name": "whstudio123/ChipCell",
+ "created_at": "2026-12-22T08:42:54+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "466dd7fc84b81c9ab7f3d8b09871522fcb66305d6eff262bdceb53a791768b52",
+ "has_readme": true,
+ "readme_chars": 9440,
+ "content": {
+  "one_liner": "只用一顆 ESP32-S31 晶片做成 LTE 基地台，讓手機透過 4G 開啟一個網頁",
+  "features": [
+   "單一晶片處理 LTE 訊號、SIM 驗證與網頁傳送",
+   "不需外接 SDR 或獨立核心網路",
+   "公開 ESP32-S31 發射濾波器逆向工程資料"
+  ],
+  "audience": "具備無線電與嵌入式開發經驗、能在合法屏蔽實驗室操作的研究人員與工程師",
+  "use_cases": [
+   "在屏蔽實驗室讓手機透過 LTE 連線並載入板子上的本地網頁",
+   "研究在微控制器上實作 LTE 基地台的技術",
+   "參考 ESP32-S31 發射濾波器的暫存器與量測資料"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要特定開發板、可程式化測試 USIM、ESP-IDF 燒錄環境及射頻屏蔽設備",
+  "limitations": "會發射無線電訊號，只能在取得授權的屏蔽實驗室使用；一次只支援一支手機，不支援語音、簡訊，傳輸速度很低",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

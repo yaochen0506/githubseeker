@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "2eee7230ef72423f4979",
+ "repo_id": 1176678872,
+ "full_name": "fabio-rovai/open-ontologies",
+ "created_at": "2026-12-22T08:44:06+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "40cccb99cf51b847b9ca3f5ec304b759df708f1cb112b4de2189bcd15669583a",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "管理正式環境本體論（ontology）變更的工具，推理結果附上可獨立檢查的證明",
+  "features": [
+   "變更前先規劃，列出影響範圍、風險分數，可回滾",
+   "OWL 推理與 SHACL 驗證，產出可重新檢查的證明檔",
+   "把 CSV、XLSX 等資料轉成 RDF，並提供 MCP 伺服器"
+  ],
+  "audience": "維護知識圖譜或本體論的資料工程師、語意網研究者，以及需要可稽核推理結果的團隊",
+  "use_cases": [
+   "修改正式環境的本體論前，先看會影響哪些內容，必要時回滾",
+   "交給稽核人員一份證明檔，讓對方自己重新檢查推理結論",
+   "在 Claude 或 Cursor 裡用對話操作本體論推理與驗證"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要使用命令列執行程式，檢查證明還需要 Lean 建置環境",
+  "limitations": "判定「不一致」的答案不一定附證明；預設資料只存在記憶體；作者表示 locality 模組保證屬引用文獻，未經機器驗證",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

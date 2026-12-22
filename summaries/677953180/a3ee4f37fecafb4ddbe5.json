@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "a3ee4f37fecafb4ddbe5",
+ "repo_id": 677953180,
+ "full_name": "leejet/stable-diffusion.cpp",
+ "created_at": "2026-12-22T08:43:38+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "6848143955bf3b99270f15db6716554a41f30e40edf1335ca707dc231782e9e6",
+ "has_readme": true,
+ "readme_chars": 6312,
+ "content": {
+  "one_liner": "用純 C/C++ 在自己電腦上執行 AI 圖片與影片生成模型的工具",
+  "features": [
+   "支援 SD、FLUX、Qwen Image、Wan 等多種模型",
+   "內建 Web UI，可在瀏覽器生成圖片與影片",
+   "支援 CPU、CUDA、Metal、Vulkan 等硬體"
+  ],
+  "audience": "想在自己電腦離線跑 AI 繪圖或影片生成的進階使用者與開發者",
+  "use_cases": [
+   "輸入文字提示，在本機生成圖片或影片",
+   "用 Qwen Image Edit 等模型修改既有圖片",
+   "放大或強化圖片、影片的解析度"
+  ],
+  "barrier": "code",
+  "barrier_note": "需下載執行檔與模型權重，並用命令列啟動程式或 Web UI",
+  "limitations": "專案仍在積極開發中，API 與命令列選項可能經常變動",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

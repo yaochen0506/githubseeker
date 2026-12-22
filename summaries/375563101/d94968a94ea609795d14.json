@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "d94968a94ea609795d14",
+ "repo_id": 375563101,
+ "full_name": "dromara/fast-request",
+ "created_at": "2026-12-22T08:44:17+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "4a7933b32c57678b02d05f621cd8f3370c72656f4e36e841b3b774b11486268d",
+ "has_readme": true,
+ "readme_chars": 2670,
+ "content": {
+  "one_liner": "IntelliJ IDEA 外掛，在開發工具裡直接產生並測試 API 請求，類似 Postman",
+  "features": [
+   "從現有程式碼一鍵產生網址與參數並送出請求",
+   "API 導覽樹、搜尋與儲存管理",
+   "匯出到 Postman、轉成 curl、支援 Swagger"
+  ],
+  "audience": "使用 IntelliJ IDEA 開發 Spring 或 JAX-RS 後端 API 的 Java／Kotlin 工程師",
+  "use_cases": [
+   "開發 Spring Boot 後端時，不離開 IDEA 就能測試 API",
+   "整理專案裡的 API 清單並匯出給 Postman 使用",
+   "把 API 請求轉成 curl 指令分享給同事"
+  ],
+  "barrier": "code",
+  "barrier_note": "需安裝 IntelliJ IDEA 並有 Spring 或 JAX-RS 後端程式碼才能使用",
+  "limitations": "README 列出的支援框架只有 Spring MVC／Spring Boot 與 JAX-RS",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

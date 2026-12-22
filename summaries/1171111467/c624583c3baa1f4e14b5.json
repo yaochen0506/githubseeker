@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "c624583c3baa1f4e14b5",
+ "repo_id": 1171111467,
+ "full_name": "microsoft/agent-governance-toolkit",
+ "created_at": "2026-12-22T08:43:12+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "3bf906bac3b6e61f04ddb028ec66d72b4f44e701dd6a17e2c67ea4adb389b8c6",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "替自動執行任務的 AI Agent 加上權限規則、身分辨識與稽核紀錄的安全工具組",
+  "features": [
+   "在工具呼叫前依 YAML 政策檢查並阻擋不允許的動作",
+   "為每個 Agent 建立身分，並留下防竄改的稽核紀錄",
+   "提供執行沙箱、緊急停止開關與監控儀表板"
+  ],
+  "audience": "要把 AI Agent 放到正式環境的開發者、資安與法遵團隊",
+  "use_cases": [
+   "限制客服或助理 Agent 只能寄信查資料，不能刪除資料表",
+   "多個 Agent 協作時追查是哪一個 Agent 做了某個動作",
+   "為稽核或主管機關保留每次決策的依據與紀錄"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Python 3.10 以上等開發環境，並在程式碼中整合使用",
+  "limitations": "只有 Python 版功能最完整；新版已整併套件，舊版政策規則模型已移除需遷移；部分功能需 Azure 帳號設定",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

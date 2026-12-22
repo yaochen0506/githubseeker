@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "9b31a51c4d29bfa04537",
+ "repo_id": 1247142351,
+ "full_name": "Silo-Server/silo-server",
+ "created_at": "2026-12-22T08:44:39+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "9875b777495bbf056cbcfe427ec723349224a7880232884dcd1a917be8edc736",
+ "has_readme": true,
+ "readme_chars": 5827,
+ "content": {
+  "one_liner": "架在自己主機上的影音伺服器，集中管理並串流播放電影、影集、有聲書等媒體",
+  "features": [
+   "自動選擇直接播放或轉檔，支援硬體加速",
+   "統一管理電影、影集、有聲書、電子書、Podcast、漫畫",
+   "相容 Jellyfin/Emby API，可用 Infuse 等 App"
+  ],
+  "audience": "想在家中自架影音庫、取代 Jellyfin 或 Plex，且會操作 Docker 的使用者",
+  "use_cases": [
+   "把家中電腦裡的電影與影集整理成片庫，在電視或手機上串流觀看",
+   "替家人建立個人帳號，各自記錄觀看進度並設定兒童保護",
+   "用 Infuse、Findroid 等現成 App 連線播放自己的片庫"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Docker Compose 2.24 以上版本，並用命令列設定環境檔再啟動",
+  "limitations": "目前為預先發行版，設定與資料庫可能變動，更新前要先備份；1.0 版只支援電影與影集，書籍類屬 beta",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "7e9c4cd50319fd406e13",
+ "repo_id": 549007739,
+ "full_name": "JoeanAmier/TikTokDownloader",
+ "created_at": "2026-12-22T08:43:49+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "b584b81c629637204ac698678ca005a902515ec7d971ff22c6111d55a0a603df",
+ "has_readme": true,
+ "readme_chars": 7848,
+ "content": {
+  "one_liner": "下載抖音、TikTok 影片與圖集，並收集作品、帳號與評論資料的工具",
+  "features": [
+   "下載抖音/TikTok 影片、圖集、合集與直播",
+   "收集作品、帳號、評論、搜尋與熱榜資料",
+   "資料可存成 CSV、XLSX、SQLite 格式"
+  ],
+  "audience": "想備份短影音作品，或需要整理抖音、TikTok 資料的內容工作者與研究者",
+  "use_cases": [
+   "批次下載某個帳號發布或收藏的作品",
+   "收集作品按讚、收藏等統計資料存成試算表",
+   "透過 Web API 讓其他程式呼叫下載功能"
+  ],
+  "barrier": "code",
+  "barrier_note": "雖有 Windows、macOS 現成程式，但要在終端機操作並自行設定 Cookie",
+  "limitations": "Web UI 暫停開放；不支援付費作品；Cookie 失效需重新設定；部分功能需 Node.js；使用者須自負法律責任",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

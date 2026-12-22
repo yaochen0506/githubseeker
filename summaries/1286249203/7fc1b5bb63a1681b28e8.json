@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "7fc1b5bb63a1681b28e8",
+ "repo_id": 1286249203,
+ "full_name": "henjicc/say-it",
+ "created_at": "2026-12-22T08:42:48+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "a39b3f124634795c4dee3385fec0f33d2185bf6d2a40d2eaad1868ffafc459cb",
+ "has_readme": true,
+ "readme_chars": 3733,
+ "content": {
+  "one_liner": "免費開源的桌面 AI 語音工具，說話就能自動轉成通順的文字",
+  "features": [
+   "語音聽寫並自動去除口頭語、補上標點",
+   "可完全離線用本地模型，也能接線上模型",
+   "字幕生成校對、即時雙語字幕與會議記錄"
+  ],
+  "audience": "常打字想改用說話輸入的人、需要做影片字幕或會議紀錄的使用者",
+  "use_cases": [
+   "在任何軟體輸入框按快捷鍵說話，自動整理後輸入文字",
+   "框選一段文字用說的，直接改寫或翻譯",
+   "匯入影音檔產生字幕並逐句校對，匯出 SRT / VTT"
+  ],
+  "barrier": "install",
+  "barrier_note": "下載安裝包安裝，需授予麥克風等權限並下載本地模型或設定線上服務",
+  "limitations": "僅支援 Windows 10/11 64 位元與 Apple 晶片 Mac（macOS 15.5+）；本地潤色模型需較高顯示記憶體；macOS 版未經公證",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

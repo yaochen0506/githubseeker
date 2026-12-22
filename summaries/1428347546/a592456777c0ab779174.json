@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "a592456777c0ab779174",
+ "repo_id": 1428347546,
+ "full_name": "l0ng-ai/openidea",
+ "created_at": "2026-12-22T08:44:11+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "8ea588ff90a7dab8ca2a47d32e5504979df70fe419728f0696c74c0e66ce57a8",
+ "has_readme": true,
+ "readme_chars": 2527,
+ "content": {
+  "one_liner": "用 Rust 重新打造、操作方式仿照 IntelliJ IDEA 的桌面程式開發工具",
+  "features": [
+   "沿用 IntelliJ IDEA 的快捷鍵、工具視窗與全域搜尋",
+   "內建除錯器、Git、終端機、資料庫與 HTTP 用戶端",
+   "支援 60 多種語言，可用外掛擴充功能與佈景主題"
+  ],
+  "audience": "習慣 IntelliJ IDEA、想要更輕巧快速開發工具的程式設計師",
+  "use_cases": [
+   "在 macOS、Windows 或 Linux 上編輯與除錯程式專案",
+   "在同一個軟體裡管理 Git、查詢資料庫、測試 HTTP API",
+   "電腦資源有限時，可能用來取代較吃記憶體的 IDE"
+  ],
+  "barrier": "code",
+  "barrier_note": "可下載安裝檔或用 Homebrew 安裝，但本身是寫程式用的工具",
+  "limitations": "外掛 API 仍是預覽版；作者表示效能較 IDEA 快，但 IDEA 對 Python 分析更深入，比較基準不完全相同",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

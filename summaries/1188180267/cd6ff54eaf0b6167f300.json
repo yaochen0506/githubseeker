@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "cd6ff54eaf0b6167f300",
+ "repo_id": 1188180267,
+ "full_name": "mnfst/awesome-free-llm-apis",
+ "created_at": "2026-12-22T08:44:33+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "b077b6d32a015680294daf0efe2cd7d6780656f50309c32e31ec1d5e4838f097",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "整理各家提供永久免費額度的大型語言模型 API 清單",
+  "features": [
+   "列出 Gemini、Cohere、Groq 等免費 API 來源",
+   "標示各模型的上下文長度、輸出上限與用量限制",
+   "註明是否需要信用卡、手機或實名驗證"
+  ],
+  "audience": "想免費試用 AI 模型 API 的開發者、學生，或想用 AI 做小型專案的人",
+  "use_cases": [
+   "比較各家免費 LLM API 的額度與限制，挑選適合的服務",
+   "幫個人專案或 AI agent 找不用付費的模型來源",
+   "可能用來查詢哪些服務支援 OpenAI 相容介面"
+  ],
+  "barrier": "code",
+  "barrier_note": "清單本身可直接閱讀，但要實際呼叫 API，需要申請 API key 並撰寫程式",
+  "limitations": "各家免費額度有次數或 token 限制；部分需驗證信用卡或實名；Gemini 免費版提示詞可能被拿來改善產品，部分服務可能無預警終止",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}
