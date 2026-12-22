@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "8810c1ba5b399a351ca8",
+ "repo_id": 2126244,
+ "full_name": "twbs/bootstrap",
+ "created_at": "2026-12-23T07:14:45+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "411ec3e564d7179c282e4187ea12cb4da293f74fbf614449373f079f5819ea5a",
+ "has_readme": true,
+ "readme_chars": 4995,
+ "content": {
+  "one_liner": "用 HTML、CSS、JavaScript 快速做出適合手機與電腦瀏覽的網頁的前端框架",
+  "features": [
+   "提供現成的 CSS 與 JS 檔，含壓縮版本",
+   "支援響應式、行動優先的網頁設計",
+   "CSS 同時支援由左到右與由右到左的版面"
+  ],
+  "audience": "網頁設計師、前端工程師，以及想用現成元件更快做出網站的開發者",
+  "use_cases": [
+   "製作在手機和電腦上都好看的網站",
+   "用 Sass 客製化網站的樣式",
+   "可能用來快速做出網站原型或後台介面"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會寫 HTML、CSS，安裝則可使用 npm、yarn 等套件管理工具",
+  "limitations": "預設分支是開發中的 Bootstrap 6（目前為 alpha 版），Bootstrap 5 要到 v5-dev 分支查看",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

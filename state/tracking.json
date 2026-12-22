@@ -1,1206 +1,1206 @@
 {
  "schema_version": "1",
- "updated_at": "2026-12-22T08:41:52+08:00",
+ "updated_at": "2026-12-23T07:12:48+08:00",
  "repos": [
+  {
+   "repo_id": 1505220364,
+   "full_name": "21ar/open-ui",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1503277210,
+   "full_name": "the-shop/mitnc",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1502548912,
+   "full_name": "Bndrwe/bob",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1497571407,
+   "full_name": "lymvista/DeskDive",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1496974666,
+   "full_name": "saadkamal/opensky",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1480450111,
+   "full_name": "mxhm11cr/WSM",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1474889702,
+   "full_name": "nvdriver/nvdriver",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1429553852,
+   "full_name": "t8y2/motty",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1429303647,
+   "full_name": "anomalyco/rune",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1427329124,
+   "full_name": "NVIDIA/hyperflare-inference",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1424291110,
+   "full_name": "armanlife/arman-vpn-client",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1421822085,
+   "full_name": "kingcharleslzy-ai/dsh-purge",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1410961834,
+   "full_name": "BaaRai/ARTEX",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1410124849,
+   "full_name": "wheresryan22/anatomy",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1407944554,
+   "full_name": "grapedjuice/ytm-rs",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1403794255,
+   "full_name": "brijr/gui",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1400136506,
+   "full_name": "storytold/effectcraft",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1386484339,
+   "full_name": "bohr109/cs329z-learning-notes",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1370660373,
+   "full_name": "HuskerMinion/techo5",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1332781509,
+   "full_name": "elie222/rakazo",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1327679001,
+   "full_name": "aoci-spec/aoci-code",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1325238447,
+   "full_name": "ARMSX2/ARMSX3",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1297316519,
+   "full_name": "MDX-Tom/gpt-instruct",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1295958598,
+   "full_name": "Christ9038/Ydisks-Xianyu-Helper",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1295527280,
+   "full_name": "aleixrodriala/newtube",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1285492676,
+   "full_name": "mbillow/localthings",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1281033762,
+   "full_name": "tianma-if/edgeever",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1274703665,
+   "full_name": "ardia-browser/ardia",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1267145484,
+   "full_name": "magnitudedev/magnitude",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1243377527,
+   "full_name": "Javis603/token-monitor",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1241960226,
+   "full_name": "alibaba/open-code-review",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1233418417,
+   "full_name": "bookorbit/bookorbit",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1217396442,
+   "full_name": "Jakubantalik/transitions.dev",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1212503250,
+   "full_name": "citrolabs/ego-lite",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1197652028,
+   "full_name": "google/skills",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1196321162,
+   "full_name": "openai/codex-plugin-cc",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1189671154,
+   "full_name": "google/GNM",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1178833585,
+   "full_name": "iflytek/skillhub",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1178737655,
+   "full_name": "THU-MAIC/OpenMAIC",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1159938129,
+   "full_name": "ZSeven-W/op-studio",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1151113612,
+   "full_name": "google-gemini/gemini-skills",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1149107700,
+   "full_name": "betterleaks/betterleaks",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1148788086,
+   "full_name": "mattpocock/skills",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1140843380,
+   "full_name": "mvanhorn/last30days-skill",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1138817132,
+   "full_name": "QwenLM/Qwen3-TTS",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1137078255,
+   "full_name": "colbymchenry/codegraph",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1134543109,
+   "full_name": "vercel-labs/skills",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1128267392,
+   "full_name": "chatfire-AI/huobao-drama",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1118601518,
+   "full_name": "Wei-Shaw/sub2api",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1106996539,
+   "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1092104931,
+   "full_name": "CarterPerez-dev/Cybersecurity-Projects",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1079456184,
+   "full_name": "K-Dense-AI/scientific-agent-skills",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1077819522,
+   "full_name": "pascalorg/editor",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1062297179,
+   "full_name": "agentscope-ai/agentscope-java",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1045247072,
+   "full_name": "vllm-project/semantic-router",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1043885575,
+   "full_name": "HiveForensics-AI/knolo-core",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1035029907,
+   "full_name": "earendil-works/pi",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1032808806,
+   "full_name": "usestrix/strix",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1027579552,
+   "full_name": "Wan-Video/Wan2.2",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1025856648,
+   "full_name": "wshobson/agents",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1024554267,
+   "full_name": "NousResearch/hermes-agent",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1024118326,
+   "full_name": "Tencent/WeKnora",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1017550802,
+   "full_name": "0x4m4/hexstrike-ai",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1012087571,
+   "full_name": "router-for-me/CLIProxyAPI",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 1011567289,
+   "full_name": "shiyu-coder/Kronos",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 997737944,
+   "full_name": "ruvnet/RuView",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 997390194,
+   "full_name": "BitterSecurity/Decepticon",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 996360053,
+   "full_name": "anomalyco/models.dev",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 982587624,
+   "full_name": "opendataloader-project/opendataloader-pdf",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 979392131,
+   "full_name": "ag-ui-protocol/ag-ui",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 978236265,
+   "full_name": "google/adk-java",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 974186260,
+   "full_name": "sansan0/TrendRadar",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 970267776,
+   "full_name": "sirkirby/unifi-mcp",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 952632217,
+   "full_name": "ed-donner/agents",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 942696497,
+   "full_name": "rasbt/reasoning-from-scratch",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 940018401,
+   "full_name": "deepseek-ai/3FS",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 937970237,
+   "full_name": "yikart/AiToEarn",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 933197458,
+   "full_name": "imputnet/helium",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 925270205,
+   "full_name": "trycua/cua",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 900550981,
+   "full_name": "fastrepl/anarlog",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 871781831,
+   "full_name": "readest/readest",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 860252770,
+   "full_name": "microsoft/OmniParser",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 854807707,
+   "full_name": "NirDiamant/GenAI_Agents",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 849239437,
+   "full_name": "QwenLM/Qwen3-VL",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 841141075,
+   "full_name": "pocket-id/pocket-id",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 832889750,
+   "full_name": "langchain-ai/langchain-academy",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 828268839,
+   "full_name": "NirDiamant/RAG_Techniques",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 824874689,
+   "full_name": "cline/cline",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 806854629,
+   "full_name": "datawhalechina/happy-llm",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 795775446,
+   "full_name": "harry7557558/spirula-studio",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 724854743,
+   "full_name": "ml-explore/mlx",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 720853375,
+   "full_name": "DataExpert-io/data-engineer-handbook",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 717197250,
+   "full_name": "QuantumNous/new-api",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 709589487,
+   "full_name": "ashishps1/awesome-system-design-resources",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 707441527,
+   "full_name": "livekit/agents",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 695864515,
+   "full_name": "hacksider/Deep-Live-Cam",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 679366051,
+   "full_name": "NVIDIA/TensorRT-LLM",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 676377723,
+   "full_name": "NotHarshhaa/DevOps-Projects",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 669879380,
+   "full_name": "rasbt/LLMs-from-scratch",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 660906024,
+   "full_name": "bitxeno/atvloadly",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 658928958,
+   "full_name": "ollama/ollama",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 655806940,
+   "full_name": "microsoft/generative-ai-for-beginners",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 652712035,
+   "full_name": "lyogavin/airllm",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 638951438,
+   "full_name": "comet-ml/opik",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 612354784,
+   "full_name": "ggml-org/llama.cpp",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 575865240,
+   "full_name": "AstrBotDevs/AstrBot",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 575321313,
+   "full_name": "langbot-app/LangBot",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 574506496,
+   "full_name": "lss233/kirara-ai",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 561730219,
+   "full_name": "krahets/hello-algo",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 558188628,
+   "full_name": "higress-group/higress",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 543049787,
+   "full_name": "gaotianliuyun/gao",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 542386106,
+   "full_name": "HIllya51/LunaTranslator",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 527600676,
+   "full_name": "maotoumao/MusicFree",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 522158088,
+   "full_name": "zhayujie/CowAgent",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 520128820,
+   "full_name": "udlbook/udlbook",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 484434975,
+   "full_name": "dagucloud/dagu",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 459729112,
+   "full_name": "NVlabs/sionna",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 438514144,
+   "full_name": "wangrongding/wechat-bot",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 435427730,
+   "full_name": "Johnshall/Shadowrocket-ADBlock-Rules-Forever",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 434993264,
+   "full_name": "zalexdev/strykerapp",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 432476753,
+   "full_name": "lizhipay/acg-faka",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 410808715,
+   "full_name": "maboloshi/github-chinese",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 402945349,
+   "full_name": "StarRocks/starrocks",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 384520418,
+   "full_name": "MaaAssistantArknights/MaaAssistantArknights",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 357728969,
+   "full_name": "oven-sh/bun",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 347404990,
+   "full_name": "whyour/qinglong",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 334110599,
+   "full_name": "iDvel/rime-ice",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 326610757,
+   "full_name": "RapidAI/RapidOCR",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 323996203,
+   "full_name": "Suwayomi/Suwayomi-Server",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 320850140,
+   "full_name": "zizifn/edgetunnel",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 273871859,
+   "full_name": "juanfont/headscale",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 264154402,
+   "full_name": "crowdsecurity/crowdsec",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 257485422,
+   "full_name": "vitejs/vite",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 251396732,
+   "full_name": "niedev/RTranslator",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 244694886,
+   "full_name": "ccfos/nightingale",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 243838973,
+   "full_name": "fastai/fastbook",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 227091502,
+   "full_name": "google/perfetto",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 208728772,
+   "full_name": "milvus-io/milvus",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 202234517,
+   "full_name": "bloc97/Anime4K",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 197192301,
+   "full_name": "Apicurio/apicurio-registry",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 173228436,
+   "full_name": "NationalSecurityAgency/ghidra",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 172846478,
+   "full_name": "elalish/manifold",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 154643390,
+   "full_name": "sundowndev/phoneinfoga",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 149026292,
+   "full_name": "cube-js/cube",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 126178683,
+   "full_name": "halo-dev/halo",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 121898717,
+   "full_name": "dani-garcia/vaultwarden",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 120568143,
+   "full_name": "wezterm/wezterm",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 112542515,
+   "full_name": "NVIDIA/cutlass",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 104337773,
+   "full_name": "1c7/chinese-independent-developer",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 102578345,
+   "full_name": "coolsnowwolf/lede",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 74627617,
+   "full_name": "commaai/openpilot",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 74505259,
+   "full_name": "shap/shap",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 74293321,
+   "full_name": "sveltejs/svelte",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 65589448,
+   "full_name": "vpinball/vpinball",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 60246359,
+   "full_name": "ClickHouse/ClickHouse",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 51905353,
+   "full_name": "apache/arrow",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 48576134,
+   "full_name": "xifangczy/cat-catch",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 42408804,
+   "full_name": "traefik/traefik",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 40473201,
+   "full_name": "IfcOpenShell/IfcOpenShell",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 39840932,
+   "full_name": "google/googletest",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 37844001,
+   "full_name": "HMCL-dev/HMCL",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 35065876,
+   "full_name": "GoogleCloudPlatform/python-docs-samples",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 29011477,
+   "full_name": "konvajs/konva",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 27193779,
+   "full_name": "nodejs/node",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 23357588,
+   "full_name": "protocolbuffers/protobuf",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 23267883,
+   "full_name": "semaphoreui/semaphore",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 21540759,
+   "full_name": "avelino/awesome-go",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 20976138,
+   "full_name": "official-stockfish/Stockfish",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 19082715,
+   "full_name": "microg/GmsCore",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 11125589,
+   "full_name": "keycloak/keycloak",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 2211243,
+   "full_name": "apache/kafka",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 2126244,
+   "full_name": "twbs/bootstrap",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 832680,
+   "full_name": "apache/maven-surefire",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 576201,
+   "full_name": "mrdoob/three.js",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
+  {
+   "repo_id": 507775,
+   "full_name": "elastic/elasticsearch",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23"
+  },
   {
    "repo_id": 1505450793,
    "full_name": "whstudio123/ChipCell",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "repo_id": 1503702522,
    "full_name": "Sudhendra/pretrain-index",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "repo_id": 1501091344,
    "full_name": "julianpatrick73/Anime-AI-Image-Video-Generator",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "repo_id": 1500835946,
    "full_name": "anthropics/rattle",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "repo_id": 1500399727,
    "full_name": "jonathanmuller/NoModem",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "repo_id": 1499332805,
    "full_name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "repo_id": 1497050842,
    "full_name": "walidboulanouar/freefall",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "repo_id": 1492178819,
    "full_name": "ACE-Music/ACE-Music-V1-Flash",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "repo_id": 1489890511,
    "full_name": "tiann/iDroid",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "repo_id": 1485412935,
    "full_name": "HKUDS/Game-Anything",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "repo_id": 1480643791,
    "full_name": "LewisOrton/tailremote",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "repo_id": 1428347546,
    "full_name": "l0ng-ai/openidea",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1426080579,
-   "full_name": "simbasjungles/free-my-tv",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "repo_id": 1420167679,
    "full_name": "IPADS-SAI/Mobiinfer-Android",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "repo_id": 1418204810,
    "full_name": "InukaAsith/TwinDesk",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "repo_id": 1415551131,
    "full_name": "Ray-lea/Argus",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "repo_id": 1409045630,
    "full_name": "danieldaeschle/rusty-teams",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "repo_id": 1408277479,
    "full_name": "HelixDB/helix-foundry",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "repo_id": 1407972121,
    "full_name": "jesdga95/basalt",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "repo_id": 1403446451,
    "full_name": "horizon-rust/horizon",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "repo_id": 1383717729,
    "full_name": "misakano7545/workbuddy2api-panel",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "repo_id": 1376380844,
    "full_name": "incoai/splash",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "repo_id": 1374933474,
    "full_name": "davidondrej/cloudroom",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1360317755,
-   "full_name": "JakeATX/llamAmpere",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1331882604,
-   "full_name": "scenario-labs/skills",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1322250666,
-   "full_name": "boykopovar/AnyPS5",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "repo_id": 1308157901,
    "full_name": "NVIDIA/NOCA",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1304957651,
-   "full_name": "RinDig/icm-architect",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1292266680,
-   "full_name": "Bennettxai/FounderOS",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "repo_id": 1287460663,
    "full_name": "elder-plinius/T3MP3ST",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1286249203,
-   "full_name": "henjicc/say-it",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "repo_id": 1279659344,
    "full_name": "experientiallabs/experiential",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1277667808,
-   "full_name": "AbdurazaaqMohammed/MP-Manager",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1274193533,
-   "full_name": "yuan278501381/Tools3000",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1269124956,
-   "full_name": "amElnagdy/delegate-skills",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1267248648,
-   "full_name": "lcy362/agnes-video-generator",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1251460378,
-   "full_name": "apache/maka",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1232101800,
-   "full_name": "jo-duchan/tapflow",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1211139949,
-   "full_name": "tt-a1i/archify",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1201173969,
-   "full_name": "JuliusBrussee/caveman",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1198306812,
-   "full_name": "HKUDS/Vibe-Trading",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1188180267,
-   "full_name": "mnfst/awesome-free-llm-apis",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1183888342,
-   "full_name": "stablyai/orca",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1179264259,
-   "full_name": "garrytan/gstack",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1177402105,
-   "full_name": "heygen-com/hyperframes",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1176678872,
-   "full_name": "fabio-rovai/open-ontologies",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1174815292,
-   "full_name": "Pouzor/homelable",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1172963839,
-   "full_name": "openai/plugins",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1171111467,
-   "full_name": "microsoft/agent-governance-toolkit",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1164477708,
-   "full_name": "mksglu/context-mode",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1156956890,
-   "full_name": "zeroclaw-labs/zeroclaw",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1148744000,
-   "full_name": "MengTo/Skills",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1144397045,
-   "full_name": "yash-srivastava/Overdrive-release",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1141782198,
-   "full_name": "jamiepine/voicebox",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1135468428,
-   "full_name": "eugenioenko/ttt",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1133207146,
-   "full_name": "JimLiu/baoyu-skills",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1131513930,
-   "full_name": "ZhuLinsen/daily_stock_analysis",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1125856365,
-   "full_name": "can1357/oh-my-pi",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1097346685,
-   "full_name": "pbakaus/impeccable",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1061041576,
-   "full_name": "p-e-w/heretic",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1052828228,
-   "full_name": "qixing-jk/all-api-hub",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1029760678,
-   "full_name": "eddyizm/tempus",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 983345476,
-   "full_name": "Zie619/n8n-workflows",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 981057369,
-   "full_name": "ageron/handson-mlp",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 968905557,
-   "full_name": "getarcaneapp/arcane",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 951355793,
-   "full_name": "MojoLauncher/MojoLauncher",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 942771284,
-   "full_name": "github/github-mcp-server",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 937253475,
-   "full_name": "anthropics/claude-code",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 898102196,
-   "full_name": "chiphuyen/aie-book",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 895508656,
-   "full_name": "microsoft/ai-agents-for-beginners",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 851997597,
-   "full_name": "google-ai-edge/LiteRT",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 850490697,
-   "full_name": "ed-donner/llm_engineering",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 835271295,
-   "full_name": "ClassicOldSong/Apollo",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 826515105,
-   "full_name": "CodebuffAI/freebuff",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 820758892,
-   "full_name": "ikawrakow/ik_llama.cpp",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 814708478,
-   "full_name": "unitycatalog/unitycatalog",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 805155266,
-   "full_name": "CherryHQ/cherry-studio",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 799527113,
-   "full_name": "abhinavxd/libredesk",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 783730789,
-   "full_name": "Lordog/dive-into-llms",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 777814395,
-   "full_name": "DataTalksClub/llm-zoomcamp",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 777597786,
-   "full_name": "Armur-Ai/Pentest-Swarm-AI",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 721767116,
-   "full_name": "clash-verge-rev/clash-verge-rev",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 678973052,
-   "full_name": "anthropics/claude-cookbooks",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 677953180,
-   "full_name": "leejet/stable-diffusion.cpp",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 650945129,
-   "full_name": "facebookresearch/audiocraft",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 649170660,
-   "full_name": "Mintplex-Labs/anything-llm",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 639097338,
-   "full_name": "NVIDIA/garak",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 615869301,
-   "full_name": "mudler/LocalAI",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 599735720,
-   "full_name": "MHSanaei/3x-ui",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 599524116,
-   "full_name": "SillyTavern/SillyTavern",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 591945410,
-   "full_name": "TokisanGames/Terrain3D",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 575401013,
-   "full_name": "immersive-translate/immersive-translate",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 569509049,
-   "full_name": "UFund-Me/Qbot",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 549007739,
-   "full_name": "JoeanAmier/TikTokDownloader",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 525592995,
-   "full_name": "invoke-ai/InvokeAI",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 484368271,
-   "full_name": "CoderWanFeng/python-office",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 482425877,
-   "full_name": "alibaba/fastjson2",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 468576060,
-   "full_name": "openai/openai-cookbook",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 466390618,
-   "full_name": "ScottSloan/Bili23-Downloader",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 457435290,
-   "full_name": "aldinokemal/go-whatsapp-web-multidevice",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 455229168,
-   "full_name": "immich-app/immich",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 438803890,
-   "full_name": "SunshineStream/Sunshine",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 425387994,
-   "full_name": "Evil0ctal/Douyin_TikTok_Download_API",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 419662458,
-   "full_name": "DataTalksClub/mlops-zoomcamp",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 419661684,
-   "full_name": "DataTalksClub/data-engineering-zoomcamp",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 418718534,
-   "full_name": "mrdbourke/pytorch-deep-learning",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 416151847,
-   "full_name": "yaklang/yakit",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 398474859,
-   "full_name": "koush/scrypted",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 395341383,
-   "full_name": "jrouwe/JoltPhysics",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 391740664,
-   "full_name": "open-metadata/OpenMetadata",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 391055597,
-   "full_name": "kunal-kushwaha/DSA-Bootcamp-Java",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 381857226,
-   "full_name": "microsoft/typespec",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 375563101,
-   "full_name": "dromara/fast-request",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 356633717,
-   "full_name": "rebase-network/who-is-hiring",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 326360794,
-   "full_name": "RikkaApps/Sui",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 313628863,
-   "full_name": "external-secrets/external-secrets",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 311241324,
-   "full_name": "xiaojieonly/Ehviewer_CN_SXJ",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 301830590,
-   "full_name": "benbjohnson/litestream",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 301216792,
-   "full_name": "is-a-dev/register",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 291485614,
-   "full_name": "XIU2/CloudflareSpeedTest",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 282653872,
-   "full_name": "AI4Finance-Foundation/FinRL",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 263556058,
-   "full_name": "521xueweihan/GitHub520",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 260182729,
-   "full_name": "facebookexperimental/Robyn",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 243950408,
-   "full_name": "Anduin2017/HowToCook",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 234231371,
-   "full_name": "gofiber/fiber",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 233016299,
-   "full_name": "google/flax",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 213194738,
-   "full_name": "4gray/iptvnator",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 204363144,
-   "full_name": "termux/termux-x11",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 195856796,
-   "full_name": "GeyserMC/Geyser",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 180687624,
-   "full_name": "aquasecurity/trivy",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 157554479,
-   "full_name": "meshery/meshery",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 156939672,
-   "full_name": "microsoft/onnxruntime",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 152870372,
-   "full_name": "ruanyf/weekly",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 141734943,
-   "full_name": "sngyai/Sequoia-X",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 133134007,
-   "full_name": "OpenAPITools/openapi-generator",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 109451092,
-   "full_name": "siderolabs/talos",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 106558568,
-   "full_name": "doitsujin/dxvk",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 101138315,
-   "full_name": "d2l-ai/d2l-zh",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 94801380,
-   "full_name": "The-Art-of-Hacking/h4cker",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 67836789,
-   "full_name": "tokio-rs/tokio",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 63477660,
-   "full_name": "TheAlgorithms/Java",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 58028038,
-   "full_name": "521xueweihan/HelloGitHub",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 54298946,
-   "full_name": "camunda/camunda",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 53809090,
-   "full_name": "juliangarnier/anime",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 50906927,
-   "full_name": "tlaplus/tlaplus",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 50160261,
-   "full_name": "PaperMC/Paper",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 44804216,
-   "full_name": "termux/termux-app",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 44662669,
-   "full_name": "dbeaver/dbeaver",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 44150497,
-   "full_name": "remoteintech/remote-jobs",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 43425480,
-   "full_name": "wilsonfreitas/awesome-quant",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 24997096,
-   "full_name": "openwrt/luci",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 22887094,
-   "full_name": "tesseract-ocr/tesseract",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 22790488,
-   "full_name": "iluwatar/java-design-patterns",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 14712850,
-   "full_name": "syncthing/syncthing",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 13862381,
-   "full_name": "TelegramMessenger/Telegram-Android",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 12849977,
-   "full_name": "recastnavigation/recastnavigation",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 11225014,
-   "full_name": "etcd-io/etcd",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 6838921,
-   "full_name": "prometheus/prometheus",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 6486826,
-   "full_name": "hrydgard/ppsspp",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 6296790,
-   "full_name": "spring-projects/spring-boot",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 4315538,
-   "full_name": "defold/defold",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1504282385,
-   "full_name": "LEXUGE/robotic",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1503565304,
-   "full_name": "RitOnchain/opentick",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1503106147,
-   "full_name": "khanhduytran0/3uFPSync",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1499319429,
-   "full_name": "SirilLM/siri-llm",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1498030094,
-   "full_name": "azakhary/humanoit",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1491559010,
-   "full_name": "51bodila/all-uncensored-ai",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1486230957,
-   "full_name": "skuza-oss/vodka",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1481116531,
-   "full_name": "wrong-nebula/sculta",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1473500322,
-   "full_name": "gary23w/f-ck_data_brokers",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1471593203,
-   "full_name": "rokartur/rscode",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1419211419,
-   "full_name": "longbridge/nsh",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1413906275,
-   "full_name": "twobirdsfly/Hentai-Park",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1408705748,
-   "full_name": "yashoncode/meetube",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1407997858,
-   "full_name": "mw00/project-maya",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1407951147,
-   "full_name": "google-research/harness2",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1393935935,
-   "full_name": "Leonxlnx/cinetic",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1385946301,
-   "full_name": "Niko1221/Strata",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1368167244,
-   "full_name": "DayuanJiang/PecoFence",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1346870728,
-   "full_name": "monid-ai/monid",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1303692775,
-   "full_name": "hxreborn/morphe-patches",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1289817225,
-   "full_name": "arjun988/blender-skills",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1278235302,
-   "full_name": "0xShug0/audio.cpp",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1266797999,
-   "full_name": "DietrichGebert/ponytail",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1247321833,
-   "full_name": "openhackai/OpenHack",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1224715013,
-   "full_name": "google-gemini/gemini-api-cli",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1221522201,
-   "full_name": "dnshe/DNSHE-FreeDomains",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1219087723,
-   "full_name": "future-agi/future-agi",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1217040185,
-   "full_name": "tashfeenahmed/freellmapi",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1211925923,
-   "full_name": "cloudflare/cloudflare-os",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1206390571,
-   "full_name": "debpalash/VoiceStudio",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1158588224,
-   "full_name": "AlexsJones/llmfit",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1136590548,
-   "full_name": "affaan-m/ECC",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1128204614,
-   "full_name": "1jehuang/jcode",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1121759870,
-   "full_name": "kalil0321/reverse-api-engineer",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1103643573,
-   "full_name": "openai/skills",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1101881427,
-   "full_name": "shadijhade/glint",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1087192965,
-   "full_name": "shanraisshan/claude-code-best-practice",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1069235905,
-   "full_name": "NVIDIA-NeMo/Nemotron",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "repo_id": 1065059442,
-   "full_name": "KeygraphHQ/shannon",
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   }
  ]
 }

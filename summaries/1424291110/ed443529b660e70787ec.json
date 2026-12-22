@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "ed443529b660e70787ec",
+ "repo_id": 1424291110,
+ "full_name": "armanlife/arman-vpn-client",
+ "created_at": "2026-12-23T07:15:18+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "cf8b98e1d5066cae49e33dbdf08b006d203783dd8b9d82c64d2e8aed87f5a799",
+ "has_readme": true,
+ "readme_chars": 5084,
+ "content": {
+  "one_liner": "用 Firefox 帳號登入，免費使用 Mozilla 伺服器連線的非官方 VPN 軟體",
+  "features": [
+   "支援 Android、電視、Windows、macOS、Linux",
+   "每個 Firefox 帳號每月免費 50 GB 流量",
+   "可設定分流，指定網站和 App 不經過 VPN"
+  ],
+  "audience": "已有或願意申請 Mozilla 帳號、想找免費又沒有廣告的 VPN 的一般使用者",
+  "use_cases": [
+   "在手機或電腦上連線 VPN，並自選國家的伺服器",
+   "網路連線受到封鎖時，用 TLS 分段或中繼伺服器連線",
+   "在 Linux 伺服器或 Docker 架設代理，再用網頁面板管理"
+  ],
+  "barrier": "install",
+  "barrier_note": "需要下載安裝程式並登入 Mozilla 帳號；如果要架在伺服器上，就得會用命令列",
+  "limitations": "非 Mozilla 官方產品；TCP 只支援 80、443 等少數連接埠，郵件、SSH 及部分通話或遊戲的連線無法通過",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

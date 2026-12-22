@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "bc3640fe4aa17797ddd4",
+ "repo_id": 1403794255,
+ "full_name": "brijr/gui",
+ "created_at": "2026-12-23T07:13:12+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "203e5d111c4bf3359cc8fa2ea8edf64f4776f579280b59055bbe55b878533690",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "桌面 App，在預覽畫面點選元素，讓你的 AI 程式代理直接修改網頁介面程式碼",
+  "features": [
+   "點選或框選畫面元素，用文字說明要改什麼",
+   "支援 Claude Code、Codex、Cursor 等多種代理",
+   "每輪修改前後自動快照，可隨時復原"
+  ],
+  "audience": "已在使用 AI 程式代理、想用視覺方式調整網頁或 App 介面的開發者與設計師",
+  "use_cases": [
+   "在預覽中點選按鈕或區塊，請 AI 代理修改樣式或文字",
+   "切換桌機、平板、手機尺寸檢查版面並調整",
+   "不開專案先在畫布上產生幾個頁面版本並排比較"
+  ],
+  "barrier": "code",
+  "barrier_note": "需有自己的程式專案與 AI 代理帳號，並在本機安裝代理工具",
+  "limitations": "目前為 alpha 版；iPhone 與 Expo 預覽僅限 macOS 14 以上並需 Xcode；Gui 不內建 AI 模型",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

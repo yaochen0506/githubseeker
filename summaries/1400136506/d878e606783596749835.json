@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "d878e606783596749835",
+ "repo_id": 1400136506,
+ "full_name": "storytold/effectcraft",
+ "created_at": "2026-12-23T07:14:39+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "30cec9dd5b6e945c96af0306c470f7b4089fd934f54ce41a639cfed039d1fbb4",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "用 Rust 從零打造的免費開源動態圖像與影像合成軟體",
+  "features": [
+   "圖層、關鍵影格、308 種內建特效與 3D 攝影機、燈光",
+   "Lottie 匯入匯出，可輸出 MP4、ProRes、GIF 等格式",
+   "支援命令列、MCP，可交給 AI 代理操作"
+  ],
+  "audience": "動態設計師、影像特效創作者，以及想找免費合成軟體嘗鮮的人",
+  "use_cases": [
+   "製作動態標題與動畫文字",
+   "做好動畫後匯出 Lottie，放到網頁或 App 使用",
+   "透過 MCP 讓 AI 代理編輯專案並算圖輸出"
+  ],
+  "barrier": "install",
+  "barrier_note": "可下載 macOS、Windows、Linux 安裝檔，也有網頁版；自行編譯需 Rust",
+  "limitations": "仍是 alpha 版，不建議用於正式商業案；不支援專有專案格式與 After Effects 外掛；macOS 測試最完整",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

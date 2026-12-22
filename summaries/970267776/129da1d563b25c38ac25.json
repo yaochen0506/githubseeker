@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "129da1d563b25c38ac25",
+ "repo_id": 970267776,
+ "full_name": "sirkirby/unifi-mcp",
+ "created_at": "2026-12-23T07:13:23+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "56bf7caef2fc698e54a61558a785d4c649b503d850e9e3f5762ab08079a69dba",
+ "has_readme": true,
+ "readme_chars": 8005,
+ "content": {
+  "one_liner": "讓 AI 助理查看並管理你的 UniFi 網路、攝影機、門禁與 NAS",
+  "features": [
+   "用口語問 AI 網路裝置、攝影機事件與門禁紀錄",
+   "AI 修改設定前會先預覽，等你確認才執行",
+   "可設定只能查看，密碼等機密資料預設會遮蔽"
+  ],
+  "audience": "家裡或公司使用 UniFi 設備，想用 Claude、ChatGPT 等 AI 助理管理設備的使用者",
+  "use_cases": [
+   "詢問 AI 網路上有沒有裝置離線、訪客網路用了多少流量",
+   "查詢前門攝影機今天有沒有拍到人或車輛",
+   "請 AI 檢查防火牆規則有沒有重複或衝突"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要在終端機執行指令，並準備 Node.js 或 uv、Docker，部分方式要用 Cloudflare 帳號",
+  "limitations": "Site Manager、InnerSpace、Drive 和 Cloud Relay 仍是 Beta 版；AI 讀到的內容會傳送給背後的 AI 服務",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

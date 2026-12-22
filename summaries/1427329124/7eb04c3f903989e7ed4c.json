@@ -1,0 +1,32 @@
+{
+ "schema_version": "1",
+ "cache_key": "7eb04c3f903989e7ed4c",
+ "repo_id": 1427329124,
+ "full_name": "NVIDIA/hyperflare-inference",
+ "created_at": "2026-12-23T07:14:10+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "838817c0be2a97486004018ddf0f504964b20fabdbd6b4fb1a1bddc099ef397f",
+ "has_readme": true,
+ "readme_chars": 3534,
+ "content": {
+  "one_liner": "在 NVIDIA 特定 GPU 上於本機執行 AI 模型的推論伺服器",
+  "features": [
+   "針對長對話、coding agent 與重複工具呼叫設計",
+   "以 Rust 執行服務，執行時不需要 Python",
+   "預先規劃記憶體，對話狀態可重用、分支與接續"
+  ],
+  "audience": "擁有 NVIDIA 工作站或 DGX Spark 等設備、想在本機跑模型的開發者",
+  "use_cases": [
+   "在 DGX Spark 等小型系統上於本機提供 AI 模型服務",
+   "為 coding agent 提供本機的長對話推論服務",
+   "透過 Orbit 在叢集上部署已準備好的模型"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要支援的 NVIDIA GPU，並會使用命令列設定與部署伺服器",
+  "limitations": "只支援 SM103/SM120/SM121 GPU 與部分模型；作者表示它不能取代 vLLM 這類正式環境推論引擎",
+  "based_on": [
+   "readme"
+  ]
+ }
+}

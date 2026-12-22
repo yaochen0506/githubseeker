@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "116e93aa45f09a1bd14c",
+ "repo_id": 1429553852,
+ "full_name": "t8y2/motty",
+ "created_at": "2026-12-23T07:15:02+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "39b8feb7c9b17899b125ce6d9019e052acb9c6f08b2b8f9b142eaa4dd7fb8c20",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "把 SSH 終端機、檔案傳輸、遠端桌面和 AI 助理整合在同一個視窗的桌面軟體",
+  "features": [
+   "SSH 終端機搭配 SFTP 檔案面板與主機資源監看",
+   "支援 VNC/RDP 遠端桌面與多種連接埠轉發",
+   "可從 PuTTY、MobaXterm 等十多種軟體匯入主機"
+  ],
+  "audience": "需要經常連線管理遠端伺服器的系統管理員、工程師與 IT 人員",
+  "use_cases": [
+   "連上伺服器看部署紀錄，同時在旁邊瀏覽與傳輸檔案",
+   "透過 SSH 主機連到只開在本機的 VNC 或 RDP 遠端桌面",
+   "在 Wi-Fi、VPN 切換時用 Mosh 保持連線不中斷"
+  ],
+  "barrier": "code",
+  "barrier_note": "有 macOS、Windows、Linux 安裝檔可下載，但使用需要懂 SSH 與命令列",
+  "limitations": "VNC/RDP 與 Mosh 有功能限制；Linux 套件未簽章；Windows 本機終端機需 Windows 10 1809 以上",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

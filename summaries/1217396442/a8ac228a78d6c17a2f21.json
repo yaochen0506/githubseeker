@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "a8ac228a78d6c17a2f21",
+ "repo_id": 1217396442,
+ "full_name": "Jakubantalik/transitions.dev",
+ "created_at": "2026-12-23T07:13:17+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "9568b987d287c7fa79447676adcd949cadd8e238da53c497d81161fe43354775",
+ "has_readme": true,
+ "readme_chars": 6107,
+ "content": {
+  "one_liner": "提供網頁介面動畫效果的 CSS 範例庫，也能讓 AI 寫程式工具直接套用",
+  "features": [
+   "多種現成介面轉場動畫，可一鍵複製 CSS",
+   "可安裝成 AI 寫程式工具的 skill 自動套用",
+   "Refine 工具可即時調整正在執行的網頁動畫"
+  ],
+  "audience": "網頁前端工程師、UI/UX 設計師，以及用 AI 工具寫網頁的人",
+  "use_cases": [
+   "替網頁的選單、對話框、通知徽章加上流暢動畫",
+   "讓 Cursor、Claude Code 等 AI 工具做出動畫更自然的介面",
+   "表單輸入錯誤時加上搖晃提示效果"
+  ],
+  "barrier": "code",
+  "barrier_note": "可在展示網站瀏覽並複製 CSS，但實際套用需懂網頁開發或使用 npm 命令列",
+  "limitations": "Pro 轉場需登入才能使用；動畫素材不得重新散布成競爭的轉場庫",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

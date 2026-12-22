@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "695a43004fa9aaecb501",
+ "repo_id": 1410124849,
+ "full_name": "wheresryan22/anatomy",
+ "created_at": "2026-12-23T07:13:54+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "e2d08ccd6268ab5b81328dd793279e0383e5d7daac067d3a389cf2efae24c9f6",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "讓 AI 助理把技術概念畫成可互動的等角立體機械插圖",
+  "features": [
+   "產生由許多小零件組成的等角 SVG 插圖",
+   "可加上 WebGL 火焰、水波等特效與 3D 模式",
+   "輸出 HTML 頁面、SVG 檔或 React 元件"
+  ],
+  "audience": "使用 Claude Code、Codex 等 AI 程式助理，需要替技術文件或網站製作說明圖的開發者",
+  "use_cases": [
+   "為技術文件或部落格文章製作互動說明圖",
+   "在產品介紹頁放上可拖曳、可拆解的機械插圖",
+   "把快取、GPU 等抽象概念變成具體機械模型來解說"
+  ],
+  "barrier": "code",
+  "barrier_note": "需用命令列安裝到 Claude Code 等 AI 助理，並具備 Node.js 環境",
+  "limitations": "3D 模式仍是 beta 版；Codex 的沙盒可能擋住 headless Chrome 自我檢查；skills CLI 需要 Node.js 22.20 以上",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

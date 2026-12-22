@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "a8a710050c2d5bf0422f",
+ "repo_id": 695864515,
+ "full_name": "hacksider/Deep-Live-Cam",
+ "created_at": "2026-12-23T07:13:37+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "d8db3a6827527a6690b8be20458b1278d579aaf65951e2d8c5221ac0fe6a7a32",
+ "has_readme": true,
+ "readme_chars": 9459,
+ "content": {
+  "one_liner": "只要一張臉部照片，就能在視訊鏡頭或影片中即時換臉",
+  "features": [
+   "用單張照片即時替換視訊鏡頭畫面中的臉",
+   "可替換圖片或影片中的臉並輸出檔案",
+   "嘴部遮罩、多人同時換不同臉"
+  ],
+  "audience": "做 AI 影像內容的創作者、直播主、需要製作角色動畫或迷因的人",
+  "use_cases": [
+   "直播或表演時，搭配 OBS 即時換成其他人的臉",
+   "替影片或圖片中的人物換臉，製作迷因或娛樂內容",
+   "藝術創作者替自訂角色製作動畫"
+  ],
+  "barrier": "code",
+  "barrier_note": "手動安裝需要 Python、git、ffmpeg 和命令列操作；作者另有付費的預先打包版本",
+  "limitations": "作者表示內建檢查會擋下裸露、血腥等內容；使用真人臉須取得同意並標示為 deepfake，部分模型限非商業研究用途",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

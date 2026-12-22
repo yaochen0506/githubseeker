@@ -1,0 +1,32 @@
+{
+ "schema_version": "1",
+ "cache_key": "774ed9bc2c37aa7b5931",
+ "repo_id": 1505220364,
+ "full_name": "21ar/open-ui",
+ "created_at": "2026-12-23T07:13:42+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "6cff549221b3ffd1f7c4d5ec6456ec35ad0b8f50ea93616d34ebefeca5c64d24",
+ "has_readme": true,
+ "readme_chars": 2871,
+ "content": {
+  "one_liner": "收錄 500 多款 App、2,500 多個介面互動範例的設計參考庫",
+  "features": [
+   "可看真實 App 點擊、滑動、拖曳的互動影片",
+   "附 DESIGN.md 指南，協助套用到自己的專案",
+   "提供 Swift 程式碼片段與逐格分鏡解說"
+  ],
+  "audience": "介面設計師、App 開發者，以及用 AI agent 協助做介面的人",
+  "use_cases": [
+   "設計 App 時參考其他 App 的輪播、拖曳等互動做法",
+   "把互動範例交給 AI agent，請它照著實作",
+   "研究分鏡裡的心理與影響說明，學習動畫設計"
+  ],
+  "barrier": "online",
+  "barrier_note": "瀏覽圖庫就能看範例；要用 Swift 程式碼實作則需會寫程式",
+  "limitations": "README 未說明；授權未標示",
+  "based_on": [
+   "readme"
+  ]
+ }
+}

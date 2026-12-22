@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "30ad3577816cda5981bc",
+ "repo_id": 67836789,
+ "full_name": "tokio-rs/tokio",
+ "created_at": "2026-12-23T07:14:50+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "1708650b83f0bffe1392a785c2a00e99636aae6e19091003cbd726cd32cccb23",
+ "has_readme": true,
+ "readme_chars": 6137,
+ "content": {
+  "one_liner": "讓 Rust 程式能同時處理大量網路連線與工作的非同步執行環境",
+  "features": [
+   "多執行緒、會互相分攤工作的任務排程器",
+   "非同步 TCP、UDP 網路連線功能",
+   "提供計時器與作業系統事件佇列整合"
+  ],
+  "audience": "使用 Rust 開發網路服務或後端程式的軟體工程師",
+  "use_cases": [
+   "撰寫 TCP 回應伺服器等網路服務",
+   "搭配 axum、hyper 等相關專案開發網頁或 HTTP 服務",
+   "可能用於需要同時處理大量連線的後端系統"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會寫 Rust 程式，並安裝 Rust 1.85 以上版本的開發環境",
+  "limitations": "目前最低需 Rust 1.85；相依套件可能間接提高版本需求；作者表示效能與可靠性佳，未經證實",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

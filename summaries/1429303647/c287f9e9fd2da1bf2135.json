@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "c287f9e9fd2da1bf2135",
+ "repo_id": 1429303647,
+ "full_name": "anomalyco/rune",
+ "created_at": "2026-12-23T07:13:06+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "245bc9cf2ac904e9e5b15d380cb217762212a21b86a17f57d7a38117597b7f08",
+ "has_readme": true,
+ "readme_chars": 3329,
+ "content": {
+  "one_liner": "用 Rust 寫的原生介面框架，一套程式碼做出桌面、手機和網頁 App",
+  "features": [
+   "自帶 GPU 繪圖、文字排版、版面配置與彈性動畫",
+   "支援 macOS、Windows、Linux、iOS、Android 與網頁",
+   "可不開視窗執行，輸出 PNG 畫面方便 AI 檢查"
+  ],
+  "audience": "會寫 Rust 的開發者，以及想用 AI 程式助理開發跨平台 App 的工程師",
+  "use_cases": [
+   "開發同時在桌面、手機和網頁執行的原生 App",
+   "讓 AI 程式助理寫介面，並輸出截圖自行檢查成果",
+   "作者提供從 React 或 Electron 移轉的指南，可能用來改寫既有 App"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會寫 Rust、使用命令列，並安裝 Rust 開發環境",
+  "limitations": "仍是預先發布版本，需固定 dev 版本使用；Windows 搭配 GNU 工具鏈要另外安裝工具；不接受 PR",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

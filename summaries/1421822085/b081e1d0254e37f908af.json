@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "b081e1d0254e37f908af",
+ "repo_id": 1421822085,
+ "full_name": "kingcharleslzy-ai/dsh-purge",
+ "created_at": "2026-12-23T07:13:31+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "88fc5860129b3a6aab0806218220b95f692724e7efce89245c78212bc556876e",
+ "has_readme": true,
+ "readme_chars": 9764,
+ "content": {
+  "one_liner": "DeepSeek Harness 的本機外掛，用來管理提示詞、設定與備份回復",
+  "features": [
+   "集中管理提示詞、規則、預設與技能",
+   "逐層狀態自檢與診斷，確認修補是否生效",
+   "操作前自動快照，可隨時備份與回復"
+  ],
+  "audience": "已在使用 DeepSeek Harness（DSH）桌面版或 Web 版、想調整 AI 助手行為的進階使用者",
+  "use_cases": [
+   "為不同 Agent 預設各自保留專屬提示詞",
+   "減少 AI 助手反覆確認，讓它連續執行實驗任務",
+   "改壞設定時從本機備份回復到先前狀態"
+  ],
+  "barrier": "install",
+  "barrier_note": "需先安裝 DSH，可從外掛介面加入索引源安裝；備份遷移則要用命令列",
+  "limitations": "主要支援 Desktop 與 Web，TUI 未適配；會修改宿主檔案，重啟要自己操作；標籤含 jailbreak，請僅在已授權環境使用",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

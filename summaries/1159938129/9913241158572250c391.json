@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "9913241158572250c391",
+ "repo_id": 1159938129,
+ "full_name": "ZSeven-W/op-studio",
+ "created_at": "2026-12-23T07:14:33+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "e223faf1dee95d07b9ef8e13072851cd431bf62d37bb91448f026cce352b8207",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "開源 AI 設計編輯器，可做介面設計、互動原型和可編輯的 3D 模型",
+  "features": [
+   "讓 AI 代理人產生介面，並可匯出前端程式碼",
+   "建立 3D 模型，可逐一編輯零件並匯出 GLB",
+   "製作簡報與動畫，可匯出 PDF、PPTX、影片"
+  ],
+  "audience": "UI 設計師、產品團隊、想用 AI 輔助設計的人，以及需要 3D 素材的創作者",
+  "use_cases": [
+   "上傳草圖或截圖，讓 AI 產生可再編輯的介面",
+   "把按鈕連到其他畫面，做出可點擊的原型",
+   "匯入 Figma 檔，再產生 React 等前端程式碼"
+  ],
+  "barrier": "install",
+  "barrier_note": "需下載安裝桌面 App；AI 功能要設定服務供應商，CLI 與部分新功能需會命令列",
+  "limitations": "部分功能（例如參考圖建模、骨架動畫）目前只在 main 分支，需自行從原始碼建置；Windows 部分版本要另外安裝 Visual C++ 執行環境",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}
