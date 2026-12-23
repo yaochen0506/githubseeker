@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "e7c3997d2a75e39da7f7",
+ "repo_id": 37844001,
+ "full_name": "HMCL-dev/HMCL",
+ "created_at": "2026-12-24T07:03:27+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "c6f482e6613803ec60c580c692decff3dcf9b4c551c156f896030a145a33c405",
+ "has_readme": true,
+ "readme_chars": 2085,
+ "content": {
+  "one_liner": "開源、跨平台的 Minecraft 啟動器，可管理模組並安裝各種模組載入器",
+  "features": [
+   "模組管理與遊戲自訂設定",
+   "一鍵安裝 Forge、Fabric、OptiFine 等載入器",
+   "建立模組包並自訂介面外觀"
+  ],
+  "audience": "Minecraft 玩家，特別是想玩模組或在 Linux、macOS、ARM 等不同平台上玩的人",
+  "use_cases": [
+   "在 Windows、macOS 或 Linux 電腦上啟動 Minecraft",
+   "安裝 Forge 或 Fabric 後加入喜歡的模組",
+   "把自己整理好的模組打包成模組包"
+  ],
+  "barrier": "install",
+  "barrier_note": "需下載並安裝啟動器；README 未說明是否需要另外安裝 Java",
+  "limitations": "各系統與 CPU 架構的支援程度另有對照表；散布修改版必須改名或改版本號，且不得移除版權聲明",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

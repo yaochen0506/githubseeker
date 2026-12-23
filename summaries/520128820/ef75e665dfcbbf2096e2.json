@@ -1,0 +1,30 @@
+{
+ "schema_version": "1",
+ "cache_key": "ef75e665dfcbbf2096e2",
+ "repo_id": 520128820,
+ "full_name": "udlbook/udlbook",
+ "created_at": "2026-12-24T07:03:46+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "22f6a2b7fb7ecd62ee2709499d6719b70b69c5021dfc4c1b108b4f036e575d0e",
+ "has_readme": false,
+ "readme_chars": 0,
+ "content": {
+  "one_liner": "Simon J.D. Prince 所著《Understanding Deep Learning》一書的相關專案",
+  "features": [
+   "與《Understanding Deep Learning》一書相關",
+   "內容以 Jupyter Notebook 格式提供"
+  ],
+  "audience": "可能適合想學習深度學習的學生與自學者",
+  "use_cases": [
+   "可能用來搭配書本學習深度學習",
+   "可能用來在 Jupyter Notebook 中練習書中內容"
+  ],
+  "barrier": "code",
+  "barrier_note": "可能需要 Jupyter Notebook 環境與基本 Python 能力，README 未說明",
+  "limitations": "README 未說明",
+  "based_on": [
+   "description"
+  ]
+ }
+}

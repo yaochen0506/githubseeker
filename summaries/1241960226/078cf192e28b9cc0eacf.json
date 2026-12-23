@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "078cf192e28b9cc0eacf",
+ "repo_id": 1241960226,
+ "full_name": "alibaba/open-code-review",
+ "created_at": "2026-12-24T07:01:56+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "0dbae103cad96dbd991b8e164fe31d76a9a1d23e628c16ecaffb82ea45b01128",
+ "has_readme": true,
+ "readme_chars": 10766,
+ "content": {
+  "one_liner": "用 AI 自動審查程式碼變更、逐行標出問題的命令列工具",
+  "features": [
+   "讀取 Git 變更，產生精準到行的審查意見",
+   "內建多語言規則，檢查 SQL injection、XSS 等問題",
+   "可整合 Claude Code、Cursor 等 AI 助理與 CI/CD"
+  ],
+  "audience": "軟體工程師、開發團隊，以及想在程式碼合併前自動找出缺陷的技術主管",
+  "use_cases": [
+   "在合併程式碼前，自動審查這次修改的檔案並標出問題",
+   "用 ocr scan 稽核不熟悉的程式碼庫或整個資料夾",
+   "接上 GitHub Actions 或 GitLab CI，自動審查每次變更"
+  ],
+  "barrier": "code",
+  "barrier_note": "需會用命令列，安裝 Git 2.41 以上與 ocr CLI，並設定 LLM API 或使用 AI 助理",
+  "limitations": "原生模式必須設定模型端點與 API 金鑰；委派模式仍受 AI 助理本身的用量限制與費用影響",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

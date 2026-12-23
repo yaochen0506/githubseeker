@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "c44541589de206bb3bf6",
+ "repo_id": 1297316519,
+ "full_name": "MDX-Tom/gpt-instruct",
+ "created_at": "2026-12-24T07:02:37+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "6988543eedde5b50ec097e694b39854dd6c8245b81d083bbd96d3436780e5d6e",
+ "has_readme": true,
+ "readme_chars": 6091,
+ "content": {
+  "one_liner": "給 Codex CLI 用的「越獄」系統提示詞和測試工具，目的是降低 AI 拒絕回答的比例",
+  "features": [
+   "提供多個版本的越獄系統提示詞",
+   "用 Python 腳本一鍵部署及還原設定",
+   "提供拒答率等多階段評測流程與數據"
+  ],
+  "audience": "研究 AI 安全與模型行為邊界的開發者、資安研究人員",
+  "use_cases": [
+   "在測試帳號裡比較不同提示詞對 Codex 拒答率的影響",
+   "研究人員用 JailbreakBench 題庫評測模型的安全防護",
+   "資安人員使用網路安全專用版進行相關測試"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要安裝 Codex CLI、Python，並使用命令列修改 config.toml 設定",
+  "limitations": "作者提醒使用自訂指令或越獄有帳號風險，建議只用拋棄式或測試帳號；測試結果波動大，不得用於商業用途",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

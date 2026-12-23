@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "0c9961121a011130f462",
+ "repo_id": 264154402,
+ "full_name": "crowdsecurity/crowdsec",
+ "created_at": "2026-12-24T07:04:01+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "eba75a8a704667078fc8ca015b86a7bf2d794669f7bd42754a5d135fa9d42873",
+ "has_readme": true,
+ "readme_chars": 3218,
+ "content": {
+  "one_liner": "開源資安防護工具，分析日誌偵測攻擊並封鎖惡意 IP，還能共享社群黑名單",
+  "features": [
+   "分析日誌與 HTTP 請求，偵測暴力破解、掃描等攻擊",
+   "內建 WAF，可沿用 OWASP Core Rule Set 規則",
+   "社群共享惡意 IP 黑名單，主動封鎖"
+  ],
+  "audience": "管理伺服器、網站或 Kubernetes 環境的系統管理員與資安人員",
+  "use_cases": [
+   "保護伺服器免受暴力破解登入與連接埠掃描",
+   "替網站擋下爬蟲與無頭瀏覽器，同時放行 Googlebot",
+   "取代 fail2ban，集中分析多台機器日誌並在防火牆封鎖"
+  ],
+  "barrier": "code",
+  "barrier_note": "需在 Linux、Windows、Docker 或 Kubernetes 上安裝設定，並熟悉命令列與伺服器管理",
+  "limitations": "實際封鎖需另外搭配 Remediation Components；部分視覺化與額外黑名單屬 Console 付費功能",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

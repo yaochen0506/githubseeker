@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "eac71981d27406d29544",
+ "repo_id": 1024118326,
+ "full_name": "Tencent/WeKnora",
+ "created_at": "2026-12-24T07:02:49+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "0c4352f1f45ac20ce8466923775c147c53099fdfc77780fae0e52c679e43954b",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "把團隊文件整理成可搜尋、問答的 AI 知識庫，也能讓 Agent 執行任務、自動維護 Wiki",
+  "features": [
+   "用 RAG 檢索問答，支援 PDF、Word、Excel 等 10 多種格式",
+   "可從 Notion、Confluence、飛書等來源自動同步",
+   "能接 Slack、Telegram、企業微信等聊天軟體問答"
+  ],
+  "audience": "想建立內部知識庫的企業或團隊，以及有能力自架服務的 IT 或開發人員",
+  "use_cases": [
+   "把公司內部文件集中起來，讓員工用自然語言查詢",
+   "在 Slack 或企業微信裡架設知識問答機器人",
+   "把知識庫透過 MCP 提供給 Cursor、Claude 等 AI 工具使用"
+  ],
+  "barrier": "code",
+  "barrier_note": "自架要用 Docker、Docker Compose、Git 和命令列；也有騰訊雲範本和微信線上平台可選",
+  "limitations": "作者強烈建議部署在內部網路，不要直接開放到公開網路；桌面版目前沒有安裝檔，要自己從原始碼建置",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

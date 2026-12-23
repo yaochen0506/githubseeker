@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "4a8e73bd4b3bfcf724f4",
+ "repo_id": 1128267392,
+ "full_name": "chatfire-AI/huobao-drama",
+ "created_at": "2026-12-24T07:03:21+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "41496600700e0a051ab57d9d6990a8ee0fd87aebca71c25458bc0b9577b25aad",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "用 AI 把小說或一句話自動做成短劇影片，從劇本、角色到成片一條龍",
+  "features": [
+   "AI 改寫小說成劇本並自動拆解分鏡",
+   "AI 生成角色、場景、道具參考圖",
+   "批次生成分鏡影片並自動拼接加字幕匯出"
+  ],
+  "audience": "想快速製作 AI 短劇、漫劇的內容創作者、自媒體經營者與小說作者",
+  "use_cases": [
+   "把自己寫的小說改編成直式 9:16 短劇影片",
+   "批次產生角色形象，維持各鏡頭人物一致",
+   "匯出剪映草稿，再自行剪輯後製"
+  ],
+  "barrier": "install",
+  "barrier_note": "可下載 macOS／Windows 桌面版安裝，但需自備 AI 服務的 API Key 並在設定頁設定",
+  "limitations": "所有 AI 功能都需先設定付費模型服務；畫面比例建立後不能改；從舊版遷移時媒體檔需手動複製",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

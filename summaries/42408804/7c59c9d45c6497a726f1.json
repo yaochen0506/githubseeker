@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "7c59c9d45c6497a726f1",
+ "repo_id": 42408804,
+ "full_name": "traefik/traefik",
+ "created_at": "2026-12-24T07:04:06+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "4f732683f28ce28556436c0a9638fb89bd4e786b5b7706393b94d8cb32858391",
+ "has_readme": true,
+ "readme_chars": 4841,
+ "content": {
+  "one_liner": "會自動設定路由的反向代理與負載平衡器，讓外部使用者連得到你的微服務",
+  "features": [
+   "自動偵測 Docker、Kubernetes 服務並更新路由",
+   "透過 Let's Encrypt 自動提供 HTTPS 憑證",
+   "提供 Web UI、監控指標與存取紀錄"
+  ],
+  "audience": "維運工程師、後端開發者，以及用 Docker 或 Kubernetes 架設服務的人",
+  "use_cases": [
+   "讓 Kubernetes 上的多個微服務透過網域對外提供服務",
+   "替 Docker 架設的網站自動申請並套用 HTTPS 憑證",
+   "在多台服務之間分配流量做負載平衡"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要熟悉 Docker 或 Kubernetes、命令列與設定檔，快速入門需安裝 Docker",
+  "limitations": "升級到新的主要版本可能有不相容變更，需參考遷移指南；每個版本只支援到下一版推出為止",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

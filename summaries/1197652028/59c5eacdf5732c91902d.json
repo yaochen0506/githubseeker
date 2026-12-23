@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "59c5eacdf5732c91902d",
+ "repo_id": 1197652028,
+ "full_name": "google/skills",
+ "created_at": "2026-12-24T07:01:50+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "0e7f8041fbdb3698eecd41c2b6582985209c836ee399ea567b5ebc6075462b46",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "Google 官方整理的 AI Agent 技能包，讓 AI 助理更會操作 Google Cloud 等產品",
+  "features": [
+   "涵蓋 Google Cloud、GKE、BigQuery、廣告等數百項技能",
+   "用 npx 指令選擇要安裝的技能與目標 Agent",
+   "可一鍵更新技能並移除過時項目"
+  ],
+  "audience": "使用 AI 程式助理的開發者、雲端工程師與維運人員，特別是 Google Cloud 使用者",
+  "use_cases": [
+   "讓 AI Agent 協助排除 GKE 或 Compute Engine 問題",
+   "請 AI 協助設定 Cloud Monitoring 警示或產生查詢語法",
+   "協助將資料或 SQL 遷移到 BigQuery"
+  ],
+  "barrier": "code",
+  "barrier_note": "需安裝 Node.js 並用命令列執行 npx，還要有 AI Agent 工具與 Google Cloud 知識",
+  "limitations": "README 未說明明確限制；部分技能標示為 Public Preview",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

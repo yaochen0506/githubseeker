@@ -1,7 +1,7 @@
 {
  "schema_version": "1",
  "prompt_version": "e1",
- "updated_at": "2026-12-23T07:13:00+08:00",
+ "updated_at": "2026-12-24T07:01:44+08:00",
  "repos": {
   "8514": {
    "category": "dev-tools",
@@ -9219,6 +9219,12 @@
    "full_name": "t8y2/motty",
    "classified_at": "2026-12-23T07:13:00+08:00"
   },
+  "1431470311": {
+   "category": "fun-creative",
+   "exclude_reason": null,
+   "full_name": "unkwsr/open-aim",
+   "classified_at": "2026-12-24T07:01:44+08:00"
+  },
   "1431545439": {
    "category": "ai-models",
    "exclude_reason": null,
@@ -10593,6 +10599,12 @@
    "full_name": "Sudhendra/pretrain-index",
    "classified_at": "2026-12-22T08:42:08+08:00"
   },
+  "1503764845": {
+   "category": "ai-agents",
+   "exclude_reason": null,
+   "full_name": "PycKamil/skyfall",
+   "classified_at": "2026-12-24T07:01:44+08:00"
+  },
   "1504282385": {
    "category": "security-network",
    "exclude_reason": null,
@@ -10616,6 +10628,18 @@
    "exclude_reason": null,
    "full_name": "whstudio123/ChipCell",
    "classified_at": "2026-12-22T08:42:08+08:00"
+  },
+  "1508287736": {
+   "category": "ai-models",
+   "exclude_reason": null,
+   "full_name": "houlong-xiong/Harmonic-Reasoning",
+   "classified_at": "2026-12-24T07:01:44+08:00"
+  },
+  "1509043288": {
+   "category": "excluded",
+   "exclude_reason": "piracy",
+   "full_name": "southforemancrack/Lossless-Scaling-Desktop",
+   "classified_at": "2026-12-24T07:01:44+08:00"
   }
  }
 }

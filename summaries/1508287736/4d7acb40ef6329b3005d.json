@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "4d7acb40ef6329b3005d",
+ "repo_id": 1508287736,
+ "full_name": "houlong-xiong/Harmonic-Reasoning",
+ "created_at": "2026-12-24T07:02:24+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "14fb1ead59fd60c4fc880a3ccd36842d4754df923f5f5b490b4effa97cdb018a",
+ "has_readme": true,
+ "readme_chars": 9208,
+ "content": {
+  "one_liner": "讓機器人 AI 模型能邊思考邊動作，即時反應環境變化的訓練與推論工具",
+  "features": [
+   "用階梯式排程微調 π0 / π0.5 VLA 模型",
+   "滾動式單步去雜訊，邊執行動作邊更新規劃",
+   "感測、推理與動作分成非同步串流並行執行"
+  ],
+  "audience": "研究機器人控制、VLA 模型的工程師與研究人員，需熟悉 PyTorch 與 openpi",
+  "use_cases": [
+   "在 ALOHA、Franka 等雙臂機器人資料集上訓練反應式控制策略",
+   "透過 ROS2 將模型部署到 ARX X5 實體機器人",
+   "比較傳統動作分段與滾動式控制的差異（可能）"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Python、PyTorch 與 NVIDIA GPU（如 RTX 4090、A100），並使用命令列訓練與部署",
+  "limitations": "非官方實作，與 Generalist AI、Physical Intelligence 無關；需另外訓練；JAX 後端不支援",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

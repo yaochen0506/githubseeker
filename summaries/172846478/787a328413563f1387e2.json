@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "787a328413563f1387e2",
+ "repo_id": 172846478,
+ "full_name": "elalish/manifold",
+ "created_at": "2026-12-24T07:03:42+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "efc34b851d1c66dfb945b853ba28c36d53f021d42bda290b8c4ad757aee7529e",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "處理 3D 實體網格模型的幾何函式庫，用來可靠地組合、切割立體形狀",
+  "features": [
+   "把簡單形狀相加、相減組合成複雜立體模型",
+   "支援頂點屬性與材質追蹤，方便算繪",
+   "可將網格平滑化，並保留銳利邊緣或平面"
+  ],
+  "audience": "開發 CAD、3D 列印、3D 建模或遊戲引擎相關軟體的程式開發者",
+  "use_cases": [
+   "在 CAD 或 3D 建模軟體中進行實體模型的布林運算",
+   "在網頁版 ManifoldCAD 用 JS/TS 寫程式建立立體模型",
+   "用 Python 搭配 trimesh 產生並儲存 3D 模型"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會寫程式，網頁版也要用 JS/TS 撰寫腳本；自行編譯要 CMake 與 C++ 編譯器",
+  "limitations": "輸入必須是 manifold 網格，否則會回報錯誤；不建議存成 STL；WASM 開啟平行化可能有記憶體問題",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

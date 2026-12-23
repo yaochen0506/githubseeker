@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "f9e280d9e432c07210b1",
+ "repo_id": 717197250,
+ "full_name": "QuantumNous/new-api",
+ "created_at": "2026-12-24T07:02:13+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "26aa8dfe02617936445b7f960b9ba55a43a02efb3054469abea69b8211188a2c",
+ "has_readme": true,
+ "readme_chars": 11832,
+ "content": {
+  "one_liner": "自己架設的 AI 閘道，把多家 AI 模型集中管理，並提供統一的 API",
+  "features": [
+   "相容 OpenAI、Claude、Gemini 等 API 格式",
+   "模型路由、權限控管、用量與費用統計",
+   "網頁管理後台，支援繁體中文介面"
+  ],
+  "audience": "需要讓團隊共用 AI 模型、統一管理金鑰與費用的開發者、IT 人員或企業",
+  "use_cases": [
+   "讓團隊共用已授權的 AI 模型額度，並追蹤每個人的用量",
+   "更換 AI 供應商時，不必重新設定每個用戶端",
+   "架設私有的多模型服務，用網頁後台集中管理"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要用 Docker 部署並設定資料庫、環境變數，還要自備各家 AI 服務的 API 金鑰",
+  "limitations": "使用者須合法取得上游金鑰並遵守服務條款；對外提供服務須完成法規義務；各協定轉換功能未必完全對應",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

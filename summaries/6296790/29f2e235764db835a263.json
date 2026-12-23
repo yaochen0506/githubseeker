@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "29f2e235764db835a263",
+ "repo_id": 6296790,
+ "full_name": "spring-projects/spring-boot",
+ "created_at": "2026-12-24T07:03:37+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "86d581ad7ed23873a4f3f5ae5169b9c076060ec98564f0b09256fd4aa60672d3",
+ "has_readme": true,
+ "readme_chars": 3190,
+ "content": {
+  "one_liner": "讓開發者用最少設定，快速做出可正式上線的 Java Spring 應用程式",
+  "features": [
+   "內建伺服器，可用 java -jar 直接啟動",
+   "提供安全性、監控指標、健康檢查等常用功能",
+   "不產生程式碼，也不需要 XML 設定"
+  ],
+  "audience": "會寫 Java 的後端開發者，以及想快速上手 Spring 的新手工程師",
+  "use_cases": [
+   "建立可獨立執行的 Java 網站或 API 服務",
+   "以傳統 WAR 方式部署到既有伺服器",
+   "用附帶的命令列工具執行 Spring 腳本"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會寫 Java，並在電腦上安裝 JVM 等開發環境",
+  "limitations": "建立在其他 Spring 專案之上，作者建議先學 Spring 基礎；升級時需參考版本說明",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}
