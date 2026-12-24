@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "332e310f35b8025ad47e",
+ "repo_id": 1226205410,
+ "full_name": "Renhuai123/ziwei-doushu",
+ "created_at": "2026-12-25T07:02:38+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "ea80439615f6154e4893a8f9483a6d2cb627d4cf65eb149ad29372f46ece0395",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "開源的紫微斗數排盤程式，附倪海廈《天紀》課堂筆記與古籍資料",
+  "features": [
+   "在本機排命盤，查看十二宮星曜與四化",
+   "依經度校正真太陽時，處理閏月與晚子時",
+   "公開課堂筆記、古籍原文與命盤解讀資料集"
+  ],
+  "audience": "想學紫微斗數的人、研究倪海廈《天紀》的讀者，以及想開發排盤工具的工程師",
+  "use_cases": [
+   "對照《天紀》課堂錄影時間，查閱老師的原話與板書筆記",
+   "輸入出生日期、時間和地點，在本機排出命盤並切換大限、流年",
+   "下載資料集，查詢某個出生時刻的本命、大限與流年解讀"
+  ],
+  "barrier": "code",
+  "barrier_note": "需安裝 Node.js 並用命令列執行；查詢資料集還要 GitHub CLI 與 zstd",
+  "limitations": "筆記由 AI 整理，尚未逐條人工核對；解讀是程式產生的，無法代表實際預測準確度；AI 解讀功能未公開",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

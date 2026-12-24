@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "b518f4c70634890c5be5",
+ "repo_id": 1506359328,
+ "full_name": "khang99kl/ai-pentest",
+ "created_at": "2026-12-25T07:01:38+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "f61d927c696346e29e26dd8950967bc10feaa909b93b9754147b4423113a2d84",
+ "has_readme": true,
+ "readme_chars": 1344,
+ "content": {
+  "one_liner": "用 Python 寫的 Web 安全檢測工具包，替自己或已授權的網站找出漏洞並產出報告",
+  "features": [
+   "被動檢查、JS 端點列舉與參數 fuzzing",
+   "測試越權、XSS、OAuth、API 等多種弱點",
+   "匯出 HTML、JSON、DOCX、SARIF、PDF 報告"
+  ],
+  "audience": "資安人員、滲透測試工程師，以及需要檢查自家網站安全的開發者",
+  "use_cases": [
+   "對自己擁有或已取得書面授權的網站做安全評估",
+   "測試網站 OpenAPI 介面是否有越權等問題",
+   "產出多種格式的安全檢測報告交給團隊"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Python 環境並使用命令列操作，也要具備資安基礎知識",
+  "limitations": "只能用在自有或已取得書面授權的目標；作者表示測試全數通過，但那是作者自己測的，不是第三方評測",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

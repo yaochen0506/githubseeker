@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "91350a55ec176eda8fdf",
+ "repo_id": 1510069953,
+ "full_name": "yetone/alma",
+ "created_at": "2026-12-25T07:01:32+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "3200816ba4003887350aadeb0d59866d73adf51359d4a379533ad5a0f6fbe163",
+ "has_readme": true,
+ "readme_chars": 1843,
+ "content": {
+  "one_liner": "把多個 AI 程式助理整合成聊天介面，用電腦或手機都能回覆的 App",
+  "features": [
+   "把 Claude Code、Codex、pi 代理顯示成聊天",
+   "提示哪個代理正在等你回應",
+   "內建代理，支援多家模型、MCP 與內建瀏覽器"
+  ],
+  "audience": "同時使用多個 AI 程式代理的開發者，想在手機上隨時查看與回覆的人",
+  "use_cases": [
+   "離開座位時用手機回覆正在等待指示的 Claude Code 代理",
+   "在同一個畫面管理多個 Codex、Claude Code 對話",
+   "用內建代理搭配不同模型與本機記憶處理工作"
+  ],
+  "barrier": "install",
+  "barrier_note": "有現成 App 可下載，但要先在電腦上安裝並設定 AI 代理與模型帳號",
+  "limitations": "README 未說明",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

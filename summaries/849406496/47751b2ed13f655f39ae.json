@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "47751b2ed13f655f39ae",
+ "repo_id": 849406496,
+ "full_name": "Fincept-Corporation/FinceptTerminal",
+ "created_at": "2026-12-25T07:02:22+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "45b523d6c367ef21acb16e7c5b5557d06adf409bedbaa1c649be2ec2520bc6b6",
+ "has_readme": true,
+ "readme_chars": 9119,
+ "content": {
+  "one_liner": "免費開源的桌面金融分析軟體，整合市場資料、投資研究與 AI 分析工具",
+  "features": [
+   "DCF、投資組合最佳化、VaR 等分析工具",
+   "37 個 AI 代理人，可接自己的 LLM 金鑰",
+   "100 多個資料來源連接與模擬交易"
+  ],
+  "audience": "學生、投資愛好者、學術研究者，以及想找付費金融終端替代品的個人投資人",
+  "use_cases": [
+   "個人研究股票、總體經濟資料與投資組合風險",
+   "用模擬交易或回測測試交易策略",
+   "串接自己的券商帳號進行實盤交易"
+  ],
+  "barrier": "install",
+  "barrier_note": "提供 Windows、macOS、Linux 安裝檔；資料與 AI 功能需自備 API 金鑰",
+  "limitations": "開源版每月更新一次；資料與 LLM 費用需自付；AGPL 授權，修改後散布須公開原始碼",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

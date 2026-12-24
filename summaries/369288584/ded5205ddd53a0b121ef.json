@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "ded5205ddd53a0b121ef",
+ "repo_id": 369288584,
+ "full_name": "RxinnotRstar/Rxinns-video-museum",
+ "created_at": "2026-12-25T07:00:55+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "266ee7f9f839e6ee53b7a2b8679fc584e57613e90568158821f2cd291f6d5d35",
+ "has_readme": true,
+ "readme_chars": 920,
+ "content": {
+  "one_liner": "收藏中文網路上曾經爆紅成梗、現在很難找到的「失傳影片」",
+  "features": [
+   "提供網頁版影片博物館，從目錄點選就能播放",
+   "GitHub Actions 自動依檔案更新影片目錄",
+   "大檔案以分卷壓縮包形式提供下載"
+  ],
+  "audience": "對中國網路迷因文化、bilibili 老梗影片有興趣的網友",
+  "use_cases": [
+   "回顧十年前在中文網路爆紅、現在很難找到的梗影片",
+   "下載分卷壓縮包，保存特定的失傳影片",
+   "透過 issues 或 pull request 提供影片或修正檔名"
+  ],
+  "barrier": "online",
+  "barrier_note": "打開影片博物館網頁、從目錄選片就能看；下載分卷檔需要會解壓縮",
+  "limitations": "有光敏性癲癇或心臟病者請勿觀看；部分影片格式瀏覽器可能無法播放；鏡像站不保證穩定",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

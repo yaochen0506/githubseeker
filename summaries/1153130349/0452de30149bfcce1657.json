@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "0452de30149bfcce1657",
+ "repo_id": 1153130349,
+ "full_name": "pingdotgg/t3code",
+ "created_at": "2026-12-25T07:01:22+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "68858b5e5256753eef7f06f27db8b63b6a96f230e3da9cea452fd05fae6ddc48",
+ "has_readme": true,
+ "readme_chars": 4748,
+ "content": {
+  "one_liner": "在電腦或手機上，用同一個介面操控 Claude Code、Codex 等 AI 寫程式助理",
+  "features": [
+   "整合多種 coding agent，對話中可切換模型",
+   "桌面、網頁、手機 App 同步顯示相同對話",
+   "內建 Git，可一鍵 commit、push 與開 PR"
+  ],
+  "audience": "已在使用 Claude Code、Codex 等 AI 寫程式工具的開發者",
+  "use_cases": [
+   "在電腦開始一項開發任務，出門後用手機核准下一步",
+   "讓 Claude 把任務交給 Codex 接手處理",
+   "在遠端機器上執行 agent，透過區網或 Tailscale 連線"
+  ],
+  "barrier": "code",
+  "barrier_note": "需先安裝並登入至少一個 coding agent（例如 Claude Code），並熟悉 Git 開發流程",
+  "limitations": "不提供 AI 額度，需使用自己的訂閱；MIT 授權不含 T3 Code 商標，fork 必須換成自己的品牌",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

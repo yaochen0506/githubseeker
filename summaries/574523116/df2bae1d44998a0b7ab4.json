@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "df2bae1d44998a0b7ab4",
+ "repo_id": 574523116,
+ "full_name": "f/prompts.chat",
+ "created_at": "2026-12-25T07:02:53+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "6f853a1e57b644b280b2a84c596c01695789c473a42952b9168795f24a8196a3",
+ "has_readme": true,
+ "readme_chars": 4125,
+ "content": {
+  "one_liner": "收集並分享 AI 聊天提示詞的開源資料庫，ChatGPT、Claude 等都能用",
+  "features": [
+   "瀏覽、收藏與投稿社群提供的 AI 提示詞",
+   "免費互動式提示詞教學書，支援 17 種語言",
+   "可自行架設私人提示詞庫，也提供 MCP 整合"
+  ],
+  "audience": "想把 ChatGPT、Claude、Gemini 等 AI 用得更好的一般使用者、學習者與企業團隊",
+  "use_cases": [
+   "上網找現成提示詞，複製到 ChatGPT 或 Claude 使用",
+   "閱讀互動式教學書學習提示詞技巧",
+   "讓 8～14 歲孩子透過遊戲學習如何和 AI 溝通"
+  ],
+  "barrier": "online",
+  "barrier_note": "直接開網站就能瀏覽提示詞；自行架設需 PostgreSQL 等技術環境",
+  "limitations": "README 未說明",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "6038272387f4482a4fe7",
+ "repo_id": 821372392,
+ "full_name": "HandsOnLLM/Hands-On-Large-Language-Models",
+ "created_at": "2026-12-25T07:02:58+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "3fe2cfdf1dd18399e77c2969b0b082644ea699f5ab9901f1480d6d96e68674ad",
+ "has_readme": true,
+ "readme_chars": 4953,
+ "content": {
+  "one_liner": "O'Reilly 書籍《Hands-On Large Language Models》的官方範例程式碼",
+  "features": [
+   "涵蓋全書 12 章的 Jupyter Notebook 範例",
+   "主題包含提示工程、RAG、多模態與模型微調",
+   "另有量化、Agent 等免費圖解延伸教材"
+  ],
+  "audience": "想動手學習大型語言模型 (LLM) 原理與應用、具備基本 Python 能力的讀者",
+  "use_cases": [
+   "搭配書本逐章執行範例，理解 Token、Embedding 與 Transformer",
+   "實作語意搜尋與 RAG 檢索增強生成",
+   "練習微調文字分類或生成模型"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要能執行 Python Notebook，建議使用 Google Colab 的免費 T4 GPU",
+  "limitations": "作者表示範例主要在 Google Colab 測試；本機執行時，結果可能因作業系統、Python 版本與套件而略有差異",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

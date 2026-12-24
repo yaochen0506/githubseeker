@@ -1,28 +1,28 @@
 {
  "schema_version": "1",
- "updated_at": "2026-12-24T07:01:35+08:00",
- "business_date": "2026-12-24",
- "last_run_id": "20261224T065848-51458592867.1",
+ "updated_at": "2026-12-25T07:00:36+08:00",
+ "business_date": "2026-12-25",
+ "last_run_id": "20261225T065734-51682240583.1",
  "last_run_complete": true,
- "last_complete_run_id": "20261224T065848-51458592867.1",
- "last_complete_at": "2026-12-24T07:01:35+08:00",
+ "last_complete_run_id": "20261225T065734-51682240583.1",
+ "last_complete_at": "2026-12-25T07:00:36+08:00",
  "sources": [
   {
    "source_id": "all-daily",
    "status": "ok",
-   "rows": 21,
+   "rows": 18,
    "error": null
   },
   {
    "source_id": "all-weekly",
    "status": "ok",
-   "rows": 16,
+   "rows": 15,
    "error": null
   },
   {
    "source_id": "python-daily",
    "status": "ok",
-   "rows": 20,
+   "rows": 18,
    "error": null
   },
   {
@@ -34,91 +34,91 @@
   {
    "source_id": "typescript-daily",
    "status": "ok",
-   "rows": 21,
+   "rows": 19,
    "error": null
   },
   {
    "source_id": "typescript-weekly",
    "status": "ok",
-   "rows": 18,
+   "rows": 21,
    "error": null
   },
   {
    "source_id": "zh-daily",
    "status": "ok",
-   "rows": 23,
+   "rows": 20,
    "error": null
   },
   {
    "source_id": "zh-weekly",
    "status": "ok",
-   "rows": 19,
+   "rows": 21,
    "error": null
   },
   {
    "source_id": "javascript-daily",
    "status": "ok",
-   "rows": 10,
+   "rows": 13,
    "error": null
   },
   {
    "source_id": "javascript-weekly",
    "status": "ok",
-   "rows": 12,
+   "rows": 16,
    "error": null
   },
   {
    "source_id": "go-daily",
    "status": "ok",
-   "rows": 16,
+   "rows": 17,
    "error": null
   },
   {
    "source_id": "go-weekly",
    "status": "ok",
-   "rows": 20,
+   "rows": 24,
    "error": null
   },
   {
    "source_id": "rust-daily",
    "status": "ok",
-   "rows": 17,
+   "rows": 15,
    "error": null
   },
   {
    "source_id": "rust-weekly",
    "status": "ok",
-   "rows": 14,
+   "rows": 15,
    "error": null
   },
   {
    "source_id": "jupyter-daily",
    "status": "ok",
-   "rows": 20,
+   "rows": 21,
    "error": null
   },
   {
    "source_id": "jupyter-weekly",
    "status": "ok",
-   "rows": 19,
+   "rows": 18,
    "error": null
   },
   {
    "source_id": "cpp-daily",
    "status": "ok",
-   "rows": 13,
+   "rows": 14,
    "error": null
   },
   {
    "source_id": "cpp-weekly",
    "status": "ok",
-   "rows": 17,
+   "rows": 16,
    "error": null
   },
   {
    "source_id": "java-daily",
    "status": "ok",
-   "rows": 18,
+   "rows": 16,
    "error": null
   },
   {
@@ -141,9 +141,9 @@
   }
  ],
  "counts": {
-  "source_hits": 554,
-  "observations": 302,
-  "unresolved": 0,
+  "source_hits": 557,
+  "observations": 408,
+  "unresolved": 1,
   "tracking": 200
  },
  "api_usage": {
@@ -155,11 +155,11 @@
    "used_by_headers": 2
   },
   "core": {
-   "requests": 302,
+   "requests": 409,
    "limit": 5000,
    "remaining_first": 4999,
-   "remaining_last": 4698,
-   "used_by_headers": 302
+   "remaining_last": 4591,
+   "used_by_headers": 409
   }
  }
 }

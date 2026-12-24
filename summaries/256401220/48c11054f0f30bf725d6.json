@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "48c11054f0f30bf725d6",
+ "repo_id": 256401220,
+ "full_name": "DataTalksClub/machine-learning-zoomcamp",
+ "created_at": "2026-12-25T07:03:03+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "513f85953951a8629bc84290bdb8484d0812e57798dde351888e569056fc5c62",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "免費的機器學習工程線上課程，從訓練模型一路教到部署上線",
+  "features": [
+   "涵蓋迴歸、分類、決策樹與深度學習",
+   "教你用 FastAPI、Docker、Kubernetes 部署模型",
+   "期中與期末專題，可同儕互評並取得證書"
+  ],
+  "audience": "已有至少一年程式經驗、想轉往機器學習工程的軟體工程師、資料分析師與學生",
+  "use_cases": [
+   "跟著年度班次學習，完成兩個專題以取得證書",
+   "隨時用免費教材與 YouTube 影片自學",
+   "做出完整機器學習專案，放進個人作品集"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要至少一年程式經驗、會用命令列，並準備可上網的筆電",
+  "limitations": "不適合沒有程式經驗的人；證書只發給參加年度班次的學員，自學者沒有作業評分",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "14cf3da6551ba3ed53c4",
+ "repo_id": 1413549354,
+ "full_name": "opengeos/RustGIS",
+ "created_at": "2026-12-25T07:02:10+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "74bf1650004c1b01c4daeac986e67c8a487df06c585c70f1920aede743b0cc3f",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "用 Rust 寫成的免費開源地圖軟體，可製作地圖、分析與分享地理資料",
+  "features": [
+   "支援 GeoJSON、Shapefile、GeoTIFF 等大量地理資料格式",
+   "內建 1,000 多種地形、水文、LiDAR 分析工具",
+   "AI 助理可用白話詢問資料或操作地圖"
+  ],
+  "audience": "需要製作地圖或分析地理資料的研究人員、規劃人員、學生與 GIS 使用者",
+  "use_cases": [
+   "製作分級著色地圖並輸出含圖例、比例尺的 PDF",
+   "分析地形、水文或遙測影像資料",
+   "用手機或平板在野外查看與編輯圖資"
+  ],
+  "barrier": "online",
+  "barrier_note": "有網頁版可直接開啟使用，也有 Windows、macOS、Linux 及手機版",
+  "limitations": "部分功能僅限桌面版；GPU 繪圖器仍是 beta；網頁版的 AI 金鑰以未加密方式存在瀏覽器中",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

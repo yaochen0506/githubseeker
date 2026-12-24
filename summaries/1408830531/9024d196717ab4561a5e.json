@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "9024d196717ab4561a5e",
+ "repo_id": 1408830531,
+ "full_name": "RamazanKara/nightjar",
+ "created_at": "2026-12-25T07:02:33+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "4e8b28fca2b0ae0e21ae987ff1d84375b5f21834c8572b1c401669d5bfabc171",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "用手機、掌機、電視或其他電腦，遠端玩自己 PC 上的遊戲或操作 PC",
+  "features": [
+   "整合多台 PC 與各商店遊戲的單一遊戲庫",
+   "支援 HDR、多種手把與觸控按鍵自訂",
+   "串流中控制中心：錄影、剪貼簿、電源管理"
+  ],
+  "audience": "想在客廳電視、手機或 Steam Deck 上玩 PC 遊戲的玩家，以及需要遠端使用 PC 的人",
+  "use_cases": [
+   "在客廳電視上用手把玩書房 PC 裡的遊戲",
+   "外出時用手機或平板遠端玩 PC 遊戲",
+   "有人在 PC 上玩遊戲時，另開獨立 Windows 桌面工作"
+  ],
+  "barrier": "install",
+  "barrier_note": "各平台有現成 App 可下載，但 PC 端需安裝 Sunshine 等 Moonlight 相容主機軟體",
+  "limitations": "部分功能需 PC 端主機支援，例如弱 Wi-Fi 按鍵穩定功能需 Rubylight 8.1",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

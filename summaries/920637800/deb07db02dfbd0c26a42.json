@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "deb07db02dfbd0c26a42",
+ "repo_id": 920637800,
+ "full_name": "x119/OpenIHU",
+ "created_at": "2026-12-25T07:02:27+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "685451d59eda75113f1d83d4a8fcd1f9082a938b4620bb9e733ed326e28b5239",
+ "has_readme": true,
+ "readme_chars": 2318,
+ "content": {
+  "one_liner": "替 Volvo 車上 Sensus 娛樂系統開發新 App 的開源社群專案",
+  "features": [
+   "提供開發 Sensus App 的 SDK 與範例 App",
+   "讓 CarPlay 在直式中控螢幕全螢幕顯示",
+   "社群已做到在駕駛儀表顯示手機導航"
+  ],
+  "audience": "擁有 SPA/CMA 平台 Volvo 的車主、開發者、逆向工程人員與測試者",
+  "use_cases": [
+   "用修補腳本把車上 CarPlay 改成全螢幕顯示",
+   "用 SDK 開發取代已停用天氣、地圖等功能的 App",
+   "在模擬器上測試自製的 Sensus App"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會用 Python 與命令列，並取得自己車上的 Volvo 系統檔案",
+  "limitations": "改車機有風險，可能需原廠才能復原；SDK 為 v0.1 尚未實車測試；非 Volvo 官方專案",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

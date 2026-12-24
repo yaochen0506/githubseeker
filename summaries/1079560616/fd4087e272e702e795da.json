@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "fd4087e272e702e795da",
+ "repo_id": 1079560616,
+ "full_name": "anthropics/sandbox-runtime",
+ "created_at": "2026-12-25T07:01:17+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "d5ad74f11d8771b82d8783a9b18aa5b57a56b38b27ecbfaab46b24a4c2840f11",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "不用容器，就能在作業系統層級限制程式可存取的檔案與網路",
+  "features": [
+   "限制程式可讀寫的檔案與資料夾",
+   "只允許連到指定網域的網路連線",
+   "支援 macOS、Linux 與 Windows"
+  ],
+  "audience": "開發 AI 代理程式或 MCP 伺服器、重視執行安全的開發者",
+  "use_cases": [
+   "限制 MCP 伺服器只能寫入特定資料夾",
+   "限制 AI 代理程式或 bash 指令的網路與檔案存取",
+   "以 CLI 工具或程式庫包住任意程式執行"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要使用命令列並編輯 JSON 設定檔，或在程式中當程式庫呼叫",
+  "limitations": "仍是 Beta 研究預覽版，API 與設定格式可能變動；Windows 網路過濾有已知限制",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

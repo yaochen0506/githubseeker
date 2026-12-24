@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "c6f2950bfb6512d7c75b",
+ "repo_id": 975734319,
+ "full_name": "anomalyco/opencode",
+ "created_at": "2026-12-25T07:01:49+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "334be41d17f22cf5bf5fca61cf65dc344d13c4ca2031ceb00cfe3a013449463a",
+ "has_readme": true,
+ "readme_chars": 2097,
+ "content": {
+  "one_liner": "開源的 AI 程式設計助理，幫你在專案裡讀程式碼、改程式和規劃修改",
+  "features": [
+   "內建 build 與 plan 兩種 agent，可用 Tab 切換",
+   "plan 模式唯讀，執行指令前會先徵求同意",
+   "提供命令列版與桌面 App（BETA）"
+  ],
+  "audience": "軟體開發者，以及想用 AI 協助撰寫或理解程式碼的工程人員",
+  "use_cases": [
+   "讓 AI 協助開發功能、修改專案程式碼",
+   "用唯讀的 plan 模式探索不熟悉的程式碼庫",
+   "在動手修改前先請 AI 規劃變更內容"
+  ],
+  "barrier": "code",
+  "barrier_note": "雖有桌面 App，但用途是寫程式，需要具備開發與命令列基礎",
+  "limitations": "桌面 App 仍是 BETA 版；安裝前需先移除 0.1.x 以前的舊版本",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

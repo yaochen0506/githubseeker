@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "7618615d033396fee9ae",
+ "repo_id": 753589979,
+ "full_name": "karakeep-app/karakeep",
+ "created_at": "2026-12-25T07:02:17+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "54f22def7c962e322aa2955193018f7f3b8f14a9d11672ab383a95dc9528b5e7",
+ "has_readme": true,
+ "readme_chars": 6022,
+ "content": {
+  "one_liner": "可以自己架設的收藏工具，存連結、筆記和圖片，還會用 AI 自動加標籤",
+  "features": [
+   "收藏連結、筆記、圖片與 PDF，自動抓取標題與預覽圖",
+   "用 AI 自動加標籤、產生摘要，支援全文與語意搜尋",
+   "整頁封存防止連結失效，並有瀏覽器擴充功能與手機 App"
+  ],
+  "audience": "常收藏文章、想稍後閱讀，並希望資料存在自己主機上的人",
+  "use_cases": [
+   "用手機看到有趣文章時先收藏，之後再用電腦閱讀",
+   "從 Pocket、Instapaper 等服務匯入舊的書籤",
+   "訂閱 RSS 來源，自動收藏新內容"
+  ],
+  "barrier": "install",
+  "barrier_note": "主要需要自己架設伺服器；不想架設的人也可以付費使用官方雲端版",
+  "limitations": "Demo 為唯讀模式；雲端版需付費訂閱；README 另有安全性注意事項文件",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}
