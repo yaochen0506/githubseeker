@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "d237198dd6bdb84d26c5",
+ "repo_id": 1183645536,
+ "full_name": "nv-tlabs/kimodo",
+ "created_at": "2026-12-26T07:02:43+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "1db2a1de9e1095adc6e4a60f4739a2f238bdd9433a0b87bed4d7ab547ce4c2f2",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "用文字描述和動作條件，產生 3D 人物或機器人動作的 AI 模型",
+  "features": [
+   "輸入文字提示產生 3D 人體與機器人動作",
+   "可用關鍵姿勢、路徑、手腳位置控制動作",
+   "提供網頁時間軸介面編輯並預覽動作"
+  ],
+  "audience": "動畫製作者、機器人研究人員，以及研究動作生成的 AI 開發者",
+  "use_cases": [
+   "用文字和時間軸編排角色動作，匯出後再使用",
+   "為 Unitree G1 機器人產生動作，並在 MuJoCo 中模擬",
+   "用內建 Benchmark 評估和比較動作生成模型"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要安裝 Python 環境並使用命令列，完全用 GPU 執行約需 17GB VRAM",
+  "limitations": "完全用 GPU 執行約需 17GB VRAM，顯示卡較小時可改用 CPU 處理文字編碼，但速度稍慢；SMPL-X 模型採用 NVIDIA R&D 授權",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "50b9f1805d1ed1034ffb",
+ "repo_id": 35866694,
+ "full_name": "RocketChat/Rocket.Chat",
+ "created_at": "2026-12-26T07:04:07+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "b46e2862f30c84ffd919f4dc35781144bc35111a92242b4a2340aae7fd366cae",
+ "has_readme": true,
+ "readme_chars": 5256,
+ "content": {
+  "one_liner": "開源的團隊即時通訊平台，可自行架設，著重資料保護與安全",
+  "features": [
+   "即時訊息、語音通話與跨組織聯邦通訊",
+   "端對端加密、身分管理與權限控管",
+   "可自架、雲端或在無網路的隔離環境部署"
+  ],
+  "audience": "重視資料保護的企業、政府、國防單位，以及想自架團隊聊天工具的 IT 人員",
+  "use_cases": [
+   "企業在自己的伺服器架設內部聊天系統，取代 Slack 類服務",
+   "在不連網的高安全環境中讓團隊溝通",
+   "與其他公司、客戶或民眾進行即時對話"
+  ],
+  "barrier": "code",
+  "barrier_note": "自架需用 Docker、Podman 或 Kubernetes 部署；一般成員加入後可用網頁或 App",
+  "limitations": "部署前需確認系統需求；免管理主機的專屬雲端代管屬付費方案",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

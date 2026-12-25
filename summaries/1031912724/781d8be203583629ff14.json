@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "781d8be203583629ff14",
+ "repo_id": 1031912724,
+ "full_name": "farion1231/cc-switch",
+ "created_at": "2026-12-26T07:02:22+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "e35b2ef7413e6341ccb49aa3bb408edf102a414193cea18eb25854336e380a43",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "一個桌面 App，集中管理 Claude Code、Codex 等 AI 寫程式工具的設定",
+  "features": [
+   "一鍵切換 AI 工具使用的 API 服務商",
+   "集中管理 MCP、Skills 與 Prompts",
+   "免手動編輯 JSON、TOML、YAML 設定檔"
+  ],
+  "audience": "同時使用 Claude Code、Codex、Gemini CLI 等多種 AI 寫程式工具的開發者",
+  "use_cases": [
+   "在不同 API 服務商之間快速切換 Claude Code 或 Codex 的設定",
+   "統一管理多個 AI 工具的 MCP 與 Skills",
+   "可能用於在 Windows 的 WSL 環境中管理 AI 工具設定"
+  ],
+  "barrier": "code",
+  "barrier_note": "App 本身可下載安裝，但要管理的 Claude Code 等工具多需使用命令列及 API 金鑰",
+  "limitations": "README 未說明",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

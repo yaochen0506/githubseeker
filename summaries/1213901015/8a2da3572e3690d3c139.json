@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "8a2da3572e3690d3c139",
+ "repo_id": 1213901015,
+ "full_name": "googlecolab/google-colab-cli",
+ "created_at": "2026-12-26T07:03:27+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "682e681c5388ce6410d5464016ce931c7a88147247a635b8c8569c4bee771e46",
+ "has_readme": true,
+ "readme_chars": 8861,
+ "content": {
+  "one_liner": "在終端機用指令操作 Google Colab 雲端機器、執行程式與管理檔案",
+  "features": [
+   "開啟 CPU、GPU 或 TPU 雲端執行環境",
+   "上傳本機 Python 程式或筆記本到雲端執行",
+   "一行指令開機器、跑程式、取回結果後自動關機"
+  ],
+  "audience": "會使用命令列的開發者、資料科學與 AI 研究人員，以及要串接 AI 代理的人",
+  "use_cases": [
+   "用雲端 A100 GPU 訓練模型，再下載模型權重檔",
+   "掛載 Google Drive 後執行筆記本，並把執行紀錄匯出成 Markdown",
+   "在自動化流程中把程式丟到雲端 GPU 執行"
+  ],
+  "barrier": "code",
+  "barrier_note": "需在 Linux 或 macOS 用 pip 或 uv 安裝，並以命令列登入 Google 帳號操作",
+  "limitations": "目前僅支援 Linux 與 macOS，不支援 Windows；高記憶體機器需 Colab Pro 或 Pro+",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

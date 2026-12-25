@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "d97408ef48dce102ec2a",
+ "repo_id": 1418700004,
+ "full_name": "zerodha/kite-cli",
+ "created_at": "2026-12-26T07:01:54+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "7510eb74e86332080a4ef382e1a701dfd333908938bef2caa2d1f9b10543cca5",
+ "has_readme": true,
+ "readme_chars": 4688,
+ "content": {
+  "one_liner": "在終端機裡看即時行情、管理投資組合、下單的 Zerodha Kite 官方工具",
+  "features": [
+   "即時報價、五檔深度與 K 線圖技術指標",
+   "下單、改單、GTT 與價格警示，預設先預覽",
+   "持股、損益、保證金與選擇權鏈查詢"
+  ],
+  "audience": "使用印度券商 Zerodha Kite 帳戶、熟悉終端機操作的投資人與交易者",
+  "use_cases": [
+   "在終端機全螢幕工作區同時盯盤、看圖、看持股",
+   "用 --json 輸出搭配腳本自動查詢報價與持倉",
+   "搭配 Claude Code 等 AI 代理分析投資組合"
+  ],
+  "barrier": "code",
+  "barrier_note": "需用命令列安裝與操作，並需要 Zerodha Kite 帳戶與 2FA 登入",
+  "limitations": "交易指令未加 --confirm 時只會預覽不送出；申購 IPO 需轉到 Kite Web 進行",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

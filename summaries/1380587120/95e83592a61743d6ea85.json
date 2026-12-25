@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "95e83592a61743d6ea85",
+ "repo_id": 1380587120,
+ "full_name": "Gamer92000/echo-dot-assist",
+ "created_at": "2026-12-26T07:01:22+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "ed8c911a6dc7a6c7512a3d5f045ea535f3206950a57969fbf2c0c546ad364406",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "把舊 Amazon Echo 改成不連 Amazon 的 Home Assistant 語音助理",
+  "features": [
+   "保留 Echo 收音與喚醒詞，改由 Home Assistant 回應",
+   "透過 Music Assistant 多房間播放音樂",
+   "可當藍牙喇叭與 Home Assistant 藍牙代理"
+  ],
+  "audience": "有舊 Echo、使用 Home Assistant，且熟悉 Linux 與硬體改機的智慧家庭玩家",
+  "use_cases": [
+   "把閒置的 Echo Dot 改成在地端運作的語音助理",
+   "用多台 Echo 在家中各房間同步播放音樂",
+   "以 Echo 按鈕與燈環觸發 Home Assistant 自動化"
+  ],
+  "barrier": "code",
+  "barrier_note": "需 Linux 電腦與命令列操作，部分型號要拆機焊接，並需 Home Assistant",
+  "limitations": "作者表示程式由 AI 撰寫、未經審查；解鎖可能讓 Echo 變磚，僅支援特定型號與韌體，無保固與支援",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "b00dd7fac8bb292ba839",
+ "repo_id": 1368475153,
+ "full_name": "Ikaleio/dubias",
+ "created_at": "2026-12-26T07:01:44+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "92689b989c679a6e19f2e19b92dd24b4e6b73853c077b0113e8714e9601c7b50",
+ "has_readme": true,
+ "readme_chars": 4123,
+ "content": {
+  "one_liner": "讓模型隨口列出數字，藉此推測 API 背後實際用的是哪個語言模型",
+  "features": [
+   "網頁、CLI 及四種語言的 SDK 都能檢測",
+   "支援 OpenAI 與 Anthropic 格式的 API",
+   "內建 GPT、Claude 等模型的參考資料庫"
+  ],
+  "audience": "向第三方 API 供應商購買 AI 模型服務、想確認實際使用模型的使用者與開發者",
+  "use_cases": [
+   "檢查 API 供應商宣稱的模型和實際回應的模型是否相符",
+   "在網頁貼上模型的回覆，查看最接近的模型排名",
+   "開發者收集樣本，加入參考資料庫並重新訓練"
+  ],
+  "barrier": "online",
+  "barrier_note": "網頁版可直接貼上回覆使用；API 模式需要 API 金鑰，CLI 與 SDK 則需要會寫程式",
+  "limitations": "只能比對資料庫內已有的模型，分數與信心值都無法證明實際模型；每則回覆至少要有 80 個有效整數",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

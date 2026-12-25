@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "535e8ac189e392d87bfa",
+ "repo_id": 1432967563,
+ "full_name": "ccch1mneyyy/dsh-Go",
+ "created_at": "2026-12-26T07:01:32+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "91f73288c69e5f054c02e36042ee2b9480cbbe15ef270548e3ff487ac3087bef",
+ "has_readme": true,
+ "readme_chars": 7321,
+ "content": {
+  "one_liner": "把 DeepSeek Harness、Claude Code 等 AI 程式助理裝進手機，也能遙控電腦",
+  "features": [
+   "同一個 App 切換 DSH、Claude Code 等多種 Agent",
+   "可在手機本機執行，或透過 SSH 連線遠端電腦",
+   "內建外掛市集、MCP 管理與選用的手機自動操作"
+  ],
+  "audience": "已經在用 AI 程式助理、想用手機隨時操作或遙控電腦的開發者",
+  "use_cases": [
+   "在手機上和 DSH 對話，讓它在本機或遠端電腦執行任務",
+   "讓手機、Windows、Mac 上的多個 Agent 在同一任務板上分工",
+   "透過 SSH 遙控沒有安裝 DSH 的伺服器"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要下載安裝檔、自備模型 API key，iOS 與 HarmonyOS 須自行簽署或側載",
+  "limitations": "非 DeepSeek 官方產品；AI 指令與手機控制可能出錯並影響真實資料；macOS 版未經 Apple 公證",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

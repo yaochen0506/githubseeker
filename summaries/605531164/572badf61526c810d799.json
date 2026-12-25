@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "572badf61526c810d799",
+ "repo_id": 605531164,
+ "full_name": "emilkowalski/sonner",
+ "created_at": "2026-12-26T07:03:31+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "1df541313918e7bca03f48d47ed00fae3533681f3af23e6c4fe420e3f87e1788",
+ "has_readme": true,
+ "readme_chars": 534,
+ "content": {
+  "one_liner": "給 React 網頁用的跳出式通知（toast）元件，設計風格已預先定好",
+  "features": [
+   "在網頁上顯示跳出式通知訊息",
+   "在程式任何地方呼叫 toast() 就能跳出通知",
+   "可用 /ask-sonner skill 協助安裝與解答問題"
+  ],
+  "audience": "用 React 開發網站或網頁應用程式的前端工程師",
+  "use_cases": [
+   "網站操作完成後，跳出「已儲存」之類的提示訊息",
+   "可能用來在發生錯誤時通知使用者"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會寫 React 程式，並把套件安裝到自己的專案裡",
+  "limitations": "README 未說明",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "7c259e27d4fb482f86ae",
+ "repo_id": 1510691550,
+ "full_name": "fursonek/smooth",
+ "created_at": "2026-12-26T07:02:06+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "bc83eed68845a4747ec756938a4c270d821fe85de0980e1182d831f87471bf6c",
+ "has_readme": true,
+ "readme_chars": 11185,
+ "content": {
+  "one_liner": "用 Rust 寫成的 Windows 11 介面，取代工作列、開始選單與 Alt+Tab",
+  "features": [
+   "浮動玻璃風格工作列，可顯示天氣、系統負載等資訊",
+   "中央膠囊可展開成音樂、計時、待辦與行事曆面板",
+   "剪貼簿紀錄、截圖暫存與 AI 方案用量提醒"
+  ],
+  "audience": "想換掉 Windows 11 預設工作列、喜歡美化桌面的使用者",
+  "use_cases": [
+   "用 Win + V 搜尋並貼上之前複製過的文字、圖片或檔案",
+   "截圖後直接把圖片拖進聊天軟體或資料夾",
+   "在工作列上查看 Claude Code、Codex 等 AI 方案剩餘用量"
+  ],
+  "barrier": "install",
+  "barrier_note": "需 Windows 11 x64，下載單一未簽章 exe 執行，部分操作需用命令列參數",
+  "limitations": "0.5 版仍早期；僅在一個 Windows 版本測試；未試過觸控螢幕、ARM64；虛擬桌面仍交給 Windows",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "f6db6620524429511391",
+ "repo_id": 1182059149,
+ "full_name": "zalify/offdesk",
+ "created_at": "2026-12-26T07:01:49+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "d41d6e2c7e9faadb7f3802c8984a1a3c4a0ea8b1c28c93f07bfc85a315b6bbeb",
+ "has_readme": true,
+ "readme_chars": 11907,
+ "content": {
+  "one_liner": "在自己的電腦上組一支 AI Agent 團隊，讓它們分工合作完成工作",
+  "features": [
+   "每個 Agent 有角色、規則與記憶，可互相交接工作",
+   "直接使用 Claude Code、Codex 或 Antigravity",
+   "產出文件、表格，可用電腦或手機查看"
+  ],
+  "audience": "已在使用 Claude Code、Codex 等 AI 程式工具，想自架多個 Agent 協作的開發者",
+  "use_cases": [
+   "讓工程 Agent 寫程式後交給其他 Agent 審查與驗收",
+   "出門在外用手機掃 QR code 查看並指派 Agent 工作",
+   "在 NAS 或 VPS 上長時間執行 Agent 處理任務"
+  ],
+  "barrier": "code",
+  "barrier_note": "雖有桌面與手機 App，但需先裝好並登入 Claude Code 等命令列工具與訂閱",
+  "limitations": "Agent 以你的帳號權限執行，預設沒有沙箱；加密未經獨立稽核；Windows 版無法當 Hub 主機",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

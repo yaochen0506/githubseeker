@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "179b9390f584646f64d8",
+ "repo_id": 513704529,
+ "full_name": "FxEmbed/FxEmbed",
+ "created_at": "2026-12-26T07:02:54+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "dd5b71a5fe80c46f7aac1439d17394a87191b137c0a438f0ed7ee40ff6ae1f1a",
+ "has_readme": true,
+ "readme_chars": 1971,
+ "content": {
+  "one_liner": "修正 X/Twitter 與 Bluesky 連結在 Discord、Telegram 等平台的預覽顯示",
+  "features": [
+   "預覽中可顯示多張圖片、影片與投票",
+   "支援引用貼文與翻譯內容",
+   "在原連結前加 fx 或 fixup 即可使用"
+  ],
+  "audience": "常在 Discord、Telegram 分享 X/Twitter 或 Bluesky 貼文的一般使用者",
+  "use_cases": [
+   "在 Discord 分享推文時，讓影片和多張圖片直接顯示在預覽裡",
+   "在 Telegram 分享 Bluesky 貼文，顯示較完整的內容預覽",
+   "開發者可能自行架設服務，使用自訂網域"
+  ],
+  "barrier": "online",
+  "barrier_note": "只要在連結前加上 fx 或 fixup 就能用；自行架設則需要 Docker 或 Cloudflare Worker",
+  "limitations": "Docker 映像檔需使用 glibc 環境，不支援 Alpine；修改 .env 設定後要重新建置。本專案與 X Corp 無關",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "c2ab88a3249e39c4fb64",
+ "repo_id": 1419123649,
+ "full_name": "daijro/honeydew",
+ "created_at": "2026-12-26T07:03:17+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "4374700ac133ee8801916004cdf8438791b795d278c60ca71728885a11d91e9c",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "用 Rust 重新打造、仿照 FL Studio Mobile 的免費開源音樂製作軟體",
+  "features": [
+   "鋼琴卷軸、鼓機、混音器、自動化與和弦編輯",
+   "可開啟與儲存 .flm、MIDI、FL Studio .flp 專案",
+   "桌面版支援 VST3、VST2、CLAP 外掛"
+  ],
+  "audience": "想免費作曲編曲的音樂愛好者，以及熟悉 FL Studio Mobile 的使用者",
+  "use_cases": [
+   "在電腦或 Android 手機上編曲、做節奏並匯出 WAV、MP3 等音訊",
+   "開啟 FL Studio Mobile 的示範歌曲或自己的專案繼續編輯",
+   "把 MIDI 檔匯入後自動配上內建樂器播放"
+  ],
+  "barrier": "install",
+  "barrier_note": "下載對應 Windows、macOS、Linux 或 Android 的安裝檔就能用，網頁版需要自行架設",
+  "limitations": "音色庫約 740 MB；macOS 只支援 Apple Silicon；iOS 版為實驗性；不含 FL Studio Mobile 原版音色",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

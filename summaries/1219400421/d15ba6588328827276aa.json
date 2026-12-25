@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "d15ba6588328827276aa",
+ "repo_id": 1219400421,
+ "full_name": "0x0funky/agent-sprite-forge",
+ "created_at": "2026-12-26T07:03:05+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "9500f5abd88b1ab52a557921600fbecc080d70397be1cb0db5a3530dd78cc5f3",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "讓 AI 助理把一句需求變成 2D 遊戲角色、動作、地圖，甚至能在瀏覽器玩的小遊戲",
+  "features": [
+   "從一張角色定稿圖生成各種動作的 sprite 動畫",
+   "產生俯視地圖與有景深的橫向卷軸場景",
+   "輸出單一 HTML 檔，開瀏覽器就能玩"
+  ],
+  "audience": "使用 Claude Code、Codex、Grok 或 Antigravity 的獨立遊戲開發者與像素美術創作者",
+  "use_cases": [
+   "替遊戲角色產生跑、攻擊、待機等動作並匯出給 Godot 或 Aseprite",
+   "製作可在瀏覽器遊玩的 HD-2D Boss 戰或橫向卷軸關卡",
+   "把俯視地圖匯出成 Tiled、Godot 或 LDtk 可用的資料"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要安裝 AI 程式助理 CLI、Python 工具，部分功能需 Blender 4.2 以上",
+  "limitations": "只在 Windows、RTX 4090、Chrome／Edge 測試過；輸出為網頁而非 Godot 或 Unity 專案；修復破圖目前只試過攻擊動作",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

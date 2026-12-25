@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "4ec3c705031a0860e3da",
+ "repo_id": 1176073946,
+ "full_name": "black-ant/Ant-Browser",
+ "created_at": "2026-12-26T07:03:57+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "c72b6ae950cc74770f3513fc6c685bdef5e93ce8850e2d7c225c9c09339df686",
+ "has_readme": true,
+ "readme_chars": 9611,
+ "content": {
+  "one_liner": "管理多個彼此隔離的瀏覽器環境，每個帳號可綁定獨立代理的桌面工具",
+  "features": [
+   "建立、複製、啟動多個隔離的瀏覽器實例",
+   "代理池管理，支援匯入 Clash 與測速檢測",
+   "支援本機、OpenList、S3 備份與還原"
+  ],
+  "audience": "需要同時經營多個帳號的跨境電商、社群經營者，或需要獨立代理環境的測試人員",
+  "use_cases": [
+   "跨境電商或社群媒體多帳號分開經營，避免帳號互相關聯",
+   "替每個瀏覽器環境設定不同代理，做在地化網頁測試",
+   "團隊統一管理瀏覽器核心與實例設定"
+  ],
+  "barrier": "install",
+  "barrier_note": "需下載安裝 Windows、Linux 或 macOS 版本，並自備瀏覽器核心與代理節點",
+  "limitations": "授權僅限非商業用途；macOS 版為未簽章測試版；建議 8 GB 記憶體以上",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

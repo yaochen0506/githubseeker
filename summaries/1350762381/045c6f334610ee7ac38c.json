@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "045c6f334610ee7ac38c",
+ "repo_id": 1350762381,
+ "full_name": "dashdogy/MFG-Unlocker",
+ "created_at": "2026-12-26T07:03:11+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "1cd08990dd87a2cda09cddcba2b48548d1a594ca8a48307e4473aeca88980382",
+ "has_readme": true,
+ "readme_chars": 5039,
+ "content": {
+  "one_liner": "讓 RTX 顯示卡在 PC 遊戲中開啟 DLSS 多重畫格生成的外掛模組",
+  "features": [
+   "RTX 20～50 系列解鎖 DLSS 多重畫格生成，最高 6 倍",
+   "替原本沒有 DLSS 的 DirectX 與 Vulkan 遊戲加入 DLSS",
+   "支援 XeSS 多重畫格生成，可在 NVIDIA、AMD、Intel 顯示卡使用"
+  ],
+  "audience": "使用 Windows 電腦、有 RTX 顯示卡，想提高遊戲畫面流暢度的 PC 玩家",
+  "use_cases": [
+   "在 RTX 40 或 30 系列顯示卡上，把支援的遊戲畫格生成調到 2 倍以上",
+   "讓 Elden Ring、Unity 或 Unreal Engine 遊戲使用 DLSS 升頻",
+   "在遊戲中按 Backspace 開啟選單調整畫格生成倍率"
+  ],
+  "barrier": "install",
+  "barrier_note": "需下載 DLL 檔、改成指定檔名並放進遊戲執行檔資料夾，僅限 Windows x64",
+  "limitations": "有反作弊的遊戲不支援；可用模式受顯示卡、執行環境與 NVIDIA 各遊戲上限影響；XeMFG 獨立模式仍屬實驗性",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}
