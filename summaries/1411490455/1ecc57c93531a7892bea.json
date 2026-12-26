@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "1ecc57c93531a7892bea",
+ "repo_id": 1411490455,
+ "full_name": "villevu/UnhobbleX",
+ "created_at": "2026-12-27T05:55:20+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "a98488a0a2b6570d98974e14f14b4ee99fdba26476fc061857a3e0baf318131e",
+ "has_readme": true,
+ "readme_chars": 11886,
+ "content": {
+  "one_liner": "讓 2010 年前後的 PhysX 老遊戲把物理效果分給多個 CPU 核心處理",
+  "features": [
+   "把單核心的 CPU PhysX 物理運算改成多執行緒",
+   "提供原版、UnhobbleX、UnhobbleX+ 等模式切換",
+   "自動找到 Steam 遊戲並一鍵安裝或移除"
+  ],
+  "audience": "還在玩 Metro、Borderlands 2、Batman 等 PhysX 老遊戲的 Windows 玩家",
+  "use_cases": [
+   "Borderlands 2 開啟 PhysX 特效後，大場面卡頓時改善流暢度",
+   "用 UnhobbleX+ 解除 Alice: Madness Returns 的 30 FPS 上限",
+   "用內建測試場景比較不同模式的畫面更新率"
+  ],
+  "barrier": "install",
+  "barrier_note": "需 Windows 10/11，下載 ZIP 解壓執行；NVIDIA 顯示卡要把 PhysX 設為 CPU",
+  "limitations": "仍在開發中；不能加速 GPU PhysX；不支援 Metro Redux；程式未簽章會被 Windows 警告；建議先備份存檔",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

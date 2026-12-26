@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "3d43b7ddc8401a682303",
+ "repo_id": 1511877451,
+ "full_name": "context-dot-dev/blood-browser",
+ "created_at": "2026-12-27T05:56:06+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "c5a208e19e1a4ee2d3ec5b791df68ae84b445abd0c0d5ae006dc2e864abe8e47",
+ "has_readme": true,
+ "readme_chars": 5652,
+ "content": {
+  "one_liner": "用 Blood 語言從頭打造的無頭瀏覽器，專門用來抓網頁資料和自動化操作",
+  "features": [
+   "把網頁轉成 HTML、Markdown、截圖或 PDF",
+   "相容 Playwright、Puppeteer、Selenium 腳本",
+   "內建 MCP 伺服器，讓 AI 工具能上網瀏覽"
+  ],
+  "audience": "需要抓取網頁資料或做瀏覽器自動化的開發者，以及使用 Claude Code、Cursor 等 AI 工具的人",
+  "use_cases": [
+   "大量爬取網頁並取得 JavaScript 執行後的內容",
+   "替網頁拍整頁截圖或存成 PDF",
+   "讓 Claude Code、Codex 或 Cursor 透過 MCP 瀏覽網頁"
+  ],
+  "barrier": "code",
+  "barrier_note": "需用命令列安裝與操作，搭配自動化腳本時要會寫 JavaScript 或 Python",
+  "limitations": "仍在早期開發：無法播放影音、會被擋機器人的網站阻擋、大型網頁應用可能較慢、Windows 版為實驗性、未經安全稽核",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

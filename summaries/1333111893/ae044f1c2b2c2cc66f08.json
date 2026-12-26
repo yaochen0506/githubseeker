@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "ae044f1c2b2c2cc66f08",
+ "repo_id": 1333111893,
+ "full_name": "ccch1mneyyy/dsh-TUI",
+ "created_at": "2026-12-27T05:56:23+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "127cb63ff0091b1618d332ba9a8eb64140949336253adc0d6b393174cdbf6377",
+ "has_readme": true,
+ "readme_chars": 5189,
+ "content": {
+  "one_liner": "在終端機裡使用 AI 寫程式助理的圖形化介面，可切換 DSH、Claude、Codex 等核心",
+  "features": [
+   "一個介面切換 DSH、Claude、Codex 等多種 AI 核心",
+   "並排差異比對、側邊面板與 Agent Teams",
+   "雙主題色系與像素鯨魚動畫，支援滑鼠操作"
+  ],
+  "audience": "在終端機使用 DeepSeek Harness、Claude Code 或 Codex 等 AI 寫程式工具的開發者",
+  "use_cases": [
+   "在終端機中與 AI 寫程式助理對話並查看程式碼修改差異",
+   "將 Claude Code、Codex 的歷史對話以唯讀方式匯入",
+   "用 dst -p 指令進行無介面的自動化任務"
+  ],
+  "barrier": "code",
+  "barrier_note": "需使用命令列與 Node、pnpm，並設定 DeepSeek API 金鑰；Windows 有一鍵安裝檔",
+  "limitations": "Windows 預設權限為完全存取且不需核准，需自行收緊；升級 DSH 0.4 前要備份設定檔，遷移後 0.3 無法讀取",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "e0a95bf057bcdda16ab0",
+ "repo_id": 429485913,
+ "full_name": "89luca89/distrobox",
+ "created_at": "2026-12-27T05:57:24+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "c22ff46143b4867ad5ad882503b3218f14ce6d5b2b0988ac0096c5a8c33f88bd",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "在 Linux 終端機裡用容器跑任何一種 Linux 發行版",
+  "features": [
+   "透過 podman、docker 或 lilipod 建立容器",
+   "容器可共用家目錄、USB 裝置、圖形程式與音訊",
+   "可把容器內的 App 匯出到主機應用程式清單"
+  ],
+  "audience": "使用 Linux 的開發者、玩家，以及想在不同發行版之間切換軟體的進階使用者",
+  "use_cases": [
+   "在 Fedora Silverblue、SteamOS 等不可變系統上安裝額外軟體",
+   "在穩定版系統上搭配最新版發行版來開發或玩遊戲",
+   "在沒有 sudo 權限的公司筆電上取得可自由安裝的環境"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Linux 系統、已安裝 podman 或 docker 等容器工具，並用命令列操作",
+  "limitations": "重點不在隔離，容器能完整存取家目錄等資料；用 docker 或 root 模式時，容器內的 root 可以修改主機系統",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

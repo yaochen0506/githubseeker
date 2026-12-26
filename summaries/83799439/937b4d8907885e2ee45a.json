@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "937b4d8907885e2ee45a",
+ "repo_id": 83799439,
+ "full_name": "LawnchairLauncher/lawnchair",
+ "created_at": "2026-12-27T05:56:58+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "62673a75a86c50d5561618b87b1d8d1d9c713ea934efc9d510145b989b48aed5",
+ "has_readme": true,
+ "readme_chars": 2322,
+ "content": {
+  "one_liner": "免費開源的 Android 桌面 App，帶來 Pixel 桌面功能與豐富自訂選項",
+  "features": [
+   "跟隨桌布與系統顏色的 Material 3 主題",
+   "桌面全域搜尋 App、聯絡人與網頁結果",
+   "可自訂圖示包、字型與顏色設定"
+  ],
+  "audience": "想換掉手機預設桌面、喜歡 Pixel 風格或自訂外觀的 Android 使用者",
+  "use_cases": [
+   "把 Android 手機桌面換成 Pixel 風格並套用圖示包",
+   "在桌面直接搜尋 App、聯絡人或網頁",
+   "搭配 Smartspacer 使用 At a Glance 小工具"
+  ],
+  "barrier": "online",
+  "barrier_note": "可從 Play 商店或 GitHub 下載安裝，需要 Android 手機",
+  "limitations": "Lawnchair 16 仍是 beta；Play 商店版功能可能受限；QuickSwitch 需 root；開發版效能較差、問題較多，安裝前請備份",
+  "based_on": [
+   "readme",
+   "topics"
+  ]
+ }
+}

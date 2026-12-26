@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "9afe4cf45121e32d938f",
+ "repo_id": 655806940,
+ "full_name": "microsoft/generative-ai-for-beginners",
+ "created_at": "2026-12-27T05:57:35+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "98d9d7b114ddcd4782f38f856d8e945ceb740e642698cafca9d78c1c0def45c8",
+ "has_readme": true,
+ "readme_chars": 8695,
+ "content": {
+  "one_liner": "Microsoft 推出的 21 堂生成式 AI 入門課程，教你從零開始做 AI 應用程式",
+  "features": [
+   "21 堂課分成觀念講解與實作，可以從任一課開始",
+   "每課附短片、文字教材與 Python／TypeScript 範例",
+   "提供 50 多種語言翻譯，包含台灣繁體中文"
+  ],
+  "audience": "想學習開發生成式 AI 應用程式的初學者，最好具備基礎 Python 或 TypeScript 能力",
+  "use_cases": [
+   "學習提示工程（prompt engineering）與大型語言模型的基本觀念",
+   "動手做聊天、文字生成、圖片生成或搜尋類的 AI 應用程式",
+   "了解 RAG、AI agent 與負責任使用 AI 的做法"
+  ],
+  "barrier": "code",
+  "barrier_note": "觀念課可以直接閱讀；實作需要 Python 3.12 以上、GitHub 帳號與 AI 模型服務",
+  "limitations": "完整下載翻譯檔案很大；第 17 課需要另外安裝套件和 Microsoft Foundry 專案；部分課程影片尚未推出",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

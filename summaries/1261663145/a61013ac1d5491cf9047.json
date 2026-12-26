@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "a61013ac1d5491cf9047",
+ "repo_id": 1261663145,
+ "full_name": "alphaXiv/OpenResearch",
+ "created_at": "2026-12-27T05:56:18+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "e3f136a3da03a3f6730beb93bceb598c3fdfae8e22738571aa3a90e8e123f41f",
+ "has_readme": true,
+ "readme_chars": 2965,
+ "content": {
+  "one_liner": "讓 Claude Code 等寫程式 AI 助理變成能查論文、跑實驗的研究助理",
+  "features": [
+   "串接 alphaXiv、bioRxiv、PubMed 查文獻",
+   "可在本機或 Slurm、Modal 等平台跑實驗",
+   "把每次實驗記錄在本機資料庫供 AI 參考"
+  ],
+  "audience": "做研究的學者、研究生，以及已經在用 Claude Code、Codex 等 AI 寫程式工具的人",
+  "use_cases": [
+   "讓 AI 助理回顧文獻並提出研究假設",
+   "讓 AI 自動執行實驗並產出研究成果",
+   "在桌面 App 檢視 AI 做過的實驗與依據"
+  ],
+  "barrier": "code",
+  "barrier_note": "有桌面 App 可下載，但需搭配 AI 寫程式工具，並要會設定實驗與運算環境",
+  "limitations": "Windows 版仍是 Beta，需要 Git for Windows；Linux 需要 glibc 2.35 以上。預設會傳送使用分析，可以關閉",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

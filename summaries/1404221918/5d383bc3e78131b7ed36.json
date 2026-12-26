@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "5d383bc3e78131b7ed36",
+ "repo_id": 1404221918,
+ "full_name": "ItsJokerZz/nexHEN",
+ "created_at": "2026-12-27T05:55:39+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "348add4aa28a262eabca8166166afd1dabef9c6e9043655a214e2aae9b487edb",
+ "has_readme": true,
+ "readme_chars": 4013,
+ "content": {
+  "one_liner": "讓 PS4 與 PS5 主機能執行自製軟體的工具，內建工具箱與外掛功能",
+  "features": [
+   "PS4 與 PS5 共用同一套工具箱與設定",
+   "外掛在遊戲啟動前載入，可依遊戲個別選擇",
+   "內建 payload、金手指、PKG 安裝與遊戲覆蓋層"
+  ],
+  "audience": "已破解或能執行 kernel exploit 的 PS4、PS5 玩家與自製軟體愛好者",
+  "use_cases": [
+   "在 PS4、PS5 上安裝自製 PKG 套件與執行 payload",
+   "替特定遊戲套用外掛、金手指或修正檔",
+   "在 PS5 主畫面建立資料夾整理遊戲"
+  ],
+  "barrier": "code",
+  "barrier_note": "需先對主機執行 exploit，並透過 ELF loader 或 FTP 傳送檔案",
+  "limitations": "PS4 支援韌體 4.74～14.04（5.xx 以上較實用），PS5 須有 kernel exploit；核心功能依賴 kstuff",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

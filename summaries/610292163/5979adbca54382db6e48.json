@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "5979adbca54382db6e48",
+ "repo_id": 610292163,
+ "full_name": "stalwartlabs/stalwart",
+ "created_at": "2026-12-27T05:57:40+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "7f41ca5b0bbbe9e99694098480582bb6d5ab4c1f43e84b5d36582b17959a1903",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "可以自己架設的一站式郵件伺服器，也包含行事曆、聯絡人和檔案分享",
+  "features": [
+   "支援 IMAP、SMTP、JMAP、POP3 與 Exchange 協定",
+   "內建垃圾信與釣魚信過濾，可搭配 AI 分類",
+   "行事曆、預約頁面、聯絡人與檔案共享"
+  ],
+  "audience": "想自己架郵件伺服器的系統管理員、企業 IT 人員與主機服務業者",
+  "use_cases": [
+   "公司自行架設電子郵件，讓 Outlook 和手機直接收信",
+   "團隊共用行事曆、聯絡人，並建立會議預約頁面",
+   "主機服務業者以多租戶方式替多個網域提供郵件服務"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要在 Linux、MacOS、FreeBSD、Windows 或 Docker 上架設伺服器，並設定網域與 DNS",
+  "limitations": "約 15% 功能（如多租戶、SCIM、分片儲存）屬付費 Enterprise 版；作者表示已通過安全稽核",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

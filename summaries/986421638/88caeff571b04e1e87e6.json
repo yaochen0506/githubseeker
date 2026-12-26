@@ -1,0 +1,32 @@
+{
+ "schema_version": "1",
+ "cache_key": "88caeff571b04e1e87e6",
+ "repo_id": 986421638,
+ "full_name": "anthropics/claude-code-action",
+ "created_at": "2026-12-27T05:55:44+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "8ee7c70e8b8f1f21af22e74d578ab950fcca48e56a6fb8a965cb0782cddcbcb2",
+ "has_readme": true,
+ "readme_chars": 4251,
+ "content": {
+  "one_liner": "讓 Claude 在 GitHub 的 PR 和 issue 裡回答問題、審查與修改程式碼",
+  "features": [
+   "在留言中 @claude 即可提問或請它改程式碼",
+   "自動審查 PR 變更並提出改進建議",
+   "以勾選清單即時顯示任務進度"
+  ],
+  "audience": "使用 GitHub 管理專案的開發者與團隊，特別是想自動化程式碼審查的人",
+  "use_cases": [
+   "PR 送出後自動進行程式碼審查",
+   "自動替新的 issue 分類並加上標籤",
+   "程式碼變更時同步更新文件"
+  ],
+  "barrier": "code",
+  "barrier_note": "需設定 GitHub Actions 工作流程，並具備 Anthropic API 金鑰或雲端服務帳號",
+  "limitations": "必須是儲存庫管理員才能安裝 GitHub App；快速安裝只支援 Anthropic API 直連使用者",
+  "based_on": [
+   "readme"
+  ]
+ }
+}

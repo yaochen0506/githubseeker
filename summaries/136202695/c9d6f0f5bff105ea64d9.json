@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "c9d6f0f5bff105ea64d9",
+ "repo_id": 136202695,
+ "full_name": "mlflow/mlflow",
+ "created_at": "2026-12-27T05:55:55+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "a4327e234a0728988ce4926a87e9e81fdfd373568fb974f9c7448a452788b9b5",
+ "has_readme": true,
+ "readme_chars": 6582,
+ "content": {
+  "one_liner": "開源 AI 工程平台，協助團隊追蹤、評估與管理 AI 代理、LLM 和機器學習模型",
+  "features": [
+   "記錄 LLM 與 AI 代理的完整執行過程，監控品質與成本",
+   "內建 50 多種評估指標，也能用 LLM 當評審",
+   "提示詞版本管理、AI Gateway 與模型註冊部署"
+  ],
+  "audience": "開發 AI 應用、AI 代理或訓練機器學習模型的工程師與資料科學團隊",
+  "use_cases": [
+   "追蹤 AI 聊天機器人或代理的每次呼叫，找出錯誤與成本來源",
+   "上線前用評估指標比較不同版本，避免品質退步",
+   "記錄模型訓練的參數與結果，並部署到 Docker 或雲端"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Python 等程式環境，在自己的程式碼中加入追蹤，並啟動 MLflow 伺服器",
+  "limitations": "README 未說明",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

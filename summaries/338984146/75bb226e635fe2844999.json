@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "75bb226e635fe2844999",
+ "repo_id": 338984146,
+ "full_name": "frappe/lms",
+ "created_at": "2026-12-27T05:56:47+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "8a4a6a1d384576f442578b7b35d94d09df9f05113456e61273e373b845752030",
+ "has_readme": true,
+ "readme_chars": 4437,
+ "content": {
+  "one_liner": "簡單好用的開源線上課程平台，讓任何人都能開設自己的課程",
+  "features": [
+   "課程、章節、單元三層架構整理教材",
+   "分班管理並直接建立 Zoom 直播課",
+   "測驗、作業繳交與結業證書"
+  ],
+  "audience": "想自己開線上課程的講師、教育機構、社群或企業內訓單位",
+  "use_cases": [
+   "社群或個人架設線上課程網站，分享知識",
+   "將學員分班上 Zoom 直播課並出測驗、收作業",
+   "學員完課後發給結業證書"
+  ],
+  "barrier": "code",
+  "barrier_note": "自架需用命令列、Docker 或伺服器與網域；也可付費用 Frappe Cloud 代管",
+  "limitations": "main 分支停在 v2.69 不再更新，需改用對應 Frappe 版本的 version-15 或 16；自架須設好 DNS 以免 404",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

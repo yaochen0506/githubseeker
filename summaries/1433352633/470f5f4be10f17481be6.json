@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "470f5f4be10f17481be6",
+ "repo_id": 1433352633,
+ "full_name": "yushui2022/Moltskin-Browser",
+ "created_at": "2026-12-27T05:55:08+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "0e6d4d68155fe650e5139a257eabd9e479b96b934c85043eaaea9dc67861459d",
+ "has_readme": true,
+ "readme_chars": 8733,
+ "content": {
+  "one_liner": "開源的防偵測指紋瀏覽器，每個視窗有獨立身分，也能交給 AI 代理操作",
+  "features": [
+   "每個視窗有獨立的硬體指紋、Cookie 與 Proxy",
+   "可貼上 Proxy 設定，並自動對齊時區與語言",
+   "支援 MCP、CLI，可讓 Claude Code 等 AI 控制"
+  ],
+  "audience": "要同時管理多個帳號的營運人員、做多環境測試的 QA，以及用 AI 代理自動操作瀏覽器的開發者",
+  "use_cases": [
+   "在不同隔離視窗中分別登入、管理多個帳號",
+   "讓 Claude Code 或 Codex 透過 MCP 建立瀏覽器設定檔並排程發文",
+   "從 AdsPower、BitBrowser 匯入既有的瀏覽器設定檔"
+  ],
+  "barrier": "install",
+  "barrier_note": "提供 macOS、Windows、Linux 安裝檔；要接 AI 或 MCP 則需要會用命令列",
+  "limitations": "僅供合法用途；本身不提供 VPN、Proxy 或驗證碼破解；Linux 版本較舊；Windows 免安裝版要解壓縮到英文路徑",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

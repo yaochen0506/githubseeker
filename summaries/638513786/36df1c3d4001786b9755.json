@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "36df1c3d4001786b9755",
+ "repo_id": 638513786,
+ "full_name": "Anil-matcha/Open-Generative-AI",
+ "created_at": "2026-12-27T05:57:03+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "1bce832f7bce3aee922c767c0274d057f7dbde2a4e7e4baf7a7c83a4a5c2c8ab",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "開源的 AI 圖片與影片生成工作室，整合多種模型，可自行架設",
+  "features": [
+   "文字或圖片生成圖片、影片，支援多種模型",
+   "對嘴工作室：依音訊讓人像照片開口說話",
+   "桌面版可在本機跑部分模型，不需 API key"
+  ],
+  "audience": "想用 AI 製作圖片、影片或對嘴動畫的創作者，以及想自架 AI 工作室的人",
+  "use_cases": [
+   "用文字描述產生圖片或短影片",
+   "上傳人像照片並配上音訊，做成對嘴影片",
+   "可能用來製作行銷素材或社群影片"
+  ],
+  "barrier": "install",
+  "barrier_note": "可下載桌面版安裝；雲端模型需 Muapi 帳號，本機跑影片模型需 NVIDIA/AMD 顯示卡",
+  "limitations": "App 未經 Apple 公證和程式碼簽章，安裝時會跳出警告；本機模型很吃記憶體；Ubuntu 24.04 可能需要另外設定",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

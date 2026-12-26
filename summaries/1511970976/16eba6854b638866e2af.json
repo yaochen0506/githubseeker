@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "16eba6854b638866e2af",
+ "repo_id": 1511970976,
+ "full_name": "everettjf/PocketNT",
+ "created_at": "2026-12-27T05:56:13+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "4927c7dc306c04aeb66cbbdfb338caf134b9b3b996f1de1ff03917fba885fa9d",
+ "has_readme": true,
+ "readme_chars": 6358,
+ "content": {
+  "one_liner": "讓 Android 手機直接執行 ARM64 版 Windows 程式的 App，不用虛擬機器",
+  "features": [
+   "在手機上下載安裝 Windows，有桌面、開始功能表與檔案總管",
+   "可執行 Edge、VS Code、LibreOffice 等 ARM64 程式",
+   "支援觸控操作、剪貼簿共用與手機檔案當磁碟機"
+  ],
+  "audience": "想在 Android 手機或平板上使用 Windows 軟體、願意嘗鮮測試的使用者",
+  "use_cases": [
+   "在手機上用 Windows 版 LibreOffice 或 Notepad++ 編輯文件",
+   "外出時在平板上執行 VS Code、Python 等開發工具",
+   "在手機上安裝 MSI 格式的 ARM64 Windows 程式"
+  ],
+  "barrier": "install",
+  "barrier_note": "需自行安裝 APK、Android 12 以上 arm64 裝置、約 13 GB 空間及 Windows 11 授權",
+  "limitations": "仍在早期，許多程式無法啟動；只測過 Pixel 10 Pro；不支援 x86/x64、Store 應用程式、列印；安全邊界未檢查",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}
