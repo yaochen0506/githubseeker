@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "66d5ecd29a4b3d02110b",
+ "repo_id": 1429373527,
+ "full_name": "bpx03/QEngine",
+ "created_at": "2026-12-28T06:23:02+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "3522229ac6d2ec6e5a5969c60de04a98a83cde486343577161d628bd3f7d2dc4",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "在自家 NVIDIA RTX 顯示卡上執行大型語言模型的開源引擎",
+  "features": [
+   "支援 OpenAI 與 Anthropic API，可接聊天與寫程式工具",
+   "依顯示卡自動調整設定，可同時處理多段對話",
+   "多數模型支援最長約 1M tokens 的上下文"
+  ],
+  "audience": "擁有 NVIDIA RTX 3000～5000 系列顯示卡、想在自己電腦跑 AI 模型的進階使用者",
+  "use_cases": [
+   "在自己電腦用 Qwen 等模型離線聊天，不靠雲端服務",
+   "讓 Claude Code 或 Open WebUI 連到本機模型使用",
+   "上傳圖片或影片讓支援的模型解讀內容"
+  ],
+  "barrier": "code",
+  "barrier_note": "Windows 有安裝程式；Linux 需用 Docker 或命令列，且需 24 GB 等級顯示卡",
+  "limitations": "需 32 GB 以上 RAM 與大量硬碟空間；Windows 安裝程式未簽章；伺服器不檢查 API 金鑰；部分模型僅限 Linux",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "adfa11a533e4d7e8db2a",
+ "repo_id": 277436810,
+ "full_name": "hugo2046/QuantsPlaybook",
+ "created_at": "2026-12-28T06:24:11+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "904f904e5cbeaba53c1f9d1612f613cec337b8f6cf0a1a5aed569b0cf9015597",
+ "has_readme": true,
+ "readme_chars": 8066,
+ "content": {
+  "one_liner": "用 Python 重現中國各大券商金融工程研究報告裡的量化投資策略",
+  "features": [
+   "作者表示收錄 100 多個擇時、因子、價值與組合策略",
+   "從取得資料到回測的完整 Jupyter Notebook 程式碼",
+   "附上對應的券商研究報告、論文與圖表分析"
+  ],
+  "audience": "研究中國 A 股的量化交易者、金融工程學生與會寫 Python 的投資研究人員",
+  "use_cases": [
+   "對照券商研究報告，學習 RSRS 等擇時指標的實作方式",
+   "用 A 股歷史資料回測選股因子的效果",
+   "可能作為自行開發量化策略的參考範本"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Python 3.8 以上環境、Jupyter Notebook，以及 JQData 或 Tushare 資料帳號",
+  "limitations": "依賴 JQData、Tushare 等資料來源；研究報告與第三方資料不在授權範圍內；回測績效為作者自述",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

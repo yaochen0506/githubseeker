@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "d38de12c552019b025b4",
+ "repo_id": 1292266680,
+ "full_name": "Bennettxai/FounderOS",
+ "created_at": "2026-12-28T06:22:14+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "83bdf765045aca6e7a9c7582454f4f393f4948c3b6291a305bf37f9141adb48e",
+ "has_readme": true,
+ "readme_chars": 9284,
+ "content": {
+  "one_liner": "讓一人公司用 AI 代理人分部門管理業務的本機桌面指揮中心",
+  "features": [
+   "以 AI 協助管理溝通、銷售漏斗、社群、財務等部門",
+   "Electron 桌面 App，可拖曳視窗並內建終端機",
+   "內建 Optimal Engine 提供知識、記憶與搜尋"
+  ],
+  "audience": "一人創業者、獨立經營者，以及想自架 AI 輔助營運系統的開發者",
+  "use_cases": [
+   "一人公司在同一個儀表板管理溝通、社群與財務",
+   "建立自訂模組，貼合自家業務流程",
+   "可能用來整理公司知識，讓 AI 代理人參考脈絡工作"
+  ],
+  "barrier": "code",
+  "barrier_note": "需用命令列安裝 Node.js、Go、PostgreSQL、Redis、Elixir 等工具並從原始碼啟動",
+  "limitations": "此為 BusinessOS 本機分支，沒有線上版本；初始工作區為空白需自行建模；workspace 桌面僅支援 macOS",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

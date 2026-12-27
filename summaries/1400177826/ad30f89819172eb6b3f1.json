@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "ad30f89819172eb6b3f1",
+ "repo_id": 1400177826,
+ "full_name": "lusor-ai/lusor",
+ "created_at": "2026-12-28T06:22:57+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "49e383bd15847c68a23a8ac2a5626798a90b74854c2ae2a68dd0824df085e76e",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "讓 AI 助理或程式操作真實的 iPhone 與 Android App，也能使用雲端手機",
+  "features": [
+   "透過 MCP 讓 Claude、ChatGPT 等 AI 操控手機",
+   "固定流程用腳本執行，畫面變動時改由 AI 接手",
+   "抓取 App 資料與錄影，提供比價等現成 Kits"
+  ],
+  "audience": "需要自動化操作手機 App 的開發者、QA 測試人員，以及想讓 AI 助理代為操作手機的技術使用者",
+  "use_cases": [
+   "自動測試購物 App 的結帳流程，在按下完成前先停下來",
+   "讓 AI 在 Amazon 查價格、在 Airbnb 篩選預算內的住宿",
+   "研究 TikTok 影片的創作者、說明文字與互動數據"
+  ],
+  "barrier": "code",
+  "barrier_note": "需使用命令列與 adb；iPhone 在本機使用需 Mac 與 Xcode，雲端手機需 Lusor 帳號",
+  "limitations": "雲端 Android 手機每支每月 40 美元；作者表示 AndroidWorld 成績來自正式版，本開源 CLI 未經測試",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

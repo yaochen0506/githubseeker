@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "d6302ce49a8105ae29fc",
+ "repo_id": 1406974210,
+ "full_name": "keepvaibin/nebula",
+ "created_at": "2026-12-28T06:23:33+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "38736c4bc29270ae88097716043cddf7730b41e0c674612fe066e0ca26b337ab",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "把 Wii 遊戲《Super Mario Galaxy》移植成能在電腦和手機上原生執行的非官方版本",
+  "features": [
+   "支援 Windows、Linux、macOS、Android",
+   "提供光線追蹤、DLSS、FSR 等畫質強化選項",
+   "可匯入 Dolphin 或 Wii 存檔並支援 .luma 模組"
+  ],
+  "audience": "手上有《Super Mario Galaxy》遊戲光碟映像檔，想在電腦或手機上玩的玩家",
+  "use_cases": [
+   "在 Windows 電腦用高解析度和光線追蹤畫面重玩遊戲",
+   "在 Android 手機上遊玩自己擁有的遊戲",
+   "把 Dolphin 模擬器的存檔匯入後繼續遊玩"
+  ],
+  "barrier": "install",
+  "barrier_note": "需要下載安裝程式，並自備合法的遊戲光碟映像檔讓程式匯入",
+  "limitations": "非官方專案，與 Nintendo 無關；韓國版、iOS、Mali 顯示晶片屬實驗性質，AMD 顯示卡等尚未測試",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

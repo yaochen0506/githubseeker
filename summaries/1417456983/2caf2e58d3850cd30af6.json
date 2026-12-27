@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "2caf2e58d3850cd30af6",
+ "repo_id": 1417456983,
+ "full_name": "HeyPuter/everything",
+ "created_at": "2026-12-28T06:21:46+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "fb3f44be2450b67ca6b39aab5b6a56a0eba8bb508efe7687267546695ab70aef",
+ "has_readme": true,
+ "readme_chars": 5729,
+ "content": {
+  "one_liner": "重新打造各種常用商業軟體的免費開源替代品合集",
+  "features": [
+   "文書、試算表、簡報、PDF 等辦公應用",
+   "修圖、影片剪輯、CAD、3D 等創作與工程工具",
+   "會計、CRM、排班等商務工具及小遊戲"
+  ],
+  "audience": "想找 Office、Photoshop、AutoCAD 等付費軟體免費替代品的個人、小型企業與開發者",
+  "use_cases": [
+   "用免費的試算表、文件與簡報工具取代 Microsoft Office",
+   "用 Photo Studio 或 Video Studio 修圖、剪輯影片",
+   "小店家可能用 POS、庫存、記帳工具管理生意"
+  ],
+  "barrier": "online",
+  "barrier_note": "各應用提供「Try it」可直接試用；自行架設需 Node.js 22.12 以上",
+  "limitations": "README 未說明各應用的完成度；第三方函式庫可能適用各自的授權",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

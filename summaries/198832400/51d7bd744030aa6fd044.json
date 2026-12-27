@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "51d7bd744030aa6fd044",
+ "repo_id": 198832400,
+ "full_name": "jpmorganchase/python-training",
+ "created_at": "2026-12-28T06:24:06+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "4010b47773483a5500fc7bc2f99e073fb441c9edee19ebdca449aef1204f118a",
+ "has_readme": true,
+ "readme_chars": 1525,
+ "content": {
+  "one_liner": "JPMorgan 給商業分析師與交易員的 Python 入門教材，教數值運算與資料視覺化",
+  "features": [
+   "用 Jupyter Notebook 教 Python 數值運算",
+   "示範資料視覺化的做法",
+   "可透過 Binder 在線上開啟筆記本"
+  ],
+  "audience": "想入門 Python 資料分析的金融從業人員，例如商業分析師、交易員，沒有程式背景也可以",
+  "use_cases": [
+   "沒有程式背景的分析師入門 Python 數值運算",
+   "用 Alpha Vantage 的金融資料練習資料分析",
+   "用 OpenFlights 的機場與航線資料練習視覺化"
+  ],
+  "barrier": "code",
+  "barrier_note": "雖然可用 Binder 線上開啟，但課程內容就是寫 Python，金融資料需自備 API 金鑰",
+  "limitations": "不是完整的程式課程；原本設計成由 J.P. Morgan 人員帶領的實體課程；金融資料需設定自己的 Alpha Vantage API 金鑰",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

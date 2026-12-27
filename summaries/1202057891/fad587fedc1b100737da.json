@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "fad587fedc1b100737da",
+ "repo_id": 1202057891,
+ "full_name": "garrytan/gbrain",
+ "created_at": "2026-12-28T06:22:38+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "7a88fa9b658a7a8854d2f10be91a544ad9b2a4ba46cdeb5c62a5144a19d9753d",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "讓不同 AI 助理共用一套以 Markdown 筆記為基礎、附來源出處的記憶",
+  "features": [
+   "透過 MCP 或 CLI 讓多種 AI 工具共用記憶",
+   "把 Markdown 筆記與連結轉成知識圖譜",
+   "回答附上引用來源並標出資料缺口"
+  ],
+  "audience": "同時使用 Claude Code、Cursor、ChatGPT 等 AI 工具，想保有自己筆記的開發者",
+  "use_cases": [
+   "在 Claude Code 記下的決策，之後在 Cursor 或 ChatGPT 查得到",
+   "開會前請 AI 整理與某人、某公司相關的過往筆記",
+   "記住專案日程異動，新對話中問起時附來源回答"
+  ],
+  "barrier": "code",
+  "barrier_note": "自架需 macOS 或 Linux、Bun 與命令列操作；也有付費託管版可用 OAuth 連接",
+  "limitations": "仍為 0.x 頻繁更新；npm 上同名套件無關；預設僅關鍵字搜尋；作者坦承在實體改名、事實變更等測試落後",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "d25b6e465e448c3525fb",
+ "repo_id": 1322250666,
+ "full_name": "boykopovar/AnyPS5",
+ "created_at": "2026-12-28T06:23:39+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "2b6c9b0f7906a75538182117b7fb9fb0f5c27380e2d4de6e5c4a32177120af9a",
+ "has_readme": true,
+ "readme_chars": 2847,
+ "content": {
+  "one_liner": "把 PS5 遊戲執行檔自動轉換成可在 Linux 與 Windows 上執行的工具",
+  "features": [
+   "重新連結執行檔成目標系統原生格式，不用模擬器",
+   "實作 PS5 系統函式庫，並將著色器轉成 SPIR-V",
+   "支援 SDL 遊戲手把，鍵盤滑鼠可自訂"
+  ],
+  "audience": "對遊戲移植、相容性研究或遊戲保存有興趣的開發者與進階玩家",
+  "use_cases": [
+   "把合法取得的 PS5 執行檔轉換後在 Linux 或 Windows 上試跑",
+   "用 Python 診斷工具查看執行報告與效能追蹤",
+   "可能用於遊戲保存與相容性研究"
+  ],
+  "barrier": "code",
+  "barrier_note": "雖有網頁版轉換器，但要實際執行和除錯仍需自行建置並使用命令列",
+  "limitations": "系統函式庫仍未完整實作，遇到不支援的狀態程式會中止；不提供遊戲或韌體，使用者須自行確保來源合法",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

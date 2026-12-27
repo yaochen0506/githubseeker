@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "0ace5ccbf343056885d6",
+ "repo_id": 1365520317,
+ "full_name": "aliyun/ai-agent-handbook",
+ "created_at": "2026-12-28T06:24:00+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "cdecfcab433d9842ea71218bcc135e34cf45d2bdae11d2d4f2978412e1801565",
+ "has_readme": true,
+ "readme_chars": 2484,
+ "content": {
+  "one_liner": "阿里雲和社群共同維護的開源手冊，教你打造企業用的 AI Agent",
+  "features": [
+   "7 篇 30 章教學，從架構、建構到治理與調校",
+   "整理企業實踐案例與工程難題庫",
+   "提供線上實驗與開發者調查報告"
+  ],
+  "audience": "想了解或導入 AI Agent 的工程師、技術主管，以及備課的教師與讀書會",
+  "use_cases": [
+   "自學或組織讀書會，系統性學習企業 AI Agent 工程",
+   "參考企業案例，規劃 Agent 導入的穩定性與成本",
+   "教師用來備課或合作開設企業級 Agent 課程"
+  ],
+  "barrier": "online",
+  "barrier_note": "可線上閱讀或下載中英文 PDF；線上實驗需修改處理邏輯，較適合懂程式的人",
+  "limitations": "內容以簡體中文為主，另有英文版；工程工具與技能仍在籌備中。貢獻涉及企業資料時需先去識別化",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

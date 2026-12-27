@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "3206ec747cd703b0c73b",
+ "repo_id": 531380835,
+ "full_name": "k2-fsa/sherpa-onnx",
+ "created_at": "2026-12-28T06:23:15+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "abf6b4c4f3f1b7b51f472682227ea902272e4eb46664d9d2ba1003248fe411b5",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "不用連網，在手機、電腦或開發板上離線做語音轉文字、文字轉語音等語音處理",
+  "features": [
+   "離線語音辨識與文字轉語音，支援即時串流辨識",
+   "語者分離、語者辨識、人聲偵測與語音降噪",
+   "音源分離、關鍵字偵測、自動加標點與離線翻譯"
+  ],
+  "audience": "想在 App 或硬體裝置加入離線語音功能的開發者，也適合想先試用語音辨識、合成的一般人",
+  "use_cases": [
+   "用現成的字幕產生工具，替影片自動產生字幕",
+   "在 Android 手機上安裝示範 App，離線把說話轉成文字",
+   "在 Raspberry Pi 等開發板上做可能離線運作的語音助理"
+  ],
+  "barrier": "code",
+  "barrier_note": "有網頁試用版和現成 Android App，但要整合進自己的產品需要寫程式",
+  "limitations": "Flutter 文字轉語音 App 的 iOS 版沒有提供現成安裝檔，需要自行從原始碼編譯",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}
