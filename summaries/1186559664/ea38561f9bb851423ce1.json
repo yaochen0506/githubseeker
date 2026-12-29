@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "ea38561f9bb851423ce1",
+ "repo_id": 1186559664,
+ "full_name": "Companion-Inc/feynman",
+ "created_at": "2026-12-29T09:59:05+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "028de174a800b84ce5fce4c54c3e6cbc41ab1eed326e39adf138cd77e56fc695",
+ "has_readme": true,
+ "readme_chars": 2483,
+ "content": {
+  "one_liner": "在命令列執行的開源 AI 研究助理，幫你找論文、做文獻回顧和寫草稿",
+  "features": [
+   "搜尋 arXiv、PubMed 等多個論文資料庫",
+   "文獻回顧、深度研究、論文評論與摘要",
+   "比對論文主張與公開程式碼並記錄資料來源"
+  ],
+  "audience": "研究人員、研究生、需要大量閱讀論文的 AI 或生醫領域工作者",
+  "use_cases": [
+   "針對研究主題整理共識、分歧與未解問題",
+   "摘要一篇論文、程式碼庫或 PDF",
+   "根據研究結果產出論文格式的草稿"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要用命令列安裝和操作，還要登入 AI 模型服務帳號",
+  "limitations": "預設會傳送匿名使用資料，可以關閉；不申請免費 API 金鑰的話，會受到共用的流量限制",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

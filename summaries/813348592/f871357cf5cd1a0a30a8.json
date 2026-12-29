@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "f871357cf5cd1a0a30a8",
+ "repo_id": 813348592,
+ "full_name": "vllm-project/aibrix",
+ "created_at": "2026-12-29T10:00:19+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "4ac83f0bf2a5dd0a8d7edc44029b2997899c0313eb03eee09c6be012bbc74c15",
+ "has_readme": true,
+ "readme_chars": 3673,
+ "content": {
+  "one_liner": "在 Kubernetes 上管理大型語言模型推論服務的控制平台，協助分流與自動擴充",
+  "features": [
+   "相容 OpenAI 的 API 閘道，依引擎即時狀態分配請求",
+   "依佇列長度、KV cache 等指標自動擴充",
+   "支援 vLLM、SGLang、TensorRT-LLM 與 LoRA"
+  ],
+  "audience": "在 Kubernetes 上部署大型語言模型服務的 AI 基礎架構工程師與維運團隊",
+  "use_cases": [
+   "同時服務多個模型或多個副本，並控制成本與延遲",
+   "把多個 LoRA adapter 放在共用的基礎模型上執行",
+   "混用不同 GPU 類型部署推論服務（實驗性功能）"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Kubernetes 叢集、kubectl 命令列操作與 GPU 環境",
+  "limitations": "混用不同 GPU 的功能仍屬實驗性；KubeRay 只在以 Ray 做多節點推論時才需要",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

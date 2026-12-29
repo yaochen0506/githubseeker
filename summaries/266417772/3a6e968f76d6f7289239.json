@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "3a6e968f76d6f7289239",
+ "repo_id": 266417772,
+ "full_name": "SimplifyJobs/Summer2027-Internships",
+ "created_at": "2026-12-29T10:01:28+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "0b256163403880fdfdc40506ca12a26546d68e1b44c98f9e72adc8d74cd7c959",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "每天更新的 2027 年暑期科技業實習職缺清單，涵蓋軟體、資料、AI 等領域",
+  "features": [
+   "依軟體工程、資料科學與 AI、量化金融、硬體等分類列出職缺",
+   "標示是否提供簽證擔保、是否需美國公民、是否已截止",
+   "社群回報加上 Simplify 每小時自動抓取企業徵才頁面"
+  ],
+  "audience": "想申請 2027 年暑期科技業實習的大學生與研究生，特別是以北美職缺為目標的人",
+  "use_cases": [
+   "用 Ctrl+F 搜尋特定公司、地點或職務關鍵字，找到可申請的實習",
+   "每天回來查看新開出的職缺，盡早投遞履歷",
+   "先確認職缺是否提供簽證擔保，篩掉不符資格的機會"
+  ],
+  "barrier": "online",
+  "barrier_note": "直接在 GitHub 頁面瀏覽清單即可，不需安裝；回報職缺則要透過 GitHub issue",
+  "limitations": "許多軟體工程實習只開放幾天就截止；職缺多在美國與加拿大，部分不提供簽證擔保或要求美國公民身分",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "8742bd910e75e6fbbd46",
+ "repo_id": 3390243,
+ "full_name": "servo/servo",
+ "created_at": "2026-12-29T10:01:21+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "9d998cbada52e44efa9debde800c7fbdd690a8d50c1a33c43990956544084998",
+ "has_readme": true,
+ "readme_chars": 3550,
+ "content": {
+  "one_liner": "用 Rust 寫的網頁瀏覽器引擎，可以嵌入其他應用程式裡顯示網頁",
+  "features": [
+   "以 Rust 撰寫的原型瀏覽器引擎",
+   "支援桌面系統、Android 與 OpenHarmony",
+   "附示範瀏覽器 servoshell"
+  ],
+  "audience": "想在自己的應用程式裡嵌入網頁技術的開發者，以及對瀏覽器引擎有興趣的 Rust 開發者",
+  "use_cases": [
+   "開發者在自己的 App 裡嵌入網頁顯示功能",
+   "自行編譯 servoshell 試用這個瀏覽器引擎",
+   "參與開源瀏覽器引擎的開發與貢獻"
+  ],
+  "barrier": "code",
+  "barrier_note": "需安裝 Rust、uv 等開發工具，並用命令列自行編譯",
+  "limitations": "目前仍是原型階段；專案採嚴格的「No AI」政策",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

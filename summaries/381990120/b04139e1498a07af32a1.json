@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "b04139e1498a07af32a1",
+ "repo_id": 381990120,
+ "full_name": "supermosh/supermosh.github.io",
+ "created_at": "2026-12-29T10:00:45+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "92c768a2b889d3696eb2a2157e7d88c9b0c7d72d1b414bd7ab28a778fb885b49",
+ "has_readme": true,
+ "readme_chars": 382,
+ "content": {
+  "one_liner": "直接在瀏覽器裡幫圖片和影片做出 datamosh 故障藝術效果的免費編輯器",
+  "features": [
+   "在瀏覽器中編輯，不用安裝軟體",
+   "可替圖片與影片加上 datamosh 故障效果",
+   "提供教學影片協助上手"
+  ],
+  "audience": "想做故障藝術（glitch art）效果的影像創作者、設計師與一般愛好者",
+  "use_cases": [
+   "把自己拍的影片做成 datamosh 風格的故障特效",
+   "替圖片加上故障效果，可能用於社群貼文或藝術創作"
+  ],
+  "barrier": "online",
+  "barrier_note": "打開網頁版編輯器就能使用，作者表示免費提供",
+  "limitations": "README 未說明",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

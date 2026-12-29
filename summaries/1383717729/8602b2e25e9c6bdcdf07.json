@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "8602b2e25e9c6bdcdf07",
+ "repo_id": 1383717729,
+ "full_name": "misakano7545/workbuddy2api-panel",
+ "created_at": "2026-12-29T09:59:58+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "4552e382f59b0a3d433563d56dac291818afdc63e82d5c1159103838df7764ed",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "把騰訊 WorkBuddy/CodeBuddy 帳號轉成 OpenAI 相容 API 的多帳號閘道",
+  "features": [
+   "多帳號池輪替、故障自動換號與冷卻機制",
+   "自動簽到與完成任務中心的成長任務",
+   "Web 管理面板，可線上改設定並查看日誌"
+  ],
+  "audience": "有多個 CodeBuddy 帳號、想自架 API 給 AI 工具使用的開發者",
+  "use_cases": [
+   "讓 Claude Code、Cursor 等工具透過 OpenAI 相容 API 使用 CodeBuddy 模型",
+   "透過 API 或 MCP 產生圖片與影片",
+   "自動完成帳號簽到與積分任務"
+  ],
+  "barrier": "code",
+  "barrier_note": "需自行架設 Go 服務、編輯設定檔，並以 OAuth 登入 CodeBuddy 帳號",
+  "limitations": "非官方閘道，帳號可能被風控或封禁；上游可能隨時收緊而無法使用；僅限本人帳號私用，維護不定期",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

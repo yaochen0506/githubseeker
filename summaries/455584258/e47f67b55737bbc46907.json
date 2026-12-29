@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "e47f67b55737bbc46907",
+ "repo_id": 455584258,
+ "full_name": "apache/hertzbeat",
+ "created_at": "2026-12-29T10:01:45+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "7a3e19840eb485a1d9fc58acb959029208e0716a68e7e957344af9b9d665d2ff",
+ "has_readme": true,
+ "readme_chars": 6931,
+ "content": {
+  "one_liner": "開源的即時監控平台，集中收集指標與日誌，出狀況時自動發出告警通知",
+  "features": [
+   "免裝 Agent 就能監控資料庫、伺服器、網站等",
+   "告警可透過 Email、Slack、Telegram 等通知",
+   "可建立狀態頁，向使用者公開服務狀態"
+  ],
+  "audience": "需要監控伺服器、資料庫或網站服務的 IT 維運人員、系統管理員與開發團隊",
+  "use_cases": [
+   "監控公司的伺服器與資料庫，異常時自動發送 Slack 或 Email 通知",
+   "建立服務狀態頁，讓使用者即時了解系統是否正常",
+   "透過 OTLP 協定集中收集多個來源的日誌"
+  ],
+  "barrier": "code",
+  "barrier_note": "需自行用 Docker、安裝包或 Kubernetes 架設，並用命令列設定金鑰",
+  "limitations": "新版 Next.js 前端仍屬 alpha 預覽，有已知限制；部署時須自行產生並妥善保存兩組獨立金鑰",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "cb807d7e775f326d863e",
+ "repo_id": 1234232707,
+ "full_name": "rahilp/second-brain-cloudflare",
+ "created_at": "2026-12-29T09:59:52+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "4287dd9f0df65a9d6e5b533abcf230943467172df0a1a1872204409188cacebd",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "架在自己 Cloudflare 帳號上的 AI 共用記憶庫，讓 Claude、ChatGPT 等工具共享記憶",
+  "features": [
+   "依語意搜尋記憶，用詞不同也找得到",
+   "支援 Claude、ChatGPT、Cursor 等 MCP 工具",
+   "團隊版：個人私有層加團隊共享層"
+  ],
+  "audience": "同時使用多個 AI 工具、常要重複交代背景資料的使用者或團隊",
+  "use_cases": [
+   "把專案決策、個人偏好存一次，在不同 AI 工具裡都能叫出來",
+   "透過 Obsidian、Notion、iOS Shortcuts 或瀏覽器擴充功能存筆記",
+   "團隊共享選定的記憶，並替有日期的事項設定提醒"
+  ],
+  "barrier": "install",
+  "barrier_note": "作者表示用桌面 App 約兩分鐘就能建好，不用命令列，但需要 Cloudflare 帳號",
+  "limitations": "內建的 embedding 模型對英文效果最好，可切換多語模式；團隊版目前每個記憶庫只支援一個共享團隊",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

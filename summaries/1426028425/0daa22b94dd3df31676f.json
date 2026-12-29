@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "0daa22b94dd3df31676f",
+ "repo_id": 1426028425,
+ "full_name": "nilres/OpenECraft",
+ "created_at": "2026-12-29T10:00:24+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "1abd9575295bbd5bf9806639a9e4cbfa35bdcd7ee1751112f4a7faed16264ffa",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "開源的電機設計軟體，可畫電路圖、產生報表，並以 3D 配置控制盤",
+  "features": [
+   "依設備繪製電路圖，內建約 330 個 IEC 60617 符號",
+   "3D 控制盤配置、虛擬配線與盤內溫度熱圖",
+   "電路模擬、線徑計算與報表、PDF 等匯出"
+  ],
+  "audience": "電機工程師、控制盤設計與配線人員、工業自動化及 PLC 相關從業者",
+  "use_cases": [
+   "為馬達啟動或輸送帶等設備繪製電路圖與材料清單",
+   "規劃控制盤內元件 3D 配置，並在平板上逐條引導配線",
+   "建築配電與太陽能系統的單線圖與電箱規劃"
+  ],
+  "barrier": "online",
+  "barrier_note": "有網頁版編輯器可直接在瀏覽器使用，也可在 Windows、Linux、macOS 執行；專案伺服器需帳號",
+  "limitations": "網頁版存檔是下載專案檔；共享專案的專案伺服器需要帳號；其他限制 README 未說明",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

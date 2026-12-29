@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "56be0918b5163e2743a6",
+ "repo_id": 143455116,
+ "full_name": "google/filament",
+ "created_at": "2026-12-29T09:59:10+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "46b9c1770dd60dd9fa0f3dfe233034d252c24273b6052d37a734b1b9a7411590",
+ "has_readme": true,
+ "readme_chars": 10479,
+ "content": {
+  "one_liner": "讓 App 和網頁即時畫出逼真 3D 畫面的跨平台渲染引擎",
+  "features": [
+   "支援 Android、iOS、桌機與網頁瀏覽器",
+   "以物理為基礎的光影、陰影與後製特效",
+   "可載入 glTF 2.0 3D 模型與動畫"
+  ],
+  "audience": "需要在 App、遊戲或網頁中呈現 3D 畫面的開發者與圖學工程師",
+  "use_cases": [
+   "在 Android 或 iOS App 中顯示逼真的 3D 模型",
+   "在網頁上用 WebGL 呈現 glTF 3D 物件",
+   "可能用於商品 3D 展示或 3D 檢視器開發"
+  ],
+  "barrier": "code",
+  "barrier_note": "需會用 C++、Java 或 JavaScript 寫程式，並搭配材質編譯工具 matc",
+  "limitations": "工具版本須與執行函式庫同一版；iOS 需 11.0 以上；環境貼圖須先前處理；非 Google 官方支援產品",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

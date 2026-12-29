@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "bc8ceb2f7b954b106182",
+ "repo_id": 1416150149,
+ "full_name": "UCSLabs/mailcraft",
+ "created_at": "2026-12-29T10:00:35+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "f211d4e2db4524a30fe223702bfac7b656e63dd167c3d1e09c51810787798dad",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "用 Rust 從頭打造、介面仿 Outlook 的開源郵件、行事曆與聯絡人軟體",
+  "features": [
+   "支援 Microsoft 365、Gmail 與 IMAP 信箱",
+   "行事曆可排會議、週期行程與提醒",
+   "可匯入 Outlook .pst 檔並提供 MCP"
+  ],
+  "audience": "習慣 Outlook 操作、想找開源替代品的上班族，以及 Windows、macOS、Linux 使用者",
+  "use_cases": [
+   "用一個程式管理公司 Microsoft 365 與個人 Gmail 信箱",
+   "從舊的 Outlook .pst 檔把郵件、聯絡人和行事曆搬過來",
+   "可能讓 AI 助理透過 MCP 幫忙整理信件或排行程"
+  ],
+  "barrier": "install",
+  "barrier_note": "下載對應系統的安裝檔即可，但安裝檔還沒簽章，需要手動允許執行",
+  "limitations": "目前是公開測試版；還不能加密或簽署寄出的信件，也不能開啟加密郵件；多數語言介面仍是預覽版",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

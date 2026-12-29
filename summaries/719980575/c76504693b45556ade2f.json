@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "c76504693b45556ade2f",
+ "repo_id": 719980575,
+ "full_name": "ashishps1/awesome-low-level-design",
+ "created_at": "2026-12-29T10:01:33+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "0d947e43821422754476736871336b4205aae0ed02e1e156bdadccb3af637f92",
+ "has_readme": true,
+ "readme_chars": 4409,
+ "content": {
+  "one_liner": "免費學習低階設計（LLD）與物件導向設計，準備軟體工程師面試的資源整理",
+  "features": [
+   "整理 OOP 基礎、SOLID 原則與設計模式",
+   "涵蓋 UML 圖與並行、多執行緒概念",
+   "分難易度收錄停車場、電梯等面試設計題"
+  ],
+  "audience": "準備軟體工程師面試的求職者、想學物件導向設計的程式學習者",
+  "use_cases": [
+   "準備 LLD 面試時練習停車場、ATM 等常見設計題",
+   "系統性複習設計模式與 SOLID 原則",
+   "學習並行程式概念，如死結、生產者-消費者模式"
+  ],
+  "barrier": "code",
+  "barrier_note": "可直接在網頁閱讀，但內容需具備程式設計基礎才看得懂",
+  "limitations": "README 未說明",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

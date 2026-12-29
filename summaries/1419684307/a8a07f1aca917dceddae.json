@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "a8a07f1aca917dceddae",
+ "repo_id": 1419684307,
+ "full_name": "ZIDAN44/mailcraft",
+ "created_at": "2026-12-29T09:59:16+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "4a29d218a7269d100aced72ff8830f45395af57a8f8da0ddbdb74d373954e1cc",
+ "has_readme": true,
+ "readme_chars": 7740,
+ "content": {
+  "one_liner": "免費開源、操作方式像 Outlook 的電子郵件軟體，郵件存在自己電腦上可離線使用",
+  "features": [
+   "類似 Outlook 的三欄介面、功能區與快捷鍵",
+   "支援 IMAP、POP、Exchange，可開啟 .pst 檔",
+   "行事曆、通訊錄、離線搜尋與郵件加密"
+  ],
+  "audience": "想找 Outlook 替代品、重視隱私或需要離線收發信的一般使用者與企業",
+  "use_cases": [
+   "不用 Outlook 也能開啟舊的 .pst 郵件備份檔",
+   "把 Gmail、Microsoft 等多個信箱集中在一起管理",
+   "放在 USB 隨身碟以免安裝方式攜帶使用"
+  ],
+  "barrier": "install",
+  "barrier_note": "下載 Windows、macOS 或 Linux 安裝檔即可使用，需要有自己的郵件帳號",
+  "limitations": "瀏覽器版只支援 JMAP 帳號；不會自動排程備份；備份時需先關閉程式",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

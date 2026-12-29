@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "2d1d04832813c4dfd63b",
+ "repo_id": 1434676402,
+ "full_name": "2hjaito/davish",
+ "created_at": "2026-12-29T10:01:39+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "f39d381d5f9e987289c8f801bff90a2230d1723a774c3c33d6e2fd9d775249f1",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "用 SSH 連上 Linux 伺服器，用像電腦桌面一樣的介面管理它",
+  "features": [
+   "終端機、SFTP 檔案管理、編輯器整合在同一個桌面",
+   "管理 Docker、systemd 服務、日誌、cron 與 nginx",
+   "監看 CPU、記憶體、磁碟與登入安全狀態"
+  ],
+  "audience": "需要管理 Linux 伺服器的系統管理員、DevOps 工程師與自架伺服器的玩家",
+  "use_cases": [
+   "在同一個視窗管理多台伺服器，並拖曳檔案在伺服器之間複製",
+   "查看並重新啟動伺服器上的 Docker 容器或系統服務",
+   "檢查失敗登入紀錄並調整 ufw 防火牆規則"
+  ],
+  "barrier": "install",
+  "barrier_note": "需下載安裝 App，並要有可用 SSH 連線的伺服器與帳號，懂基本伺服器概念",
+  "limitations": "macOS 版尚未簽署需手動允許開啟；Android 與 iOS 為預覽版，iOS 需自行側載或編譯",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

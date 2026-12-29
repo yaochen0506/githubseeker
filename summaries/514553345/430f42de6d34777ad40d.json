@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "430f42de6d34777ad40d",
+ "repo_id": 514553345,
+ "full_name": "OrcaSlicer/OrcaSlicer",
+ "created_at": "2026-12-29T10:00:50+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "1b6b2ee7e30f532a3ff703ab81ea75d73b8c4715f785a9b68c3d51f2af0f08c9",
+ "has_readme": true,
+ "readme_chars": 8238,
+ "content": {
+  "one_liner": "開源的 3D 列印切片軟體，把 3D 模型轉成印表機能讀的 G-code",
+  "features": [
+   "溫度塔、流量、回抽等多種校正工具",
+   "支援 Bambu Lab、Prusa、Creality 等多款印表機",
+   "可透過 Klipper、OctoPrint 遠端控制"
+  ],
+  "audience": "擁有 3D 印表機的玩家、創客，以及想精細調整列印品質的使用者",
+  "use_cases": [
+   "把下載或自己設計的模型切片，送到 3D 印表機列印",
+   "用內建校正工具調整新線材的溫度與流量",
+   "透過網路遠端控制 Klipper 或 OctoPrint 印表機"
+  ],
+  "barrier": "install",
+  "barrier_note": "需下載安裝桌面軟體，支援 Windows、macOS、Linux，不用寫程式",
+  "limitations": "有假冒官網散布危險下載，請認明官方來源；Windows 可能需另裝執行環境；Bambu 網路外掛為非開源元件",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

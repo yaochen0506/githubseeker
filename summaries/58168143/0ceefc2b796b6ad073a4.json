@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "0ceefc2b796b6ad073a4",
+ "repo_id": 58168143,
+ "full_name": "PixarAnimationStudios/OpenUSD",
+ "created_at": "2026-12-29T10:01:13+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "d649161ed62eb5cebe97fa1a5c38220320fdaf5ab764196de27ea3701d329bb4",
+ "has_readme": true,
+ "readme_chars": 6754,
+ "content": {
+  "one_liner": "Pixar 開源的 3D 場景描述格式與工具，方便不同繪圖軟體交換場景資料",
+  "features": [
+   "建立、讀取與串流帶時間資訊的 3D 場景資料",
+   "提供 Python 綁定與 usdview 場景檢視工具",
+   "支援 Linux、macOS、Windows、iOS 與 WebAssembly"
+  ],
+  "audience": "3D 動畫、視覺特效與遊戲產業的軟體開發者和技術美術人員",
+  "use_cases": [
+   "在不同 3D 繪圖軟體之間交換場景資料",
+   "用 usdview 開啟並檢視 USD 場景檔案",
+   "把 USD 函式庫嵌入 iOS、visionOS 或網頁應用程式"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 C++ 編譯器、CMake，並用命令列執行建置腳本自行編譯",
+  "limitations": "iOS 與 Wasm 版不含 Python 與命令列工具；Windows ARM64 不支援 usdview；Apple Framework 仍屬實驗",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}
