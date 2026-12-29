@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "3f16a7a691915bf4d207",
+ "repo_id": 1144520675,
+ "full_name": "Alishahryar1/free-claude-code",
+ "created_at": "2026-12-30T07:46:03+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "1e36ab25597ce2dbd2c258eb76b484c1a8a8f0f65e4f44e1be63fac7cc4bee67",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "把 Claude Code 等 AI 寫程式工具接到各家免費或付費模型的轉接伺服器",
+  "features": [
+   "支援 12 種 AI 寫程式工具與 61 家模型供應商",
+   "可從終端機、IDE、手機或瀏覽器使用",
+   "自動重試與模型、API 金鑰備援切換"
+  ],
+  "audience": "想用 Claude Code、Codex 等 AI 寫程式工具，但想換用其他或免費模型的開發者",
+  "use_cases": [
+   "讓 Claude Code 改用 NVIDIA NIM 等免費額度的模型",
+   "透過 Discord 或 Telegram 用手機和語音指揮寫程式工具",
+   "供應商斷線時自動切換到備用模型繼續工作"
+  ],
+  "barrier": "code",
+  "barrier_note": "需用命令列安裝，並申請供應商 API 金鑰，搭配寫程式工具使用",
+  "limitations": "非 Anthropic 官方專案；免費額度由各供應商決定且可能變動；預設只接受本機連線",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

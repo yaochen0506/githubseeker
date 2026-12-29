@@ -1,7 +1,7 @@
 {
  "schema_version": "1",
  "prompt_version": "e1",
- "updated_at": "2026-12-29T09:59:00+08:00",
+ "updated_at": "2026-12-30T07:44:36+08:00",
  "repos": {
   "8514": {
    "category": "dev-tools",
@@ -621,6 +621,12 @@
    "full_name": "node-red/node-red",
    "classified_at": "2026-12-07T08:18:55+08:00"
   },
+  "12849977": {
+   "category": "dev-tools",
+   "exclude_reason": null,
+   "full_name": "recastnavigation/recastnavigation",
+   "classified_at": "2026-12-30T07:44:36+08:00"
+  },
   "12888993": {
    "category": "fun-creative",
    "exclude_reason": null,
@@ -933,6 +939,12 @@
    "full_name": "ocornut/imgui",
    "classified_at": "2026-12-10T15:41:38+08:00"
   },
+  "22711503": {
+   "category": "dev-tools",
+   "exclude_reason": null,
+   "full_name": "gcc-mirror/gcc",
+   "classified_at": "2026-12-30T07:44:36+08:00"
+  },
   "22790488": {
    "category": "learning",
    "exclude_reason": null,
@@ -1226,6 +1238,12 @@
    "exclude_reason": null,
    "full_name": "pytest-dev/pytest",
    "classified_at": "2026-12-21T05:41:35+08:00"
+  },
+  "37770961": {
+   "category": "fun-creative",
+   "exclude_reason": null,
+   "full_name": "turanszkij/WickedEngine",
+   "classified_at": "2026-12-30T07:44:36+08:00"
   },
   "37844001": {
    "category": "fun-creative",
@@ -1700,6 +1718,12 @@
    "exclude_reason": null,
    "full_name": "esokolov/ml-course-hse",
    "classified_at": "2026-11-26T09:50:05+08:00"
+  },
+  "67508428": {
+   "category": "everyday-tools",
+   "exclude_reason": null,
+   "full_name": "jgraph/drawio",
+   "classified_at": "2026-12-30T07:44:36+08:00"
   },
   "67641996": {
    "category": "dev-tools",
@@ -2793,6 +2817,12 @@
    "full_name": "NVIDIA-NeMo/Speech",
    "classified_at": "2026-11-04T07:26:38+08:00"
   },
+  "202890778": {
+   "category": "dev-tools",
+   "exclude_reason": null,
+   "full_name": "chakra-ui/chakra-ui",
+   "classified_at": "2026-12-30T07:44:36+08:00"
+  },
   "203587744": {
    "category": "dev-tools",
    "exclude_reason": null,
@@ -3135,6 +3165,12 @@
    "full_name": "niedev/RTranslator",
    "classified_at": "2026-12-06T08:10:52+08:00"
   },
+  "252813491": {
+   "category": "security-network",
+   "exclude_reason": null,
+   "full_name": "projectdiscovery/nuclei",
+   "classified_at": "2026-12-30T07:44:36+08:00"
+  },
   "253044228": {
    "category": "security-network",
    "exclude_reason": null,
@@ -3362,6 +3398,12 @@
    "exclude_reason": null,
    "full_name": "XIU2/CloudflareSpeedTest",
    "classified_at": "2026-11-04T07:26:38+08:00"
+  },
+  "292065578": {
+   "category": "everyday-tools",
+   "exclude_reason": null,
+   "full_name": "qarmin/czkawka",
+   "classified_at": "2026-12-30T07:44:36+08:00"
   },
   "296416761": {
    "category": "dev-tools",
@@ -5091,6 +5133,12 @@
    "full_name": "QuantumNous/new-api",
    "classified_at": "2026-12-14T16:00:18+08:00"
   },
+  "717491059": {
+   "category": "everyday-tools",
+   "exclude_reason": null,
+   "full_name": "codeforreal1/compressO",
+   "classified_at": "2026-12-30T07:44:36+08:00"
+  },
   "718665019": {
    "category": "ai-models",
    "exclude_reason": null,
@@ -6219,6 +6267,12 @@
    "full_name": "google/adk-java",
    "classified_at": "2026-12-20T05:24:34+08:00"
   },
+  "979115477": {
+   "category": "ai-agents",
+   "exclude_reason": null,
+   "full_name": "bytedance/deer-flow",
+   "classified_at": "2026-12-30T07:44:36+08:00"
+  },
   "979392131": {
    "category": "ai-agents",
    "exclude_reason": null,
@@ -6422,6 +6476,12 @@
    "exclude_reason": null,
    "full_name": "zhouxiaoka/autoclip",
    "classified_at": "2026-11-20T08:39:54+08:00"
+  },
+  "1016323751": {
+   "category": "ai-models",
+   "exclude_reason": null,
+   "full_name": "google/langextract",
+   "classified_at": "2026-12-30T07:44:36+08:00"
   },
   "1017945204": {
    "category": "everyday-tools",
@@ -8169,6 +8229,12 @@
    "full_name": "earthtojake/text-to-cad",
    "classified_at": "2026-12-15T01:23:50+08:00"
   },
+  "1218231004": {
+   "category": "dev-tools",
+   "exclude_reason": null,
+   "full_name": "NVIDIA/cuda-rust",
+   "classified_at": "2026-12-30T07:44:36+08:00"
+  },
   "1219009070": {
    "category": "ai-agents",
    "exclude_reason": null,
@@ -8469,6 +8535,12 @@
    "full_name": "openhackai/OpenHack",
    "classified_at": "2026-12-21T05:41:35+08:00"
   },
+  "1248194723": {
+   "category": "everyday-tools",
+   "exclude_reason": null,
+   "full_name": "AprilNEA/OpenLogi",
+   "classified_at": "2026-12-30T07:44:36+08:00"
+  },
   "1249703818": {
    "category": "security-network",
    "exclude_reason": null,
@@ -8600,6 +8672,12 @@
    "exclude_reason": null,
    "full_name": "vorssaint/vorssaint-utils",
    "classified_at": "2026-11-04T07:27:02+08:00"
+  },
+  "1267945262": {
+   "category": "fun-creative",
+   "exclude_reason": null,
+   "full_name": "MatthewPDingle/GTOpen",
+   "classified_at": "2026-12-30T07:44:36+08:00"
   },
   "1268895491": {
    "category": "ai-agents",
@@ -10137,6 +10215,12 @@
    "full_name": "deepseek-ai/DeepInfer",
    "classified_at": "2026-11-04T07:27:17+08:00"
   },
+  "1422648476": {
+   "category": "everyday-tools",
+   "exclude_reason": null,
+   "full_name": "herdrdev/herdr-app",
+   "classified_at": "2026-12-30T07:44:36+08:00"
+  },
   "1422812660": {
    "category": "fun-creative",
    "exclude_reason": null,
@@ -10172,6 +10256,12 @@
    "exclude_reason": null,
    "full_name": "armanlife/arman-vpn-client",
    "classified_at": "2026-12-23T07:13:00+08:00"
+  },
+  "1424671157": {
+   "category": "ai-agents",
+   "exclude_reason": null,
+   "full_name": "shinyobjectz/raea",
+   "classified_at": "2026-12-30T07:44:36+08:00"
   },
   "1424672984": {
    "category": "ai-models",
@@ -10316,6 +10406,12 @@
    "exclude_reason": null,
    "full_name": "andyhuo520/digital-human-koubo",
    "classified_at": "2026-11-22T07:21:05+08:00"
+  },
+  "1433985108": {
+   "category": "fun-creative",
+   "exclude_reason": null,
+   "full_name": "physicsdolphin/nv-uefi-unlocker",
+   "classified_at": "2026-12-30T07:44:36+08:00"
   },
   "1434024108": {
    "category": "everyday-tools",
@@ -11691,6 +11787,12 @@
    "full_name": "khang99kl/ai-pentest",
    "classified_at": "2026-12-25T07:00:49+08:00"
   },
+  "1508117110": {
+   "category": "ai-agents",
+   "exclude_reason": null,
+   "full_name": "LiteLoaderCC/LiteloaderCC",
+   "classified_at": "2026-12-30T07:44:36+08:00"
+  },
   "1508287736": {
    "category": "ai-models",
    "exclude_reason": null,
@@ -11805,11 +11907,41 @@
    "full_name": "farrashaykar/not-just-x",
    "classified_at": "2026-12-29T09:59:00+08:00"
   },
+  "1514814516": {
+   "category": "everyday-tools",
+   "exclude_reason": null,
+   "full_name": "NarYuki/Droidmony",
+   "classified_at": "2026-12-30T07:44:36+08:00"
+  },
   "1515372708": {
    "category": "excluded",
    "exclude_reason": "piracy",
    "full_name": "Lavenderbytreat/Lossless-Scaling-Desktop",
    "classified_at": "2026-12-29T09:59:00+08:00"
+  },
+  "1516168762": {
+   "category": "dev-tools",
+   "exclude_reason": null,
+   "full_name": "constantterm/gln",
+   "classified_at": "2026-12-30T07:44:36+08:00"
+  },
+  "1516370892": {
+   "category": "dev-tools",
+   "exclude_reason": null,
+   "full_name": "Hyori14/Test",
+   "classified_at": "2026-12-30T07:44:36+08:00"
+  },
+  "1516403733": {
+   "category": "ai-agents",
+   "exclude_reason": null,
+   "full_name": "andrew-babo/gflow4ai",
+   "classified_at": "2026-12-30T07:44:36+08:00"
+  },
+  "1517209808": {
+   "category": "excluded",
+   "exclude_reason": "piracy",
+   "full_name": "FogTsuchikage/Lossless-Scaling-Desktop",
+   "classified_at": "2026-12-30T07:44:36+08:00"
   }
  }
 }

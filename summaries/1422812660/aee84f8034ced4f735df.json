@@ -1,0 +1,32 @@
+{
+ "schema_version": "1",
+ "cache_key": "aee84f8034ced4f735df",
+ "repo_id": 1422812660,
+ "full_name": "Sq00ky/Supra-iDrive6-Android-Auto",
+ "created_at": "2026-12-30T07:46:38+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "c6fdb1fccfa51045b3b24d076c3d0c82687cc8e566e73da8e05b7d242a99a02c",
+ "has_readme": true,
+ "readme_chars": 4138,
+ "content": {
+  "one_liner": "讓 Toyota Supra（J29）與 BMW iDrive6 原廠車機直接執行 Android Auto",
+  "features": [
+   "在 NBT Evo 車機上原生執行 Android Auto",
+   "免費提供，禁止販售或搭售",
+   "可用 SSH 與 SCP 將程式傳進車機安裝"
+  ],
+  "audience": "擁有 J29 Toyota Supra 或 BMW iDrive6 車機、熟悉 SSH 操作的 Android 手機車主",
+  "use_cases": [
+   "Supra 車主不必加裝外接 MMI 盒，就能在原廠螢幕使用 Android Auto",
+   "BMW iDrive6 車主可能可以用來改裝車機，加入 Android Auto 功能"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要取得車機 SSH 權限、Ethernet 轉 OBD2 線和電腦，還要會用命令列操作",
+  "limitations": "不支援 bench setup 與改裝車機，也不保證硬體相容；操作失誤可能需要原廠重刷。與 AAIDrive 同時執行可能會出問題",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

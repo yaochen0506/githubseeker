@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "3083bde8e4e7c3fe1f75",
+ "repo_id": 913030762,
+ "full_name": "vxcontrol/pentagi",
+ "created_at": "2026-12-30T07:47:06+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "5df697669b0482974ee89f69591ce9936688eb7b1530fb6e0cb8828f87147f35",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "用多個 AI 代理人自動執行滲透測試並產出弱點報告的自架系統",
+  "features": [
+   "用白話描述目標，AI 代理人團隊自動規劃與執行測試",
+   "在隔離的 Docker 環境執行 nmap 等 20 多種工具",
+   "產生弱點報告，支援 Markdown 與 PDF 下載"
+  ],
+  "audience": "資安工程師、滲透測試人員、研究人員與紅隊，且僅限用於已獲授權的測試",
+  "use_cases": [
+   "對已授權的目標進行自動化滲透測試並取得報告",
+   "在自己的伺服器上搭配本地模型做資安測試，資料不外流",
+   "透過 REST 或 GraphQL API 把測試流程自動化"
+  ],
+  "barrier": "code",
+  "barrier_note": "需用安裝程式架設 Docker Compose 環境，並設定 LLM 服務的 API 金鑰或本地模型",
+  "limitations": "僅限授權測試使用；不是 BAS 或攻擊模擬產品；報告不支援 JSON 匯出；部分功能僅 Enterprise 版提供",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

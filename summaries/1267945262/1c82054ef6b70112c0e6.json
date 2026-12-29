@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "1c82054ef6b70112c0e6",
+ "repo_id": 1267945262,
+ "full_name": "MatthewPDingle/GTOpen",
+ "created_at": "2026-12-30T07:45:21+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "b596c52fc90f9d11388958c0c3c62c6a6674e8e623eed9bde53e6f1a6f923880",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "在自己電腦上跑的開源德州撲克 GTO 解算器，用瀏覽器操作",
+  "features": [
+   "單挑翻牌後精確解算，支援節點鎖定",
+   "2 到 9 人翻牌前解算，含抽水、ICM 等",
+   "匯入手牌紀錄，對照解算結果找出漏洞"
+  ],
+  "audience": "想研究德州撲克 GTO 策略的現金桌或錦標賽玩家",
+  "use_cases": [
+   "研究某個翻牌局面雙方的最佳下注策略",
+   "載入自己打過的手牌，看哪些決策損失最多大盲",
+   "針對特定類型對手模型計算最大剝削打法"
+  ],
+  "barrier": "install",
+  "barrier_note": "提供 Windows 與 Mac 安裝檔，Linux 或想用最新功能需自行編譯",
+  "limitations": "大型解算樹需大量記憶體；Mac 安裝版只用 CPU；3 人、4 人翻牌後仍為 beta；翻牌前不實際解算翻牌",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "c238f64d5f75719eb6fb",
+ "repo_id": 1516403733,
+ "full_name": "andrew-babo/gflow4ai",
+ "created_at": "2026-12-30T07:45:32+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "4210ff3731079e8e297c4c88e8b315024f209da5c06df19e0f75a2f2eadb34ca",
+ "has_readme": true,
+ "readme_chars": 11916,
+ "content": {
+  "one_liner": "讓 AI 助理用你自己的 Google Flow 帳號產生圖片和影片的 Windows 軟體",
+  "features": [
+   "文字生成圖片、影片，還能延長、編輯或提高影片解析度",
+   "工作排隊、多帳號輪流處理，並可設定點數上限",
+   "提供 MCP 與 REST API，讓 Claude 等 AI 助理操作"
+  ],
+  "audience": "有 Google Flow 帳號、想大量產生 AI 圖片或影片，或想讓 AI 助理代勞的 Windows 使用者",
+  "use_cases": [
+   "一次輸入多段提示詞，讓多個 Google 帳號輪流產生影片",
+   "在 Claude 或 Cursor 中下指令，自動產生圖片並存到電腦",
+   "管理角色肖像與配音，在影片中重複使用角色"
+  ],
+  "barrier": "install",
+  "barrier_note": "需 Windows 10 / 11 與 Chrome，並安裝軟體、登入 Google 帳號；連接 AI 助理需另外設定",
+  "limitations": "公開測試版，非 Google 官方產品；會消耗 Flow 點數，Google 改版網站時可能失效，使用自動化的帳號可能被限制",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

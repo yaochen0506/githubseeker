@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "0870192da32c5ffafd95",
+ "repo_id": 292065578,
+ "full_name": "qarmin/czkawka",
+ "created_at": "2026-12-30T07:46:32+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "ec9b0cc2c0f51165c02174266d0597d58ff27d2a4beb6667495143abb4ac198d",
+ "has_readme": true,
+ "readme_chars": 11392,
+ "content": {
+  "one_liner": "免費開源的硬碟清理工具，幫你找出重複檔案、相似圖片和空資料夾",
+  "features": [
+   "找出重複檔案、空檔案、空資料夾與暫存檔",
+   "比對相似圖片、影片與音樂",
+   "用圖表顯示硬碟空間使用狀況並快速搜尋檔案"
+  ],
+  "audience": "硬碟空間不夠、想整理大量照片影片音樂的一般電腦或 Android 使用者",
+  "use_cases": [
+   "清掉電腦裡重複的照片與檔案，釋放硬碟空間",
+   "找出解析度不同或加了浮水印的相似圖片",
+   "查看哪些資料夾最占空間，再決定要刪除什麼"
+  ],
+  "barrier": "install",
+  "barrier_note": "需下載 Krokiet 預先編譯版或可攜版，支援 Windows、macOS、Linux 與 Android",
+  "limitations": "舊版 Czkawka GTK 介面已停止發布，建議改用 Krokiet；Android 版沒有影片工具；只信任官方來源",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

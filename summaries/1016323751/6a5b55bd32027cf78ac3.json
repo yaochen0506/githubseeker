@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "6a5b55bd32027cf78ac3",
+ "repo_id": 1016323751,
+ "full_name": "google/langextract",
+ "created_at": "2026-12-30T07:46:08+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "04a5032400cbed83f60be4d3dbdd82f48f973598db434d7412b5fc646cc58ef3",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "用大型語言模型從一般文字中抓出重點，整理成結構化資料的 Python 工具",
+  "features": [
+   "每筆擷取結果都標出在原文中的確切位置",
+   "產生互動式 HTML 檔，在原文中檢視擷取結果",
+   "支援 Gemini、OpenAI 與 Ollama 本機模型"
+  ],
+  "audience": "需要從大量文件整理資料的 Python 開發者、資料分析與研究人員",
+  "use_cases": [
+   "從病歷文字中擷取藥名、劑量與用藥途徑",
+   "把放射科報告整理成結構化格式",
+   "從整本小說中找出人物、情緒與關係"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要寫 Python 程式；使用 Gemini 或 OpenAI 要有 API 金鑰，或自行安裝 Ollama",
+  "limitations": "模型偶爾會擷取到範例而非原文內容；準確度取決於所選模型與提示；醫療範例不能當作醫療建議",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

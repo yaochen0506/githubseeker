@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "e8b3b8179c59e2077900",
+ "repo_id": 1220937125,
+ "full_name": "orailnoor/cross-platform-llm-client",
+ "created_at": "2026-12-30T07:46:15+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "2d6ca80f6d51a5bc31c16cd4fe821e347c90285a88613dcff3d53e8d75a57154",
+ "has_readme": true,
+ "readme_chars": 6037,
+ "content": {
+  "one_liner": "能在手機上離線跑 AI 模型，也能切換到雲端 AI 服務的聊天 App",
+  "features": [
+   "在 Android／iOS 手機上下載 GGUF 模型離線聊天",
+   "可切換 OpenAI、Anthropic、Gemini、Kimi 雲端服務",
+   "支援文字加圖片的對話，聊天紀錄存在本機"
+  ],
+  "audience": "重視隱私、想在手機上離線使用 AI 聊天，或想在同一個 App 使用多家雲端 AI 的人",
+  "use_cases": [
+   "沒有網路時，用手機上已下載的模型和 AI 聊天",
+   "需要更強的模型時，填入 API 金鑰改用雲端 AI 服務",
+   "傳照片給 AI，請它看圖回答問題"
+  ],
+  "barrier": "install",
+  "barrier_note": "Android 需安裝 APK；iOS 需在電腦裝 AltServer 側載；雲端模式需自備 API 金鑰",
+  "limitations": "網頁版只能用雲端；iOS 側載 App 7 天後到期需要重新整理；本機模型很吃記憶體，iOS 建議用 iPad；任務功能還在開發中",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

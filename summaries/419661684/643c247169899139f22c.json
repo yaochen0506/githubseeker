@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "643c247169899139f22c",
+ "repo_id": 419661684,
+ "full_name": "DataTalksClub/data-engineering-zoomcamp",
+ "created_at": "2026-12-30T07:46:59+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "997e788e06ff2a0a5004b217c57224179fccc4341f4693b8ff20c6cad07b49ae",
+ "has_readme": true,
+ "readme_chars": 8292,
+ "content": {
+  "one_liner": "免費 12 週線上課程，教你從零打造完整的資料管線",
+  "features": [
+   "預錄影片搭配 GitHub 教材與實作作業",
+   "涵蓋 dbt、Docker、DuckDB 等業界工具",
+   "期末專題、同儕互評，完成可拿證書"
+  ],
+  "audience": "想學資料工程的開發者、資料分析師與資料科學家，需有基本程式與 SQL 基礎",
+  "use_cases": [
+   "參加 2027 年 1 月開始的梯次，跟著進度交作業拿證書",
+   "隨時自學，做出可放進作品集的資料管線專案",
+   "可能用於轉職資料工程前的系統性學習"
+  ],
+  "barrier": "code",
+  "barrier_note": "影片可直接看，但實作需會寫程式、懂 SQL，並在電腦上安裝 Docker 等工具",
+  "limitations": "課程為英文；自學者的作業不計分也不能拿證書，證書需在梯次期間完成期末專題與互評",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

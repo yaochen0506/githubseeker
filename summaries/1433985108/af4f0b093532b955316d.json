@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "af4f0b093532b955316d",
+ "repo_id": 1433985108,
+ "full_name": "physicsdolphin/nv-uefi-unlocker",
+ "created_at": "2026-12-30T07:44:52+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "80aeb1a679a80d76e1a8e23f43b5f74aeea565b61c7f35f830541104a368c92d",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "在驅動載入前解除 NVIDIA 顯卡 Tensor 運算限制的工具",
+  "features": [
+   "從 USB 開機解鎖，不需刷寫 VBIOS，斷電後恢復原狀",
+   "作者表示可提升 FP16 / BF16 / TF32 等張量運算效能",
+   "支援 Windows、Linux 等可 EFI 開機的系統"
+  ],
+  "audience": "使用 GTX 16、RTX 20 / 30 / 40 系列顯卡並想提升 AI 運算效能的進階使用者",
+  "use_cases": [
+   "解除顯卡張量運算限制以加速 AI 運算",
+   "可能用於加快 AI 圖像或影片生成",
+   "可能用於提升 LLM 推理速度"
+  ],
+  "barrier": "code",
+  "barrier_note": "需製作 FAT32 開機 USB、關閉 Secure Boot 並執行指令稿",
+  "limitations": "不支援 Pascal 及更早、GA100、RTX 50；睡眠或關機後解鎖可能失效，部分機型需每次開機重跑",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

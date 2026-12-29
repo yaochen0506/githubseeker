@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "e29e41c87f69baae5fb7",
+ "repo_id": 1135212071,
+ "full_name": "coreyhaines31/marketingskills",
+ "created_at": "2026-12-30T07:45:09+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "ad222ce981d6bb74a485187b89a25d08297737fcd1bba8b480b6a679b865f6fc",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "一套行銷技能包，讓 Claude Code 等 AI 助理幫忙做 SEO、文案與轉換優化",
+  "features": [
+   "提供數十個行銷技能，如 SEO、文案、廣告、定價",
+   "以 product-marketing 技能作為共用的產品背景",
+   "支援 Claude Code、Codex、Cursor 等 AI 工具"
+  ],
+  "audience": "懂一點技術的行銷人員、新創創辦人，以及會使用 AI 程式助理的人",
+  "use_cases": [
+   "請 AI 助理改寫首頁或定價頁文案",
+   "健檢網站 SEO，或規劃怎樣被 AI 回答引用",
+   "規劃 A/B 測試、Email 自動化流程或產品上市計畫"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會用終端機，並安裝 Claude Code、Cursor 等支援 Agent Skills 的 AI 工具",
+  "limitations": "README 未說明明確限制；列出的合作夥伴工具屬於另外的服務，部分需要付費",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

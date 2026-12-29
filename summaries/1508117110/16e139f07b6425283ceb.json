@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "16e139f07b6425283ceb",
+ "repo_id": 1508117110,
+ "full_name": "LiteLoaderCC/LiteloaderCC",
+ "created_at": "2026-12-30T07:45:53+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "2ec83af4dcabe59ca76e2dff3c8b336549840e78b13a091c8804b37f7421190b",
+ "has_readme": true,
+ "readme_chars": 3639,
+ "content": {
+  "one_liner": "替 Claude 桌面版加裝外掛的開源框架，內建查看設備檢查項的外掛",
+  "features": [
+   "Anti Check 外掛：查看設備檢查項與本機取值",
+   "自動關閉 Claude Code 遙測與非必要連線",
+   "管理外掛，可看網路請求、按 F12 開開發者工具"
+  ],
+  "audience": "使用 Claude 桌面版、想了解它回傳哪些資料或想自行擴充功能的使用者與開發者",
+  "use_cases": [
+   "查看 Claude 桌面版讀取了哪些本機資料，例如時區、語系",
+   "一次關閉 Claude Code 的使用統計與錯誤回報",
+   "用 Network Inspector 查看桌面版送出的網路請求"
+  ],
+  "barrier": "install",
+  "barrier_note": "需下載安裝器並修改本機 Claude 桌面版檔案，支援 Windows、macOS、Linux",
+  "limitations": "非官方專案；安裝程式未經簽章或公證；外掛擁有主程序權限；修改回傳資料可能違反服務條款，不保證不被停權",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

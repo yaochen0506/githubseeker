@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "adf17ae04cd81e7561af",
+ "repo_id": 252813491,
+ "full_name": "projectdiscovery/nuclei",
+ "created_at": "2026-12-30T07:47:11+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "3746c93b357ca7eeb2f9c4c180e69d6fe8ed05ff77b2d1633c67816b4f197d14",
+ "has_readme": true,
+ "readme_chars": 7290,
+ "content": {
+  "one_liner": "用 YAML 範本快速掃描網站、API、網路與雲端設定漏洞的資安工具",
+  "features": [
+   "用簡單的 YAML 範本自訂漏洞偵測規則",
+   "支援 HTTP、DNS、TCP、SSL 等多種協定",
+   "可整合 CI/CD 及 Jira、GitHub 等工具"
+  ],
+  "audience": "滲透測試人員、資安團隊、開發與維運人員等需要檢查系統漏洞的技術人員",
+  "use_cases": [
+   "掃描網站是否有 Log4Shell 等已知 CVE 漏洞",
+   "批次檢查多個網址或整個子網路的錯誤設定與開放埠",
+   "在 CI/CD 流程中自動做漏洞偵測與回歸測試"
+  ],
+  "barrier": "code",
+  "barrier_note": "需安裝 Go 環境並透過命令列操作，自訂規則需撰寫 YAML",
+  "limitations": "專案積極開發中，版本更新可能有破壞性變更；作者提醒以服務形式執行可能有安全風險",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

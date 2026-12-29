@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "b82984677c6e76b5b547",
+ "repo_id": 1275436512,
+ "full_name": "EthanYoQ/Pagekin",
+ "created_at": "2026-12-30T07:45:26+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "63da1603c7eb119117b2e7184202e085092b41f0cf28c68d2bb17c4e0433089d",
+ "has_readme": true,
+ "readme_chars": 2683,
+ "content": {
+  "one_liner": "免費開源的 AI 長篇小說寫作軟體，幫你規劃章節、追蹤人物與伏筆",
+  "features": [
+   "章節藍圖、人物時間線與伏筆到期提醒",
+   "AI 續寫、審稿與修稿，逐段對比由你決定",
+   "作品存在本機，可接雲端模型或 Ollama"
+  ],
+  "audience": "寫長篇小說或網路連載小說、想用 AI 輔助但希望自己主導內容的作者",
+  "use_cases": [
+   "連載網路小說時，追蹤人物狀態和伏筆，避免前後矛盾",
+   "匯入已寫好的 .txt、.md 或 .epub 原稿，從下一章接著寫",
+   "用本機 Ollama 模型離線寫作，不把作品上傳雲端"
+  ],
+  "barrier": "install",
+  "barrier_note": "需下載安裝 Windows 或 macOS 版，並自行設定模型 API Key 或本機 Ollama",
+  "limitations": "安裝包未經正式簽章，系統可能跳出警告；Linux 版為預覽版；使用雲端模型需自付費用，介面以簡體中文為主",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "schema_version": "1",
+ "cache_key": "b71fc11bdd8cec666d1e",
+ "repo_id": 1516168762,
+ "full_name": "constantterm/gln",
+ "created_at": "2026-12-30T07:45:41+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "dd8a9c5e37e6edda8ebc12649df0060835a4a5dab012363986f7e02339ccd0da",
+ "has_readme": true,
+ "readme_chars": 370,
+ "content": {
+  "one_liner": "用 Lean 寫的高等數學專案，作者表示內含 Langlands 等數論猜想的相關內容",
+  "features": [
+   "作者表示收錄 GL_n 的 Langlands 互反律等內容",
+   "涉及 Ramanujan、Selberg、黎曼猜想等主題",
+   "另有尖點形式、anabelian 互反律等趣味內容"
+  ],
+  "audience": "熟悉 Lean 定理證明器與高等數論的數學研究者或研究生",
+  "use_cases": [
+   "研究者查看 Challenge.lean 中以 Lean 寫成的數論陳述",
+   "可能用來研究 Langlands 綱領相關的形式化數學"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會使用 Lean 定理證明器，並具備深厚的數論背景",
+  "limitations": "README 未說明；內容是否已完整證明，資料中看不出來",
+  "based_on": [
+   "readme"
+  ]
+ }
+}
