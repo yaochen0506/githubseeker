@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "9303a3ab33e6cd3b32ea",
+ "repo_id": 4038949,
+ "full_name": "traccar/traccar",
+ "created_at": "2026-12-31T07:45:03+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "e5369af7136722973b8ce813cfce0aeaab85907876e16bf85d3483c3364ddc14",
+ "has_readme": true,
+ "readme_chars": 1698,
+ "content": {
+  "one_liner": "免費開源的 GPS 定位追蹤平台，可追蹤車輛、物品或人員位置",
+  "features": [
+   "支援超過 200 種 GPS 協定與 2000 多款裝置",
+   "即時定位追蹤、地理圍欄與警報通知",
+   "提供報表、駕駛行為監控與 REST API"
+  ],
+  "audience": "車隊管理業者、GPS 追蹤服務經銷商，以及想追蹤自己裝置的個人",
+  "use_cases": [
+   "車隊業者即時掌握車輛位置與駕駛行為",
+   "經銷商架設自有品牌的 GPS 追蹤平台",
+   "個人追蹤自己的 GPS 裝置或手機位置"
+  ],
+  "barrier": "code",
+  "barrier_note": "自行架設需用 Docker 與命令列設定資料庫；不想架設可改用官方代管服務",
+  "limitations": "此儲存庫僅含後端伺服器，網頁介面與手機 App 為另外的專案",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "a478b77cbdb83436029d",
+ "repo_id": 1373287367,
+ "full_name": "HuskerMinion/techo5-dot",
+ "created_at": "2026-12-31T07:44:13+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "692618a9b0ba6545e58463ad07973c76e59e9552dec266efd1b80b90e3cf755c",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "把 Amazon Echo 音箱換成 Linux 系統，改當 Home Assistant 的本地語音助理",
+  "features": [
+   "移除 Fire OS 與 Alexa，喚醒詞在裝置本機辨識",
+   "支援藍牙喇叭模式、AirPlay 與 Spotify Connect",
+   "支援經簽章驗證的 A/B 更新與回復"
+  ],
+  "audience": "有 Echo 舊音箱、使用 Home Assistant 且重視隱私的智慧家庭玩家",
+  "use_cases": [
+   "把閒置的 Echo Dot 改成 Home Assistant 語音控制器",
+   "不把語音資料傳給 Amazon，在家中本地控制智慧家電",
+   "把 Echo 當成藍牙喇叭或 AirPlay 播放裝置"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Python 3、git、adb 與命令列操作，部分機型要拆機焊線",
+  "limitations": "不能用 Alexa 技能與購物；部分機型需解鎖或焊接，有些功能尚未測試；Echo Dot 3 代附時鐘版不支援",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

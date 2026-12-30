@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "d4baa7322806100df410",
+ "repo_id": 1079356098,
+ "full_name": "tradermonty/claude-trading-skills",
+ "created_at": "2026-12-31T07:43:38+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "d2cab2ac8456ecf3e84a7a51377f79cc9bc74143637c173e3492f2bfac18de66",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "給 Claude 用的投資與交易技能包，協助市場分析、選股與策略回測",
+  "features": [
+   "市場環境、市場寬度與新聞分析",
+   "股息股、成長股、突破型態等選股工具",
+   "策略回測、部位大小計算與交易日誌"
+  ],
+  "audience": "投資美股的個人投資人、波段交易者，以及想用資料驗證交易策略的人",
+  "use_cases": [
+   "在 Claude 詢問某家美國公司上季利潤率變化與風險",
+   "進場前用部位計算與檢查清單做風險檢視",
+   "把交易想法做成假設，在考量成本下回測"
+  ],
+  "barrier": "install",
+  "barrier_note": "可在 Claude 網頁版上傳 .skill 檔使用；部分功能需要 Python 與市場資料 API key",
+  "limitations": "作者表示這不是訊號服務，也不保證獲利，不會自動下單；部分技能仍在實驗或測試階段",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

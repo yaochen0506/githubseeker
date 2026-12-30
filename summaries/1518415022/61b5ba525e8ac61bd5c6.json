@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "61b5ba525e8ac61bd5c6",
+ "repo_id": 1518415022,
+ "full_name": "DeadInternetStudios/wet-pixels",
+ "created_at": "2026-12-31T07:43:16+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "55c9f6b3102a80875fbc7a9324fb99cae1b0c8b4cabdbe8dcc0a3dd867356ede",
+ "has_readme": true,
+ "readme_chars": 6679,
+ "content": {
+  "one_liner": "讓 AI 助理幫你製作像素美術與動畫，並在 Godot 中加上即時光影與天氣",
+  "features": [
+   "AI 技能：在 Claude Code 或 Codex 用指令產生像素圖",
+   "匯出 sprite sheet 與動畫時間資料，可用於任何引擎",
+   "Godot 中即時 3D 光影、天氣與日夜切換"
+  ],
+  "audience": "製作像素風格遊戲的獨立開發者、使用 Godot 的遊戲開發者，以及會用 AI 程式助理的人",
+  "use_cases": [
+   "匯入自己的素材包或 Aseprite 檔，匯出角色動畫的 sprite sheet",
+   "在 Godot 場景中拖動燈光、切換白天黑夜、下雪或下雨效果",
+   "將場景匯出成可在 Chrome 離線開啟的網頁分享"
+  ],
+  "barrier": "code",
+  "barrier_note": "需會用命令列與 Python，光影功能另需 Godot 4.8",
+  "limitations": "目前為 0.2.0 alpha 版本，光影、天氣與深度屬實驗功能，渲染器仍有限制",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "a28e4444d4ec933a18e3",
+ "repo_id": 1138892903,
+ "full_name": "huanfeng/WindInput",
+ "created_at": "2026-12-31T07:43:53+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "0ee3696fdf1b71727463a76bc202dadd1218fe6a070e84d3224541287f408484",
+ "has_readme": true,
+ "readme_chars": 4782,
+ "content": {
+  "one_liner": "開源的中文輸入法，主打五筆與碼表，也支援全拼、雙拼",
+  "features": [
+   "支援五筆 86、碼表、全拼、雙拼與混合輸入",
+   "圖形設定工具，支援亮暗主題與造型皮膚",
+   "可選的多裝置同步，作者表示採端對端加密"
+  ],
+  "audience": "使用五筆或碼表打字的簡體中文使用者，以及想找開源跨平台輸入法的人",
+  "use_cases": [
+   "在 Windows、macOS 或 Linux 電腦上用五筆輸入中文",
+   "用拼音搭配模糊音、糾錯功能打中文",
+   "設定短語來開網址、啟動程式或模擬按鍵"
+  ],
+  "barrier": "install",
+  "barrier_note": "需下載安裝檔並在系統設定中加入輸入法；Linux 需使用 Fcitx5",
+  "limitations": "macOS 版未經 Apple 簽章，首次執行要手動放行；Linux 僅支援 Fcitx5；以簡體為主",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

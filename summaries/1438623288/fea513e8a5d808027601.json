@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "fea513e8a5d808027601",
+ "repo_id": 1438623288,
+ "full_name": "heydamir/unslop",
+ "created_at": "2026-12-31T07:42:52+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "7d3cf82e09aca42898155f7f1dfba4e9c6db930f27a567fe1561994a9b4b622a",
+ "has_readme": true,
+ "readme_chars": 3850,
+ "content": {
+  "one_liner": "讓 AI 助手把「一看就是 AI 做的」網頁介面改成有設計感的畫面",
+  "features": [
+   "先找出紫色漸層、表情符號標籤等 AI 痕跡",
+   "依產品定方向，逐項修間距、配色、文案、排版",
+   "可產生不到 10 秒的改造前後方形影片"
+  ],
+  "audience": "用 Claude Code、Codex 或 Antigravity 做網頁、想改善介面質感的開發者",
+  "use_cases": [
+   "把 AI 生成的儀表板或 App 畫面改得更有設計感",
+   "只有網址時，對線上網站做介面檢查與改善建議",
+   "產生介面改造的短影片拿去社群分享"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要在命令列安裝到 Claude Code、Codex 或 Antigravity，並有網頁專案程式碼",
+  "limitations": "截圖線上網站或做影片需另裝 Playwright 與 ffmpeg；生成圖片需串接付費影像服務，每次生成前會先詢問",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

@@ -1,7 +1,7 @@
 {
  "schema_version": "1",
  "prompt_version": "e1",
- "updated_at": "2026-12-30T07:44:36+08:00",
+ "updated_at": "2026-12-31T07:42:25+08:00",
  "repos": {
   "8514": {
    "category": "dev-tools",
@@ -218,6 +218,12 @@
    "exclude_reason": null,
    "full_name": "php/php-src",
    "classified_at": "2026-12-19T06:03:43+08:00"
+  },
+  "2096579": {
+   "category": "dev-tools",
+   "exclude_reason": null,
+   "full_name": "markedjs/marked",
+   "classified_at": "2026-12-31T07:42:25+08:00"
   },
   "2126244": {
    "category": "dev-tools",
@@ -861,6 +867,12 @@
    "full_name": "apache/hbase",
    "classified_at": "2026-12-06T08:10:40+08:00"
   },
+  "20300177": {
+   "category": "dev-tools",
+   "exclude_reason": null,
+   "full_name": "google/guava",
+   "classified_at": "2026-12-31T07:42:25+08:00"
+  },
   "20580498": {
    "category": "dev-tools",
    "exclude_reason": null,
@@ -950,6 +962,12 @@
    "exclude_reason": null,
    "full_name": "iluwatar/java-design-patterns",
    "classified_at": "2026-12-18T06:10:51+08:00"
+  },
+  "22855240": {
+   "category": "dev-tools",
+   "exclude_reason": null,
+   "full_name": "Azure/azure-sdk-for-go",
+   "classified_at": "2026-12-31T07:42:25+08:00"
   },
   "22887094": {
    "category": "ai-models",
@@ -1365,6 +1383,12 @@
    "full_name": "helm/helm",
    "classified_at": "2026-12-06T08:10:40+08:00"
   },
+  "44120512": {
+   "category": "everyday-tools",
+   "exclude_reason": null,
+   "full_name": "OpenBoard-org/OpenBoard",
+   "classified_at": "2026-12-31T07:42:25+08:00"
+  },
   "44150497": {
    "category": "learning",
    "exclude_reason": null,
@@ -1472,6 +1496,12 @@
    "exclude_reason": null,
    "full_name": "xifangczy/cat-catch",
    "classified_at": "2026-11-04T07:26:38+08:00"
+  },
+  "49662222": {
+   "category": "dev-tools",
+   "exclude_reason": null,
+   "full_name": "oracle/graal",
+   "classified_at": "2026-12-31T07:42:25+08:00"
   },
   "49876476": {
    "category": "dev-tools",
@@ -2271,6 +2301,12 @@
    "full_name": "golangci/golangci-lint",
    "classified_at": "2026-12-11T00:52:10+08:00"
   },
+  "132464395": {
+   "category": "learning",
+   "exclude_reason": null,
+   "full_name": "Snailclimb/JavaGuide",
+   "classified_at": "2026-12-31T07:42:25+08:00"
+  },
   "133100880": {
    "category": "ai-models",
    "exclude_reason": null,
@@ -3057,6 +3093,12 @@
    "full_name": "Azure/AgentBaker",
    "classified_at": "2026-12-21T05:41:35+08:00"
   },
+  "240039769": {
+   "category": "security-network",
+   "exclude_reason": null,
+   "full_name": "go-gost/gost",
+   "classified_at": "2026-12-31T07:42:25+08:00"
+  },
   "240159577": {
    "category": "excluded",
    "exclude_reason": "adult",
@@ -3699,6 +3741,12 @@
    "full_name": "apache/lucene",
    "classified_at": "2026-12-12T02:09:57+08:00"
   },
+  "343533419": {
+   "category": "dev-tools",
+   "exclude_reason": null,
+   "full_name": "charmbracelet/lipgloss",
+   "classified_at": "2026-12-31T07:42:25+08:00"
+  },
   "343965132": {
    "category": "learning",
    "exclude_reason": null,
@@ -4058,6 +4106,12 @@
    "exclude_reason": null,
    "full_name": "RayWangQvQ/BiliBiliToolPro",
    "classified_at": "2026-11-05T07:42:34+08:00"
+  },
+  "436297812": {
+   "category": "everyday-tools",
+   "exclude_reason": null,
+   "full_name": "usememos/memos",
+   "classified_at": "2026-12-31T07:42:25+08:00"
   },
   "436658287": {
    "category": "dev-tools",
@@ -5433,6 +5487,12 @@
    "full_name": "vega-org/vega-app",
    "classified_at": "2026-12-19T06:03:43+08:00"
   },
+  "792861139": {
+   "category": "security-network",
+   "exclude_reason": null,
+   "full_name": "glanceapp/glance",
+   "classified_at": "2026-12-31T07:42:25+08:00"
+  },
   "793375104": {
    "category": "learning",
    "exclude_reason": null,
@@ -5642,6 +5702,12 @@
    "exclude_reason": null,
    "full_name": "mihomo-party-org/clash-party",
    "classified_at": "2026-11-06T07:41:09+08:00"
+  },
+  "838695230": {
+   "category": "dev-tools",
+   "exclude_reason": null,
+   "full_name": "DavidHDev/react-bits",
+   "classified_at": "2026-12-31T07:42:25+08:00"
   },
   "839037098": {
    "category": "ai-agents",
@@ -7347,6 +7413,12 @@
    "full_name": "skyhook-io/radar",
    "classified_at": "2026-12-07T08:18:55+08:00"
   },
+  "1138892903": {
+   "category": "everyday-tools",
+   "exclude_reason": null,
+   "full_name": "huanfeng/WindInput",
+   "classified_at": "2026-12-31T07:42:25+08:00"
+  },
   "1139846739": {
    "category": "everyday-tools",
    "exclude_reason": null,
@@ -8859,6 +8931,12 @@
    "full_name": "elder-plinius/T3MP3ST",
    "classified_at": "2026-11-07T07:12:58+08:00"
   },
+  "1287740001": {
+   "category": "everyday-tools",
+   "exclude_reason": null,
+   "full_name": "zerx-lab/FluxDown",
+   "classified_at": "2026-12-31T07:42:25+08:00"
+  },
   "1287908540": {
    "category": "dev-tools",
    "exclude_reason": null,
@@ -9627,6 +9705,12 @@
    "full_name": "Jakeschincariol/youtube-agent-skill",
    "classified_at": "2026-12-15T01:23:50+08:00"
   },
+  "1373287367": {
+   "category": "fun-creative",
+   "exclude_reason": null,
+   "full_name": "HuskerMinion/techo5-dot",
+   "classified_at": "2026-12-31T07:42:25+08:00"
+  },
   "1373493776": {
    "category": "dev-tools",
    "exclude_reason": null,
@@ -9896,6 +9980,12 @@
    "exclude_reason": null,
    "full_name": "ItsJokerZz/nexHEN",
    "classified_at": "2026-12-27T05:55:01+08:00"
+  },
+  "1404840859": {
+   "category": "everyday-tools",
+   "exclude_reason": null,
+   "full_name": "thtbee/nectarlink",
+   "classified_at": "2026-12-31T07:42:25+08:00"
   },
   "1405750645": {
    "category": "dev-tools",
@@ -11942,6 +12032,24 @@
    "exclude_reason": "piracy",
    "full_name": "FogTsuchikage/Lossless-Scaling-Desktop",
    "classified_at": "2026-12-30T07:44:36+08:00"
+  },
+  "1517932807": {
+   "category": "everyday-tools",
+   "exclude_reason": null,
+   "full_name": "AffPapa/Kaban",
+   "classified_at": "2026-12-31T07:42:25+08:00"
+  },
+  "1518415022": {
+   "category": "ai-agents",
+   "exclude_reason": null,
+   "full_name": "DeadInternetStudios/wet-pixels",
+   "classified_at": "2026-12-31T07:42:25+08:00"
+  },
+  "1518505458": {
+   "category": "excluded",
+   "exclude_reason": "piracy",
+   "full_name": "Spynovastaple/Lossless-Scaling-Desktop",
+   "classified_at": "2026-12-31T07:42:25+08:00"
   }
  }
 }

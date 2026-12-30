@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "b52e99af511046915618",
+ "repo_id": 37770961,
+ "full_name": "turanszkij/WickedEngine",
+ "created_at": "2026-12-31T07:44:22+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "d5a17dc199bcee3f6080331cb4cc4fff4a039006b165bb341d6555a21017329b",
+ "has_readme": true,
+ "readme_chars": 6761,
+ "content": {
+  "one_liner": "開源 3D 引擎，附獨立編輯器，可用來做遊戲或 3D 圖像專案",
+  "features": [
+   "內建 3D 編輯器，可匯入 FBX、GLTF、VRM 等模型",
+   "支援用 Lua 腳本操作引擎功能",
+   "支援 DirectX 12、Vulkan、Metal 繪圖"
+  ],
+  "audience": "想做 3D 遊戲或圖像專案的 C++ 開發者，以及想學習 3D 引擎的人",
+  "use_cases": [
+   "用 C++ 開發 3D 遊戲或圖像應用程式",
+   "在編輯器中匯入 3D 模型並存成引擎格式",
+   "學習現代 3D 繪圖引擎的運作方式"
+  ],
+  "barrier": "code",
+  "barrier_note": "需用 Visual Studio、CMake 或 Xcode 自行編譯；編輯器夜間版需登入 GitHub",
+  "limitations": "Xbox 與 PlayStation 5 建置檔目前未公開；執行時須設定正確工作目錄，否則可能無法執行",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

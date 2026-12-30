@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "42a054799cb26209fa0f",
+ "repo_id": 1360644822,
+ "full_name": "rorygallagher2024/glasshouse",
+ "created_at": "2026-12-31T07:42:58+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "0b453f912aadf817ecb395359f4f3ea9b0be6a680aa8d6db91ad62e155b887ee",
+ "has_readme": true,
+ "readme_chars": 9622,
+ "content": {
+  "one_liner": "裝在已 root 的 LG webOS 電視上，擋廣告、換主畫面並串接智慧家庭的工具組",
+  "features": [
+   "替換主畫面、輸入選單與螢幕保護程式",
+   "封鎖廣告與追蹤連線，一鍵關閉資料回報",
+   "整合 Home Assistant、MQTT 與 IPTV 頻道"
+  ],
+  "audience": "擁有 LG 電視、願意自行 root，且重視隱私或想整合智慧家庭的進階使用者",
+  "use_cases": [
+   "用手機或電腦當遙控器，在區域網路內控制電視",
+   "看電影時在電視上調整燈光，或門鈴響時查看門口畫面",
+   "閒置時把電視變成相框，播放網路資料夾裡的家庭照片"
+  ],
+  "barrier": "code",
+  "barrier_note": "電視要先 root 並裝好 Homebrew Channel，再透過 SSH 和命令列執行部署腳本",
+  "limitations": "要先 root 電視，可能變磚或失去保固，作者不負責；控制台預設沒有驗證，不可對外開放連接埠",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

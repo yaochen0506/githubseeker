@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "1de4ece304b6aa2c33b5",
+ "repo_id": 1217522067,
+ "full_name": "earthtojake/text-to-cad",
+ "created_at": "2026-12-31T07:43:32+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "d79aa2454dca7c52c00e3cfe6196d43b2eb86ee05bab422bb5ff202b490b7843",
+ "has_readme": true,
+ "readme_chars": 4812,
+ "content": {
+  "one_liner": "讓 AI 助理用文字描述幫你設計 3D 零件與組件，並輸出 CAD 檔案",
+  "features": [
+   "由 AI 產生 3D 模型，可輸出 STEP、STL、3MF、GLB",
+   "檢查零件能否加工、3D 列印，並做應力分析",
+   "產生工程圖、電路板與機器人模擬描述檔"
+  ],
+  "audience": "機械工程師、硬體與機器人開發者、3D 列印愛好者，以及會使用 AI 程式助理的人",
+  "use_cases": [
+   "請 AI 助理設計零件，匯出 STL 後送到 Bambu Studio 進行 3D 列印",
+   "上傳雷射切割檔前，先依 SendCutSend 的規範檢查 DXF 檔",
+   "為 ROS 或 MuJoCo 產生機器人描述檔，用來做模擬"
+  ],
+  "barrier": "code",
+  "barrier_note": "要用命令列執行安裝指令，還要搭配 Claude Code、Cursor 這類 AI 程式助理",
+  "limitations": "預設會傳送使用統計與當機報告，作者表示不包含檔案與提示內容，可以關閉；Kimi Code 需要手動安裝",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

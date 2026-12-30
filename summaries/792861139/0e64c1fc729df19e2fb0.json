@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "0e64c1fc729df19e2fb0",
+ "repo_id": 792861139,
+ "full_name": "glanceapp/glance",
+ "created_at": "2026-12-31T07:44:58+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "c04dc556f9fe07d44aa2630dedf2d8468ec68798797330413729a164437270ec",
+ "has_readme": true,
+ "readme_chars": 7887,
+ "content": {
+  "one_liner": "自己架設的個人首頁儀表板，把 RSS、Reddit、YouTube 等資訊集中在一頁",
+  "features": [
+   "RSS、Reddit、Hacker News、YouTube 等多種小工具",
+   "天氣、市場價格、Docker 容器與伺服器狀態",
+   "用 YAML 檔自訂版面、主題，也能做自訂小工具"
+  ],
+  "audience": "想把常看的資訊集中在一頁、有自架伺服器或 homelab 經驗的使用者",
+  "use_cases": [
+   "當作瀏覽器起始頁，一次瀏覽訂閱的 RSS 與 YouTube 頻道更新",
+   "在家用伺服器上監看 Docker 容器與伺服器狀態",
+   "集中查看天氣、市場價格與 Reddit 討論"
+  ],
+  "barrier": "code",
+  "barrier_note": "需用 Docker 或下載執行檔自行架設，並編輯 YAML 設定檔，會用到命令列",
+  "limitations": "資訊不會自動更新，要重新整理頁面；使用 Pi-Hole 等 DNS 擋廣告服務可能逾時；Dark Reader 可能讓版面跑掉",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

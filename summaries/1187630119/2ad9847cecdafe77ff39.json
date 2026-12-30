@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "2ad9847cecdafe77ff39",
+ "repo_id": 1187630119,
+ "full_name": "NVIDIA/SkillSpector",
+ "created_at": "2026-12-31T07:44:53+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "9891047f11ad307c4cc29b57fdb42d3b3edb5808ba6d61725a9c321bdd40e77b",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "在安裝 AI 代理技能前，先掃描其中的資安風險與惡意內容",
+  "features": [
+   "偵測 17 類、71 種漏洞模式，如提示注入",
+   "靜態分析加上可選的 LLM 語意評估",
+   "0～100 風險分數，可輸出 JSON 等報告"
+  ],
+  "audience": "使用 Claude Code、Codex、MCP 等 AI 代理工具的開發者與資安人員",
+  "use_cases": [
+   "安裝別人分享的 Claude Code 技能前，先檢查是否會外洩資料",
+   "檢查技能的相依套件是否有已知漏洞",
+   "可能整合進開發流程，安裝前自動把關"
+  ],
+  "barrier": "code",
+  "barrier_note": "需安裝 Python 3.12 或 3.13，並用命令列操作",
+  "limitations": "HTTP 傳輸模式沒有身分驗證，只限本機連線；私人儲存庫須改用 stdio 或命令列掃描",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

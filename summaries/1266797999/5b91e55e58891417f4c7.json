@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "5b91e55e58891417f4c7",
+ "repo_id": 1266797999,
+ "full_name": "DietrichGebert/ponytail",
+ "created_at": "2026-12-31T07:42:36+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "e1c697b54e3b1359dc137615e5052a13fcca24aa643854f4b7789e4c13f27684",
+ "has_readme": true,
+ "readme_chars": 9438,
+ "content": {
+  "one_liner": "讓 AI 寫程式助理只寫必要的程式碼，不多寫、不亂裝套件",
+  "features": [
+   "引導 AI 優先沿用既有程式碼，精簡實作",
+   "提供程式碼審查與整個專案健檢指令",
+   "可把任務自動做成 PR 並反覆審查修正"
+  ],
+  "audience": "使用 Claude Code、Codex、Cursor 等 AI 程式助理的軟體開發者",
+  "use_cases": [
+   "讓 AI 助理寫功能時避免安裝多餘套件、寫出過長程式碼",
+   "在提交前用 /ponytail-review 檢查 bug、安全性與缺少的測試",
+   "把 issue 或需求交給 AI 產生 PR，再由審查者逐輪修正"
+  ],
+  "barrier": "code",
+  "barrier_note": "需在 Claude Code、Codex 等 AI 程式工具中用命令安裝，並具備開發背景",
+  "limitations": "狀態列需 Claude Code 2.1.290 以上，VS Code 聊天面板等不顯示；部分工具只載入規則、不支援指令",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

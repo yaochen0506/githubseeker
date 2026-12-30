@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "39783fe0b3ce112fb64d",
+ "repo_id": 12849977,
+ "full_name": "recastnavigation/recastnavigation",
+ "created_at": "2026-12-31T07:44:37+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "f63065f53de5d619e35c88730581c8f1883f0e0a4f8198317a9d86632304c9ab",
+ "has_readme": true,
+ "readme_chars": 3147,
+ "content": {
+  "one_liner": "替遊戲自動產生「可行走區域地圖」，讓 AI 角色能找路移動的 C++ 工具組",
+  "features": [
+   "從任意關卡 3D 模型自動產生導航網格 navmesh",
+   "路徑搜尋與導航查詢，支援大地圖分塊串流",
+   "多角色移動、避免碰撞與群體模擬"
+  ],
+  "audience": "遊戲程式設計師、遊戲引擎開發者，以及需要做 AI 角色尋路的獨立遊戲團隊",
+  "use_cases": [
+   "讓遊戲中的 NPC 或敵人自動找路走到目標位置",
+   "開放世界遊戲中分區載入大型地圖的導航資料",
+   "模擬一群角色同時移動並互相閃避"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會 C++，並自行編譯後整合進遊戲或引擎專案",
+  "limitations": "分塊式 navmesh 功能較多但使用上較複雜；單一 navmesh 較適合簡單、靜態的場景",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

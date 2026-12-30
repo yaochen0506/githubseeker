@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "841e620c3b1b757f3073",
+ "repo_id": 12989790,
+ "full_name": "moonlight-stream/moonlight-android",
+ "created_at": "2026-12-31T07:44:17+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "b2800c4c4932adf7b8ef096ecb9f652296af99b9fbf379ba88a1b30718fe0d2f",
+ "has_readme": true,
+ "readme_chars": 1112,
+ "content": {
+  "one_liner": "把 Windows 電腦上的遊戲串流到 Android 手機或電視上玩",
+  "features": [
+   "支援 NVIDIA GameStream 與 Sunshine 串流",
+   "可在家中或透過網路遠端串流遊戲",
+   "可從 Google Play 等商店直接下載"
+  ],
+  "audience": "想在 Android 手機、平板或 Android TV 上玩電腦遊戲的玩家",
+  "use_cases": [
+   "在客廳的 Android TV 上玩書房電腦裡的遊戲",
+   "外出時用手機透過網路串流家裡電腦的遊戲"
+  ],
+  "barrier": "install",
+  "barrier_note": "App 可從商店下載，但 Windows 電腦需另外設定 GameStream 或 Sunshine",
+  "limitations": "README 未說明",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

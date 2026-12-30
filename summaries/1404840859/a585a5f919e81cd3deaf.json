@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "a585a5f919e81cd3deaf",
+ "repo_id": 1404840859,
+ "full_name": "thtbee/nectarlink",
+ "created_at": "2026-12-31T07:43:58+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "6899f66911dad8d283321e2b5660aa5b3c3e490e73e136f78c4fd214d5e219ce",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "讓 Android 手機和電腦連動，通知、訊息、檔案、剪貼簿都能互通",
+  "features": [
+   "在電腦上看通知、回覆簡訊與接聽來電",
+   "互傳檔案、同步剪貼簿與照片備份",
+   "手機畫面鏡像、手機當電腦的網路攝影機"
+  ],
+  "audience": "同時使用 Android 手機與 Windows、Mac 或 Linux 電腦的一般使用者",
+  "use_cases": [
+   "在電腦前工作時直接回覆手機簡訊或 WhatsApp 訊息",
+   "把手機照片自動備份到電腦資料夾",
+   "視訊會議時用手機當 Zoom 或 Teams 的攝影機"
+  ],
+  "barrier": "install",
+  "barrier_note": "電腦和手機各裝一個 App，用 QR code 配對，不需註冊帳號",
+  "limitations": "Mac 版仍是預覽版且未經 Apple 簽署；Windows 安裝檔未簽署可能被警告；部分地區 Play Protect 會擋 APK",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

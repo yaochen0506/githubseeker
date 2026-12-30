@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "917aec03113ebbf45f07",
+ "repo_id": 942206898,
+ "full_name": "ai-dynamo/dynamo",
+ "created_at": "2026-12-31T07:43:43+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "c9f057ac3e4b17cbecf9d5e10c632a3a0e07a9fdc34022d4c55aaa544d76435c",
+ "has_readme": true,
+ "readme_chars": 10917,
+ "content": {
+  "one_liner": "把多台 GPU 伺服器串成一套協同運作的大型 AI 模型推論服務系統",
+  "features": [
+   "拆分 prefill 與 decode，可各自擴充 GPU 資源",
+   "依快取與負載智慧分配請求，減少重複運算",
+   "依延遲目標自動調整規模，支援 Kubernetes"
+  ],
+  "audience": "需要在多張 GPU 或多台伺服器上部署大型語言模型的企業工程與維運團隊",
+  "use_cases": [
+   "在 GPU 叢集上以 vLLM、SGLang 或 TensorRT-LLM 提供 LLM 服務",
+   "提供 OpenAI 相容 API，給內部應用程式呼叫模型",
+   "部署影像、影片生成等多模態模型推論服務"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 GPU 硬體、命令列操作，正式環境建議使用 Kubernetes 部署",
+  "limitations": "README 表示只在單一 GPU 跑單一模型時，用推論引擎本身可能就夠了；零設定部署仍為 beta",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

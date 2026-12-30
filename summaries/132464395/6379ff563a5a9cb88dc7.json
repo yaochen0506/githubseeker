@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "6379ff563a5a9cb88dc7",
+ "repo_id": 132464395,
+ "full_name": "Snailclimb/JavaGuide",
+ "created_at": "2026-12-31T07:44:43+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "ebcc485b758dc89bb177c8dc4cdc560f5f4fcd8b076a12593cceb84d2e8b9f53",
+ "has_readme": true,
+ "readme_chars": 6651,
+ "content": {
+  "one_liner": "整理 Java 後端與 AI 應用開發面試重點的免費學習文件",
+  "features": [
+   "Java、Go、Python 常見面試題總結",
+   "資料庫、分散式、高併發與系統設計講解",
+   "AI 應用開發、Agent 與 MCP 面試指南"
+  ],
+  "audience": "準備後端工程師面試的求職者、學生，以及想有系統地學習後端技術的開發者",
+  "use_cases": [
+   "準備 Java 後端工作面試時，照著通關計劃複習",
+   "自我檢測 MySQL、Redis 等常見面試題",
+   "參考履歷撰寫與專案經驗指南來整理求職資料"
+  ],
+  "barrier": "online",
+  "barrier_note": "作者提供線上閱讀版本，直接打開網頁就能看，內容為簡體中文",
+  "limitations": "內容為簡體中文；部分文章標示待完成；完整版專欄需要成為付費會員才能取得",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "3722402478554c462a57",
+ "repo_id": 1517932807,
+ "full_name": "AffPapa/Kaban",
+ "created_at": "2026-12-31T07:43:21+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "79ca050a5bd09edd7b720a30415799ec5cf04f4e1aca0483000a8cac933aaea9",
+ "has_readme": true,
+ "readme_chars": 4382,
+ "content": {
+  "one_liner": "macOS 瀏覽器，可用多個獨立profile同時登入同一網站的不同帳號",
+  "features": [
+   "每個profile有獨立 Cookie 與網站資料",
+   "內建文件、試算表、筆記與 IMAP 郵件閱讀",
+   "可替各profile設定 Proxy 與分組標籤"
+  ],
+  "audience": "需要同時管理多個網站帳號或多個專案的 Mac 使用者",
+  "use_cases": [
+   "在不同專案profile中同時登入同一網站的多個帳號",
+   "為各profile指定不同的 Proxy 連線",
+   "在同一個 App 裡寫筆記、做表格並閱讀郵件"
+  ],
+  "barrier": "online",
+  "barrier_note": "下載磁碟映像檔拖進「應用程式」即可使用；1.2 版需 Apple 晶片與 macOS 14.4 以上",
+  "limitations": "使用系統 WebKit；設定 Proxy 時本機網址可能直連；內建郵件只能讀取；多個profile不保證匿名；備份不含 Cookie",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

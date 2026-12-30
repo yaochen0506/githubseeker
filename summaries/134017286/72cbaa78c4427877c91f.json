@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "72cbaa78c4427877c91f",
+ "repo_id": 134017286,
+ "full_name": "jesseduffield/lazygit",
+ "created_at": "2026-12-31T07:44:32+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "b6ed237cbe102f0e2db8b5f0ab67d1883310af025782212032c8a41329050788",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "在終端機裡用選單和快速鍵操作 Git 的介面工具，讓版本控制更簡單",
+  "features": [
+   "可逐段或逐行挑選要提交的程式碼變更",
+   "用快速鍵完成 rebase、cherry-pick 等進階操作",
+   "支援復原與重做、比較兩個 commit"
+  ],
+  "audience": "每天使用 Git、覺得指令難記難用的軟體開發者",
+  "use_cases": [
+   "整理提交紀錄，例如合併、刪除或調整舊 commit 的順序",
+   "只提交檔案中部分修改的程式碼",
+   "用 worktree 同時處理多個分支，不必先暫存變更"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要在終端機安裝並操作，也要先懂 Git 的基本概念",
+  "limitations": "復原功能只適用於 commit 與分支，無法復原工作目錄或 stash 的變更；顯示 PR 需安裝 gh 工具",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}
