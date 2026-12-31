@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "c25838176e968dbf0164",
+ "repo_id": 565629124,
+ "full_name": "google/osv-scanner",
+ "created_at": "2027-01-01T07:41:39+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "7d345c117df1b69c2a47b8d7dfef868d3e0e3b3f3b4de39ea4cf29321194c92b",
+ "has_readme": true,
+ "readme_chars": 6872,
+ "content": {
+  "one_liner": "掃描專案用到的套件和容器映像檔，找出已知的資安漏洞",
+  "features": [
+   "支援 Python、Java、Go 等 11 種以上語言的套件檢查",
+   "掃描容器映像檔與 Linux 系統套件的漏洞",
+   "建議套件升級版本，也能離線掃描"
+  ],
+  "audience": "軟體開發者、資安人員，以及負責維護系統或容器的工程師",
+  "use_cases": [
+   "檢查專案的相依套件有沒有已知漏洞",
+   "掃描 Docker 等容器映像檔中的漏洞",
+   "檢查相依套件的授權是否符合公司允許的清單"
+  ],
+  "barrier": "code",
+  "barrier_note": "需下載程式後在命令列操作，並具備軟體專案與套件管理的基本知識",
+  "limitations": "升級建議功能仍在實驗階段，用在不信任的專案上可能執行惡意腳本；預設會把套件名稱與版本傳送給外部服務",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

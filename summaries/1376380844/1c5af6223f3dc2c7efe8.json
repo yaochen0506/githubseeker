@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "1c5af6223f3dc2c7efe8",
+ "repo_id": 1376380844,
+ "full_name": "incoai/splash",
+ "created_at": "2027-01-01T07:41:49+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "ee692a9be5f2da90779d6bb1496726c4e0194b5232006ef7b1416a3fdcd55f83",
+ "has_readme": true,
+ "readme_chars": 7306,
+ "content": {
+  "one_liner": "在 Mac 上直接執行 AI 語言模型的本機推論引擎，可搭配程式開發助理使用",
+  "features": [
+   "提供相容 OpenAI 與 Anthropic 格式的 API",
+   "作者表示用推測解碼加速，速度比 llama.cpp 快",
+   "自動管理記憶體，並快取重複的對話內容"
+  ],
+  "audience": "有 Apple M3 以上 Mac，想在本機跑 AI 模型的開發者與進階使用者",
+  "use_cases": [
+   "在自己的 Mac 上執行 coding agent，不需連線雲端模型",
+   "讓相容 OpenAI 或 Anthropic API 的應用程式改用本機模型",
+   "離線載入自己下載的 GGUF 模型檔案來使用"
+  ],
+  "barrier": "code",
+  "barrier_note": "有桌面 App，但主要操作需用 Homebrew 安裝命令列工具並在終端機啟動",
+  "limitations": "限 Apple M3 以上、macOS 26.4 以上；伺服器預設不需驗證；模型檔需要儲存空間",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

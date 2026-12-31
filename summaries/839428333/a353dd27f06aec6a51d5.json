@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "a353dd27f06aec6a51d5",
+ "repo_id": 839428333,
+ "full_name": "huggingface/speech-to-speech",
+ "created_at": "2027-01-01T07:41:44+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "54f431e276ab47d568db6f9385b053ba549b0e976ff7b7de94b94f32deee2036",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "用開源模型在自己電腦上打造能即時語音對話的 AI 助理",
+  "features": [
+   "一個指令就能在本機語音對話，不需 API 金鑰",
+   "語音辨識、語言模型、語音合成都可替換",
+   "支援 OpenAI Realtime 協定，可供其他 App 連線"
+  ],
+  "audience": "想在本機打造語音助理或語音裝置的開發者與 AI 愛好者",
+  "use_cases": [
+   "在自己電腦上用麥克風和 AI 助理即時對話",
+   "作為機器人的對話後端，例如 Reachy Mini 機器人",
+   "讓原本使用 OpenAI Realtime API 的 App 改連到自己的電腦"
+  ],
+  "barrier": "code",
+  "barrier_note": "需安裝 Python 3.11–3.14 並用命令列操作，部分模型需要 CUDA 顯示卡",
+  "limitations": "Windows 不在官方測試範圍；第一次執行要下載模型；用喇叭時需開啟回音消除；部分模型對 Python 版本有限制",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

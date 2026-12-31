@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "e1c7a2a8354e32701ca9",
+ "repo_id": 758458104,
+ "full_name": "Akkudoktor-EOS/EOS",
+ "created_at": "2027-01-01T07:42:41+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "df292c171f521107d5c2debd57566620c1eb01e86423a6858099c4a710ec1ade",
+ "has_readme": true,
+ "readme_chars": 1017,
+ "content": {
+  "one_liner": "依太陽能發電預測、用電量和電價，幫家裡排定電池、電動車與熱泵的運作時間",
+  "features": [
+   "根據 PV 發電預測、用電與電價產生排程",
+   "規劃家用電池、電動車充電與熱泵運作時段",
+   "搭配 Home Assistant 或 Node-RED 執行"
+  ],
+  "audience": "家裡有太陽能板、儲能電池、電動車或熱泵，並使用智慧家庭系統的人",
+  "use_cases": [
+   "依電價高低安排電動車在較便宜的時段充電",
+   "依太陽能發電預測決定家用電池何時充電",
+   "可能用來降低家庭電費、提高自發自用比例"
+  ],
+  "barrier": "code",
+  "barrier_note": "需自行安裝 Python 軟體，並串接 Home Assistant 或 Node-RED 才能實際控制設備",
+  "limitations": "EOS 只產生計畫，不會自己切換設備；設定教學以德文為主；升級前要先備份",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

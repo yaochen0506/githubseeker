@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "a209fe9cd865e32e2c54",
+ "repo_id": 1129940957,
+ "full_name": "headroomlabs-ai/headroom",
+ "created_at": "2027-01-01T07:42:12+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "1b7bc58c19b108548c531b9edfb96e18511a077e98edb22b46d6f0ba59fc1db5",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "先壓縮 AI 代理要讀的工具輸出、日誌和檔案，再送給 LLM，藉此節省 token",
+  "features": [
+   "在本機壓縮 JSON、日誌、程式碼與對話紀錄",
+   "提供程式庫、Proxy 與 MCP server 三種用法",
+   "一行指令包裝 Claude Code、Codex 等代理"
+  ],
+  "audience": "使用 Claude Code、Cursor 等 AI 程式助理的開發者，以及開發 LLM 應用的工程師",
+  "use_cases": [
+   "執行 Claude Code 或 Codex 時，透過 Proxy 減少送出的 token",
+   "在 Python 或 TypeScript 應用中先壓縮 RAG 片段再送給 LLM",
+   "分析過去的工作階段，自動寫入修正建議到 CLAUDE.md"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要用 pip 或 npm 安裝，並在命令列操作或寫程式整合",
+  "limitations": "作者表示節省幅度取決於內容重複程度，一般文字幾乎壓不了；Linux 上的 Copilot 認證尚未實測",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

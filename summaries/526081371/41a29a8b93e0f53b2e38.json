@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "41a29a8b93e0f53b2e38",
+ "repo_id": 526081371,
+ "full_name": "AlexxIT/go2rtc",
+ "created_at": "2027-01-01T07:42:59+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "8868129398bca4f59840712d240f1b566520a31c385da4a2d1a408f52c5d0043",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "把各種網路攝影機的畫面轉成多種串流格式，低延遲播放的串流工具",
+  "features": [
+   "支援 RTSP、WebRTC、HomeKit 等數十種輸入輸出格式",
+   "支援小米、TP-Link Tapo 等攝影機雙向語音",
+   "可把畫面推播到 YouTube、Telegram"
+  ],
+  "audience": "有網路攝影機、使用 Home Assistant 等智慧家庭平台，或想自架監控串流的人",
+  "use_cases": [
+   "在 Home Assistant 裡低延遲觀看家中攝影機畫面",
+   "透過瀏覽器用 WebRTC 對支援的攝影機雙向通話",
+   "把攝影機畫面轉成 HomeKit 格式，在 Apple 家庭 App 觀看"
+  ],
+  "barrier": "install",
+  "barrier_note": "需下載程式、使用 Docker 或安裝 Home Assistant 附加元件，並編輯 YAML 設定檔",
+  "limitations": "瀏覽器雙向語音僅限 HTTPS 網站；RTSP、HLS 無法自動偵測編碼需手動設定；master 版可能不穩定",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

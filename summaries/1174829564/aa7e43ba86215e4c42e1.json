@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "aa7e43ba86215e4c42e1",
+ "repo_id": 1174829564,
+ "full_name": "krakenfx/kraken-cli",
+ "created_at": "2027-01-01T07:43:15+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "b154741cd949ce9231469244db0d4622e1aa13fee8502a74458fac7ab492904c",
+ "has_readme": true,
+ "readme_chars": 11947,
+ "content": {
+  "one_liner": "在終端機或 AI 助理裡，直接在 Kraken 交易所交易加密貨幣、代幣化股票、外匯與期貨的工具",
+  "features": [
+   "內建 MCP 伺服器，可接 Claude、Cursor、Codex",
+   "免帳號用即時價格做模擬交易（paper trading）",
+   "支援 JSON 輸出，附 59 個 AI 代理技能"
+  ],
+  "audience": "會用命令列的交易者、想讓 AI 助理查行情或下單的開發者、寫交易機器人的人",
+  "use_cases": [
+   "請 AI 助理整理 BTC、ETH 與美股代幣的早盤行情摘要",
+   "不用帳號，用即時價格模擬交易 BTC 並查看損益",
+   "執行定期定額或網格交易等策略"
+  ],
+  "barrier": "code",
+  "barrier_note": "需在 macOS 或 Linux 用命令列安裝（Windows 要用 WSL），真實交易需 Kraken 帳號",
+  "limitations": "屬實驗性軟體，會產生真實且無法撤回的交易；CLI 下真實單時不會再確認；xStocks 不開放美國人使用",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

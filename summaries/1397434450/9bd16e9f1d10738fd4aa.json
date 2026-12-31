@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "9bd16e9f1d10738fd4aa",
+ "repo_id": 1397434450,
+ "full_name": "cloudflare/kitesurf",
+ "created_at": "2027-01-01T07:41:28+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "f73a9a6af8e2288ab595ab2544527c172cc03e288a1889b0f217c81388e57ffe",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "實驗性的瀏覽器引擎，不用 Chrome 就能在 Cloudflare Workers 上開網頁、截圖",
+  "features": [
+   "解析 HTML、套用 CSS、執行網頁 JavaScript 並截圖",
+   "支援 Chrome DevTools Protocol，可接 Puppeteer",
+   "提供 Docker 映像檔，可在本機或 CI 執行"
+  ],
+  "audience": "做網頁自動化、AI 代理程式或端對端測試的開發者",
+  "use_cases": [
+   "在 CI 中用 Playwright 或 Puppeteer 跑端對端測試",
+   "讓 AI 代理程式透過 CDP 操作網頁",
+   "用 Chrome DevTools 檢查引擎開啟的網頁"
+  ],
+  "barrier": "code",
+  "barrier_note": "需會用命令列、Docker 或 Node.js；部署到雲端需 Cloudflare Workers 付費方案",
+  "limitations": "實驗性質，非完整 Chrome；本機執行不是安全沙箱，勿開不信任網站；引擎沒有驗證機制",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

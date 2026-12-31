@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "56bb806754d1bc4e584a",
+ "repo_id": 1235403234,
+ "full_name": "nexu-io/openmotion",
+ "created_at": "2027-01-01T07:42:53+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "12fa9b75af04c11acb7f370775604d2b5f23f34ee64c797a51f073e483bb1be0",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "開源影片工作室，把參考影片換成自己的品牌素材，重新做成動態影片",
+  "features": [
+   "上傳參考影片，由 AI agent 拆解並用品牌素材重製",
+   "在 Studio 編輯時間軸、字幕與動畫，匯出 MP4",
+   "可生成圖片、影片、音樂與配音，支援 22 種 agent"
+  ],
+  "audience": "需要製作品牌短影音、產品介紹或教學影片的創作者、行銷人員與小團隊",
+  "use_cases": [
+   "參考熱門短影音風格，改成自家品牌版本發到 Reels、TikTok",
+   "製作產品發表或功能示範的動態影片",
+   "替真人講解影片加上字幕、關鍵字動畫與畫面插入"
+  ],
+  "barrier": "online",
+  "barrier_note": "可在瀏覽器用 OpenDesign Cloud 或下載桌面版；自行架設需 Node.js",
+  "limitations": "在本機使用需要自備 AI agent 與 API 金鑰；匯入的專案要符合支援的結構；npm 版本可能比原始碼舊",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

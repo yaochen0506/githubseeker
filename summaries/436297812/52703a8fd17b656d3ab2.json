@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "52703a8fd17b656d3ab2",
+ "repo_id": 436297812,
+ "full_name": "usememos/memos",
+ "created_at": "2027-01-01T07:42:36+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "be65931db00cec5ef4c6ffd19d5f724d5518b892dc57d8c379bc1d94dbe9cd08",
+ "has_readme": true,
+ "readme_chars": 2438,
+ "content": {
+  "one_liner": "開源、可自架的筆記軟體，把日常想法整理成個人時間軸",
+  "features": [
+   "支援 Markdown，短句或長文都能記錄",
+   "依日期排成時間軸，並用標籤串連主題",
+   "自訂私人、分享給親友或公開發布"
+  ],
+  "audience": "想把筆記資料留在自己伺服器上、重視隱私，並且願意自己架設服務的人",
+  "use_cases": [
+   "每天隨手記下想法，之後依時間軸回顧",
+   "透過瀏覽器擴充功能把網頁內容存成筆記",
+   "用 Telegram 機器人把訊息和圖片存進 Memos"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要安裝 Docker 並用命令列啟動，或自行部署到伺服器",
+  "limitations": "資料都存在 ~/.memos 資料夾，需要自行備份；從 v0.31.0 之前的版本升級，要先執行一次 v0.31.0",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

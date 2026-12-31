@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "c93360d7dd7cfab9398c",
+ "repo_id": 749647889,
+ "full_name": "OpenBMB/MiniCPM-o",
+ "created_at": "2027-01-01T07:41:55+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "d7bea6b4f0cff46f2ff9f094255fc97f3d201800a017cc9aac74682ad4c629bc",
+ "has_readme": true,
+ "readme_chars": 8978,
+ "content": {
+  "one_liner": "能邊看、邊聽、邊說，同時思考並呼叫工具的開源多模態 AI 模型",
+  "features": [
+   "即時語音與影片雙向對話，可隨時插話",
+   "對話中同時呼叫工具，並把任務交給背景代理",
+   "作者表示可在 M4 iPad 等裝置上本機即時執行"
+  ],
+  "audience": "AI 開發者、研究人員，以及想在手機或電腦上本機部署多模態模型的技術人員",
+  "use_cases": [
+   "打造能即時看畫面、聽聲音並回話的語音助理",
+   "辨識圖片、文件與影片內容",
+   "可能搭配 CPM-o Desktop 讓 AI 在背景操作電腦"
+  ],
+  "barrier": "code",
+  "barrier_note": "自行部署需使用 Python、vLLM 或 llama.cpp 等工具；官方平台另有線上試用",
+  "limitations": "MiniCPM-o 5.5 目前還不支援獨立完成端到端操作電腦，需要搭配背景模型或代理",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

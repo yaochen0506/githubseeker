@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "9842699a5ff2e3ffcaf3",
+ "repo_id": 1385896447,
+ "full_name": "Ebony-Vinyl/dsh-our-free-model",
+ "created_at": "2027-01-01T07:41:34+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "b87b147f62943b28e18ec823b08c84560202bd04e1543cc8fccbc346c90cb845",
+ "has_readme": true,
+ "readme_chars": 3409,
+ "content": {
+  "one_liner": "在電腦上架設本地 AI 閘道，把免費模型、既有帳號和 API Key 集中給多個工具共用",
+  "features": [
+   "免費車道與 Kilo 免費池，不需帳號或 Key",
+   "支援 OpenAI 與 Anthropic 格式的本地介面",
+   "多帳號管理、自動降級與用量報表看板"
+  ],
+  "audience": "已經在使用 AI Agent 或開發工具、想集中管理多家模型帳號與額度的使用者",
+  "use_cases": [
+   "讓多個 AI 工具共用同一組模型設定",
+   "集中管理多個模型帳號的簽到、餘額和用量",
+   "可能用於試用免費模型，處理非敏感的日常對話"
+  ],
+  "barrier": "install",
+  "barrier_note": "Windows 可下載安裝檔；macOS 版僅支援 Apple Silicon 且未簽署；獨立服務需用命令列",
+  "limitations": "免費不等於無限或私密，上游可能限流或下線；免費池可能記錄提示詞，勿傳送密碼或機密資料",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

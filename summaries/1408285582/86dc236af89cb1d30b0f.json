@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "86dc236af89cb1d30b0f",
+ "repo_id": 1408285582,
+ "full_name": "storytold/gridcraft",
+ "created_at": "2027-01-01T07:42:31+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "9bdc312fc6c750ba08f7be030b27c2d35531370377d21ccb70a939369f6dfe2f",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "用 Rust 打造的開源試算表軟體，操作方式類似常見的試算表",
+  "features": [
+   "支援 500 多個函數、樞紐分析表與 17 種圖表",
+   "以 XLSX 為原生格式，也能開 CSV 與舊版 xls",
+   "內建 MCP 伺服器，AI 助理可直接操作試算表"
+  ],
+  "audience": "想找免費、不用訂閱的試算表軟體的人，以及想讓 AI 助理處理表格的使用者",
+  "use_cases": [
+   "製作含圖表與條件格式的銷售報表",
+   "開啟並編輯 XLSX 檔案，匯出 PDF 或列印",
+   "讓 AI 助理透過 MCP 讀寫儲存格、建立圖表"
+  ],
+  "barrier": "online",
+  "barrier_note": "提供 Windows、macOS、Linux 的現成安裝檔；網頁版需自行建置",
+  "limitations": "仍是 alpha 版，作者估計約 50% 可用於實際工作；檔案相容性與部分功能仍不完整",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}
