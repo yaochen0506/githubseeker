@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "7de7a2cf60b643dc02b0",
+ "repo_id": 1377115680,
+ "full_name": "saschb2b/The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond",
+ "created_at": "2027-01-02T07:44:11+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "877176f1b2f4efb204b9c784e4ce0e6581c5e170a37e284f8e91478924849a35",
+ "has_readme": true,
+ "readme_chars": 7265,
+ "content": {
+  "one_liner": "以 HD-2D 畫面重製的薩爾達同人地城冒險遊戲，每次地城都不同",
+  "features": [
+   "每次遊玩隨機組合房間的地城，附地圖與指南針",
+   "最多 4 人合作遊玩，可同螢幕、區網或網路連線",
+   "支援瀏覽器、手機、電腦、Switch 等多平台"
+  ],
+  "audience": "喜歡復古薩爾達風格、Roguelike 遊戲的玩家，以及掌機玩家與實況主",
+  "use_cases": [
+   "直接在瀏覽器開啟遊玩，不用安裝",
+   "和朋友用多支手把在同一台電腦合作闖地城",
+   "在 OBS 顯示樓層與挑戰紀錄，邊玩邊直播"
+  ],
+  "barrier": "online",
+  "barrier_note": "可直接用瀏覽器玩或下載安裝檔；iPhone、Switch、Xbox 需額外側載或開發者模式",
+  "limitations": "非任天堂官方的同人作品；需從 PortMaster 取得原版遊戲檔才能執行；多人連線仍屬實驗性質",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

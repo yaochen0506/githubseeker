@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "51749b2d43c89fd50bbd",
+ "repo_id": 1519128102,
+ "full_name": "yasirnoori/unslop-dashboard",
+ "created_at": "2027-01-02T07:44:51+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "e1fefe067720d773b5521c1e45d7bd10f836faf283b79a3f3aad67b49d685137",
+ "has_readme": true,
+ "readme_chars": 1726,
+ "content": {
+  "one_liner": "讓 Claude 把 AI 隨手做出的儀表板，改成像設計師設計過的樣子",
+  "features": [
+   "依序調整間距、配色、圖示、字體與圖表",
+   "保留原本的名稱、數字與日期不變",
+   "可沿用你的品牌色取代預設藍色"
+  ],
+  "audience": "用 AI 做出產品介面、想讓儀表板或後台畫面更專業的人",
+  "use_cases": [
+   "提供程式碼、截圖或 Figma 畫面，請 Claude 重新美化儀表板",
+   "整理財務或外送等產品的管理後台畫面",
+   "可能用於改善看板類的內部工具介面"
+  ],
+  "barrier": "install",
+  "barrier_note": "需要 Claude 帳號，把資料夾壓縮後上傳到 Claude app 的 skills 設定",
+  "limitations": "最適合儀表板、管理後台、看板等產品畫面，不適用於行銷頁面",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

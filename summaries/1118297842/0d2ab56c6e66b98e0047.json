@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "0d2ab56c6e66b98e0047",
+ "repo_id": 1118297842,
+ "full_name": "antithesishq/bombadil",
+ "created_at": "2027-01-02T07:45:59+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "29364db846f33fb9e91a5811d8908f8b5147a26df401e0d319dab6b863f0c46f",
+ "has_readme": true,
+ "readme_chars": 902,
+ "content": {
+  "one_liner": "自動探索網頁和終端機介面，找出程式錯誤的測試工具",
+  "features": [
+   "用 property-based testing 自動測試使用者介面",
+   "支援網頁和終端機介面",
+   "可以在本機、CI 或 Antithesis 裡執行"
+  ],
+  "audience": "負責網頁或終端機程式的軟體工程師、測試人員",
+  "use_cases": [
+   "開發時在本機自動探索網頁介面，及早找出錯誤",
+   "在 CI 流程中自動檢查介面是否符合預期規則",
+   "可能用來測試命令列工具的終端機介面"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要會寫程式、撰寫測試規格，並使用命令列安裝和執行",
+  "limitations": "README 未說明",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

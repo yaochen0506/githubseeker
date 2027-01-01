@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "ec41024bfdeacda16bd1",
+ "repo_id": 956792596,
+ "full_name": "OHF-Voice/piper1-gpl",
+ "created_at": "2027-01-02T07:45:17+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "36c1bfc6ca3ebfec0abdcb1e24be3e61ff26a816ebbeaba9ae14031e23ceb49b",
+ "has_readme": true,
+ "readme_chars": 1940,
+ "content": {
+  "one_liner": "在自己電腦上離線把文字轉成自然語音的神經網路語音合成引擎",
+  "features": [
+   "本機執行的神經網路文字轉語音",
+   "提供命令列、網頁伺服器、Python 與 C/C++ API",
+   "可訓練新的語音模型"
+  ],
+  "audience": "想做離線語音朗讀、智慧家庭或語音助理的開發者與技術愛好者",
+  "use_cases": [
+   "為 Home Assistant 等智慧家庭系統提供語音播報",
+   "作為 NVDA 螢幕報讀器等輔助工具的語音",
+   "可能用來把文字內容轉成有聲書"
+  ],
+  "barrier": "code",
+  "barrier_note": "需透過命令列安裝，並用命令列或程式 API 操作",
+  "limitations": "各語音有各自授權，商業使用需另外確認；目前正在徵求維護者",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

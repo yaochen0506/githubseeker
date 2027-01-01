@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "94538e7c19bdc361b081",
+ "repo_id": 213194738,
+ "full_name": "4gray/iptvnator",
+ "created_at": "2027-01-02T07:45:50+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "a40abebd0044b73d7260da29dc7ab81db7e69cb2c957687c19385d15e277ef9a",
+ "has_readme": true,
+ "readme_chars": 5628,
+ "content": {
+  "one_liner": "免費開源的 IPTV 播放器，可以在電腦和瀏覽器看直播電視、電影和影集",
+  "features": [
+   "支援 M3U/M3U8 播放清單、Xtream Codes、Stalker 入口",
+   "直播頻道分組、搜尋、收藏與節目表",
+   "電影影集海報、觀看紀錄與續播"
+  ],
+  "audience": "已經有 IPTV 播放清單或訂閱帳號，想在電腦、瀏覽器或電視上收看的人",
+  "use_cases": [
+   "在 macOS、Windows 或 Linux 電腦上匯入 M3U 清單收看直播電視",
+   "家人各自建立設定檔，分開保存收藏與觀看進度",
+   "在桌機下載電影或影集，之後離線觀看"
+  ],
+  "barrier": "install",
+  "barrier_note": "下載桌面版安裝即可使用，但要自備播放清單；自架網頁版需要 Docker",
+  "limitations": "本身不提供頻道或訂閱；網頁版缺少部分桌面功能；智慧電視與 Android TV 版本仍在實驗階段",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

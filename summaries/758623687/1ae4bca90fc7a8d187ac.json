@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "1ae4bca90fc7a8d187ac",
+ "repo_id": 758623687,
+ "full_name": "eythaann/Seelen-UI",
+ "created_at": "2027-01-02T07:45:23+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "9828a7b3ee6046dbbc963fe12e595a023225884542ce9b827ed16284bbb3ef48",
+ "has_readme": true,
+ "readme_chars": 8563,
+ "content": {
+  "one_liner": "把 Windows 桌面的工作列、Dock、開始選單等全面換掉並自訂外觀的軟體",
+  "features": [
+   "可自訂的工作列、macOS 風格 Dock 與桌面小工具",
+   "自動排列視窗的 tiling 視窗管理與虛擬桌面",
+   "依桌布自動配色的主題引擎，支援 70 多種語言"
+  ],
+  "audience": "想改造 Windows 10/11 桌面外觀、或習慣用鍵盤操作提升效率的使用者",
+  "use_cases": [
+   "把 Windows 桌面改成極簡或類似 macOS 的風格",
+   "多視窗工作時讓視窗自動並排，用鍵盤切換",
+   "在桌面放時鐘、系統監控、音樂控制等小工具"
+  ],
+  "barrier": "online",
+  "barrier_note": "可從 Microsoft Store 或安裝檔直接安裝，需 Windows 10/11",
+  "limitations": "需安裝 WebView runtime 與 Microsoft Edge；新裝的 Windows 可能出現白畫面或黑畫面，需先更新系統再重新開機",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

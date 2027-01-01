@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "63ca2757d01913225a11",
+ "repo_id": 495476220,
+ "full_name": "freeok/so-novel",
+ "created_at": "2027-01-02T07:45:28+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "ab192cf305795e95ab07b454a59a0fd483a060bc0eff03d6f9c5ce91fb059117",
+ "has_readme": true,
+ "readme_chars": 1635,
+ "content": {
+  "one_liner": "把網路小說等網頁內容抓下來，匯出成 EPUB、TXT、PDF 電子書的工具",
+  "features": [
+   "從網頁擷取內容並整理成結構化資料",
+   "匯出成 EPUB、TXT、PDF 等電子書格式",
+   "提供 TUI、CLI 與 WebUI 三種操作介面"
+  ],
+  "audience": "想離線閱讀網路小說、自製電子書的讀者，以及有 NAS 想架設下載服務的使用者",
+  "use_cases": [
+   "下載網路小說，存成 EPUB 後放進 Kindle 或 Apple Books 閱讀",
+   "用 Docker 部署在 NAS 上，透過網頁版介面操作",
+   "把網頁內容轉成 TXT 或 PDF 方便離線保存"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要用命令列指令或 Docker 安裝，預設是文字介面；有提供壓縮包和內建 JRE",
+  "limitations": "README 提到 WPS、掌閱等軟體可能打不開下載的 EPUB，需另外修復；使用前須同意法律免責聲明",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

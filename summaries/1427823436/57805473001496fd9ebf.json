@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "57805473001496fd9ebf",
+ "repo_id": 1427823436,
+ "full_name": "islandmed/SculptForge",
+ "created_at": "2027-01-02T07:45:44+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "41e4f0e00cd1cdcf760e27baec7b133cf72c9d7c0b45056a94adfedf9526dc31",
+ "has_readme": true,
+ "readme_chars": 5206,
+ "content": {
+  "one_liner": "免費開源的 3D 數位雕塑軟體，可直接把模型送到 Blender 與 Unreal",
+  "features": [
+   "支援百萬多邊形雕塑、圖層、布料模擬與擺姿勢",
+   "PBR 上色、UV 與貼圖烘焙，內建 AI 生成筆刷與模型",
+   "匯出 FBX、glTF、OpenUSD，支援 Python 腳本"
+  ],
+  "audience": "3D 美術、數位雕塑創作者、遊戲開發者，以及想找免費雕塑軟體的使用者",
+  "use_cases": [
+   "雕塑角色或道具模型後送進 Blender 或 Unreal 使用",
+   "用文字描述或草圖生成可繼續雕塑的 3D 模型",
+   "為遊戲素材製作 LOD 與 blend shapes"
+  ],
+  "barrier": "install",
+  "barrier_note": "下載 Windows、macOS、Linux 安裝檔即可使用，不需帳號；Android 版在 Google Play",
+  "limitations": "安裝檔尚未程式碼簽章，首次開啟需手動允許；Android 版試用 7 天後需一次性付費；iPad 版尚未推出",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

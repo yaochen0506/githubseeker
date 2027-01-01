@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "441df9870099d9e71c5e",
+ "repo_id": 1175748759,
+ "full_name": "awarexone/Agentic-Bug-Hunter",
+ "created_at": "2027-01-02T07:46:28+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "e07adbff1515feb6ff33c245b206ba623f293aad304317e0812282074981c41a",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "用 AI 協助找出網站與智慧合約漏洞的資安測試工具",
+  "features": [
+   "從偵察、測試到寫報告的完整漏洞獵捕流程",
+   "可搭配多種免費或付費 AI 模型，也能離線用 Ollama",
+   "自動產生符合 HackerOne、Bugcrowd 等平台的回報報告"
+  ],
+  "audience": "參與合法漏洞懸賞與滲透測試的資安研究人員",
+  "use_cases": [
+   "對授權目標做子網域偵察與漏洞掃描",
+   "驗證發現並產生可提交的漏洞回報",
+   "可能用於智慧合約與 Web3 代幣安全稽核"
+  ],
+  "barrier": "code",
+  "barrier_note": "需使用終端機安裝 Python 套件與外部工具，並設定 AI 模型",
+  "limitations": "作者強調每次都須在授權範圍內測試、只回報真實漏洞；完整偵察需另行安裝 subfinder、nuclei 等外部工具",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

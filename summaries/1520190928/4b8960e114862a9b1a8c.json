@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "4b8960e114862a9b1a8c",
+ "repo_id": 1520190928,
+ "full_name": "achimala/superdream",
+ "created_at": "2027-01-02T07:44:40+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "a7daa55db49910d97e2b5886f5122aea6c0c722fa8a71039620c2be2597bb753",
+ "has_readme": true,
+ "readme_chars": 4482,
+ "content": {
+  "one_liner": "在 iPhone 上玩經典 GBA 遊戲，並把畫面升級成 3D 現代畫面的模擬器",
+  "features": [
+   "用自己的 ROM 玩 Pokémon Emerald，並可切換成 3D 畫面",
+   "支援 3D 動畫戰鬥與觸控選單",
+   "可匯入 GLB 模型，替換寶可夢與訓練家"
+  ],
+  "audience": "有 iPhone 和 Apple silicon Mac、會用 Xcode 自行編譯 App 的懷舊遊戲玩家",
+  "use_cases": [
+   "用自己合法取得的 Emerald ROM，以 3D 畫面重溫遊戲",
+   "在 iPhone 上玩 Game Boy、GBC、GBA 遊戲的原始畫面",
+   "為其他 GBA 或 GBC 遊戲製作並分享新的畫面素材包"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要 Apple silicon Mac、Xcode、Python、CMake，並用終端機自行編譯與簽署",
+  "limitations": "需 iOS 18 以上；Emerald 仍在早期階段，會有錯誤和未完成的區域；公開素材包只有暫代模型；目前僅支援 iOS；需自備 ROM",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

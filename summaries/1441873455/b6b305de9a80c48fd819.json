@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "b6b305de9a80c48fd819",
+ "repo_id": 1441873455,
+ "full_name": "Kaos599/Maglev",
+ "created_at": "2027-01-02T07:44:34+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "fa4c6aacb197b223e6215c1b54bd5a8a0e3470be910f2d363bf56d02834d05f7",
+ "has_readme": true,
+ "readme_chars": 7952,
+ "content": {
+  "one_liner": "Android 上的免費下載 App，能下載影片、一般檔案和 torrent",
+  "features": [
+   "下載 YouTube、Instagram、X 等網站的影片、音訊與照片",
+   "支援 magnet 與 torrent，可以邊下載邊看、搜尋多個網站",
+   "內建擋廣告瀏覽器，能一鍵找字幕、自動下載 RSS"
+  ],
+  "audience": "常在 Android 手機下載影片、檔案或 torrent，想用一個免費、無廣告 App 的人",
+  "use_cases": [
+   "分享 YouTube 或 Instagram Reels 連結，選擇畫質後存到手機",
+   "開啟 magnet 連結，只挑需要的檔案下載，或邊下載邊看",
+   "替下載好的影片一鍵找字幕，或訂閱 RSS 自動下載新集數"
+  ],
+  "barrier": "install",
+  "barrier_note": "需要 Android 7.0 以上，自行下載 APK 安裝檔安裝，不用註冊帳號",
+  "limitations": "直播和有版權保護的影片無法下載；需要登入的影片要先登入；debrid 功能仍在實驗階段",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "c847bfc73be135089654",
+ "repo_id": 950140488,
+ "full_name": "TecharoHQ/anubis",
+ "created_at": "2027-01-02T07:46:15+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "6da01ff1a3ad01bb466938b21b87b7b4d17db9752ea5ed9c98c9479cf07bbad0",
+ "has_readme": true,
+ "readme_chars": 1502,
+ "content": {
+  "one_liner": "架在網站前面的防火牆，用驗證挑戰擋下 AI 爬蟲的大量請求",
+  "features": [
+   "用一種或多種挑戰檢驗每個連線請求",
+   "可自訂爬蟲政策，把特定爬蟲列入允許名單",
+   "作者表示設計得盡量輕量，小網站也負擔得起"
+  ],
+  "audience": "自己架設網站或社群服務、受 AI 爬蟲流量困擾，又不能或不想用 Cloudflare 的網站管理者",
+  "use_cases": [
+   "保護小型網站或社群服務，不被 AI 公司的大量爬取請求拖垮",
+   "不使用 Cloudflare 時，替自架網站加上一層防爬蟲保護",
+   "設定允許名單，讓 Internet Archive 等友善爬蟲仍可存取"
+  ],
+  "barrier": "code",
+  "barrier_note": "需要自己架設並管理網站伺服器，懂得部署與設定伺服器端軟體",
+  "limitations": "作者表示手段較激進，可能擋掉小型爬蟲與 Internet Archive 等友善爬蟲；多數情況用 Cloudflare 就夠了",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "schema_version": "1",
+ "cache_key": "1fe1fcdb67fda4e3adb2",
+ "repo_id": 1441897000,
+ "full_name": "s1dashu/quiet-md",
+ "created_at": "2027-01-02T07:44:17+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "7e57456a4dd6c8837d7657f4c0a6526dee331c2d2c45876ca268f21e0bfca72d",
+ "has_readme": true,
+ "readme_chars": 12000,
+ "content": {
+  "one_liner": "用 Rust 打造的本機筆記軟體，筆記就是電腦裡的一般檔案，也能讓 AI 代理讀寫",
+  "features": [
+   "Markdown 編輯、表格、數學式與內嵌白板",
+   "筆記存成本機 .md 檔，可匯入 Obsidian 等",
+   "quiet 命令列工具讓 AI 代理搜尋和編輯筆記"
+  ],
+  "audience": "想把筆記存在自己電腦、重視隱私的寫作者，以及想讓 Claude Code 等 AI 協助整理筆記的人",
+  "use_cases": [
+   "把 Obsidian、Logseq 或 Typora 的筆記庫匯入，繼續在本機整理",
+   "在筆記裡直接畫白板流程圖或手繪草圖",
+   "讓 AI 代理透過 quiet 指令搜尋、修改自己的筆記"
+  ],
+  "barrier": "online",
+  "barrier_note": "可下載 macOS、Windows、Linux 安裝檔直接使用；搭配 AI 代理需要會用命令列",
+  "limitations": "目前為 beta 版，變動快；Linux 版屬實驗性質；資料庫、同步、手機版仍在開發中；預設會傳送匿名使用統計，可關閉",
+  "based_on": [
+   "description",
+   "readme"
+  ]
+ }
+}

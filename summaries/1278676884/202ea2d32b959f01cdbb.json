@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "202ea2d32b959f01cdbb",
+ "repo_id": 1278676884,
+ "full_name": "NVIDIA/SkillEvaluator",
+ "created_at": "2027-01-02T07:44:27+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "9209d0cfa1f8df4b8d1e12cc3b002a53bcdcde5bc7c90ef9d670af477cd86cd8",
+ "has_readme": true,
+ "readme_chars": 8416,
+ "content": {
+  "one_liner": "檢查 AI agent 技能與外掛的品質、安全性，並實測它對 agent 表現的影響",
+  "features": [
+   "靜態檢查品質、格式、個資與安全性，給出百分制分數",
+   "偵測技能內容重複或彼此重疊",
+   "比較有無技能時 agent 的實際任務表現"
+  ],
+  "audience": "開發或維護 AI agent 技能、外掛的工程師與團隊",
+  "use_cases": [
+   "合併前在 GitHub 或 GitLab 自動檢查技能變更的品質與安全",
+   "確認 Claude Code、Codex 等 agent 能否正確載入技能",
+   "實測某個技能是否真的讓 agent 把任務做得更好"
+  ],
+  "barrier": "code",
+  "barrier_note": "需 Python 3.12–3.14 與命令列；完整功能需 API 金鑰、掃描工具與 Docker",
+  "limitations": "屬實驗性專案，無 SLA 或企業支援；使用模型與沙箱可能產生費用；會下載第三方軟體",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

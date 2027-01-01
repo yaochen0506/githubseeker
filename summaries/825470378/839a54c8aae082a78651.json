@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "839a54c8aae082a78651",
+ "repo_id": 825470378,
+ "full_name": "henrygd/beszel",
+ "created_at": "2027-01-02T07:46:09+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "1a987adef8a0674c9f8fc1fcf8ff9517a310b793468378647e52cbf83d372625",
+ "has_readme": true,
+ "readme_chars": 2970,
+ "content": {
+  "one_liner": "輕量的伺服器監控工具，可看歷史資料、Docker 狀態並發送警報",
+  "features": [
+   "監控 CPU、記憶體、硬碟、網路、溫度與 GPU",
+   "追蹤每個 Docker 容器的資源使用紀錄",
+   "可設定警報，支援多種通知服務"
+  ],
+  "audience": "自己架設伺服器或家用實驗室（homelab）的玩家、系統管理者",
+  "use_cases": [
+   "在網頁儀表板一次查看多台伺服器的運作狀態",
+   "硬碟健康出問題時收到 S.M.A.R.T. 通知",
+   "自動備份監控資料到硬碟或 S3 相容儲存空間"
+  ],
+  "barrier": "code",
+  "barrier_note": "需自行架設 hub 網頁服務，並在每台要監控的主機安裝 agent",
+  "limitations": "風扇轉速監控僅支援 Linux；作者表示不一定有時間回覆每個問題",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "schema_version": "1",
+ "cache_key": "ba841b6b88566249811d",
+ "repo_id": 73561650,
+ "full_name": "jaywcjlove/linux-command",
+ "created_at": "2027-01-02T07:46:04+08:00",
+ "model": "claude-opus-5-5",
+ "prompt_version": "c1",
+ "input_sha256": "5dd780a6253b63a3fdc707c3c10557063a6a7d9a0c253280b26bbe5c8960a63c",
+ "has_readme": true,
+ "readme_chars": 8680,
+ "content": {
+  "one_liner": "收錄 600 多個 Linux 指令說明的線上速查與搜尋工具",
+  "features": [
+   "網頁版可搜尋 600 多個 Linux 指令的用法與說明",
+   "提供 Chrome 擴充功能、Android、Raycast 等版本",
+   "可用 Docker、Vercel 等方式自行架設網站"
+  ],
+  "audience": "學習 Linux 的初學者、需要快速查指令的系統管理者與工程師",
+  "use_cases": [
+   "忘記某個 Linux 指令的參數時，打開網頁搜尋查詢",
+   "初學 Linux 時依分類瀏覽常用指令",
+   "開發者透過 npm 套件取得指令資料，整合進自己的工具"
+  ],
+  "barrier": "online",
+  "barrier_note": "開啟網頁版或安裝 Chrome 擴充功能就能查；自行架站才需要 Docker 等環境",
+  "limitations": "內容為簡體中文，來自網路與網友補充，作者表示不保證正確性；README 提到中國境內連線時常打不開",
+  "based_on": [
+   "description",
+   "readme",
+   "topics"
+  ]
+ }
+}
